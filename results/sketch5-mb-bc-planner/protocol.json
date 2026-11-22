@@ -1,0 +1,15 @@
+{
+  "question": "What paired win-rate difference does the PPO-tuned learner actor make inside the final three-turn planner?",
+  "comparator": "Archived primary reply-deep evaluation, SHA-256 a624469d7a98d679f6ed6168cdb95872a0e82bf511afb4bb6af6cd0086219fb7",
+  "intervention": "Use the released VGC-Bench seed 1, epoch 100 actor in the 64-game preview, 132-game preview refinement, and live joint-action proposal/prior. Regenerate both preview caches. The new learner lineup may differ.",
+  "fixed": "Opponent and its RNG, roster assignments, seats, game seeds, opponent belief model, ES tactical weights, offline lineup regression and midgame value coefficients, search depth/width and budgets, and MB502 reader addendum.",
+  "primary": "PPO-planner win percentage minus BC-planner win percentage. Use the existing paired crossed bootstrap over seeds, both roster axes, and games within seat. Report each win rate, paired discordant outcomes, and changed learner lineups.",
+  "team_matrix": "../sketch5-mb-opponent-search/protocol.json",
+  "split": "primary",
+  "groups": [8, 8],
+  "directions": 2,
+  "replicates_per_direction_per_seed": 16,
+  "auxiliary_model_seeds": [2, 3, 4, 5],
+  "new_scored_games": 8192,
+  "interpretation": "This is a retrospective actor ablation on the existing held-out schedule. The auxiliaries were developed with PPO pilots. The four conditions share one BC checkpoint and use the corresponding frozen per-seed auxiliaries."
+}
