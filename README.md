@@ -20,6 +20,8 @@ One opponent sheet, MB502, had an itemless Talonflame. We recorded a preview-rea
 
 A [paired actor swap on the same 16 test teams](results/sketch5-mb-bc-planner/README.md) reran the preview and three-turn planner with the released BC actor. It won 87.81% versus 85.07% with our PPO-tuned actor, a gain of 2.73 percentage points (paired 95% interval +0.07 to +5.44).
 
+With the BC actor and both ordered lineups fixed, the [paired critic comparison](results/sketch5-mb-ppo-critic/README.md) scored the same simulated branches with the PPO value head and the 23-feature model. The PPO critic won 86.13% versus 87.81%, a paired difference of −1.67 percentage points (95% interval −3.92 to +0.56).
+
 ## Quick start for the Regulation M-C environment
 
 Install Git, npm and [uv](https://docs.astral.sh/uv/). Run the commands from this repository. Setup downloads Python dependencies, a pinned Showdown revision and a project-local Node runtime. The starter environment runs on macOS CPU. The reported experiments ran on Sketch5.
