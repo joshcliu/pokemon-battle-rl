@@ -18,6 +18,8 @@ The bot first simulates lineups to choose its two leads and two reserves. During
 
 One opponent sheet, MB502, had an itemless Talonflame. We recorded a preview-reader fix before viewing the results. Excluding games against that sheet gives 84.77%. Counting every affected game as a loss gives 79.47%. [Final report and exact team matrix](results/sketch5-mb-opponent-search/README.md) · [All 52,224 game records](results/sketch5-mb-opponent-search/confirmation/games.csv.gz) · [Restore the policies and reproduce the evaluation](docs/vgcbench.md#reproduce-the-final-planner)
 
+A [paired actor swap on the same 16 test teams](results/sketch5-mb-bc-planner/README.md) reran the preview and three-turn planner with the released BC actor. It won 87.81% versus 85.07% with our PPO-tuned actor, a gain of 2.73 percentage points (paired 95% interval +0.07 to +5.44).
+
 ## Quick start for the Regulation M-C environment
 
 Install Git, npm and [uv](https://docs.astral.sh/uv/). Run the commands from this repository. Setup downloads Python dependencies, a pinned Showdown revision and a project-local Node runtime. The starter environment runs on macOS CPU. The reported experiments ran on Sketch5.

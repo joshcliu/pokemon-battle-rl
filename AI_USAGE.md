@@ -60,6 +60,8 @@ Codex audited the first policy on 34,816 prospective game records and repeated t
 
 Codex evaluated the frozen three-turn planner and both controls on the second tournament matrix. It recorded the MB502 empty-item input fix before inspecting win rates, checked all 52,224 game records, and produced the paired intervals, sensitivity analysis and figure. It also packaged the inference weights and checked their hashes against the frozen manifest.
 
+Codex ran the released-BC actor ablation on Sketch5 with both preview stages and the three-turn search, audited the 8,192 new games against their original PPO counterparts, and calculated the paired interval and lineup counts.
+
 The generated code and research interpretations still require review by Joshua Liu and Carol Li. This file does not represent a claim that either author has completed that review. No text or results should be represented as independently human-authored if they were generated with assistance.
 
 For the final report, update this record with subsequent tools, affected components, human revisions, and verification performed. Cite original research separately from AI assistance. This repository disclosure does not update any previously submitted proposal or replace a course-specific disclosure requirement.
