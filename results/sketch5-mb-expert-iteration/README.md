@@ -30,6 +30,18 @@ Expert iteration won more games in every evaluation, and on every pilot seed in 
 
 We checked all 52,224 game records (seats, simulator seeds, starting fours and outcomes; matched opponent lineups across methods and matched previews for both planners). The SHA-256 of the game archive is `a30c5d3d48cab3e31d84ad598d1f2a7afe9ec744981cdfcacd609e7eebc1e041`. [Raw games](confirmation/games.csv.gz) · [Every matchup](confirmation/matchups.csv) · [Effects and intervals](confirmation/results.csv) · [Frozen round-2 weights](weights/round-2)
 
+## Heuristic opponents (measurement only)
+
+After the test, the frozen round-2 planner also played VGC-Bench's three heuristic bots from poke-env 0.16.1. The `baselines.py` file's SHA-256 matches the pinned VGC-Bench copy. The bots played the same 16 reserved rosters, 4 games per direction per cell per seed, on simulation base 993M. They kept the BC player's team preview, so only the battle pilot changed. Nothing was selected from these games, and no other method was run on them, so they show how strong the planner is but not how much expert iteration added. [Script](../../scripts/broad_opponents_mb_expert_iteration.py) · [Slurm job](../../scripts/engaging/broad.sbatch)
+
+| Opponent (2,048 games each) | Expert iteration, round 2 | 95% interval |
+|---|---:|---:|
+| Random | 99.41% | 98.34–100.00 |
+| Max base power | 94.24% | 90.53–97.07 |
+| Simple heuristics | 86.13% | 81.05–91.02 |
+
+The rate against simple heuristics equals the rate against the BC player it trained with (86.07%). The lowest result is still the independent PPO (82.12%). Losses against simple heuristics concentrate on a few learner rosters (MB29 and MB325 won 70%). [Scores](broad-opponents/results.csv) · [Games](broad-opponents/games.csv.gz)
+
 ## Reproduce
 
 Set up the project and pinned assets as in [docs/vgcbench.md](../../docs/vgcbench.md), then run one round with `scripts/run_mb_expert_iteration_local.sh` or, on a Slurm cluster, [scripts/engaging/round.sbatch](../../scripts/engaging/round.sbatch) (round 2: `ROUND=1`). The test runs with [scripts/engaging/confirm.sbatch](../../scripts/engaging/confirm.sbatch). Every stage skips finished work, so preempted jobs resume.
