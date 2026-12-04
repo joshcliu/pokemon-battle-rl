@@ -1,0 +1,18 @@
+opponent,family,games,losses,ties,loss_rate,wilson_lo,wilson_hi
+BC (confirmation),learned,8192,1141,0,0.1393,0.132,0.1469
+Independent PPO (confirmation),learned,8192,1465,0,0.1788,0.1707,0.1873
+BC (native preview),learned,2048,314,0,0.1533,0.1384,0.1696
+BC (random preview),learned,2048,234,0,0.1143,0.1012,0.1288
+BC (listed preview),learned,2048,290,0,0.1416,0.1272,0.1574
+Independent PPO (rerun A),learned,2048,377,0,0.1841,0.1679,0.2015
+Exploiter (trained vs planner),learned,2048,371,0,0.1812,0.1651,0.1984
+Exploiter (trained vs prior),learned,2048,388,0,0.1895,0.1731,0.207
+Independent PPO (rerun B),learned,2048,334,0,0.1631,0.1477,0.1797
+Style bot: offense,learned,2048,398,0,0.1943,0.1778,0.212
+Style bot: preserve,learned,2048,353,0,0.1724,0.1566,0.1893
+Style bot: guard,learned,2048,335,0,0.1636,0.1482,0.1802
+Style bot: tempo,learned,2048,324,0,0.1582,0.143,0.1746
+Heuristic: random,heuristic,2048,12,0,0.0059,0.0034,0.0102
+Heuristic: max base power,heuristic,2048,118,0,0.0576,0.0483,0.0686
+Heuristic: simple heuristics,heuristic,2048,284,0,0.1387,0.1244,0.1543
+All learned opponents (pooled),learned,38912,6324,0,0.1625,0.1589,0.1662

@@ -1,0 +1,103 @@
+opponent,split,value,games,losses,ties,loss_rate,wilson_lo,wilson_hi
+BC (confirmation),side,p1,4096,593,0,0.1448,0.1343,0.1559
+BC (confirmation),side,p2,4096,548,0,0.1338,0.1237,0.1446
+BC (confirmation),pilot_seed,2,2048,290,0,0.1416,0.1272,0.1574
+BC (confirmation),pilot_seed,3,2048,286,0,0.1396,0.1253,0.1553
+BC (confirmation),pilot_seed,4,2048,276,0,0.1348,0.1207,0.1502
+BC (confirmation),pilot_seed,5,2048,289,0,0.1411,0.1267,0.1569
+Independent PPO (confirmation),side,p1,4096,739,0,0.1804,0.1689,0.1925
+Independent PPO (confirmation),side,p2,4096,726,0,0.1772,0.1659,0.1892
+Independent PPO (confirmation),pilot_seed,2,2048,360,0,0.1758,0.1599,0.1929
+Independent PPO (confirmation),pilot_seed,3,2048,377,0,0.1841,0.1679,0.2015
+Independent PPO (confirmation),pilot_seed,4,2048,377,0,0.1841,0.1679,0.2015
+Independent PPO (confirmation),pilot_seed,5,2048,351,0,0.1714,0.1557,0.1883
+BC (native preview),side,p1,1024,157,0,0.1533,0.1326,0.1767
+BC (native preview),side,p2,1024,157,0,0.1533,0.1326,0.1767
+BC (native preview),pilot_seed,2,512,82,0,0.1602,0.1309,0.1944
+BC (native preview),pilot_seed,3,512,85,0,0.166,0.1363,0.2007
+BC (native preview),pilot_seed,4,512,76,0,0.1484,0.1203,0.1818
+BC (native preview),pilot_seed,5,512,71,0,0.1387,0.1114,0.1713
+BC (random preview),side,p1,1024,101,0,0.0986,0.0818,0.1184
+BC (random preview),side,p2,1024,133,0,0.1299,0.1107,0.1519
+BC (random preview),pilot_seed,2,512,60,0,0.1172,0.0921,0.1479
+BC (random preview),pilot_seed,3,512,60,0,0.1172,0.0921,0.1479
+BC (random preview),pilot_seed,4,512,65,0,0.127,0.1009,0.1586
+BC (random preview),pilot_seed,5,512,49,0,0.0957,0.0731,0.1243
+BC (listed preview),side,p1,1024,137,0,0.1338,0.1143,0.156
+BC (listed preview),side,p2,1024,153,0,0.1494,0.1289,0.1726
+BC (listed preview),pilot_seed,2,512,61,0,0.1191,0.0939,0.1501
+BC (listed preview),pilot_seed,3,512,70,0,0.1367,0.1097,0.1692
+BC (listed preview),pilot_seed,4,512,88,0,0.1719,0.1417,0.207
+BC (listed preview),pilot_seed,5,512,71,0,0.1387,0.1114,0.1713
+Independent PPO (rerun A),side,p1,1024,177,0,0.1729,0.1509,0.1972
+Independent PPO (rerun A),side,p2,1024,200,0,0.1953,0.1722,0.2207
+Independent PPO (rerun A),pilot_seed,2,512,97,0,0.1895,0.1579,0.2257
+Independent PPO (rerun A),pilot_seed,3,512,101,0,0.1973,0.1651,0.2339
+Independent PPO (rerun A),pilot_seed,4,512,90,0,0.1758,0.1453,0.2111
+Independent PPO (rerun A),pilot_seed,5,512,89,0,0.1738,0.1435,0.2091
+Exploiter (trained vs planner),side,p1,1024,192,0,0.1875,0.1648,0.2126
+Exploiter (trained vs planner),side,p2,1024,179,0,0.1748,0.1528,0.1993
+Exploiter (trained vs planner),pilot_seed,2,512,99,0,0.1934,0.1615,0.2298
+Exploiter (trained vs planner),pilot_seed,3,512,95,0,0.1855,0.1543,0.2215
+Exploiter (trained vs planner),pilot_seed,4,512,92,0,0.1797,0.1489,0.2153
+Exploiter (trained vs planner),pilot_seed,5,512,85,0,0.166,0.1363,0.2007
+Exploiter (trained vs prior),side,p1,1024,201,0,0.1963,0.1731,0.2217
+Exploiter (trained vs prior),side,p2,1024,187,0,0.1826,0.1602,0.2075
+Exploiter (trained vs prior),pilot_seed,2,512,103,0,0.2012,0.1687,0.2381
+Exploiter (trained vs prior),pilot_seed,3,512,87,0,0.1699,0.1399,0.2049
+Exploiter (trained vs prior),pilot_seed,4,512,97,0,0.1895,0.1579,0.2257
+Exploiter (trained vs prior),pilot_seed,5,512,101,0,0.1973,0.1651,0.2339
+Independent PPO (rerun B),side,p1,1024,160,0,0.1562,0.1353,0.1798
+Independent PPO (rerun B),side,p2,1024,174,0,0.1699,0.1482,0.1941
+Independent PPO (rerun B),pilot_seed,2,512,72,0,0.1406,0.1132,0.1734
+Independent PPO (rerun B),pilot_seed,3,512,89,0,0.1738,0.1435,0.2091
+Independent PPO (rerun B),pilot_seed,4,512,90,0,0.1758,0.1453,0.2111
+Independent PPO (rerun B),pilot_seed,5,512,83,0,0.1621,0.1327,0.1965
+Style bot: offense,side,p1,1024,171,0,0.167,0.1454,0.1911
+Style bot: offense,side,p2,1024,227,0,0.2217,0.1973,0.2481
+Style bot: offense,pilot_seed,2,512,93,0,0.1816,0.1507,0.2174
+Style bot: offense,pilot_seed,3,512,112,0,0.2188,0.1851,0.2566
+Style bot: offense,pilot_seed,4,512,97,0,0.1895,0.1579,0.2257
+Style bot: offense,pilot_seed,5,512,96,0,0.1875,0.1561,0.2236
+Style bot: preserve,side,p1,1024,173,0,0.1689,0.1472,0.1931
+Style bot: preserve,side,p2,1024,180,0,0.1758,0.1537,0.2003
+Style bot: preserve,pilot_seed,2,512,91,0,0.1777,0.1471,0.2132
+Style bot: preserve,pilot_seed,3,512,98,0,0.1914,0.1597,0.2277
+Style bot: preserve,pilot_seed,4,512,78,0,0.1523,0.1238,0.1861
+Style bot: preserve,pilot_seed,5,512,86,0,0.168,0.1381,0.2028
+Style bot: guard,side,p1,1024,165,0,0.1611,0.1399,0.1849
+Style bot: guard,side,p2,1024,170,0,0.166,0.1445,0.19
+Style bot: guard,pilot_seed,2,512,83,0,0.1621,0.1327,0.1965
+Style bot: guard,pilot_seed,3,512,82,0,0.1602,0.1309,0.1944
+Style bot: guard,pilot_seed,4,512,87,0,0.1699,0.1399,0.2049
+Style bot: guard,pilot_seed,5,512,83,0,0.1621,0.1327,0.1965
+Style bot: tempo,side,p1,1024,170,0,0.166,0.1445,0.19
+Style bot: tempo,side,p2,1024,154,0,0.1504,0.1298,0.1736
+Style bot: tempo,pilot_seed,2,512,82,0,0.1602,0.1309,0.1944
+Style bot: tempo,pilot_seed,3,512,85,0,0.166,0.1363,0.2007
+Style bot: tempo,pilot_seed,4,512,86,0,0.168,0.1381,0.2028
+Style bot: tempo,pilot_seed,5,512,71,0,0.1387,0.1114,0.1713
+Heuristic: random,side,p1,1024,3,0,0.0029,0.001,0.0086
+Heuristic: random,side,p2,1024,9,0,0.0088,0.0046,0.0166
+Heuristic: random,pilot_seed,2,512,4,0,0.0078,0.003,0.0199
+Heuristic: random,pilot_seed,3,512,2,0,0.0039,0.0011,0.0141
+Heuristic: random,pilot_seed,4,512,6,0,0.0117,0.0054,0.0253
+Heuristic: random,pilot_seed,5,512,0,0,0.0,0.0,0.0074
+Heuristic: max base power,side,p1,1024,54,0,0.0527,0.0406,0.0682
+Heuristic: max base power,side,p2,1024,64,0,0.0625,0.0492,0.079
+Heuristic: max base power,pilot_seed,2,512,27,0,0.0527,0.0365,0.0756
+Heuristic: max base power,pilot_seed,3,512,32,0,0.0625,0.0446,0.0869
+Heuristic: max base power,pilot_seed,4,512,31,0,0.0605,0.043,0.0847
+Heuristic: max base power,pilot_seed,5,512,28,0,0.0547,0.0381,0.0779
+Heuristic: simple heuristics,side,p1,1024,150,0,0.1465,0.1261,0.1695
+Heuristic: simple heuristics,side,p2,1024,134,0,0.1309,0.1116,0.1529
+Heuristic: simple heuristics,pilot_seed,2,512,58,0,0.1133,0.0887,0.1437
+Heuristic: simple heuristics,pilot_seed,3,512,79,0,0.1543,0.1256,0.1882
+Heuristic: simple heuristics,pilot_seed,4,512,73,0,0.1426,0.1149,0.1755
+Heuristic: simple heuristics,pilot_seed,5,512,74,0,0.1445,0.1167,0.1776
+All learned opponents (pooled),side,p1,19456,3136,0,0.1612,0.1561,0.1664
+All learned opponents (pooled),side,p2,19456,3188,0,0.1639,0.1587,0.1691
+All learned opponents (pooled),pilot_seed,2,9728,1573,0,0.1617,0.1545,0.1691
+All learned opponents (pooled),pilot_seed,3,9728,1627,0,0.1672,0.16,0.1748
+All learned opponents (pooled),pilot_seed,4,9728,1599,0,0.1644,0.1571,0.1719
+All learned opponents (pooled),pilot_seed,5,9728,1525,0,0.1568,0.1497,0.1641

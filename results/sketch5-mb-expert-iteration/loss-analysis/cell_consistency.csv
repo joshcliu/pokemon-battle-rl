@@ -1,0 +1,20 @@
+comparison,pearson_r_over_128_cells
+pilot seeds 2+3 vs 4+5 (pooled learned opponents),0.805
+planner seat p1 vs p2 (pooled learned opponents),0.929
+pooled learned vs heuristic simple-heuristics,0.58
+loss with team X vs team Y  against  loss with team Y vs team X (swapped seats of the same pairing),-0.578
+median pairwise correlation between the 13 learned opponents,0.657
+"noise ceiling: two 2,048-game opponents with identical true cell rates",0.682
+BC (confirmation) vs all other learned opponents,0.881
+Independent PPO (confirmation) vs all other learned opponents,0.917
+BC (native preview) vs all other learned opponents,0.757
+BC (random preview) vs all other learned opponents,0.617
+BC (listed preview) vs all other learned opponents,0.528
+Independent PPO (rerun A) vs all other learned opponents,0.841
+Exploiter (trained vs planner) vs all other learned opponents,0.789
+Exploiter (trained vs prior) vs all other learned opponents,0.82
+Independent PPO (rerun B) vs all other learned opponents,0.859
+Style bot: offense vs all other learned opponents,0.841
+Style bot: preserve vs all other learned opponents,0.8
+Style bot: guard vs all other learned opponents,0.802
+Style bot: tempo vs all other learned opponents,0.772

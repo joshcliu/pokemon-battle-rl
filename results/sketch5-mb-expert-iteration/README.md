@@ -42,6 +42,10 @@ After the test, the frozen round-2 planner also played VGC-Bench's three heurist
 
 The rate against simple heuristics equals the rate against the BC player it trained with (86.07%). The lowest result is still the independent PPO (82.12%). Losses against simple heuristics concentrate on a few learner rosters (MB29 and MB325 won 70%). [Scores](broad-opponents/results.csv) · [Games](broad-opponents/games.csv.gz)
 
+## More opponents and where the planner loses
+
+BC with other team previews, PPO exploiters, four reward-shaped style bots and an analysis of the remaining losses are summarized in [OPPONENTS.md](OPPONENTS.md).
+
 ## Reproduce
 
 Set up the project and pinned assets as in [docs/vgcbench.md](../../docs/vgcbench.md), then run one round with `scripts/run_mb_expert_iteration_local.sh` or, on a Slurm cluster, [scripts/engaging/round.sbatch](../../scripts/engaging/round.sbatch) (round 2: `ROUND=1`). The test runs with [scripts/engaging/confirm.sbatch](../../scripts/engaging/confirm.sbatch). Every stage skips finished work, so preempted jobs resume.
