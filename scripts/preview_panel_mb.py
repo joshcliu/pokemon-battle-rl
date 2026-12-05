@@ -30,6 +30,7 @@ from mb_policy_iteration_eval import SEEDS
 from report_mb_policy_iteration import interval
 from vgc_posttrain import atomic_rows
 
+from pokemon_rl import move_log
 from pokemon_rl.opponent_panel import PREVIEW_BASE, PREVIEWS, preview_lineup
 
 OUT = ei.OUT / "preview-panel"
@@ -76,11 +77,13 @@ def task(job):
     if dest.exists():
         return
     ei.transfer_rival = installer(arm)
-    rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
+    with move_log.capture(ei) as logs:
+        rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
     for k, r in enumerate(rows):
         r["opponent"] = f"bc-preview-{arm}"
         if arm != "bc-native":
             assert r["opp_lineup"] == preview_lineup(arm, r["sim"]), (arm, k)
+    move_log.save(move_log.sidecar(dest), rows, logs)
     atomic_rows(dest, rows)
 
 

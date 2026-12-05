@@ -30,6 +30,8 @@ from poke_env.player import MaxBasePowerPlayer, RandomPlayer, SimpleHeuristicsPl
 from report_mb_policy_iteration import interval
 from vgc_posttrain import atomic_rows
 
+from pokemon_rl import move_log
+
 OUT = ei.OUT / "broad-opponents"
 RUN = ei.RUN / "broad-opponents"
 BOTS = {
@@ -90,9 +92,11 @@ def task(job):
     if dest.exists():
         return
     ei.transfer_rival = installer(name)
-    rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
+    with move_log.capture(ei) as logs:
+        rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
     for r in rows:
         r["opponent"] = name
+    move_log.save(move_log.sidecar(dest), rows, logs)
     atomic_rows(dest, rows)
 
 

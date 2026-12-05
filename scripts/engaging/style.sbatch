@@ -32,8 +32,11 @@ check) step check ;;
 sweep) step sweep --style "${STYLE:-guard}" ;;
 train) step train --style "${STYLE:?set STYLE}" --seed "${SEED:-2}" --variant "${VARIANT:-base}" --jobs "$jobs" ;;
 score)
-    step score --variant "${VARIANT:-base}" --jobs "$jobs"
-    step report --variant "${VARIANT:-base}"
+    # Optional: ARMS="start style-offense-2", LIMIT=<first N cells>, FOLDER=<fresh folder>.
+    # With FOLDER set the games go to runs/.../style-bots/<FOLDER> and the report is skipped.
+    step score --variant "${VARIANT:-base}" --jobs "$jobs" ${ARMS:+--arms $ARMS} \
+        ${LIMIT:+--limit "$LIMIT"} ${FOLDER:+--folder "$FOLDER"}
+    [ -n "${FOLDER:-}" ] || step report --variant "${VARIANT:-base}"
     ;;
 esac
 echo "=== $(date '+%F %T') finished"

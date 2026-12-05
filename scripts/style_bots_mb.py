@@ -49,6 +49,7 @@ from poke_env.environment import DoublesEnv
 from report_mb_policy_iteration import interval
 from vgc_posttrain import atomic_rows, batch_obs, team_text
 
+from pokemon_rl import move_log
 from pokemon_rl.opponent_panel import (
     SPEED_MOVES,
     STYLE_EVAL_BASE,
@@ -455,36 +456,38 @@ def cells(s):
         yield i, j, d, own, foe, STYLE_EVAL_BASE + 10000 * i + 100 * j + 20 * d
 
 
-def shard(arm, seed, i, j, d):
-    return RUN / "reserved" / arm / f"s{seed}-{i}-{j}-{d}.csv"
+def shard(arm, seed, i, j, d, folder="reserved"):
+    return RUN / folder / arm / f"s{seed}-{i}-{j}-{d}.csv"
 
 
 def eval_task(job):
-    arm, seed, rnd, cell, games = job
-    dest = shard(arm, seed, *cell[:3])
+    arm, seed, rnd, cell, games, folder = job
+    dest = shard(arm, seed, *cell[:3], folder)
     if dest.exists():
         return
     ei.transfer_rival = installer(arm)
     _COUNTS.clear()
-    rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
+    with move_log.capture(ei) as logs:
+        rows = ei.play_games(seed, rnd, "planner", cell, games, transfer=True)
     for r in rows:
         r["opponent"] = arm
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.with_suffix(".json").write_text(json.dumps(dict(_COUNTS)))
+    move_log.save(move_log.sidecar(dest), rows, logs)
     atomic_rows(dest, rows)  # written last: its presence marks the shard finished
 
 
-def score(arms, jobs, games, limit=None):
+def score(arms, jobs, games, limit=None, folder="reserved"):
     lock = confirm.frozen()
     for a in arms:
         assert a == "start" or (RUN / a / "policy.pt").exists(), f"train {a} first"
     s = confirm.spec()
     todo = [
-        (a, p, lock["round"], c, games)
+        (a, p, lock["round"], c, games, folder)
         for a in arms
         for p in SEEDS
         for c in list(cells(s))[:limit]
-        if not shard(a, p, *c[:3]).exists()
+        if not shard(a, p, *c[:3], folder).exists()
     ]
     print(f"{len(todo)} shards to play", flush=True)
     with ProcessPoolExecutor(jobs, mp_context=multiprocessing.get_context("spawn")) as pool:
@@ -547,6 +550,12 @@ def main():
     p.add_argument("--arms", nargs="+", help="default: start + the four bots of --variant")
     p.add_argument("--games", type=int, default=EVAL_GAMES)
     p.add_argument("--limit", type=int, help="smoke test: only the first N reserved cells")
+    p.add_argument(
+        "--folder",
+        default="reserved",
+        help="score into RUN/<folder> instead of RUN/reserved (a fresh folder replays games "
+        "that already have shards, e.g. to collect move logs); report reads only 'reserved'",
+    )
     a = p.parse_args()
     a.arms = a.arms or ["start", *(tag(x, 2, a.variant) for x in STYLES)]
     xp.rosters()  # asserts the training rosters exclude every reserved roster
@@ -557,7 +566,7 @@ def main():
     elif a.stage == "train":
         train(a.style, a.seed, a.variant, a.jobs)
     elif a.stage == "score":
-        score(a.arms, a.jobs, a.games, a.limit)
+        score(a.arms, a.jobs, a.games, a.limit, a.folder)
     else:
         report(a.arms, a.games, a.variant)
 
