@@ -1,0 +1,19 @@
+{
+  "code": {
+    "mb_training_forecast_mask.py": "768cb6d1136c133d68b8f4a6cacf93c95ec4189e26ce09a84798b87d6589c5e0",
+    "resume_mb_grounded_joint.py": "b8b52718d99bca80ee774cbdede6298df5661694df559f33aa2244d8bd8f851e"
+  },
+  "events": [
+    {
+      "first": [
+        1
+      ],
+      "opponent": "champion-bc-reply",
+      "pid": 2414496,
+      "viable": []
+    }
+  ],
+  "notes": "A hypothetical reply in the frozen BC-reply training opponent had no legal second action. On valid frames the original BC forward pass runs unchanged. For a conditional-mask error, the training-only adapter samples from first actions admitting a legal second action, or returns the archived no-worlds planner fallback if none exist. League evaluation uses the original frozen opponent.",
+  "original_train_status": 1,
+  "resumed_train_status": 0
+}

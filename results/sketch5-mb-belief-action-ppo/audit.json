@@ -1,0 +1,118 @@
+{
+  "forecast": {
+    "beliefactionppo": {
+      "accuracy": 0.046896551724137925,
+      "frequency_accuracy": 0.04120689655172414,
+      "frequency_loss": 3.239957043480341,
+      "loss": 3.138811401029196
+    },
+    "pairedbeliefactionppo": {
+      "accuracy": 0.050201149425287354,
+      "frequency_accuracy": 0.04120689655172414,
+      "frequency_loss": 3.239957043480341,
+      "loss": 3.1507640906164625
+    },
+    "pretrained": {
+      "accuracy": 0.04622126436781609,
+      "frequency_accuracy": 0.04120689655172414,
+      "frequency_loss": 3.239957043480341,
+      "loss": 3.955815040123931
+    }
+  },
+  "stages": {
+    "data": 0,
+    "forecast": 0,
+    "forecast_final": 0,
+    "identity": 0,
+    "ppo": 0,
+    "roots": 0,
+    "screen": 0,
+    "select": 0
+  },
+  "training": {
+    "beliefactionppo-2": {
+      "decisions": 2312,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1858
+    },
+    "beliefactionppo-3": {
+      "decisions": 2264,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1821
+    },
+    "beliefactionppo-4": {
+      "decisions": 2386,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1920
+    },
+    "beliefactionppo-5": {
+      "decisions": 2418,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1956
+    },
+    "pairedbeliefactionppo-2": {
+      "decisions": 2338,
+      "episodes": 256,
+      "paired_boards": 152,
+      "paired_outcomes": 1216,
+      "searches": 1879
+    },
+    "pairedbeliefactionppo-3": {
+      "decisions": 2344,
+      "episodes": 256,
+      "paired_boards": 152,
+      "paired_outcomes": 1216,
+      "searches": 1890
+    },
+    "pairedbeliefactionppo-4": {
+      "decisions": 2393,
+      "episodes": 256,
+      "paired_boards": 152,
+      "paired_outcomes": 1216,
+      "searches": 1922
+    },
+    "pairedbeliefactionppo-5": {
+      "decisions": 2479,
+      "episodes": 256,
+      "paired_boards": 152,
+      "paired_outcomes": 1216,
+      "searches": 2005
+    },
+    "searchterminalppo-2": {
+      "decisions": 2285,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1829
+    },
+    "searchterminalppo-3": {
+      "decisions": 2275,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1819
+    },
+    "searchterminalppo-4": {
+      "decisions": 2382,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1920
+    },
+    "searchterminalppo-5": {
+      "decisions": 2418,
+      "episodes": 256,
+      "paired_boards": 0,
+      "paired_outcomes": 0,
+      "searches": 1953
+    }
+  }
+}

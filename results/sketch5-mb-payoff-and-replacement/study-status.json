@@ -1,0 +1,141 @@
+{
+  "archived_double_pass_records": 15,
+  "checked_payoff_recovery_hashes": 48,
+  "forced_payoff_games": 7008,
+  "natural_games": {
+    "new": 304,
+    "parity": 152,
+    "reused": 6704,
+    "terminal": 7008
+  },
+  "replacement_games": 2864,
+  "studies": {
+    "joint-payoff": {
+      "confirmation": null,
+      "exit_codes": {
+        "endings": 0,
+        "fit": 0,
+        "report": 0,
+        "roots": 0,
+        "screen": 0,
+        "select": 0,
+        "smoke": 0
+      },
+      "result_hashes": {
+        "README.md": "df2a1a733d7b9ae18030c4ed1352473a34b08aa4a74652395d25d8a18289ba7c",
+        "selection.json": "fc71cff60151f562b96f7370c20fe054f4c2481d09cc95ba8d1b270a6a57986f",
+        "verified.json": "efdfd57f4c9dc0c6f5b5ecf194f59c7b13158bfca98b3a34702aabe7e87647fe"
+      },
+      "screen": 0.6203776041666667,
+      "selection": {
+        "incumbent": 0.611875,
+        "payoffaverage": 0.6272916666666667,
+        "payoffconditional": 0.6354166666666666
+      },
+      "simulator_fallbacks": {},
+      "validation_games_per_arm": 128
+    },
+    "joint-return-gradient": {
+      "confirmation": null,
+      "exit_codes": {
+        "fit": 0,
+        "report": 0,
+        "screen": 0,
+        "select": 0,
+        "smoke": 0
+      },
+      "result_hashes": {
+        "README.md": "3a75c42c132f0651261575cde182cb3b4da27987915dc15fa89b8951bbb2506e",
+        "selection.json": "a58c2f41a64b79c6eab575b3fde4b8e5daaa620ce7a73e957d632140f29f0312",
+        "verified.json": "1a0105a2b6d757211c576e7fb03323144fc75d3b149d467b779176e1509e3797"
+      },
+      "screen": null,
+      "selection": {
+        "detachedbelief": 0.5420833333333334,
+        "incumbent": 0.611875,
+        "jointreturnbelief": 0.565625
+      },
+      "simulator_fallbacks": {},
+      "validation_games_per_arm": 128
+    },
+    "natural-payoffs": {
+      "confirmation": null,
+      "exit_codes": {
+        "collect": 0,
+        "fit": 0,
+        "report": 0,
+        "screen": 0,
+        "select": 0,
+        "transfer": 0
+      },
+      "result_hashes": {
+        "README.md": "2d1030c5a47fa3133efcf4e49af9fedfe192526a9588ad752da64534cdbf7e51",
+        "selection.json": "a75d3cf7a10170c4e09ac8e4a0a792440520d1ae3ec8f7b9c897ee213953e179",
+        "verified.json": "1a0105a2b6d757211c576e7fb03323144fc75d3b149d467b779176e1509e3797"
+      },
+      "screen": null,
+      "selection": {
+        "incumbent": 0.611875,
+        "payoffaugmented": 0.5802083333333334,
+        "payoffnatural": 0.5802083333333333
+      },
+      "simulator_fallbacks": {},
+      "validation_games_per_arm": 128
+    },
+    "payoff-and-replacement": {
+      "confirmation": null,
+      "exit_codes": {
+        "identity": 0,
+        "lock": 0,
+        "report": 0,
+        "screen": 0,
+        "select": 0
+      },
+      "result_hashes": {
+        "README.md": "2605bf443f4adb92332924a1145057ad8e5d9f2a423e7a4daec76a5ddfe0a636",
+        "selection.json": "11658a767c80fc98c32cc97fe23f90778f13853be9fe6fd61477da66dbfb9a70",
+        "verified.json": "1a0105a2b6d757211c576e7fb03323144fc75d3b149d467b779176e1509e3797"
+      },
+      "screen": null,
+      "selection": {
+        "battle": 0.5586458333333333,
+        "both": 0.563125,
+        "incumbent": 0.5586458333333333,
+        "replacement": 0.5586458333333333
+      },
+      "simulator_fallbacks": {},
+      "validation_games_per_arm": 256
+    },
+    "replacement-policy": {
+      "confirmation": null,
+      "exit_codes": {
+        "endings": 0,
+        "endings_verified": 0,
+        "fit": 0,
+        "report": 0,
+        "roots": 0,
+        "screen": 0,
+        "select": 0,
+        "smoke": 0
+      },
+      "result_hashes": {
+        "README.md": "fd5c65e513c842fab8ff658b46b316fcde6984405f41c7afbdd853b2456e60c8",
+        "selection.json": "32d27ea0d3498e3424a18b7fd3ee604e6f7ebe0aefef31c3f2d0f14c2f7567a3",
+        "verified.json": "3cc39dce32fbc3f7e09da737efea2614858471fb7bae4276dde79fb5913a744a"
+      },
+      "screen": 0.6328776041666666,
+      "selection": {
+        "incumbent": 0.611875,
+        "reserveleaf": 0.6183333333333334,
+        "reservereturn": 0.6272916666666666
+      },
+      "simulator_fallbacks": {
+        "endings": 4,
+        "roots": 1
+      },
+      "validation_games_per_arm": 128
+    }
+  },
+  "unchanged_game_requests": 116,
+  "unchanged_game_transcripts": 10
+}

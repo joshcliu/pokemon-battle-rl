@@ -1,0 +1,4 @@
+# Accounting for Illusion
+
+The native identity audit found that an opening Pokémon could be disguised as another member of its six. A policy receiving only the public observation cannot safely equate those species. Before reviewing corrected scores, restrict the conditional forecast to open sheets without the Illusion ability. Apply the existing belief model to all turns on Illusion sheets. Fit and validate the opening and later-turn comparisons on the eligible games, using the same fixed grid and numerical thresholds as the original protocol. Report exactly how many sheets and actual disguises occurred in each split. Keep the initial unfiltered result for audit. If excluding Illusion changes a failed forecasting gate into a pass, require the same gate on an additional 48 previously unused roster pairings before promotion. Native sampler and truth-label checks cover all games.
+

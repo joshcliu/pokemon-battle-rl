@@ -1,0 +1,77 @@
+{
+  "positions": 40,
+  "paired_half_draws": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "replicated_reversal_slot_rectangles": 0,
+  "positions_with_replicated_reversal": 0,
+  "positions_with_replicated_teacher_gain": 5,
+  "selection": "Illustrative first qualifying example by simulator seed on the 40 searched validation boards",
+  "examples": [
+    {
+      "kind": "replicated_teacher_choice",
+      "index": 696,
+      "sim": 1595024696,
+      "teams": [
+        "MB190",
+        "MB29"
+      ],
+      "op": "champion-heuristic",
+      "seed": 5,
+      "state": {
+        "own": [
+          {
+            "species": "basculegion",
+            "hp_fraction": 1.0
+          },
+          {
+            "species": "ninetalesalola",
+            "hp_fraction": 0.0784313725490196
+          }
+        ],
+        "opposing": [
+          {
+            "species": "garchomp",
+            "hp_fraction": 1.0
+          },
+          {
+            "species": "gyarados",
+            "hp_fraction": 0.69
+          }
+        ],
+        "turn": 4,
+        "weather": [
+          "RAINDANCE (weather) object"
+        ],
+        "fields": []
+      },
+      "parent": "move wavecrash 1, move freezedry 1",
+      "teacher": "move lastrespects 1, move blizzard",
+      "outcomes_parent_then_teacher": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

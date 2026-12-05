@@ -1,0 +1,8 @@
+# Teach joint moves at positions the deployed policy actually reaches
+
+Use all 40 original training-roster diagnostic matchups. Keep preview, both players, roster pair, seat, seed, root search and terminal draws matched to the earlier shortlist study. From preview play Carol’s actual searched policy until the original decision request. Retain the latest searchable position at or before that request with at least four proposals. Record its observation fingerprint, complete input prefix, native lineups and origin request. Compare with the original sampled-prior trajectory on the same fixture.
+
+Anchor the four candidate orders at Carol’s searched decision. If the original eight contain a complete two-by-two set with that anchor, take the set whose weakest alternate has the highest original search score. Otherwise take the anchor and the three best other proposals. Apply exactly the same selection rule on the original archived shortlist for the comparator.
+
+Run six independent terminal draws for each order on the deployed-policy position. Use the same draw IDs and opponent seeds as the earlier diagnostic. Both deployed agents play the remainder of the battle. For each root distribution select the best of four on three draws and score on the other three, then swap. Ties retain the deployed action. Bootstrap paired fixtures within opponent and weight using the frozen league mixture. Report rollout-teacher branch gain on each distribution and their paired difference. Report how many actual four-command rectangles exist. These are training-roster experiments with access to simulator state at labeling time. They measure the feasibility of training on visited search decisions; no resulting scores are full-game league scores.
+

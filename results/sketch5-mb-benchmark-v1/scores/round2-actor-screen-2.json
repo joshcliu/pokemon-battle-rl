@@ -1,0 +1,31 @@
+{
+  "candidate": "round2-actor",
+  "split": "development",
+  "panel": "screen",
+  "seeds": [
+    2
+  ],
+  "opponents": {
+    "released-bc": {
+      "wins": 23,
+      "draws": 0,
+      "games": 32,
+      "score": 0.71875
+    },
+    "independent-ppo": {
+      "wins": 19,
+      "draws": 0,
+      "games": 32,
+      "score": 0.59375
+    },
+    "round2-reference": {
+      "wins": 18,
+      "draws": 0,
+      "games": 32,
+      "score": 0.5625
+    }
+  },
+  "macro": 0.625,
+  "median_decision_s": 0.012045749928802252,
+  "games": 96
+}

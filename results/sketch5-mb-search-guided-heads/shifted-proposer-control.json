@@ -1,0 +1,122 @@
+{
+  "arms": [
+    "replicatedseparateproposer",
+    "jointproposerwithsearch"
+  ],
+  "counts": [
+    {
+      "champion-bc-reply": [
+        148,
+        0,
+        108
+      ],
+      "champion-heuristic": [
+        148,
+        0,
+        108
+      ],
+      "independent-ppo": [
+        206,
+        0,
+        50
+      ],
+      "released-bc": [
+        225,
+        0,
+        31
+      ],
+      "round2-reference": [
+        197,
+        0,
+        59
+      ]
+    },
+    {
+      "champion-bc-reply": [
+        151,
+        0,
+        105
+      ],
+      "champion-heuristic": [
+        148,
+        0,
+        108
+      ],
+      "independent-ppo": [
+        204,
+        0,
+        52
+      ],
+      "released-bc": [
+        222,
+        0,
+        34
+      ],
+      "round2-reference": [
+        190,
+        0,
+        66
+      ]
+    }
+  ],
+  "difference": {
+    "baseline": "mb70-replicatedseparateproposer-heuristic",
+    "challenger": "mb70-jointproposerwithsearch-heuristic",
+    "games": 1280,
+    "paired_95_ci": [
+      -0.04250028153153154,
+      0.036459231321838995
+    ],
+    "panel": "confirmation",
+    "per_opponent": {
+      "champion-bc-reply": {
+        "improved": 12,
+        "regressed": 9,
+        "score_delta": 0.01171875,
+        "tied": 235
+      },
+      "champion-heuristic": {
+        "improved": 9,
+        "regressed": 9,
+        "score_delta": 0.0,
+        "tied": 238
+      },
+      "independent-ppo": {
+        "improved": 10,
+        "regressed": 12,
+        "score_delta": -0.0078125,
+        "tied": 234
+      },
+      "released-bc": {
+        "improved": 4,
+        "regressed": 7,
+        "score_delta": -0.01171875,
+        "tied": 245
+      },
+      "round2-reference": {
+        "improved": 8,
+        "regressed": 15,
+        "score_delta": -0.02734375,
+        "tied": 233
+      }
+    },
+    "per_seed": {
+      "2": -0.015625,
+      "3": 0.030078124999999997,
+      "4": -0.02903645833333333,
+      "5": 0.007942708333333333
+    },
+    "seeds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "weighted_delta": -0.0016601562499999984,
+    "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+  },
+  "rates": [
+    0.6619791666666666,
+    0.6603190104166666
+  ]
+}

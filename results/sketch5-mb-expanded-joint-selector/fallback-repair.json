@@ -1,0 +1,81 @@
+{
+  "cause": "Search supplied a legal fallback without a scored candidate list. Retain that move on an unscored turn.",
+  "changes": {
+    "scripts/eval_mb_expanded_joint_selector.py": {
+      "after": "4a00e7ff840469709e03052288cc78a23b8aecabaa7e3b11c1ebaf2783be5e2d",
+      "archive": "results/sketch5-mb-expanded-joint-selector/registered-source/eval_mb_expanded_joint_selector.py",
+      "before": "c2074df654edc5e07eda2c5f1dfee45f0b12c37f02fdcc80450a80aae55ab304"
+    },
+    "scripts/mb_expanded_joint_selector.py": {
+      "after": "d33d937a80826165fc17719997700f7f749c640ce783f538bb4a4c3092b4485a",
+      "archive": "results/sketch5-mb-expanded-joint-selector/registered-source/mb_expanded_joint_selector.py",
+      "before": "ca7f7a3773302ff61b85215381a7996e1d0f297a4c91b937dd75964ec8fadba9"
+    }
+  },
+  "helper": "da4944b2ea8034c528bd1f5b3582f2fa66c400d01f0f79954e196d9d736d746c",
+  "missing": [
+    {
+      "arm": "expandedseparateheads",
+      "direction": 1,
+      "index": 0,
+      "op": "released-bc",
+      "seed": 2
+    },
+    {
+      "arm": "expandedseparateheads",
+      "direction": 0,
+      "index": 56,
+      "op": "champion-heuristic",
+      "seed": 5
+    },
+    {
+      "arm": "expandedseparateheads",
+      "direction": 0,
+      "index": 95,
+      "op": "champion-bc-reply",
+      "seed": 3
+    },
+    {
+      "arm": "expandedchooseronly",
+      "direction": 1,
+      "index": 0,
+      "op": "released-bc",
+      "seed": 2
+    },
+    {
+      "arm": "expandedchooseronly",
+      "direction": 0,
+      "index": 56,
+      "op": "champion-heuristic",
+      "seed": 5
+    },
+    {
+      "arm": "expandedchooseronly",
+      "direction": 0,
+      "index": 95,
+      "op": "champion-bc-reply",
+      "seed": 3
+    },
+    {
+      "arm": "expandedjointheads",
+      "direction": 1,
+      "index": 0,
+      "op": "released-bc",
+      "seed": 2
+    },
+    {
+      "arm": "expandedjointheads",
+      "direction": 0,
+      "index": 56,
+      "op": "champion-heuristic",
+      "seed": 5
+    },
+    {
+      "arm": "expandedjointheads",
+      "direction": 0,
+      "index": 95,
+      "op": "champion-bc-reply",
+      "seed": 3
+    }
+  ]
+}

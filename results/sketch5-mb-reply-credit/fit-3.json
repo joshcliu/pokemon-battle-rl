@@ -1,0 +1,96 @@
+{
+  "seed": 3,
+  "training": 10155,
+  "heldback": 253,
+  "heldback_fixtures": 41,
+  "reference_log_loss": 1.8713589906692505,
+  "reference_accuracy": 0.25296443700790405,
+  "attack_examples": 255,
+  "reference_attack_target_accuracy": 0.501960813999176,
+  "by_kind": {
+    "pass": {
+      "count": 70,
+      "hits": 66,
+      "reference_hits": 0
+    },
+    "switch": {
+      "count": 39,
+      "hits": 16,
+      "reference_hits": 0
+    },
+    "protect": {
+      "count": 26,
+      "hits": 4,
+      "reference_hits": 0
+    },
+    "attack_slot1": {
+      "count": 127,
+      "hits": 78,
+      "reference_hits": 0
+    },
+    "attack_slot2": {
+      "count": 128,
+      "hits": 52,
+      "reference_hits": 128
+    },
+    "spread": {
+      "count": 72,
+      "hits": 46,
+      "reference_hits": 0
+    },
+    "targeted_support": {
+      "count": 11,
+      "hits": 0,
+      "reference_hits": 0
+    },
+    "other": {
+      "count": 33,
+      "hits": 15,
+      "reference_hits": 0
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 0,
+      "log_loss": 2.0736405849456787,
+      "accuracy": 0.13833992183208466,
+      "attack_target_accuracy": 0.5647059082984924
+    },
+    {
+      "epoch": 1,
+      "log_loss": 1.3704355955123901,
+      "accuracy": 0.47628459334373474,
+      "attack_target_accuracy": 0.5843137502670288
+    },
+    {
+      "epoch": 2,
+      "log_loss": 1.2174432277679443,
+      "accuracy": 0.551383376121521,
+      "attack_target_accuracy": 0.615686297416687
+    },
+    {
+      "epoch": 3,
+      "log_loss": 1.17523992061615,
+      "accuracy": 0.5375494360923767,
+      "attack_target_accuracy": 0.5921568870544434
+    },
+    {
+      "epoch": 4,
+      "log_loss": 1.125296950340271,
+      "accuracy": 0.5592885613441467,
+      "attack_target_accuracy": 0.6117647290229797
+    },
+    {
+      "epoch": 5,
+      "log_loss": 1.1315298080444336,
+      "accuracy": 0.5592885613441467,
+      "attack_target_accuracy": 0.6039215922355652
+    },
+    {
+      "epoch": 6,
+      "log_loss": 1.1265617609024048,
+      "accuracy": 0.5474308133125305,
+      "attack_target_accuracy": 0.6078431606292725
+    }
+  ]
+}

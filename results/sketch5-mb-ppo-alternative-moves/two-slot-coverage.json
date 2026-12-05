@@ -1,0 +1,199 @@
+{
+  "examples": [
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 299,
+      "new": "move lightofruin mega 2, move tailwind",
+      "old": "move dazzlinggleam mega, move tailwind",
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "second": 0.0,
+      "seed": 2,
+      "turn": 1
+    },
+    {
+      "first": 0.6666666666666666,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 192,
+      "new": "move throatchop 2, move protect",
+      "old": "move flareblitz 1, move closecombat 2",
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "second": 0.3333333333333333,
+      "seed": 2,
+      "turn": 3
+    },
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 32,
+      "new": "move dracometeor 2, move throatchop 2",
+      "old": "move earthpower 2, move flareblitz 2",
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "second": 0.0,
+      "seed": 2,
+      "turn": 5
+    },
+    {
+      "first": 1.0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "index": 168,
+      "new": "move protect, move heatwave mega",
+      "old": "move earthquake, move dragonpulse mega 1",
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "second": 0.6666666666666666,
+      "seed": 3,
+      "turn": 2
+    },
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 315,
+      "new": "move fakeout 1, move throatchop 1",
+      "old": "move fakeout 2, switch Blastoise",
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "second": 0.3333333333333333,
+      "seed": 5,
+      "turn": 1
+    },
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 316,
+      "new": "move clangoroussoul, move protect mega",
+      "old": "move clangingscales, move fakeout mega 2",
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "second": 0.0,
+      "seed": 5,
+      "turn": 1
+    },
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 120,
+      "new": "move aurasphere 2, move hurricane 1",
+      "old": "move aurasphere 2, move protect",
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "second": 0.0,
+      "seed": 5,
+      "turn": 5
+    },
+    {
+      "first": 0.3333333333333333,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 248,
+      "new": "move protect, move protect",
+      "old": "move protect, move kowtowcleave 2",
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "second": 0.0,
+      "seed": 5,
+      "turn": 8
+    },
+    {
+      "first": 1.0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 152,
+      "new": "move protect, switch Sylveon",
+      "old": "move zapcannon 1, move powergem 1",
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "second": 0.6666666666666666,
+      "seed": 5,
+      "turn": 2
+    }
+  ],
+  "held_boards": 32,
+  "metrics": {
+    "both_slots_fraction": {
+      "interval": [
+        0.063375,
+        0.2930833333333333
+      ],
+      "mean": 0.1701666666666667
+    },
+    "both_slots_gain": {
+      "interval": [
+        0.0004166666666666659,
+        0.14841666666666667
+      ],
+      "mean": 0.06758333333333331
+    },
+    "one_slot_fraction": {
+      "interval": [
+        0.024333333333333332,
+        0.12670833333333334
+      ],
+      "mean": 0.07308333333333332
+    },
+    "one_slot_gain": {
+      "interval": [
+        -0.0195,
+        0.0
+      ],
+      "mean": -0.008930555555555556
+    },
+    "raw": {
+      "interval": [
+        -0.009749999999999998,
+        0.141653125
+      ],
+      "mean": 0.05865277777777776
+    },
+    "raw_minus_tail": {
+      "interval": [
+        -0.06734722222222222,
+        0.026139236111111075
+      ],
+      "mean": -0.019250000000000003
+    },
+    "retarget_fraction": {
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "retarget_gain": {
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "tail": {
+      "interval": [
+        0.010527777777777775,
+        0.1610972222222222
+      ],
+      "mean": 0.07790277777777777
+    },
+    "updated": {
+      "interval": [
+        -0.009749999999999998,
+        0.141653125
+      ],
+      "mean": 0.05865277777777776
+    },
+    "updated_minus_raw": {
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "updated_minus_tail": {
+      "interval": [
+        -0.06734722222222222,
+        0.026139236111111075
+      ],
+      "mean": -0.019250000000000003
+    }
+  }
+}

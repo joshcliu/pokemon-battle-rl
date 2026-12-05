@@ -70,6 +70,8 @@ Codex ran the released-BC actor ablation on Sketch5 with both preview stages and
 
 Codex implemented the player-visible simulated observation for the frozen PPO critic, evaluated it against the 23-feature model on Sketch5, and verified both scorers' shared search inputs on training fixtures. It reproduced all 8,192 archived control outcomes and turn counts and independently checked the paired result from the 512 completed batches.
 
+Codex implemented and ran the matched PPO planner-feedback follow-up from Carol Li’s published round-2 weights. It trained the two update conditions on identical on-policy games, evaluated paired standalone and search-enabled play on development rosters, and computed the summary and uncertainty intervals.
+
 The generated code and research interpretations still require review by Joshua Liu and Carol Li. This file does not represent a claim that either author has completed that review. No text or results should be represented as independently human-authored if they were generated with assistance.
 
 For the final report, update this record with subsequent tools, affected components, human revisions, and verification performed. Cite original research separately from AI assistance. This repository disclosure does not update any previously submitted proposal or replace a course-specific disclosure requirement.

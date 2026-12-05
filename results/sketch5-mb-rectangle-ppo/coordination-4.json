@@ -1,0 +1,6584 @@
+{
+  "update": 4,
+  "decisions": 8192,
+  "attempted": 60,
+  "eligible": 59,
+  "initial_reversals": 4,
+  "replicated_same_reversal": 2,
+  "new_reversals": 5,
+  "strict_conditional_comparisons": 58,
+  "counts": {
+    "parent": {
+      "correct_conditional": 35,
+      "changed_rectangle_pick": 0,
+      "paired_rectangle_score_delta": 0.0,
+      "correct_on_repeat_reversals": 0,
+      "correct_on_replicated_reversals": 0
+    },
+    "two": {
+      "correct_conditional": 35,
+      "changed_rectangle_pick": 4,
+      "paired_rectangle_score_delta": -0.00847457627118644,
+      "correct_on_repeat_reversals": 0,
+      "correct_on_replicated_reversals": 0
+    },
+    "four": {
+      "correct_conditional": 34,
+      "changed_rectangle_pick": 6,
+      "paired_rectangle_score_delta": -0.00847457627118644,
+      "correct_on_repeat_reversals": 0,
+      "correct_on_replicated_reversals": 0
+    }
+  },
+  "rows": [
+    {
+      "index": 480,
+      "own": "MB503",
+      "foe": "MB551",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": true,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 481,
+      "own": "MB177",
+      "foe": "MB501",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 482,
+      "own": "MB239",
+      "foe": "MB40",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 483,
+      "own": "MB388",
+      "foe": "MB365",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 484,
+      "own": "MB76",
+      "foe": "MB269",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 486,
+      "own": "MB567",
+      "foe": "MB539",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 2,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 487,
+      "own": "MB190",
+      "foe": "MB501",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 488,
+      "own": "MB314",
+      "foe": "MB102",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 489,
+      "own": "MC461-MB",
+      "foe": "MB165",
+      "seat": "p2",
+      "seed": 3,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 490,
+      "own": "MB497",
+      "foe": "MB501",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 491,
+      "own": "MB277",
+      "foe": "MB300",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": true,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 492,
+      "own": "MB503",
+      "foe": "MB365",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 493,
+      "own": "MB17",
+      "foe": "MB269",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "champion-heuristic",
+      "old_flip": true,
+      "repeat_flip": true,
+      "same_flip": true,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 494,
+      "own": "MB277",
+      "foe": "MB106",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": true,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            -1,
+            -1
+          ],
+          "pick": 1,
+          "score": 0.125,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            -1,
+            -1
+          ],
+          "pick": 1,
+          "score": 0.125,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 495,
+      "own": "MB248",
+      "foe": "MB319",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 496,
+      "own": "MB64",
+      "foe": "MB434",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 497,
+      "own": "MC461-MB",
+      "foe": "MB342",
+      "seat": "p2",
+      "seed": 3,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 498,
+      "own": "MB177",
+      "foe": "MB551",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 499,
+      "own": "MB51",
+      "foe": "MB165",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.5,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 500,
+      "own": "MB434",
+      "foe": "MB56",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 501,
+      "own": "MB342",
+      "foe": "MB306",
+      "seat": "p2",
+      "seed": 3,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 502,
+      "own": "MB434",
+      "foe": "MB45",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 503,
+      "own": "MB434",
+      "foe": "MB51",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 504,
+      "own": "MB466",
+      "foe": "MB306",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 505,
+      "own": "MB319",
+      "foe": "MB314",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 506,
+      "own": "MB365",
+      "foe": "MB19",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 507,
+      "own": "MB300",
+      "foe": "MB190",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.125,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 2,
+          "score": 0.375,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 2,
+          "score": 0.375,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 508,
+      "own": "MB40",
+      "foe": "MB270",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 509,
+      "own": "MB319",
+      "foe": "MB346",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 510,
+      "own": "MB102",
+      "foe": "MB498",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 511,
+      "own": "MB40",
+      "foe": "MB270",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 512,
+      "own": "MB106",
+      "foe": "MB56",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 513,
+      "own": "MB319",
+      "foe": "MB506",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 514,
+      "own": "MB165",
+      "foe": "MB156",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 515,
+      "own": "MB245",
+      "foe": "MB388",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 516,
+      "own": "MB40",
+      "foe": "MB177",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            -1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            -1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            -1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 517,
+      "own": "MB365",
+      "foe": "MB346",
+      "seat": "p2",
+      "seed": 3,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 2,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 518,
+      "own": "MB501",
+      "foe": "MB498",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 519,
+      "own": "MB269",
+      "foe": "MB506",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 520,
+      "own": "MB374",
+      "foe": "MB387",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 521,
+      "own": "MB248",
+      "foe": "MB13",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "released-bc",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            -1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            -1,
+            -1
+          ],
+          "pick": 1,
+          "score": 0.625,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 522,
+      "own": "MB503",
+      "foe": "MB90",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "released-bc",
+      "old_flip": true,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.75,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 523,
+      "own": "MB388",
+      "foe": "MB342",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "released-bc",
+      "old_flip": true,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 524,
+      "own": "MB567",
+      "foe": "MB245",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.125,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.125,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.125,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 525,
+      "own": "MB314",
+      "foe": "MB501",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 526,
+      "own": "MB76",
+      "foe": "MB269",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 527,
+      "own": "MB567",
+      "foe": "MB501",
+      "seat": "p1",
+      "seed": 5,
+      "opponent": "independent-ppo",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 528,
+      "own": "MB498",
+      "foe": "MB365",
+      "seat": "p1",
+      "seed": 2,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 2,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.375,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 529,
+      "own": "MB567",
+      "foe": "MB269",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 530,
+      "own": "MB248",
+      "foe": "MB269",
+      "seat": "p2",
+      "seed": 4,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 531,
+      "own": "MB31",
+      "foe": "MB165",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "round2-reference",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 2,
+          "both": true
+        }
+      }
+    },
+    {
+      "index": 532,
+      "own": "MB76",
+      "foe": "MB106",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 533,
+      "own": "MC461-MB",
+      "foe": "MB40",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            -1,
+            1
+          ],
+          "pick": 1,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            -1,
+            1
+          ],
+          "pick": 1,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 534,
+      "own": "MB239",
+      "foe": "MB387",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 1.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 535,
+      "own": "MB177",
+      "foe": "MB90",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "champion-heuristic",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.625,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 536,
+      "own": "MB277",
+      "foe": "MB40",
+      "seat": "p2",
+      "seed": 2,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.875,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 537,
+      "own": "MB537",
+      "foe": "MB319",
+      "seat": "p1",
+      "seed": 3,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 538,
+      "own": "MB314",
+      "foe": "MB90",
+      "seat": "p1",
+      "seed": 4,
+      "opponent": "champion-bc-reply",
+      "old_flip": true,
+      "repeat_flip": true,
+      "same_flip": true,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.25,
+          "correct": 1,
+          "both": false
+        }
+      }
+    },
+    {
+      "index": 539,
+      "own": "MB506",
+      "foe": "MB551",
+      "seat": "p2",
+      "seed": 5,
+      "opponent": "champion-bc-reply",
+      "old_flip": false,
+      "repeat_flip": false,
+      "same_flip": false,
+      "old_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "new_outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "predictions": {
+        "parent": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "two": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        },
+        "four": {
+          "signs": [
+            1,
+            1
+          ],
+          "pick": 0,
+          "score": 0.0,
+          "correct": 0,
+          "both": false
+        }
+      }
+    }
+  ]
+}

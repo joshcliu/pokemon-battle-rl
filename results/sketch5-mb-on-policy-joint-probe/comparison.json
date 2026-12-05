@@ -1,0 +1,5512 @@
+{
+  "fixtures": [
+    {
+      "id": 1,
+      "own": "MB532",
+      "foe": "MB227",
+      "seat": "p2",
+      "sim": 1595024001,
+      "seed": 3,
+      "op": "independent-ppo",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "3256",
+      "opp_lineup": "3214",
+      "digest": "704f4f000f90b4c0698223cb0acadf6ec24fec80e6161e14e0b9bf1d12cb8d6b",
+      "actions": [
+        [
+          6,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "switch Garchomp, move closecombat 2",
+        "move matchagotcha, move closecombat 2",
+        "switch Garchomp, move closecombat 1",
+        "move matchagotcha, move closecombat 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          6,
+          16
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.33333333333333337,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 2,
+      "own": "MB57",
+      "foe": "MB123",
+      "seat": "p1",
+      "sim": 1595024002,
+      "seed": 4,
+      "op": "round2-reference",
+      "request": 2,
+      "original_request": 2,
+      "turn": 3,
+      "lineup": "4215",
+      "opp_lineup": "2146",
+      "digest": "c8ad8f98351784cc766360c85ed3d1fdf95ea4fb643aa46dca6667c46a660229",
+      "actions": [
+        [
+          9,
+          36
+        ],
+        [
+          15,
+          36
+        ],
+        [
+          9,
+          30
+        ],
+        [
+          15,
+          30
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move hypervoice, move brickbreak mega 2",
+        "move moonblast 1, move brickbreak mega 2",
+        "move hypervoice, move meteormash mega 1",
+        "move moonblast 1, move meteormash mega 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          19,
+          24
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.33333333333333337
+    },
+    {
+      "id": 3,
+      "own": "MB363",
+      "foe": "MB304",
+      "seat": "p2",
+      "sim": 1595024003,
+      "seed": 5,
+      "op": "champion-heuristic",
+      "request": 4,
+      "original_request": 4,
+      "turn": 4,
+      "lineup": "5326",
+      "opp_lineup": "4213",
+      "digest": "fb3c6be64a5f3a8fdf002ea7c8c29254869676608659ecc8947fe3cc216bdb76",
+      "actions": [
+        [
+          10,
+          19
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move dragonpulse 1, move rockslide",
+        "move dragonpulse 2, move rockslide",
+        "move dragonpulse 1, move dragonclaw 2",
+        "move dragonpulse 2, move dragonclaw 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          25,
+          19
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.5,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 4,
+      "own": "MB335",
+      "foe": "MB85",
+      "seat": "p1",
+      "sim": 1595024004,
+      "seed": 2,
+      "op": "champion-heuristic",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "6325",
+      "opp_lineup": "3245",
+      "digest": "bac3cff753797d7ad8323e83a91feee9f6c3db17e1b34bd72aa45b2279602926",
+      "actions": [
+        [
+          9,
+          16
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move waterspout, move psyshock 2",
+        "switch Sinistcha, move psyshock 2",
+        "move protect, move psyshock 2",
+        "move darkpulse 2, move psyshock 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          16
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 5,
+      "own": "MB24",
+      "foe": "MB210",
+      "seat": "p2",
+      "sim": 1595024005,
+      "seed": 3,
+      "op": "champion-heuristic",
+      "request": 3,
+      "original_request": 4,
+      "turn": 4,
+      "lineup": "2435",
+      "opp_lineup": "2345",
+      "digest": "e91eab063002126c4fa26b9b5a47b373833370fe5b4ae2ea9c24fcd021e46360",
+      "actions": [
+        [
+          11,
+          15
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move psychic 2, move weatherball 1",
+        "move psychic 1, move weatherball 1",
+        "move psychic 2, move eruption",
+        "move psychic 1, move eruption"
+      ],
+      "terminal": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          9
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 6,
+      "own": "MB66",
+      "foe": "MB273",
+      "seat": "p1",
+      "sim": 1595024006,
+      "seed": 4,
+      "op": "champion-bc-reply",
+      "request": 5,
+      "original_request": 5,
+      "turn": 6,
+      "lineup": "4325",
+      "opp_lineup": "3654",
+      "digest": "5ed9f7160259e4431f1b077288092e68512b4b7021b27327a2e7ed6c564cc1f8",
+      "actions": [
+        [
+          14,
+          19
+        ],
+        [
+          24,
+          19
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          24,
+          5
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move earthquake, move discharge",
+        "move protect, move discharge",
+        "move earthquake, switch Gholdengo",
+        "move protect, switch Gholdengo"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          21,
+          11
+        ],
+        [
+          20,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          15,
+          11
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 7,
+      "own": "MB120",
+      "foe": "MB499",
+      "seat": "p2",
+      "sim": 1595024007,
+      "seed": 5,
+      "op": "champion-bc-reply",
+      "request": 5,
+      "original_request": 5,
+      "turn": 5,
+      "lineup": "6245",
+      "opp_lineup": "2345",
+      "digest": "80891b992808089ebaa60515928d98ce43796ba236c3911e33e90b1a4272da9d",
+      "actions": [
+        [
+          16,
+          24
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move knockoff 2, move protect",
+        "move knockoff 1, move protect",
+        "move tripleaxel 2, move protect",
+        "move tripleaxel 1, move protect"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          15,
+          24
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.3333333333333333,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 8,
+      "own": "MB29",
+      "foe": "MB444",
+      "seat": "p1",
+      "sim": 1595024008,
+      "seed": 3,
+      "op": "champion-bc-reply",
+      "request": 2,
+      "original_request": 2,
+      "turn": 2,
+      "lineup": "5623",
+      "opp_lineup": "5314",
+      "digest": "738fe23e0b160fcd63a337254b43e0fd328edc5e3e479a7f004191717f6bd75b",
+      "actions": [
+        [
+          16,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move tripleaxel 2, move superpower 1",
+        "move lifedew, move superpower 1",
+        "move tripleaxel 2, move playrough 1",
+        "move lifedew, move playrough 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          24,
+          11
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          16,
+          10
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 9,
+      "own": "MB380",
+      "foe": "MB554",
+      "seat": "p2",
+      "sim": 1595024009,
+      "seed": 4,
+      "op": "released-bc",
+      "request": 6,
+      "original_request": 7,
+      "turn": 6,
+      "lineup": "3416",
+      "opp_lineup": "6215",
+      "digest": "ccb7259da3b853b20d66f3f4c95ec46591c49679dcafce4f90309b48b13331d3",
+      "actions": [
+        [
+          11,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          19,
+          15
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move kowtowcleave 2, move foulplay 2",
+        "move protect, move foulplay 2",
+        "move kowtowcleave 2, move foulplay 1",
+        "move protect, move foulplay 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          11,
+          35
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          11,
+          39
+        ],
+        [
+          16,
+          39
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": -0.16666666666666669
+    },
+    {
+      "id": 10,
+      "own": "MB480",
+      "foe": "MB49",
+      "seat": "p1",
+      "sim": 1595024010,
+      "seed": 5,
+      "op": "independent-ppo",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "4126",
+      "opp_lineup": "2315",
+      "digest": "5bd8d01ff514bf6884e60fe79056052250f821efe89c668b090994fa881969b0",
+      "actions": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move kowtowcleave 2, move blizzard",
+        "move kowtowcleave 2, move protect",
+        "move suckerpunch 2, move blizzard",
+        "move kowtowcleave 1, move blizzard"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 11,
+      "own": "MB507",
+      "foe": "MB281",
+      "seat": "p2",
+      "sim": 1595024011,
+      "seed": 2,
+      "op": "round2-reference",
+      "request": 3,
+      "original_request": 3,
+      "turn": 3,
+      "lineup": "6425",
+      "opp_lineup": "6345",
+      "digest": "32a20f57ea0c685390f999e4f6b5dd0eb629882cd57f3a82c46786d46fb3eb46",
+      "actions": [
+        [
+          9,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          25
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move earthquake, move darkestlariat 1",
+        "move rockslide, move darkestlariat 1",
+        "move earthquake, move partingshot 1",
+        "move earthquake, move fakeout 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          25
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 12,
+      "own": "MB279",
+      "foe": "MB57",
+      "seat": "p1",
+      "sim": 1595024012,
+      "seed": 3,
+      "op": "champion-heuristic",
+      "request": 4,
+      "original_request": 4,
+      "turn": 3,
+      "lineup": "4512",
+      "opp_lineup": "4523",
+      "digest": "445d210250bbc550abddc8f638148a1bf2636b43ae2d9b8223f754afb094587e",
+      "actions": [
+        [
+          24,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move protect, move spiritbreak 2",
+        "move feint 2, move spiritbreak 2",
+        "move protect, move spiritbreak 1",
+        "move feint 2, move spiritbreak 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          24
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 14,
+      "own": "MB325",
+      "foe": "MB570",
+      "seat": "p1",
+      "sim": 1595024014,
+      "seed": 5,
+      "op": "champion-heuristic",
+      "request": 1,
+      "original_request": 2,
+      "turn": 2,
+      "lineup": "5234",
+      "opp_lineup": "2345",
+      "digest": "612d632fefd6c16d121a8a57201b9d2781ec6781cd6f2f59d06a1ea03863dc5c",
+      "actions": [
+        [
+          20,
+          11
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move disable 1, move moonblast 2",
+        "move disable 2, move moonblast 2",
+        "move disable 1, move calmmind",
+        "move disable 2, move calmmind"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          20,
+          9
+        ],
+        [
+          21,
+          9
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          21,
+          14
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 16,
+      "own": "MB226",
+      "foe": "MB339",
+      "seat": "p1",
+      "sim": 1595024016,
+      "seed": 4,
+      "op": "champion-bc-reply",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "3146",
+      "opp_lineup": "2645",
+      "digest": "05e278c39dd55015f356d367f855d606774021ec5820655cc069247d3c54083d",
+      "actions": [
+        [
+          11,
+          30
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          19,
+          30
+        ],
+        [
+          14,
+          30
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move spiritbreak 2, move ironhead mega 1",
+        "move spiritbreak 1, move ironhead mega 1",
+        "move reflect, move ironhead mega 1",
+        "move lightscreen, move ironhead mega 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          11,
+          30
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          19,
+          30
+        ],
+        [
+          14,
+          30
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 19,
+      "own": "MB276",
+      "foe": "MB566",
+      "seat": "p2",
+      "sim": 1595024019,
+      "seed": 3,
+      "op": "independent-ppo",
+      "request": 3,
+      "original_request": 3,
+      "turn": 3,
+      "lineup": "6352",
+      "opp_lineup": "5216",
+      "digest": "88c150a319d2ca9bb22cfef79b294b801b8a9b79bd3b2a1528930a9b5a75d3df",
+      "actions": [
+        [
+          20,
+          11
+        ],
+        [
+          25,
+          11
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          26,
+          11
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move aquajet 1, move weatherball 2",
+        "move flipturn 1, move weatherball 2",
+        "move aquajet 2, move weatherball 2",
+        "move flipturn 2, move weatherball 2"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          16,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 20,
+      "own": "MB483",
+      "foe": "MB285",
+      "seat": "p1",
+      "sim": 1595024020,
+      "seed": 4,
+      "op": "round2-reference",
+      "request": 3,
+      "original_request": 3,
+      "turn": 3,
+      "lineup": "3425",
+      "opp_lineup": "1423",
+      "digest": "f488373ea2780cb2c7e4a0daa4457a7b1d74dbf42430319b0b1e96051e4e8e4a",
+      "actions": [
+        [
+          16,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          24,
+          14
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move gunkshot 2, move matchagotcha",
+        "move closecombat 2, move matchagotcha",
+        "move gunkshot 1, move matchagotcha",
+        "move raindance, move matchagotcha"
+      ],
+      "terminal": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          15,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 21,
+      "own": "MB529",
+      "foe": "MB156",
+      "seat": "p2",
+      "sim": 1595024021,
+      "seed": 5,
+      "op": "champion-heuristic",
+      "request": 4,
+      "original_request": 4,
+      "turn": 4,
+      "lineup": "6432",
+      "opp_lineup": "2415",
+      "digest": "58aa9cd11c81502c9c72af0edc487d51b5cbcb76bc0c0ff2eb9c153e42e0965c",
+      "actions": [
+        [
+          9,
+          15
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          25
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move matchagotcha, move throatchop 1",
+        "move matchagotcha, move throatchop 2",
+        "move matchagotcha, move partingshot 1",
+        "move matchagotcha, move flareblitz 2"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          16,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          11,
+          16
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 22,
+      "own": "MB149",
+      "foe": "MB99",
+      "seat": "p1",
+      "sim": 1595024022,
+      "seed": 2,
+      "op": "champion-heuristic",
+      "request": 3,
+      "original_request": 4,
+      "turn": 3,
+      "lineup": "2134",
+      "opp_lineup": "4213",
+      "digest": "0bd46dbf575e5e2be4ac840faf40228064f769e12f56206ff10eace537674a16",
+      "actions": [
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          25
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move earthpower 1, move lastrespects 1",
+        "move earthpower 1, move wavecrash 2",
+        "move earthpower 1, move lastrespects 2",
+        "move earthpower 1, move aquajet 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          44,
+          9
+        ],
+        [
+          41,
+          9
+        ],
+        [
+          44,
+          20
+        ],
+        [
+          44,
+          15
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 1.0
+    },
+    {
+      "id": 23,
+      "own": "MB553",
+      "foe": "MB426",
+      "seat": "p2",
+      "sim": 1595024023,
+      "seed": 3,
+      "op": "champion-heuristic",
+      "request": 2,
+      "original_request": 2,
+      "turn": 3,
+      "lineup": "4213",
+      "opp_lineup": "4165",
+      "digest": "daf2ae31c6d73a611f1db593a493376210c503818740e535a98bc6adb08b6a53",
+      "actions": [
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move closecombat 1, move suckerpunch 2",
+        "move closecombat 2, move suckerpunch 2",
+        "move closecombat 1, move kowtowcleave 2",
+        "move closecombat 2, move kowtowcleave 2"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          15,
+          24
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 25,
+      "own": "MB392",
+      "foe": "MB442",
+      "seat": "p2",
+      "sim": 1595024025,
+      "seed": 2,
+      "op": "champion-bc-reply",
+      "request": 4,
+      "original_request": 5,
+      "turn": 4,
+      "lineup": "2634",
+      "opp_lineup": "2435",
+      "digest": "3275ab99974ce3d4ee7f84ae8a1ea61f88c803275aa36edc15122e8f9ba176c3",
+      "actions": [
+        [
+          9,
+          24
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move earthquake, move protect",
+        "move earthquake, switch Charizard",
+        "move stompingtantrum 1, move protect",
+        "move earthquake, move lowkick 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          24
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 28,
+      "own": "MB6",
+      "foe": "MB229",
+      "seat": "p1",
+      "sim": 1595024028,
+      "seed": 5,
+      "op": "independent-ppo",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "5346",
+      "opp_lineup": "2356",
+      "digest": "392a70df810aabcf685962874606b0cf2f080329fe4ed88e72bf7cd5652c9d1a",
+      "actions": [
+        [
+          11,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          19,
+          9
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move spiritbreak 2, move psyshock 1",
+        "move lightscreen, move psyshock 1",
+        "move spiritbreak 2, move nastyplot",
+        "move lightscreen, move nastyplot"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          19,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          11,
+          16
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 29,
+      "own": "MB164",
+      "foe": "MB144",
+      "seat": "p2",
+      "sim": 1595024029,
+      "seed": 2,
+      "op": "round2-reference",
+      "request": 2,
+      "original_request": 2,
+      "turn": 2,
+      "lineup": "5234",
+      "opp_lineup": "4236",
+      "digest": "d612be7decf8ceb2dc84cc8b5591c604a78f5ebbf7c02a77e0c287e04842ecfd",
+      "actions": [
+        [
+          14,
+          9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          10,
+          19
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move discharge, move matchagotcha",
+        "move thunder 1, move matchagotcha",
+        "move discharge, move ragepowder",
+        "move thunder 1, move ragepowder"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          14,
+          4
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 30,
+      "own": "MB85",
+      "foe": "MB1",
+      "seat": "p1",
+      "sim": 1595024030,
+      "seed": 3,
+      "op": "champion-heuristic",
+      "request": 4,
+      "original_request": 4,
+      "turn": 5,
+      "lineup": "1345",
+      "opp_lineup": "3624",
+      "digest": "135c478709f1bf76fcb97eb8b765334e37bfe90d9956db161c4dc6c380b741a0",
+      "actions": [
+        [
+          11,
+          26
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          21,
+          25
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move wavecrash 2, move willowisp 2",
+        "move highhorsepower 2, move willowisp 2",
+        "move wavecrash 2, move willowisp 1",
+        "move highhorsepower 2, move willowisp 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          16,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          15,
+          25
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": -0.33333333333333337
+    },
+    {
+      "id": 31,
+      "own": "MB484",
+      "foe": "MB69",
+      "seat": "p2",
+      "sim": 1595024031,
+      "seed": 4,
+      "op": "champion-heuristic",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "5432",
+      "opp_lineup": "3415",
+      "digest": "f01852abba91a15b0ad5d9d84322532b830f40b13b4c73b0b67857dcc07c28e8",
+      "actions": [
+        [
+          25,
+          9
+        ],
+        [
+          26,
+          9
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          15
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move lowkick 1, move blizzard",
+        "move lowkick 2, move blizzard",
+        "move lowkick 1, move freezedry 1",
+        "move lowkick 2, move freezedry 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          25,
+          9
+        ],
+        [
+          26,
+          9
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          15
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 32,
+      "own": "MB36",
+      "foe": "MB226",
+      "seat": "p2",
+      "sim": 1595024032,
+      "seed": 2,
+      "op": "champion-heuristic",
+      "request": 2,
+      "original_request": 2,
+      "turn": 3,
+      "lineup": "4326",
+      "opp_lineup": "2346",
+      "digest": "46adea60e70455fc5da3bf4ff56d80f40d00aa01ba8345bfa1a267088776c69c",
+      "actions": [
+        [
+          6,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "switch Hydreigon, move flareblitz 2",
+        "move matchagotcha, move flareblitz 2",
+        "switch Hydreigon, move flareblitz 1",
+        "move matchagotcha, move flareblitz 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          14,
+          10
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.3333333333333333,
+      "sampled_gain": 0.5
+    },
+    {
+      "id": 33,
+      "own": "MB47",
+      "foe": "MB75",
+      "seat": "p1",
+      "sim": 1595024033,
+      "seed": 3,
+      "op": "champion-bc-reply",
+      "request": 5,
+      "original_request": 5,
+      "turn": 4,
+      "lineup": "3412",
+      "opp_lineup": "2415",
+      "digest": "166de9b858cd59b23fd6fda495627014b54f16ff6f63947152bc4ec9e99fdfab",
+      "actions": [
+        [
+          11,
+          19
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          16,
+          10
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move hurricane 2, move reflect",
+        "move hurricane 2, move lightscreen",
+        "move hurricane 2, move foulplay 1",
+        "move weatherball 2, move foulplay 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          15,
+          14
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 34,
+      "own": "MB153",
+      "foe": "MB348",
+      "seat": "p2",
+      "sim": 1595024034,
+      "seed": 4,
+      "op": "champion-bc-reply",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "1324",
+      "opp_lineup": "4126",
+      "digest": "7a3787f3d5c09bc756ce5032bf6d2d26152545d55326fccfac6fa00211d60b2f",
+      "actions": [
+        [
+          26,
+          24
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move partingshot 2, move tailwind",
+        "move spiritbreak 1, move tailwind",
+        "move lightscreen, move tailwind",
+        "move partingshot 1, move tailwind"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          34,
+          15
+        ],
+        [
+          30,
+          15
+        ],
+        [
+          34,
+          16
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.3333333333333333
+    },
+    {
+      "id": 35,
+      "own": "MB86",
+      "foe": "MB544",
+      "seat": "p1",
+      "sim": 1595024035,
+      "seed": 5,
+      "op": "champion-bc-reply",
+      "request": 2,
+      "original_request": 2,
+      "turn": 3,
+      "lineup": "1345",
+      "opp_lineup": "2356",
+      "digest": "6178bc419f51b0be4c3eecc0fa0ec3cac8074c072fa95e4d726b755acceb4c6f",
+      "actions": [
+        [
+          15,
+          11
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move closecombat 1, move liquidation 2",
+        "move closecombat 1, move icepunch 2",
+        "move closecombat 1, move rockslide",
+        "move closecombat 1, switch Gholdengo"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          16,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 36,
+      "own": "MB120",
+      "foe": "MB75",
+      "seat": "p2",
+      "sim": 1595024036,
+      "seed": 2,
+      "op": "released-bc",
+      "request": 3,
+      "original_request": 3,
+      "turn": 4,
+      "lineup": "2615",
+      "opp_lineup": "4526",
+      "digest": "31bc2841c700f55f821b489b6eac6aef6b060cd4386e4bdec75338b4c155b58e",
+      "actions": [
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          24,
+          9
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move heatwave, move overheat 2",
+        "move heatwave, move heatwave",
+        "move heatwave, move protect",
+        "move protect, move heatwave"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          19,
+          29
+        ],
+        [
+          10,
+          29
+        ],
+        [
+          19,
+          44
+        ],
+        [
+          10,
+          44
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": -0.33333333333333337
+    },
+    {
+      "id": 39,
+      "own": "MB212",
+      "foe": "MB379",
+      "seat": "p1",
+      "sim": 1595024039,
+      "seed": 5,
+      "op": "champion-heuristic",
+      "request": 4,
+      "original_request": 4,
+      "turn": 3,
+      "lineup": "2156",
+      "opp_lineup": "2416",
+      "digest": "a9f4a1c71b582c61a0aa46f2bbf9673fd3c2905e258dbb81510337923c8e2e4a",
+      "actions": [
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          20,
+          11
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move ironhead 1, move protect",
+        "move ironhead 2, move protect",
+        "move ironhead 1, move charm 2",
+        "move ironhead 2, move charm 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          20,
+          19
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          20,
+          11
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 40,
+      "own": "MB27",
+      "foe": "MB393",
+      "seat": "p2",
+      "sim": 1595024040,
+      "seed": 3,
+      "op": "champion-heuristic",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "4316",
+      "opp_lineup": "2316",
+      "digest": "59a59125b1554cbf869e2b73d0f019b82f861876521926bdf93f74ce6a5b8c64",
+      "actions": [
+        [
+          14,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move muddywater, switch Archaludon",
+        "move tailwind, switch Archaludon",
+        "move muddywater, move lightofruin 1",
+        "move tailwind, move lightofruin 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          19
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          14,
+          11
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 41,
+      "own": "MB144",
+      "foe": "MB65",
+      "seat": "p1",
+      "sim": 1595024041,
+      "seed": 4,
+      "op": "champion-heuristic",
+      "request": 2,
+      "original_request": 2,
+      "turn": 3,
+      "lineup": "5134",
+      "opp_lineup": "1326",
+      "digest": "098486bf9c407a77cfd915a5672f7daefb93cead26100ae005447e9cf78ffc61",
+      "actions": [
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move dragonpulse 1, switch Mawile",
+        "move dragonpulse 1, move psychic 1",
+        "move dragonpulse 1, move foulplay 1",
+        "move dragonpulse 1, switch Pelipper"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.33333333333333337,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 42,
+      "own": "MB394",
+      "foe": "MB431",
+      "seat": "p2",
+      "sim": 1595024042,
+      "seed": 5,
+      "op": "champion-bc-reply",
+      "request": 5,
+      "original_request": 5,
+      "turn": 3,
+      "lineup": "6345",
+      "opp_lineup": "6312",
+      "digest": "dec6e4e563280186263fa2d6756dd90dea192b73e12abafafb37a5b277298352",
+      "actions": [
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move twinbeam 1, move lastrespects 1",
+        "move twinbeam 2, move lastrespects 1",
+        "move twinbeam 1, move lastrespects 2",
+        "move twinbeam 2, move lastrespects 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          11
+        ],
+        [
+          20,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          20,
+          10
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.8333333333333333,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 43,
+      "own": "MB62",
+      "foe": "MB413",
+      "seat": "p1",
+      "sim": 1595024043,
+      "seed": 2,
+      "op": "champion-bc-reply",
+      "request": 5,
+      "original_request": 5,
+      "turn": 5,
+      "lineup": "4235",
+      "opp_lineup": "4625",
+      "digest": "ef428b53b3d9fa81a22e00eb33699c81d35c1af50b8ea71723c13920932ec090",
+      "actions": [
+        [
+          24,
+          25
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          9,
+          25
+        ],
+        [
+          9,
+          26
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move protect, move dragonpulse 1",
+        "move shadowball 1, move sludgebomb 2",
+        "move blizzard, move dragonpulse 1",
+        "move blizzard, move dragonpulse 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          9,
+          25
+        ],
+        [
+          16,
+          25
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.6666666666666666,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 51,
+      "own": "MB34",
+      "foe": "MB144",
+      "seat": "p1",
+      "sim": 1595024051,
+      "seed": 3,
+      "op": "champion-bc-reply",
+      "request": 4,
+      "original_request": 5,
+      "turn": 4,
+      "lineup": "2514",
+      "opp_lineup": "2143",
+      "digest": "8c20d7d557c726d34334efadd4db763368bda14e9a0d38574dbb1537cc24abae",
+      "actions": [
+        [
+          30,
+          9
+        ],
+        [
+          40,
+          9
+        ],
+        [
+          30,
+          15
+        ],
+        [
+          40,
+          15
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move zapcannon mega 1, move blizzard",
+        "move fakeout mega 1, move blizzard",
+        "move zapcannon mega 1, move freezedry 1",
+        "move fakeout mega 1, move freezedry 1"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          21,
+          9
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 52,
+      "own": "MB475",
+      "foe": "MB230",
+      "seat": "p2",
+      "sim": 1595024052,
+      "seed": 4,
+      "op": "champion-bc-reply",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "2453",
+      "opp_lineup": "3546",
+      "digest": "da54e48fe82192df9a867ca51ebfd5da25b65207abc4df7430b3b77a5b35368d",
+      "actions": [
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "move weatherball 1, switch Aerodactyl",
+        "move weatherball 1, move darkestlariat 2",
+        "move weatherball 1, move darkestlariat 1",
+        "move heatwave, switch Aerodactyl"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 53,
+      "own": "MB12",
+      "foe": "MB141",
+      "seat": "p1",
+      "sim": 1595024053,
+      "seed": 5,
+      "op": "champion-bc-reply",
+      "request": 2,
+      "original_request": 2,
+      "turn": 2,
+      "lineup": "4326",
+      "opp_lineup": "2436",
+      "digest": "e554a68fe3ee174e40622ec7a94cfd9a866e75fc6e572f60fb08da854543902c",
+      "actions": [
+        [
+          20,
+          34
+        ],
+        [
+          21,
+          34
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          21,
+          30
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move flashcannon 1, move dazzlinggleam mega",
+        "move flashcannon 2, move dazzlinggleam mega",
+        "move flashcannon 1, move moonblast mega 1",
+        "move flashcannon 2, move moonblast mega 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          20,
+          30
+        ],
+        [
+          21,
+          30
+        ],
+        [
+          20,
+          34
+        ],
+        [
+          21,
+          34
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": -0.16666666666666666
+    },
+    {
+      "id": 54,
+      "own": "MB341",
+      "foe": "MB43",
+      "seat": "p2",
+      "sim": 1595024054,
+      "seed": 2,
+      "op": "released-bc",
+      "request": 3,
+      "original_request": 3,
+      "turn": 4,
+      "lineup": "6315",
+      "opp_lineup": "5234",
+      "digest": "735d09dbb75253d63b3bd6a285fca3e4f770926aeb02ca0792431d02cee37a73",
+      "actions": [
+        [
+          10,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          15,
+          1
+        ]
+      ],
+      "rectangle": true,
+      "orders": [
+        "move bravebird 1, move direclaw 2",
+        "move flareblitz 1, move direclaw 2",
+        "move bravebird 1, switch Froslass",
+        "move flareblitz 1, switch Froslass"
+      ],
+      "terminal": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          10,
+          19
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          15,
+          11
+        ]
+      ],
+      "sampled_rectangle": true,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.0
+    },
+    {
+      "id": 61,
+      "own": "MB468",
+      "foe": "MB434",
+      "seat": "p1",
+      "sim": 1595024061,
+      "seed": 2,
+      "op": "champion-bc-reply",
+      "request": 1,
+      "original_request": 1,
+      "turn": 2,
+      "lineup": "6314",
+      "opp_lineup": "6214",
+      "digest": "89a42da5d8b0eb5148ca6405070071892373dbf4ff19e5869060fccdcb59ed4e",
+      "actions": [
+        [
+          4,
+          10
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "switch Sinistcha, move scald 1",
+        "move shadowball 2, move scald 1",
+        "move protect, move scald 1",
+        "move shadowball 1, move scald 1"
+      ],
+      "terminal": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          15,
+          4
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.5,
+      "sampled_gain": -0.3333333333333333
+    },
+    {
+      "id": 63,
+      "own": "MB258",
+      "foe": "MB193",
+      "seat": "p1",
+      "sim": 1595024063,
+      "seed": 4,
+      "op": "released-bc",
+      "request": 3,
+      "original_request": 3,
+      "turn": 3,
+      "lineup": "1234",
+      "opp_lineup": "4312",
+      "digest": "0e44a54ce8f117605fbc6d46a968389dfa087165ab6be3e25c857a90a5b1f0a8",
+      "actions": [
+        [
+          4,
+          11
+        ],
+        [
+          24,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "rectangle": false,
+      "orders": [
+        "switch Archaludon, move closecombat 2",
+        "move protect, move closecombat 2",
+        "move hypnosis 1, move closecombat 2",
+        "move perishsong, move closecombat 2"
+      ],
+      "terminal": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "sampled_actions": [
+        [
+          4,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "sampled_rectangle": false,
+      "sampled_outcomes": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "deployed_gain": 0.0,
+      "sampled_gain": 0.33333333333333337
+    }
+  ],
+  "positions": 40,
+  "new_terminal_games": 960,
+  "searched_rectangles": 21,
+  "sampled_rectangles": 24,
+  "at_requested_decision": 34,
+  "metrics": {
+    "searched_roots": {
+      "gain": 0.09097222222222223,
+      "paired_95": [
+        0.036805555555555564,
+        0.1528769841269841
+      ]
+    },
+    "sampled_roots": {
+      "gain": 0.02807539682539683,
+      "paired_95": [
+        -0.03204365079365079,
+        0.09682539682539683
+      ]
+    },
+    "difference": {
+      "gain": 0.0628968253968254,
+      "paired_95": [
+        -0.02619047619047618,
+        0.1509920634920635
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Frozen Champions M-B opponent league
+
+The reference candidate is the deployed seed-2 round-2 battle actor with corrected three-turn heuristic search, native BC preview and the archived search budget. Freeze five actual opposing players. Three are the released VGC-Bench BC, independent seed-2 shared PPO at 262,144 steps, and the greedy round-2 seed-3 actor. Two are the seed-2 round-2 champions with full search, one with heuristic continuations and one with learned BC replies. These correspond to the faster incumbent and the numerically highest v1 screen entry. Both use the perspective, private request and public history of the side they play. All five use native BC preview.
+
+## Calibration and verification
+
+Use the 32 v1 development teams in pools A and B and play each pair in both directions. Score one point for a win and half a point for a draw. Give the two champions equal weight within their group and the other three opponents equal weight within theirs. Fit only the total champion weight, on 32 fixtures per opponent from offset 0 with checkpoint seed 2. Choose the weight with score closest to 60% from 25%, 30%, …, 80%. Break ties toward 60% champion weight. Verify the archived three-opponent scores and starting lineups. Save the mixture before launching the verification panel.
+
+Verification uses B offset 1, both directions, new simulator seeds, and checkpoints 2–5. This is a new set of matchups on familiar development rosters. A measured score between 55% and 65% meets the approximate target. Treat verification as the headline and keep the selected weights for future comparisons. The other offsets 5 and 9 expand the full development panel. The previous 16 reserved test rosters stay outside all calibration, training and development play.
+
+The leaderboard reports the fixed weighted win rate, raw W/D/L by opponent, a 20,000-resample interval over roster pairs conditional on checkpoint seeds, and median candidate decision time. With multiple offsets resample both roster pools. The actor-only result uses the same fixtures, previews and five opponents. Submissions can load trained round-2-compatible actor weights for greedy play and for fixed-budget search. Search uses the frozen seed-specific leaf model and mechanics coefficients. Opponents retain their original weights across submissions.

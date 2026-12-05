@@ -1,0 +1,46 @@
+{
+  "stages": {
+    "collect": 0,
+    "train": 0,
+    "score": 0,
+    "summarize": 0
+  },
+  "terminal_games": 5248,
+  "count_by_opponent": {
+    "small": [
+      11,
+      11,
+      11,
+      31,
+      32
+    ],
+    "large": [
+      33,
+      33,
+      33,
+      94,
+      95
+    ],
+    "validation": [
+      4,
+      4,
+      4,
+      15,
+      13
+    ]
+  },
+  "fitting_rosters": 281,
+  "validation_rosters": 44,
+  "checkpoint_hashes": {
+    "runs/sketch5-mb-command-coverage/models/coverage96-2.pt": "0c09a14729f791ca31e7991bcb1c6f23b2239681835ad034a4e0db1bd9273bf2",
+    "runs/sketch5-mb-command-coverage/models/coverage96-3.pt": "c79b0f0ab73fca460a6683c025b9e8937679d88fc95a7d301f695fcc827a18b3",
+    "runs/sketch5-mb-command-coverage/models/coverage96-4.pt": "c0d5b4de5f39cba03dcdf435c5d50440c362dc034b93a7b85f1fca5c383cbedb",
+    "runs/sketch5-mb-command-coverage/models/coverage96-5.pt": "59f008956155c0d597030a532baa77df3bd9e2da68d785c3fbe93ca75442f202",
+    "runs/sketch5-mb-command-coverage/models/coverage288-2.pt": "c338ee955523fda73eaaaed8e0034ad72ca1fadc1613f4f773201a1626c7c929",
+    "runs/sketch5-mb-command-coverage/models/coverage288-3.pt": "5c7b731f0b3425d48019c33283f6c66f3d58764670c513fc3a733f30f002fb19",
+    "runs/sketch5-mb-command-coverage/models/coverage288-4.pt": "99a332dc2f55bb8d3a8d156ee9b51f96f71057054b6424e29c49e99a96f25201",
+    "runs/sketch5-mb-command-coverage/models/coverage288-5.pt": "98133fb008f18168c0a5deb834e55768bce09bd9e31b1e637bdcafe369f24a57"
+  },
+  "updates_per_model": 192,
+  "league_screened": false
+}

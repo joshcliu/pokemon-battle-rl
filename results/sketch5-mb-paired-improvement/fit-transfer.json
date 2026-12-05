@@ -1,0 +1,95 @@
+{
+  "results": {
+    "pairedcheap": {
+      "fit": {
+        "expected_gain_in_four": 0.004301960937782423,
+        "greedy_gain_in_four": 0.004422348484848486,
+        "choice_changed": 0.07549242424242425,
+        "full_policy_kl": 0.016234576229626776
+      },
+      "heldout": {
+        "expected_gain_in_four": 0.00010498404219961557,
+        "greedy_gain_in_four": -0.0011948529411764707,
+        "choice_changed": 0.009857536764705882,
+        "full_policy_kl": 0.0023946306840771374
+      }
+    },
+    "paireddeployed": {
+      "fit": {
+        "expected_gain_in_four": 0.02166323534129666,
+        "greedy_gain_in_four": 0.026259469696969698,
+        "choice_changed": 0.05734848484848485,
+        "full_policy_kl": 0.01421097353676604
+      },
+      "heldout": {
+        "expected_gain_in_four": 0.00033247641533611707,
+        "greedy_gain_in_four": -0.0024643841911764705,
+        "choice_changed": 0.0306265318627451,
+        "full_policy_kl": 0.002120059405256834
+      }
+    },
+    "pairedadditive": {
+      "fit": {
+        "expected_gain_in_four": 0.017131629167099,
+        "greedy_gain_in_four": 0.022954545454545453,
+        "choice_changed": 0.07102272727272727,
+        "full_policy_kl": 0.01190491933657082
+      },
+      "heldout": {
+        "expected_gain_in_four": 0.0004839132615900456,
+        "greedy_gain_in_four": -0.0011948529411764707,
+        "choice_changed": 0.024793198529411767,
+        "full_policy_kl": 0.0016294872448991793
+      }
+    }
+  },
+  "two_draw_teacher_comparison": {
+    "fit": {
+      "cheap_vs_parent": {
+        "gain": 0.0015530303030303026,
+        "paired_95": [
+          -0.0284469696969697,
+          0.031818181818181815
+        ]
+      },
+      "deployed_vs_parent": {
+        "gain": 0.05753787878787879,
+        "paired_95": [
+          0.027083333333333334,
+          0.09200757575757576
+        ]
+      },
+      "deployed_vs_cheap": {
+        "gain": 0.05598484848484849,
+        "paired_95": [
+          0.022159090909090906,
+          0.09363636363636363
+        ]
+      }
+    },
+    "heldout": {
+      "cheap_vs_parent": {
+        "gain": 0.021665134803921564,
+        "paired_95": [
+          -0.03531824448529411,
+          0.08578393075980388
+        ]
+      },
+      "deployed_vs_parent": {
+        "gain": 0.06647212009803921,
+        "paired_95": [
+          0.0025435431985294126,
+          0.13621365655637255
+        ]
+      },
+      "deployed_vs_cheap": {
+        "gain": 0.04480698529411766,
+        "paired_95": [
+          -0.01630514705882353,
+          0.10787312346813721
+        ]
+      }
+    }
+  },
+  "note": "Estimated improvement against exact-deployment branch returns among the four observed actions, with the frozen league opponent weights. Fitting-set scores reuse targets and are optimistic. Every held-out observation uses separate fitting and validation rosters. These branches are conditional on the attempted order and seated continuations."
+}

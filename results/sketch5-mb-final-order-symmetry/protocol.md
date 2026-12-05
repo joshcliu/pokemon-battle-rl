@@ -1,0 +1,6 @@
+# Slot symmetry in the trained joint PPO actor
+
+The frozen shared PPO transformer can give a different corrective score if the two allies or opposing actives are relabeled. Measure whether averaging its final three-order distribution over physically equivalent labels improves its play. Earlier slot averaging changed the policy that proposes the eight search candidates. This test changes the final actor that chooses between already searched joint orders.
+
+Use the full 128 reciprocal-game fixtures and the two controls locked by the terminal-override study before any full-game scores were inspected. Compare the fixed slot-averaged search, native shared PPO, PPO averaging the two own-slot arrangements, and PPO averaging all four own/opposing-slot arrangements. Use the same opponents, checkpoints, native preview and number of simulations. Map coordinates and targets back to physical joint orders before aggregating probability. Restore the original distribution on unsupported coordinate mappings. Record how often moves change and how many decisions use the fallback. Promote only if either new version beats both frozen controls by at least one point. Keep the 70% goal and the official 640 and independent 1,280 games.
+

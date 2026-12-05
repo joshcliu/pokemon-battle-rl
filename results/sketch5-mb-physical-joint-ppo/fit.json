@@ -1,0 +1,17 @@
+{
+  "boards": 512,
+  "diagnostics": {
+    "physicaljointppo": {
+      "physicaljointppo": 0.028751056172568235,
+      "routejointppo": 0.03894544804991934,
+      "training_expected_gain": 0.014191968354627289
+    },
+    "routejointppo": {
+      "physicaljointppo": 0.025525465297058077,
+      "routejointppo": 0.027422175909243902,
+      "training_expected_gain": 0.01309620042711789
+    }
+  },
+  "initial_gradient_check": true,
+  "physical_invariance_check": true
+}

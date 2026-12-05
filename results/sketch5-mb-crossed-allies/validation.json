@@ -1,0 +1,6135 @@
+{
+  "metrics": {
+    "all": {
+      "boards": 70,
+      "changed_by_interaction": 15,
+      "choices_changed": [
+        25,
+        27
+      ],
+      "effects": {
+        "ally_minus_parent": {
+          "delta": -0.0203125,
+          "paired_95": [
+            -0.0578125,
+            0.0140625
+          ]
+        },
+        "pair_minus_ally": {
+          "delta": 0.0109375,
+          "paired_95": [
+            -0.021875000000000002,
+            0.045312500000000006
+          ]
+        },
+        "pair_minus_parent": {
+          "delta": -0.009375,
+          "paired_95": [
+            -0.05,
+            0.028125
+          ]
+        }
+      },
+      "first_half_reversals": 14,
+      "same_reversals": 4
+    },
+    "random": {
+      "boards": 40,
+      "changed_by_interaction": 10,
+      "choices_changed": [
+        13,
+        17
+      ],
+      "effects": {
+        "ally_minus_parent": {
+          "delta": 0.0125,
+          "paired_95": [
+            -0.0125,
+            0.040625
+          ]
+        },
+        "pair_minus_ally": {
+          "delta": -0.009375,
+          "paired_95": [
+            -0.065625,
+            0.046875
+          ]
+        },
+        "pair_minus_parent": {
+          "delta": 0.003125000000000001,
+          "paired_95": [
+            -0.056249999999999994,
+            0.059375
+          ]
+        }
+      },
+      "first_half_reversals": 4,
+      "same_reversals": 1
+    },
+    "targeted": {
+      "boards": 40,
+      "changed_by_interaction": 5,
+      "choices_changed": [
+        14,
+        12
+      ],
+      "effects": {
+        "ally_minus_parent": {
+          "delta": -0.053125,
+          "paired_95": [
+            -0.11875,
+            0.0
+          ]
+        },
+        "pair_minus_ally": {
+          "delta": 0.03125,
+          "paired_95": [
+            -0.003125,
+            0.078125
+          ]
+        },
+        "pair_minus_parent": {
+          "delta": -0.021875,
+          "paired_95": [
+            -0.078125,
+            0.01875
+          ]
+        }
+      },
+      "first_half_reversals": 10,
+      "same_reversals": 3
+    }
+  },
+  "records": [
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 192,
+      "key": "0_0_2_5_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move closecombat 1, move fakeout 1",
+        "move closecombat 1, move fakeout 2",
+        "move closecombat 2, move fakeout 1",
+        "move closecombat 2, move fakeout 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 311,
+      "key": "1_3_2_1_0",
+      "op": "champion-heuristic",
+      "orders": [
+        "move focusblast 2, move psyshock 1",
+        "move focusblast 2, move heatwave",
+        "move zapcannon 1, move psyshock 1",
+        "move zapcannon 1, move heatwave"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 1,
+      "scores": [
+        0.625,
+        0.75,
+        0.75
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 264,
+      "key": "3_0_4_3_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move flareblitz 2, move trickroom",
+        "move flareblitz 2, move matchagotcha",
+        "move fakeout 1, move trickroom",
+        "move fakeout 1, move matchagotcha"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 3,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 264,
+      "key": "3_0_4_1_5",
+      "op": "champion-heuristic",
+      "orders": [
+        "move flareblitz 2, move trickroom",
+        "move flareblitz 2, move matchagotcha",
+        "move fakeout 2, move trickroom",
+        "move fakeout 2, move matchagotcha"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 3,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "index": 256,
+      "key": "0_3_5_4_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move fakeout 2, move psychic mega 1",
+        "move fakeout 2, move protect mega",
+        "move closecombat 2, move psychic mega 1",
+        "move closecombat 2, move protect mega"
+      ],
+      "picks": [
+        0,
+        3,
+        1
+      ],
+      "request": 0,
+      "scores": [
+        0.625,
+        0.25,
+        0.75
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 256,
+      "key": "4_0_3_4_5",
+      "op": "champion-heuristic",
+      "orders": [
+        "move rockslide, move protect",
+        "move rockslide, move wavecrash 2",
+        "move direclaw 2, move protect",
+        "move direclaw 2, move wavecrash 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 4,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 48,
+      "key": "1_2_4_5_1",
+      "op": "champion-heuristic",
+      "orders": [
+        "move powergem 2, move fakeout 1",
+        "move powergem 2, move partingshot 1",
+        "move powergem 1, move fakeout 1",
+        "move powergem 1, move partingshot 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 176,
+      "key": "1_2_7_4_0",
+      "op": "champion-heuristic",
+      "orders": [
+        "move freezedry 2, move zapcannon 1",
+        "move freezedry 2, move zapcannon 2",
+        "move freezedry 1, move zapcannon 1",
+        "move freezedry 1, move zapcannon 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 176,
+      "key": "5_3_2_7_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "switch Raichu, move protect",
+        "switch Raichu, move lifedew",
+        "move flareblitz 1, move protect",
+        "move flareblitz 1, move lifedew"
+      ],
+      "picks": [
+        0,
+        3,
+        2
+      ],
+      "request": 5,
+      "scores": [
+        1.0,
+        1.0,
+        0.75
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 304,
+      "key": "2_3_7_5_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move electroshot 2, switch Pelipper",
+        "move electroshot 2, move leafstorm 2",
+        "move dragonpulse 2, switch Pelipper",
+        "move dragonpulse 2, move leafstorm 2"
+      ],
+      "picks": [
+        0,
+        3,
+        3
+      ],
+      "request": 2,
+      "scores": [
+        1.0,
+        0.125,
+        0.125
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 304,
+      "key": "1_0_2_6_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move dragonpulse 2, move sludgebomb 1",
+        "move dragonpulse 2, move sludgebomb 2",
+        "move dragonpulse 1, move sludgebomb 1",
+        "move dragonpulse 1, move sludgebomb 2"
+      ],
+      "picks": [
+        0,
+        1,
+        1
+      ],
+      "request": 1,
+      "scores": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 32,
+      "key": "6_0_5_1_2",
+      "op": "champion-heuristic",
+      "orders": [
+        "move earthpower 2, move matchagotcha",
+        "move earthpower 2, move lifedew",
+        "move snarl, move matchagotcha",
+        "move snarl, move lifedew"
+      ],
+      "picks": [
+        0,
+        3,
+        2
+      ],
+      "request": 6,
+      "scores": [
+        0.875,
+        0.125,
+        0.875
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 32,
+      "key": "8_2_3_0_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move spiritbreak 2, move matchagotcha",
+        "move spiritbreak 2, move lifedew",
+        "move partingshot 2, move matchagotcha",
+        "move partingshot 2, move lifedew"
+      ],
+      "picks": [
+        0,
+        0,
+        1
+      ],
+      "request": 8,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 2,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 305,
+      "key": "6_2_6_0_4",
+      "op": "champion-heuristic",
+      "orders": [
+        "move meteormash mega 1, move dragonclaw 1",
+        "move meteormash mega 1, move protect",
+        "move psychicfangs mega 1, move dragonclaw 1",
+        "move psychicfangs mega 1, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 305,
+      "key": "1_0_1_3_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move thunderbolt 1, move closecombat 2",
+        "move thunderbolt 1, move protect",
+        "move thunderbolt 2, move closecombat 2",
+        "move thunderbolt 2, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 312,
+      "key": "4_0_5_7_1",
+      "op": "champion-heuristic",
+      "orders": [
+        "move dazzlinggleam, move thunderbolt 1",
+        "move dazzlinggleam, move psychic 1",
+        "move lightofruin 2, move thunderbolt 1",
+        "move lightofruin 2, move psychic 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 4,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 312,
+      "key": "0_2_0_3_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move fakeout 2, move trickroom",
+        "move fakeout 2, move psychic 2",
+        "move flareblitz 2, move trickroom",
+        "move flareblitz 2, move psychic 2"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 0,
+      "scores": [
+        0.25,
+        0.625,
+        0.625
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 248,
+      "key": "2_0_2_3_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move heatwave, move trickroom",
+        "move heatwave, move matchagotcha",
+        "move psychic 2, move trickroom",
+        "move psychic 2, move matchagotcha"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 248,
+      "key": "5_0_1_2_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move flareblitz 1, move matchagotcha",
+        "move flareblitz 1, move protect",
+        "move partingshot 1, move matchagotcha",
+        "move partingshot 1, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 112,
+      "key": "2_5_1_2_3",
+      "op": "champion-heuristic",
+      "orders": [
+        "move throatchop 2, move zapcannon 2",
+        "move throatchop 2, move grassknot 2",
+        "move flareblitz 1, move zapcannon 2",
+        "move flareblitz 1, move grassknot 2"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 2,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 112,
+      "key": "1_2_4_3_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move flareblitz 2, move zapcannon 1",
+        "move flareblitz 2, move protect",
+        "move throatchop 1, move zapcannon 1",
+        "move throatchop 1, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 296,
+      "key": "0_3_0_4_2",
+      "op": "champion-heuristic",
+      "orders": [
+        "move fakeout 2, move sludgebomb mega 2",
+        "move fakeout 2, move protect mega",
+        "move fakeout 1, move sludgebomb mega 2",
+        "move fakeout 1, move protect mega"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 104,
+      "key": "5_3_7_1_4",
+      "op": "champion-heuristic",
+      "orders": [
+        "move zapcannon 1, move iciclecrash 2",
+        "move zapcannon 1, move protect",
+        "move zapcannon 2, move iciclecrash 2",
+        "move zapcannon 2, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 104,
+      "key": "0_5_3_0_2",
+      "op": "champion-heuristic",
+      "orders": [
+        "move focusblast mega 1, move shadowball 2",
+        "move focusblast mega 1, move makeitrain",
+        "move fakeout mega 1, move shadowball 2",
+        "move fakeout mega 1, move makeitrain"
+      ],
+      "picks": [
+        0,
+        0,
+        1
+      ],
+      "request": 0,
+      "scores": [
+        0.25,
+        0.25,
+        0.125
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 298,
+      "key": "2_0_5_2_1",
+      "op": "champion-heuristic",
+      "orders": [
+        "move sludgebomb 1, move dracometeor 2",
+        "move sludgebomb 1, move dracometeor 1",
+        "move gigadrain 2, move dracometeor 2",
+        "move gigadrain 2, move dracometeor 1"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 2,
+      "scores": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 298,
+      "key": "0_0_5_7_2",
+      "op": "champion-heuristic",
+      "orders": [
+        "move sludgebomb mega 1, move tailwind",
+        "move sludgebomb mega 1, move overheat 1",
+        "move gigadrain 2, move tailwind",
+        "move gigadrain 2, move overheat 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 184,
+      "key": "7_2_1_5_6",
+      "op": "champion-heuristic",
+      "orders": [
+        "move dragonclaw 1, move detect",
+        "move dragonclaw 1, move hypervoice",
+        "move protect, move detect",
+        "move protect, move hypervoice"
+      ],
+      "picks": [
+        0,
+        3,
+        3
+      ],
+      "request": 7,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 184,
+      "key": "3_0_6_2_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move rockslide, move throatchop 2",
+        "move rockslide, move flareblitz 2",
+        "move stompingtantrum 2, move throatchop 2",
+        "move stompingtantrum 2, move flareblitz 2"
+      ],
+      "picks": [
+        0,
+        0,
+        2
+      ],
+      "request": 3,
+      "scores": [
+        0.375,
+        0.375,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 306,
+      "key": "1_0_2_1_3",
+      "op": "champion-heuristic",
+      "orders": [
+        "move ragefist 2, move heatwave",
+        "move ragefist 2, move weatherball 2",
+        "move ragefist 1, move heatwave",
+        "move ragefist 1, move weatherball 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 306,
+      "key": "2_0_2_6_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move ragefist 2, move weatherball 2",
+        "move ragefist 2, move heatwave",
+        "move closecombat 2, move weatherball 2",
+        "move closecombat 2, move heatwave"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 297,
+      "key": "0_0_4_1_3",
+      "op": "champion-heuristic",
+      "orders": [
+        "move moonblast 1, move shellsmash mega",
+        "move moonblast 1, move waterspout mega",
+        "move followme, move shellsmash mega",
+        "move followme, move waterspout mega"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 297,
+      "key": "0_0_4_5_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move moonblast 1, move shellsmash mega",
+        "move moonblast 1, move waterspout mega",
+        "move moonblast 2, move shellsmash mega",
+        "move moonblast 2, move waterspout mega"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 40,
+      "key": "5_2_5_3_0",
+      "op": "champion-heuristic",
+      "orders": [
+        "move muddywater, move aquajet 1",
+        "move muddywater, move aquajet 2",
+        "move protect, move aquajet 1",
+        "move protect, move aquajet 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 40,
+      "key": "9_0_4_2_5",
+      "op": "champion-heuristic",
+      "orders": [
+        "move dragonpulse 2, move aquajet 2",
+        "move dragonpulse 2, move aquajet 1",
+        "move flashcannon 2, move aquajet 2",
+        "move flashcannon 2, move aquajet 1"
+      ],
+      "picks": [
+        0,
+        2,
+        3
+      ],
+      "request": 9,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 120,
+      "key": "0_3_4_0_1",
+      "op": "champion-heuristic",
+      "orders": [
+        "move fakeout 1, move kowtowcleave 1",
+        "move fakeout 1, move kowtowcleave 2",
+        "move fakeout 2, move kowtowcleave 1",
+        "move fakeout 2, move kowtowcleave 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.625,
+        0.625,
+        0.625
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 120,
+      "key": "3_0_1_3_7",
+      "op": "champion-heuristic",
+      "orders": [
+        "move flashcannon 2, move ironhead 2",
+        "move flashcannon 2, move protect",
+        "move protect, move ironhead 2",
+        "move protect, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        1
+      ],
+      "request": 3,
+      "scores": [
+        0.625,
+        0.625,
+        0.375
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "index": 295,
+      "key": "2_6_2_5_0",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move shadowsneak 2, move poisonjab 1",
+        "move shadowsneak 2, move swordsdance",
+        "move bulkup, move poisonjab 1",
+        "move bulkup, move swordsdance"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 295,
+      "key": "10_0_2_4_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move shadowsneak 1, move fakeout 1",
+        "move shadowsneak 1, move tripleaxel 1",
+        "move protect, move fakeout 1",
+        "move protect, move tripleaxel 1"
+      ],
+      "picks": [
+        0,
+        3,
+        2
+      ],
+      "request": 10,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 8,
+      "key": "4_0_2_4_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move tripleaxel 2, move icywind",
+        "move tripleaxel 2, move weatherball 2",
+        "move hydropump 2, move icywind",
+        "move hydropump 2, move weatherball 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 4,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 232,
+      "key": "2_0_6_3_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move superpower 2, move minimize",
+        "move superpower 2, move flamethrower 2",
+        "move superpower 1, move minimize",
+        "move superpower 1, move flamethrower 2"
+      ],
+      "picks": [
+        0,
+        2,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.125,
+        0.0,
+        0.125
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 232,
+      "key": "6_1_4_2_5",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move throatchop 2, move lightscreen",
+        "move throatchop 2, move memento 2",
+        "move stockpile, move lightscreen",
+        "move stockpile, move memento 2"
+      ],
+      "picks": [
+        0,
+        3,
+        3
+      ],
+      "request": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 303,
+      "key": "3_0_3_2_6",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move scaleshot 2, move rockslide mega",
+        "move scaleshot 2, move flareblitz mega 2",
+        "move superpower 2, move rockslide mega",
+        "move superpower 2, move flareblitz mega 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 3,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 160,
+      "key": "0_1_4_0_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move fakeout mega 1, move hypervoice",
+        "move fakeout mega 1, switch Incineroar",
+        "move waterpulse mega 1, move hypervoice",
+        "move waterpulse mega 1, switch Incineroar"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 0,
+      "scores": [
+        0.5,
+        0.75,
+        0.75
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "index": 289,
+      "key": "4_0_5_2_4",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move lastrespects 1, move sludgebomb 2",
+        "move lastrespects 1, move sludgebomb 1",
+        "move lastrespects 2, move sludgebomb 2",
+        "move lastrespects 2, move sludgebomb 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 4,
+      "scores": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 289,
+      "key": "5_0_5_2_6",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move protect, move protect",
+        "move protect, move sleeppowder 2",
+        "move willowisp 2, move protect",
+        "move willowisp 2, move sleeppowder 2"
+      ],
+      "picks": [
+        0,
+        0,
+        2
+      ],
+      "request": 5,
+      "scores": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "seed": 3,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 96,
+      "key": "9_0_4_2_3",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move protect, move protect",
+        "move protect, move clangingscales",
+        "move hypervoice, move protect",
+        "move hypervoice, move clangingscales"
+      ],
+      "picks": [
+        0,
+        3,
+        1
+      ],
+      "request": 9,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 96,
+      "key": "0_6_5_3_2",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move fakeout mega 2, move psychic 2",
+        "move fakeout mega 2, move hypervoice",
+        "move fakeout mega 1, move psychic 2",
+        "move fakeout mega 1, move hypervoice"
+      ],
+      "picks": [
+        0,
+        1,
+        1
+      ],
+      "request": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 224,
+      "key": "3_3_1_0_2",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move perishsong, move weatherball 2",
+        "move perishsong, move protect",
+        "move sludgebomb 1, move weatherball 2",
+        "move sludgebomb 1, move protect"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 3,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 224,
+      "key": "2_1_7_0_6",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move sludgebomb 2, move weatherball 2",
+        "move sludgebomb 2, move weatherball 1",
+        "move sludgebomb 1, move weatherball 2",
+        "move sludgebomb 1, move weatherball 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 293,
+      "key": "5_0_3_5_4",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move weatherball 1, move aquajet 2",
+        "move weatherball 1, move aquajet 1",
+        "move weatherball 2, move aquajet 2",
+        "move weatherball 2, move aquajet 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 293,
+      "key": "5_0_2_5_6",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move weatherball 1, move aquajet 2",
+        "move weatherball 1, move protect",
+        "move weatherball 2, move aquajet 2",
+        "move weatherball 2, move protect"
+      ],
+      "picks": [
+        0,
+        1,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 310,
+      "key": "1_2_0_4_3",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move flareblitz 1, move direclaw 1",
+        "move flareblitz 1, move direclaw 2",
+        "move rockslide, move direclaw 1",
+        "move rockslide, move direclaw 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        0.875,
+        0.875,
+        0.875
+      ],
+      "seed": 2,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "index": 240,
+      "key": "0_3_0_6_2",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move muddywater, move spikyshield",
+        "move muddywater, move powergem 1",
+        "move coil, move spikyshield",
+        "move coil, move powergem 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 240,
+      "key": "3_0_5_1_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move muddywater, move tailwind",
+        "move muddywater, move protect",
+        "move hypnosis 1, move tailwind",
+        "move hypnosis 1, move protect"
+      ],
+      "picks": [
+        0,
+        2,
+        3
+      ],
+      "request": 3,
+      "scores": [
+        0.375,
+        0.125,
+        0.5
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 168,
+      "key": "2_0_2_4_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move rockslide, move dragonpulse mega 2",
+        "move rockslide, move dragonpulse mega 1",
+        "move knockoff 2, move dragonpulse mega 2",
+        "move knockoff 2, move dragonpulse mega 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 16,
+      "key": "5_0_5_3_1",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move spiritbreak 2, move thunderbolt 1",
+        "move spiritbreak 2, move thunderbolt 2",
+        "move partingshot 1, move thunderbolt 1",
+        "move partingshot 1, move thunderbolt 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 5,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 16,
+      "key": "7_0_2_6_7",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move spiritbreak 2, move thunderbolt 2",
+        "move spiritbreak 2, move flamethrower 2",
+        "move lightscreen, move thunderbolt 2",
+        "move lightscreen, move flamethrower 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 7,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 152,
+      "key": "4_5_3_0_2",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move highhorsepower 2, move shadowball 2",
+        "move highhorsepower 2, move shadowball 1",
+        "move iciclecrash 1, move shadowball 2",
+        "move iciclecrash 1, move shadowball 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 4,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 152,
+      "key": "3_0_1_6_2",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move highhorsepower 1, move shadowball 2",
+        "move highhorsepower 1, move shadowball 1",
+        "move highhorsepower 2, move shadowball 2",
+        "move highhorsepower 2, move shadowball 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 3,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "index": 309,
+      "key": "0_2_5_4_6",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move fakeout 2, move sludgebomb mega 1",
+        "move fakeout 2, move sludgebomb mega 2",
+        "move fakeout 1, move sludgebomb mega 1",
+        "move fakeout 1, move sludgebomb mega 2"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 0,
+      "scores": [
+        0.625,
+        0.25,
+        0.25
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 309,
+      "key": "2_3_5_0_4",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move weatherball 2, move protect",
+        "move weatherball 2, move perishsong",
+        "move perishsong, move protect",
+        "move perishsong, move perishsong"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 24,
+      "key": "1_3_7_0_5",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move direclaw 1, move thunderbolt mega 1",
+        "move direclaw 1, move thunderbolt 2",
+        "move direclaw 2, move thunderbolt mega 1",
+        "move direclaw 2, move thunderbolt 2"
+      ],
+      "picks": [
+        0,
+        3,
+        3
+      ],
+      "request": 1,
+      "scores": [
+        0.75,
+        0.625,
+        0.625
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 24,
+      "key": "2_3_4_2_0",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move direclaw 1, move thunderbolt 2",
+        "move direclaw 1, move thunderbolt 1",
+        "move direclaw 2, move thunderbolt 2",
+        "move direclaw 2, move thunderbolt 1"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 2,
+      "scores": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 301,
+      "key": "0_0_3_2_5",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move hypervoice, move earthpower 2",
+        "move hypervoice, move sludgebomb 2",
+        "move hyperbeam 2, move earthpower 2",
+        "move hyperbeam 2, move sludgebomb 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 0,
+      "scores": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted",
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 302,
+      "key": "1_3_0_6_4",
+      "op": "champion-bc-reply",
+      "orders": [
+        "switch Sinistcha, move dazzlinggleam",
+        "switch Sinistcha, move moonblast 1",
+        "move thunderpunch 1, move dazzlinggleam",
+        "move thunderpunch 1, move moonblast 1"
+      ],
+      "picks": [
+        0,
+        2,
+        0
+      ],
+      "request": 1,
+      "scores": [
+        0.25,
+        0.375,
+        0.25
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 302,
+      "key": "1_3_2_6_1",
+      "op": "champion-bc-reply",
+      "orders": [
+        "switch Sinistcha, move dazzlinggleam",
+        "switch Sinistcha, move moonblast 2",
+        "move thunderpunch 1, move dazzlinggleam",
+        "move thunderpunch 1, move moonblast 2"
+      ],
+      "picks": [
+        0,
+        2,
+        2
+      ],
+      "request": 1,
+      "scores": [
+        0.25,
+        0.375,
+        0.375
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 88,
+      "key": "0_2_0_6_3",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move hurricane 1, move flashcannon 2",
+        "move hurricane 1, move flashcannon 1",
+        "move tailwind, move flashcannon 2",
+        "move tailwind, move flashcannon 1"
+      ],
+      "picks": [
+        0,
+        1,
+        1
+      ],
+      "request": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 88,
+      "key": "6_0_2_3_4",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move hypervoice, move flashcannon 2",
+        "move hypervoice, move dragonpulse 2",
+        "move hyperbeam 2, move flashcannon 2",
+        "move hyperbeam 2, move dragonpulse 2"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 6,
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 80,
+      "key": "6_6_2_5_0",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move pollenpuff 1, move heatwave",
+        "move pollenpuff 1, move eruption",
+        "move sleeppowder 1, move heatwave",
+        "move sleeppowder 1, move eruption"
+      ],
+      "picks": [
+        0,
+        0,
+        0
+      ],
+      "request": 6,
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "strata": [
+        "targeted"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "flips": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "index": 80,
+      "key": "3_2_0_6_1",
+      "op": "champion-bc-reply",
+      "orders": [
+        "move suckerpunch 1, switch Staraptor",
+        "move suckerpunch 1, move heatwave",
+        "move kowtowcleave 1, switch Staraptor",
+        "move kowtowcleave 1, move heatwave"
+      ],
+      "picks": [
+        0,
+        1,
+        1
+      ],
+      "request": 3,
+      "scores": [
+        0.125,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "strata": [
+        "random"
+      ],
+      "y": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

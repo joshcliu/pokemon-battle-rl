@@ -1,0 +1,82 @@
+{
+  "delta": 0.018645833333333334,
+  "fixtures": 256,
+  "interval": [
+    -0.026773437499999997,
+    0.0625
+  ],
+  "panels": {
+    "sketch5-mb-coupled-shortlist-choice": {
+      "by_opponent": [
+        {
+          "delta": -0.05,
+          "opponent": "champion-bc-reply",
+          "pairs": 20
+        },
+        {
+          "delta": 0.05,
+          "opponent": "champion-heuristic",
+          "pairs": 20
+        },
+        {
+          "delta": 0.0625,
+          "opponent": "independent-ppo",
+          "pairs": 8
+        },
+        {
+          "delta": 0.0625,
+          "opponent": "released-bc",
+          "pairs": 8
+        },
+        {
+          "delta": 0.0625,
+          "opponent": "round2-reference",
+          "pairs": 8
+        }
+      ],
+      "delta": 0.021875,
+      "interval": [
+        -0.04312500000000019,
+        0.08687499999999981
+      ],
+      "reference": 0.6614583333333334,
+      "score": 0.6833333333333332
+    },
+    "sketch5-mb-search-guided-heads": {
+      "by_opponent": [
+        {
+          "delta": -0.025,
+          "opponent": "champion-bc-reply",
+          "pairs": 20
+        },
+        {
+          "delta": 0.05,
+          "opponent": "champion-heuristic",
+          "pairs": 20
+        },
+        {
+          "delta": 0.0625,
+          "opponent": "independent-ppo",
+          "pairs": 8
+        },
+        {
+          "delta": 0.0,
+          "opponent": "released-bc",
+          "pairs": 8
+        },
+        {
+          "delta": 0.0,
+          "opponent": "round2-reference",
+          "pairs": 8
+        }
+      ],
+      "delta": 0.015416666666666665,
+      "interval": [
+        -0.04791666666666672,
+        0.07791666666666663
+      ],
+      "reference": 0.6029166666666667,
+      "score": 0.6183333333333334
+    }
+  }
+}

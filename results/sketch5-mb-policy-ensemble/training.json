@@ -1,0 +1,3833 @@
+{
+  "fit": 384,
+  "validation": 88,
+  "fit_rosters": 315,
+  "metrics": {
+    "2": {
+      "fit": {
+        "expected": 0.0064684003591537476,
+        "greedy": 0.010423875413835049,
+        "changed": 26
+      },
+      "heldout": {
+        "expected": 0.001912797219119966,
+        "greedy": 0.0024380222894251347,
+        "changed": 9
+      }
+    },
+    "3": {
+      "fit": {
+        "expected": 0.007767234463244677,
+        "greedy": 0.010976582765579224,
+        "changed": 32
+      },
+      "heldout": {
+        "expected": -4.5128970668883994e-05,
+        "greedy": 0.0054166666232049465,
+        "changed": 8
+      }
+    },
+    "4": {
+      "fit": {
+        "expected": 0.007234408054500818,
+        "greedy": 0.014992824755609035,
+        "changed": 44
+      },
+      "heldout": {
+        "expected": 0.00033831954351626337,
+        "greedy": 0.0016435184516012669,
+        "changed": 5
+      }
+    },
+    "5": {
+      "fit": {
+        "expected": 0.010041621513664722,
+        "greedy": 0.02010093815624714,
+        "changed": 54
+      },
+      "heldout": {
+        "expected": 0.003879777854308486,
+        "greedy": -0.0005324074882082641,
+        "changed": 8
+      }
+    }
+  },
+  "fixtures": [
+    {
+      "own": "MB25",
+      "foe": "MB495",
+      "op": "independent-ppo",
+      "sim": 1595024037,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB499",
+      "foe": "MB83",
+      "op": "round2-reference",
+      "sim": 1595024038,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB337",
+      "foe": "MB570",
+      "op": "independent-ppo",
+      "sim": 1595024046,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB512",
+      "foe": "MB476",
+      "op": "round2-reference",
+      "sim": 1595024047,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB173",
+      "foe": "MB556",
+      "op": "champion-heuristic",
+      "sim": 1595024048,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB559",
+      "foe": "MB392",
+      "op": "champion-heuristic",
+      "sim": 1595024049,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB177",
+      "foe": "MB141",
+      "op": "champion-heuristic",
+      "sim": 1595024050,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB315",
+      "foe": "MB434",
+      "op": "independent-ppo",
+      "sim": 1595024055,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB444",
+      "foe": "MB226",
+      "op": "round2-reference",
+      "sim": 1595024056,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB25",
+      "foe": "MB47",
+      "op": "champion-heuristic",
+      "sim": 1595024057,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB435",
+      "foe": "MB64",
+      "op": "champion-heuristic",
+      "sim": 1595024058,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB58",
+      "foe": "MB205",
+      "op": "champion-heuristic",
+      "sim": 1595024059,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB166",
+      "foe": "MB157",
+      "op": "champion-bc-reply",
+      "sim": 1595024062,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB421",
+      "foe": "MB352",
+      "op": "independent-ppo",
+      "sim": 1595024064,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB530",
+      "foe": "MB334",
+      "op": "round2-reference",
+      "sim": 1595024065,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB127",
+      "foe": "MB497",
+      "op": "champion-heuristic",
+      "sim": 1595024067,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB307",
+      "foe": "MB396",
+      "op": "champion-heuristic",
+      "sim": 1595024068,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB525",
+      "foe": "MB110",
+      "op": "champion-bc-reply",
+      "sim": 1595024069,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB354",
+      "foe": "MB175",
+      "op": "champion-bc-reply",
+      "sim": 1595024071,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB173",
+      "foe": "MB445",
+      "op": "released-bc",
+      "sim": 1595024072,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB133",
+      "foe": "MB142",
+      "op": "independent-ppo",
+      "sim": 1595024073,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB399",
+      "foe": "MB126",
+      "op": "round2-reference",
+      "sim": 1595024074,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB55",
+      "foe": "MB392",
+      "op": "champion-heuristic",
+      "sim": 1595024075,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB551",
+      "foe": "MB467",
+      "op": "champion-heuristic",
+      "sim": 1595024076,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB225",
+      "foe": "MB332",
+      "op": "champion-heuristic",
+      "sim": 1595024077,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB130",
+      "foe": "MB248",
+      "op": "champion-bc-reply",
+      "sim": 1595024078,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB22",
+      "foe": "MB558",
+      "op": "released-bc",
+      "sim": 1595024081,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB20",
+      "foe": "MB254",
+      "op": "independent-ppo",
+      "sim": 1595024082,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB487",
+      "foe": "MB3",
+      "op": "round2-reference",
+      "sim": 1595024083,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB20",
+      "foe": "MB375",
+      "op": "champion-heuristic",
+      "sim": 1595024084,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB179",
+      "foe": "MB561",
+      "op": "champion-heuristic",
+      "sim": 1595024085,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB307",
+      "foe": "MB95",
+      "op": "champion-heuristic",
+      "sim": 1595024086,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB73",
+      "foe": "MB36",
+      "op": "champion-bc-reply",
+      "sim": 1595024088,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB389",
+      "foe": "MB363",
+      "op": "champion-bc-reply",
+      "sim": 1595024089,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB461",
+      "foe": "MB138",
+      "op": "released-bc",
+      "sim": 1595024090,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB529",
+      "foe": "MB378",
+      "op": "independent-ppo",
+      "sim": 1595024091,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB301",
+      "foe": "MB468",
+      "op": "round2-reference",
+      "sim": 1595024092,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB171",
+      "foe": "MB132",
+      "op": "champion-heuristic",
+      "sim": 1595024095,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB128",
+      "foe": "MB215",
+      "op": "champion-bc-reply",
+      "sim": 1595024096,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB248",
+      "foe": "MB305",
+      "op": "released-bc",
+      "sim": 1595024099,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB334",
+      "foe": "MB296",
+      "op": "independent-ppo",
+      "sim": 1595024100,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB466",
+      "foe": "MB441",
+      "op": "round2-reference",
+      "sim": 1595024101,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB149",
+      "foe": "MB74",
+      "op": "champion-heuristic",
+      "sim": 1595024102,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB288",
+      "foe": "MB89",
+      "op": "champion-heuristic",
+      "sim": 1595024103,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB421",
+      "foe": "MB4",
+      "op": "champion-heuristic",
+      "sim": 1595024104,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB71",
+      "foe": "MB153",
+      "op": "champion-bc-reply",
+      "sim": 1595024105,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB143",
+      "foe": "MB561",
+      "op": "champion-bc-reply",
+      "sim": 1595024106,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB25",
+      "foe": "MB163",
+      "op": "champion-bc-reply",
+      "sim": 1595024107,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB263",
+      "foe": "MB174",
+      "op": "released-bc",
+      "sim": 1595024108,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB206",
+      "foe": "MB563",
+      "op": "independent-ppo",
+      "sim": 1595024109,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB269",
+      "foe": "MB354",
+      "op": "round2-reference",
+      "sim": 1595024110,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB280",
+      "foe": "MB301",
+      "op": "champion-heuristic",
+      "sim": 1595024111,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB453",
+      "foe": "MB335",
+      "op": "champion-heuristic",
+      "sim": 1595024113,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB461",
+      "foe": "MB206",
+      "op": "champion-bc-reply",
+      "sim": 1595024114,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB455",
+      "foe": "MB227",
+      "op": "champion-bc-reply",
+      "sim": 1595024115,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB193",
+      "foe": "MB296",
+      "op": "champion-bc-reply",
+      "sim": 1595024116,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB311",
+      "foe": "MB436",
+      "op": "released-bc",
+      "sim": 1595024117,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB104",
+      "foe": "MB156",
+      "op": "independent-ppo",
+      "sim": 1595024118,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB200",
+      "foe": "MB470",
+      "op": "round2-reference",
+      "sim": 1595024119,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB560",
+      "foe": "MB343",
+      "op": "champion-heuristic",
+      "sim": 1595024120,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB350",
+      "foe": "MB251",
+      "op": "champion-heuristic",
+      "sim": 1595024122,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB325",
+      "foe": "MB158",
+      "op": "champion-bc-reply",
+      "sim": 1595024123,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB230",
+      "foe": "MB307",
+      "op": "champion-bc-reply",
+      "sim": 1595024124,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB149",
+      "foe": "MB97",
+      "op": "champion-bc-reply",
+      "sim": 1595024125,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB12",
+      "foe": "MB521",
+      "op": "independent-ppo",
+      "sim": 1595024127,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB486",
+      "foe": "MB323",
+      "op": "round2-reference",
+      "sim": 1595024128,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB66",
+      "foe": "MB13",
+      "op": "champion-heuristic",
+      "sim": 1595024129,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB567",
+      "foe": "MB309",
+      "op": "champion-heuristic",
+      "sim": 1595024130,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB277",
+      "foe": "MB342",
+      "op": "champion-bc-reply",
+      "sim": 1595024133,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB452",
+      "foe": "MB117",
+      "op": "champion-bc-reply",
+      "sim": 1595024134,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB210",
+      "foe": "MB75",
+      "op": "released-bc",
+      "sim": 1595024135,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB318",
+      "foe": "MB172",
+      "op": "independent-ppo",
+      "sim": 1595024136,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB277",
+      "foe": "MB66",
+      "op": "round2-reference",
+      "sim": 1595024137,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB328",
+      "foe": "MB431",
+      "op": "champion-heuristic",
+      "sim": 1595024138,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB511",
+      "foe": "MB17",
+      "op": "champion-heuristic",
+      "sim": 1595024139,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB162",
+      "foe": "MB24",
+      "op": "champion-bc-reply",
+      "sim": 1595024141,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB454",
+      "foe": "MB221",
+      "op": "champion-bc-reply",
+      "sim": 1595024142,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB547",
+      "foe": "MB528",
+      "op": "champion-bc-reply",
+      "sim": 1595024143,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB390",
+      "foe": "MB198",
+      "op": "released-bc",
+      "sim": 1595024144,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB301",
+      "foe": "MB353",
+      "op": "champion-heuristic",
+      "sim": 1595024148,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB374",
+      "foe": "MB348",
+      "op": "champion-heuristic",
+      "sim": 1595024149,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB89",
+      "foe": "MB473",
+      "op": "champion-bc-reply",
+      "sim": 1595024151,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB421",
+      "foe": "MB562",
+      "op": "champion-bc-reply",
+      "sim": 1595024152,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB65",
+      "foe": "MB510",
+      "op": "released-bc",
+      "sim": 1595024153,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB544",
+      "foe": "MB68",
+      "op": "champion-heuristic",
+      "sim": 1595024156,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB88",
+      "foe": "MB13",
+      "op": "champion-heuristic",
+      "sim": 1595024158,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB314",
+      "foe": "MB361",
+      "op": "champion-bc-reply",
+      "sim": 1595024160,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB278",
+      "foe": "MB31",
+      "op": "champion-bc-reply",
+      "sim": 1595024161,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB365",
+      "foe": "MB103",
+      "op": "champion-heuristic",
+      "sim": 1595024166,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB310",
+      "foe": "MB370",
+      "op": "champion-heuristic",
+      "sim": 1595024167,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB508",
+      "foe": "MB108",
+      "op": "champion-bc-reply",
+      "sim": 1595024168,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB461",
+      "foe": "MB258",
+      "op": "champion-bc-reply",
+      "sim": 1595024169,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB476",
+      "foe": "MB281",
+      "op": "champion-bc-reply",
+      "sim": 1595024170,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB556",
+      "foe": "MB4",
+      "op": "champion-heuristic",
+      "sim": 1595024176,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB488",
+      "foe": "MB180",
+      "op": "champion-bc-reply",
+      "sim": 1595024178,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB142",
+      "foe": "MB510",
+      "op": "champion-bc-reply",
+      "sim": 1595024179,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB67",
+      "foe": "MB156",
+      "op": "released-bc",
+      "sim": 1595024180,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB153",
+      "foe": "MB54",
+      "op": "champion-heuristic",
+      "sim": 1595024183,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB108",
+      "foe": "MB128",
+      "op": "champion-heuristic",
+      "sim": 1595024184,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB506",
+      "foe": "MB170",
+      "op": "champion-heuristic",
+      "sim": 1595024185,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB104",
+      "foe": "MB97",
+      "op": "champion-bc-reply",
+      "sim": 1595024186,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB16",
+      "foe": "MB353",
+      "op": "champion-bc-reply",
+      "sim": 1595024187,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB100",
+      "foe": "MB26",
+      "op": "champion-bc-reply",
+      "sim": 1595024188,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB492",
+      "foe": "MB65",
+      "op": "released-bc",
+      "sim": 1595024189,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB486",
+      "foe": "MB215",
+      "op": "champion-heuristic",
+      "sim": 1595024192,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB3",
+      "foe": "MB511",
+      "op": "champion-heuristic",
+      "sim": 1595024193,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB94",
+      "foe": "MB476",
+      "op": "champion-heuristic",
+      "sim": 1595024194,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB383",
+      "foe": "MB402",
+      "op": "champion-bc-reply",
+      "sim": 1595024195,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB229",
+      "foe": "MB28",
+      "op": "champion-bc-reply",
+      "sim": 1595024196,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB271",
+      "foe": "MB87",
+      "op": "champion-bc-reply",
+      "sim": 1595024197,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB269",
+      "foe": "MB154",
+      "op": "released-bc",
+      "sim": 1595024198,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB445",
+      "foe": "MB216",
+      "op": "round2-reference",
+      "sim": 1595024200,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB16",
+      "foe": "MB559",
+      "op": "champion-bc-reply",
+      "sim": 1595024204,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB1",
+      "foe": "MB294",
+      "op": "champion-bc-reply",
+      "sim": 1595024205,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB562",
+      "foe": "MB323",
+      "op": "independent-ppo",
+      "sim": 1595024208,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB457",
+      "foe": "MB471",
+      "op": "champion-bc-reply",
+      "sim": 1595024224,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB463",
+      "foe": "MB560",
+      "op": "champion-bc-reply",
+      "sim": 1595024232,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB215",
+      "foe": "MB19",
+      "op": "champion-bc-reply",
+      "sim": 1595024240,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB462",
+      "foe": "MB173",
+      "op": "champion-heuristic",
+      "sim": 1595024248,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB393",
+      "foe": "MB486",
+      "op": "champion-heuristic",
+      "sim": 1595024256,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB351",
+      "foe": "MB10",
+      "op": "round2-reference",
+      "sim": 1595024272,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB440",
+      "foe": "MB428",
+      "op": "independent-ppo",
+      "sim": 1595024280,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB463",
+      "foe": "MB165",
+      "op": "released-bc",
+      "sim": 1595024288,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB313",
+      "foe": "MB457",
+      "op": "champion-bc-reply",
+      "sim": 1595024296,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB109",
+      "foe": "MB19",
+      "op": "champion-bc-reply",
+      "sim": 1595024304,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB381",
+      "foe": "MB190",
+      "op": "champion-bc-reply",
+      "sim": 1595024312,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB306",
+      "foe": "MB339",
+      "op": "champion-heuristic",
+      "sim": 1595024320,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB343",
+      "foe": "MB339",
+      "op": "champion-heuristic",
+      "sim": 1595024328,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB306",
+      "foe": "MB339",
+      "op": "round2-reference",
+      "sim": 1595024344,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB362",
+      "foe": "MB244",
+      "op": "released-bc",
+      "sim": 1595024360,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB427",
+      "foe": "MB482",
+      "op": "champion-bc-reply",
+      "sim": 1595024368,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB10",
+      "foe": "MB245",
+      "op": "champion-bc-reply",
+      "sim": 1595024376,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB444",
+      "foe": "MB438",
+      "op": "champion-heuristic",
+      "sim": 1595024392,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB51",
+      "foe": "MB128",
+      "op": "champion-heuristic",
+      "sim": 1595024400,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB445",
+      "foe": "MB190",
+      "op": "champion-heuristic",
+      "sim": 1595024408,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB306",
+      "foe": "MB187",
+      "op": "independent-ppo",
+      "sim": 1595024424,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB187",
+      "foe": "MB313",
+      "op": "champion-heuristic",
+      "sim": 1595024472,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB361",
+      "foe": "MB73",
+      "op": "champion-heuristic",
+      "sim": 1595024480,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB306",
+      "foe": "MB51",
+      "op": "champion-bc-reply",
+      "sim": 1595024512,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB508",
+      "foe": "MB216",
+      "op": "champion-bc-reply",
+      "sim": 1595024520,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB19",
+      "foe": "MB36",
+      "op": "champion-heuristic",
+      "sim": 1595024544,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB427",
+      "foe": "MB352",
+      "op": "released-bc",
+      "sim": 1595024576,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB73",
+      "foe": "MB241",
+      "op": "champion-bc-reply",
+      "sim": 1595024584,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB427",
+      "foe": "MB318",
+      "op": "champion-bc-reply",
+      "sim": 1595024592,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB532",
+      "foe": "MB100",
+      "op": "released-bc",
+      "sim": 1595024774,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB309",
+      "foe": "MB426",
+      "op": "released-bc",
+      "sim": 1595024846,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB116",
+      "foe": "MB563",
+      "op": "released-bc",
+      "sim": 1595024621,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB100",
+      "foe": "MB288",
+      "op": "released-bc",
+      "sim": 1595024567,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB193",
+      "foe": "MB7",
+      "op": "released-bc",
+      "sim": 1595024855,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB525",
+      "foe": "MB311",
+      "op": "released-bc",
+      "sim": 1595024225,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB288",
+      "foe": "MB240",
+      "op": "released-bc",
+      "sim": 1595024405,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB256",
+      "foe": "MB69",
+      "op": "released-bc",
+      "sim": 1595024729,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB101",
+      "foe": "MB396",
+      "op": "released-bc",
+      "sim": 1595024270,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB110",
+      "foe": "MB348",
+      "op": "released-bc",
+      "sim": 1595024738,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB82",
+      "foe": "MB41",
+      "op": "released-bc",
+      "sim": 1595024972,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB533",
+      "foe": "MB46",
+      "op": "released-bc",
+      "sim": 1595024756,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB225",
+      "foe": "MB66",
+      "op": "released-bc",
+      "sim": 1595024945,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB74",
+      "foe": "MB354",
+      "op": "released-bc",
+      "sim": 1595024603,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB200",
+      "foe": "MB363",
+      "op": "released-bc",
+      "sim": 1595024783,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB544",
+      "foe": "MB13",
+      "op": "released-bc",
+      "sim": 1595024630,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB221",
+      "foe": "MB111",
+      "op": "released-bc",
+      "sim": 1595024918,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB354",
+      "foe": "MB111",
+      "op": "released-bc",
+      "sim": 1595024396,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB33",
+      "foe": "MB335",
+      "op": "released-bc",
+      "sim": 1595024666,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB475",
+      "foe": "MB1",
+      "op": "released-bc",
+      "sim": 1595024540,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB210",
+      "foe": "MB151",
+      "op": "released-bc",
+      "sim": 1595024549,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB325",
+      "foe": "MB7",
+      "op": "released-bc",
+      "sim": 1595024378,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB566",
+      "foe": "MB396",
+      "op": "released-bc",
+      "sim": 1595024513,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB170",
+      "foe": "MB568",
+      "op": "released-bc",
+      "sim": 1595024522,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB312",
+      "foe": "MB148",
+      "op": "released-bc",
+      "sim": 1595024414,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB211",
+      "foe": "MB189",
+      "op": "released-bc",
+      "sim": 1595024243,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB274",
+      "foe": "MB146",
+      "op": "released-bc",
+      "sim": 1595024900,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB70",
+      "foe": "MB304",
+      "op": "released-bc",
+      "sim": 1595024963,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB34",
+      "foe": "MB6",
+      "op": "released-bc",
+      "sim": 1595024873,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB394",
+      "foe": "MB468",
+      "op": "released-bc",
+      "sim": 1595024369,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB322",
+      "foe": "MB375",
+      "op": "released-bc",
+      "sim": 1595024801,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB162",
+      "foe": "MB136",
+      "op": "released-bc",
+      "sim": 1595024459,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB330",
+      "foe": "MB544",
+      "op": "released-bc",
+      "sim": 1595024207,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB153",
+      "foe": "MB101",
+      "op": "independent-ppo",
+      "sim": 1595024541,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB294",
+      "foe": "MB18",
+      "op": "independent-ppo",
+      "sim": 1595024487,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB206",
+      "foe": "MB106",
+      "op": "independent-ppo",
+      "sim": 1595024667,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB67",
+      "foe": "MB558",
+      "op": "independent-ppo",
+      "sim": 1595024361,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB315",
+      "foe": "MB340",
+      "op": "independent-ppo",
+      "sim": 1595024226,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB81",
+      "foe": "MB84",
+      "op": "independent-ppo",
+      "sim": 1595024253,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB563",
+      "foe": "MB50",
+      "op": "independent-ppo",
+      "sim": 1595024946,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB115",
+      "foe": "MB476",
+      "op": "independent-ppo",
+      "sim": 1595024199,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB137",
+      "foe": "MB394",
+      "op": "independent-ppo",
+      "sim": 1595024631,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB106",
+      "foe": "MB328",
+      "op": "independent-ppo",
+      "sim": 1595024730,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB429",
+      "foe": "MB84",
+      "op": "independent-ppo",
+      "sim": 1595024694,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB528",
+      "foe": "MB544",
+      "op": "independent-ppo",
+      "sim": 1595024649,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB33",
+      "foe": "MB392",
+      "op": "independent-ppo",
+      "sim": 1595024919,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB387",
+      "foe": "MB98",
+      "op": "independent-ppo",
+      "sim": 1595024613,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB566",
+      "foe": "MB285",
+      "op": "independent-ppo",
+      "sim": 1595024217,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB47",
+      "foe": "MB230",
+      "op": "independent-ppo",
+      "sim": 1595024397,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB503",
+      "foe": "MB429",
+      "op": "independent-ppo",
+      "sim": 1595024235,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB570",
+      "foe": "MB302",
+      "op": "independent-ppo",
+      "sim": 1595024469,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB31",
+      "foe": "MB387",
+      "op": "independent-ppo",
+      "sim": 1595024514,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB426",
+      "foe": "MB91",
+      "op": "independent-ppo",
+      "sim": 1595024937,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB543",
+      "foe": "MB387",
+      "op": "independent-ppo",
+      "sim": 1595024766,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB211",
+      "foe": "MB75",
+      "op": "independent-ppo",
+      "sim": 1595024703,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB26",
+      "foe": "MB454",
+      "op": "independent-ppo",
+      "sim": 1595024163,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB219",
+      "foe": "MB94",
+      "op": "independent-ppo",
+      "sim": 1595024829,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB506",
+      "foe": "MB346",
+      "op": "independent-ppo",
+      "sim": 1595024757,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB477",
+      "foe": "MB325",
+      "op": "independent-ppo",
+      "sim": 1595024478,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB34",
+      "foe": "MB233",
+      "op": "independent-ppo",
+      "sim": 1595024559,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB377",
+      "foe": "MB105",
+      "op": "independent-ppo",
+      "sim": 1595024505,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB380",
+      "foe": "MB229",
+      "op": "independent-ppo",
+      "sim": 1595024955,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB347",
+      "foe": "MB375",
+      "op": "independent-ppo",
+      "sim": 1595024379,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB497",
+      "foe": "MB350",
+      "op": "independent-ppo",
+      "sim": 1595024523,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB554",
+      "foe": "MB377",
+      "op": "independent-ppo",
+      "sim": 1595024586,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB238",
+      "foe": "MB474",
+      "op": "independent-ppo",
+      "sim": 1595024685,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB171",
+      "foe": "MB383",
+      "op": "round2-reference",
+      "sim": 1595024506,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB496",
+      "foe": "MB18",
+      "op": "round2-reference",
+      "sim": 1595025019,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB561",
+      "foe": "MB237",
+      "op": "round2-reference",
+      "sim": 1595024281,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB134",
+      "foe": "MB551",
+      "op": "round2-reference",
+      "sim": 1595024380,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB350",
+      "foe": "MB273",
+      "op": "round2-reference",
+      "sim": 1595024254,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB436",
+      "foe": "MB302",
+      "op": "round2-reference",
+      "sim": 1595025001,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB544",
+      "foe": "MB41",
+      "op": "round2-reference",
+      "sim": 1595024551,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB70",
+      "foe": "MB516",
+      "op": "round2-reference",
+      "sim": 1595024650,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB191",
+      "foe": "MB285",
+      "op": "round2-reference",
+      "sim": 1595024767,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB212",
+      "foe": "MB312",
+      "op": "round2-reference",
+      "sim": 1595024218,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB286",
+      "foe": "MB528",
+      "op": "round2-reference",
+      "sim": 1595024677,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB476",
+      "foe": "MB227",
+      "op": "round2-reference",
+      "sim": 1595024749,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB156",
+      "foe": "MB402",
+      "op": "round2-reference",
+      "sim": 1595024308,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB547",
+      "foe": "MB288",
+      "op": "round2-reference",
+      "sim": 1595024623,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB158",
+      "foe": "MB346",
+      "op": "round2-reference",
+      "sim": 1595024587,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB386",
+      "foe": "MB193",
+      "op": "round2-reference",
+      "sim": 1595024452,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB454",
+      "foe": "MB28",
+      "op": "round2-reference",
+      "sim": 1595024614,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB516",
+      "foe": "MB113",
+      "op": "round2-reference",
+      "sim": 1595024722,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB141",
+      "foe": "MB248",
+      "op": "round2-reference",
+      "sim": 1595024839,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB3",
+      "foe": "MB72",
+      "op": "round2-reference",
+      "sim": 1595024965,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB169",
+      "foe": "MB193",
+      "op": "round2-reference",
+      "sim": 1595024434,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB388",
+      "foe": "MB349",
+      "op": "round2-reference",
+      "sim": 1595024245,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB353",
+      "foe": "MB378",
+      "op": "round2-reference",
+      "sim": 1595024182,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB254",
+      "foe": "MB248",
+      "op": "round2-reference",
+      "sim": 1595025010,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB12",
+      "foe": "MB86",
+      "op": "round2-reference",
+      "sim": 1595024263,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB338",
+      "foe": "MB350",
+      "op": "round2-reference",
+      "sim": 1595024191,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB334",
+      "foe": "MB481",
+      "op": "round2-reference",
+      "sim": 1595024803,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB134",
+      "foe": "MB474",
+      "op": "round2-reference",
+      "sim": 1595024542,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB174",
+      "foe": "MB442",
+      "op": "round2-reference",
+      "sim": 1595024812,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB104",
+      "foe": "MB209",
+      "op": "round2-reference",
+      "sim": 1595024479,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB7",
+      "foe": "MB74",
+      "op": "round2-reference",
+      "sim": 1595024938,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB324",
+      "foe": "MB229",
+      "op": "round2-reference",
+      "sim": 1595024236,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB28",
+      "foe": "MB146",
+      "op": "round2-reference",
+      "sim": 1595024443,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB413",
+      "foe": "MB510",
+      "op": "champion-heuristic",
+      "sim": 1595024796,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB191",
+      "foe": "MB315",
+      "op": "champion-heuristic",
+      "sim": 1595024859,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB137",
+      "foe": "MB18",
+      "op": "champion-heuristic",
+      "sim": 1595024301,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB388",
+      "foe": "MB167",
+      "op": "champion-heuristic",
+      "sim": 1595024670,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB251",
+      "foe": "MB1",
+      "op": "champion-heuristic",
+      "sim": 1595024966,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB21",
+      "foe": "MB324",
+      "op": "champion-heuristic",
+      "sim": 1595024309,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB117",
+      "foe": "MB346",
+      "op": "champion-heuristic",
+      "sim": 1595024498,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB527",
+      "foe": "MB191",
+      "op": "champion-heuristic",
+      "sim": 1595024355,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB370",
+      "foe": "MB296",
+      "op": "champion-heuristic",
+      "sim": 1595024923,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB83",
+      "foe": "MB171",
+      "op": "champion-heuristic",
+      "sim": 1595025021,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB529",
+      "foe": "MB425",
+      "op": "champion-heuristic",
+      "sim": 1595024877,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB105",
+      "foe": "MB144",
+      "op": "champion-heuristic",
+      "sim": 1595024751,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB119",
+      "foe": "MB350",
+      "op": "champion-heuristic",
+      "sim": 1595024831,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB276",
+      "foe": "MB150",
+      "op": "champion-heuristic",
+      "sim": 1595024463,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB570",
+      "foe": "MB148",
+      "op": "champion-heuristic",
+      "sim": 1595024372,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB543",
+      "foe": "MB50",
+      "op": "champion-heuristic",
+      "sim": 1595024634,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB188",
+      "foe": "MB475",
+      "op": "champion-heuristic",
+      "sim": 1595024878,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB424",
+      "foe": "MB270",
+      "op": "champion-heuristic",
+      "sim": 1595024815,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB234",
+      "foe": "MB436",
+      "op": "champion-heuristic",
+      "sim": 1595024876,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB383",
+      "foe": "MB76",
+      "op": "champion-heuristic",
+      "sim": 1595024545,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB231",
+      "foe": "MB136",
+      "op": "champion-heuristic",
+      "sim": 1595024886,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB31",
+      "foe": "MB177",
+      "op": "champion-heuristic",
+      "sim": 1595024518,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB167",
+      "foe": "MB277",
+      "op": "champion-heuristic",
+      "sim": 1595024266,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB348",
+      "foe": "MB341",
+      "op": "champion-heuristic",
+      "sim": 1595024436,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB233",
+      "foe": "MB510",
+      "op": "champion-heuristic",
+      "sim": 1595025022,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB89",
+      "foe": "MB164",
+      "op": "champion-heuristic",
+      "sim": 1595024975,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB229",
+      "foe": "MB248",
+      "op": "champion-heuristic",
+      "sim": 1595024445,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB88",
+      "foe": "MB334",
+      "op": "champion-heuristic",
+      "sim": 1595024454,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB248",
+      "foe": "MB574",
+      "op": "champion-heuristic",
+      "sim": 1595024364,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB16",
+      "foe": "MB388",
+      "op": "champion-heuristic",
+      "sim": 1595024292,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB240",
+      "foe": "MB158",
+      "op": "champion-heuristic",
+      "sim": 1595025011,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB217",
+      "foe": "MB105",
+      "op": "champion-heuristic",
+      "sim": 1595024922,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB327",
+      "foe": "MB350",
+      "op": "champion-heuristic",
+      "sim": 1595024743,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB205",
+      "foe": "MB549",
+      "op": "champion-heuristic",
+      "sim": 1595024283,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB324",
+      "foe": "MB274",
+      "op": "champion-heuristic",
+      "sim": 1595024527,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB476",
+      "foe": "MB30",
+      "op": "champion-heuristic",
+      "sim": 1595024642,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB281",
+      "foe": "MB141",
+      "op": "champion-heuristic",
+      "sim": 1595024275,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB90",
+      "foe": "MB219",
+      "op": "champion-heuristic",
+      "sim": 1595024939,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB448",
+      "foe": "MB459",
+      "op": "champion-heuristic",
+      "sim": 1595024516,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB378",
+      "foe": "MB484",
+      "op": "champion-heuristic",
+      "sim": 1595024482,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB250",
+      "foe": "MB96",
+      "op": "champion-heuristic",
+      "sim": 1595024958,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB123",
+      "foe": "MB66",
+      "op": "champion-heuristic",
+      "sim": 1595024570,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB335",
+      "foe": "MB89",
+      "op": "champion-heuristic",
+      "sim": 1595024293,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB84",
+      "foe": "MB442",
+      "op": "champion-heuristic",
+      "sim": 1595024374,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB222",
+      "foe": "MB273",
+      "op": "champion-heuristic",
+      "sim": 1595024858,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB341",
+      "foe": "MB497",
+      "op": "champion-heuristic",
+      "sim": 1595024291,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB17",
+      "foe": "MB475",
+      "op": "champion-heuristic",
+      "sim": 1595024319,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB234",
+      "foe": "MB178",
+      "op": "champion-heuristic",
+      "sim": 1595024625,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB530",
+      "foe": "MB301",
+      "op": "champion-heuristic",
+      "sim": 1595024338,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB503",
+      "foe": "MB307",
+      "op": "champion-heuristic",
+      "sim": 1595024707,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB26",
+      "foe": "MB342",
+      "op": "champion-heuristic",
+      "sim": 1595024247,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB500",
+      "foe": "MB474",
+      "op": "champion-heuristic",
+      "sim": 1595024363,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB497",
+      "foe": "MB304",
+      "op": "champion-heuristic",
+      "sim": 1595024913,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB200",
+      "foe": "MB424",
+      "op": "champion-heuristic",
+      "sim": 1595024490,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB227",
+      "foe": "MB159",
+      "op": "champion-heuristic",
+      "sim": 1595024517,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB94",
+      "foe": "MB500",
+      "op": "champion-heuristic",
+      "sim": 1595024851,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB277",
+      "foe": "MB325",
+      "op": "champion-heuristic",
+      "sim": 1595024770,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB338",
+      "foe": "MB551",
+      "op": "champion-heuristic",
+      "sim": 1595024347,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB234",
+      "foe": "MB11",
+      "op": "champion-heuristic",
+      "sim": 1595024733,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB8",
+      "foe": "MB290",
+      "op": "champion-heuristic",
+      "sim": 1595024867,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB453",
+      "foe": "MB104",
+      "op": "champion-heuristic",
+      "sim": 1595024715,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB386",
+      "foe": "MB85",
+      "op": "champion-heuristic",
+      "sim": 1595024543,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB123",
+      "foe": "MB311",
+      "op": "champion-heuristic",
+      "sim": 1595024986,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB490",
+      "foe": "MB24",
+      "op": "champion-heuristic",
+      "sim": 1595024849,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB221",
+      "foe": "MB26",
+      "op": "champion-heuristic",
+      "sim": 1595024714,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB334",
+      "foe": "MB496",
+      "op": "champion-heuristic",
+      "sim": 1595024365,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB497",
+      "foe": "MB20",
+      "op": "champion-heuristic",
+      "sim": 1595024446,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB169",
+      "foe": "MB89",
+      "op": "champion-heuristic",
+      "sim": 1595024246,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB425",
+      "foe": "MB251",
+      "op": "champion-heuristic",
+      "sim": 1595024725,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB285",
+      "foe": "MB268",
+      "op": "champion-heuristic",
+      "sim": 1595024354,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB505",
+      "foe": "MB378",
+      "op": "champion-heuristic",
+      "sim": 1595024723,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB103",
+      "foe": "MB86",
+      "op": "champion-heuristic",
+      "sim": 1595024373,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB475",
+      "foe": "MB402",
+      "op": "champion-heuristic",
+      "sim": 1595024850,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB270",
+      "foe": "MB146",
+      "op": "champion-heuristic",
+      "sim": 1595025012,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB561",
+      "foe": "MB273",
+      "op": "champion-heuristic",
+      "sim": 1595024310,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB221",
+      "foe": "MB305",
+      "op": "champion-heuristic",
+      "sim": 1595024687,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB100",
+      "foe": "MB476",
+      "op": "champion-heuristic",
+      "sim": 1595024437,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB507",
+      "foe": "MB162",
+      "op": "champion-heuristic",
+      "sim": 1595024489,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB98",
+      "foe": "MB378",
+      "op": "champion-heuristic",
+      "sim": 1595024985,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB34",
+      "foe": "MB349",
+      "op": "champion-heuristic",
+      "sim": 1595024697,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB3",
+      "foe": "MB282",
+      "op": "champion-heuristic",
+      "sim": 1595024381,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB136",
+      "foe": "MB82",
+      "op": "champion-heuristic",
+      "sim": 1595024606,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB296",
+      "foe": "MB424",
+      "op": "champion-heuristic",
+      "sim": 1595024508,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB311",
+      "foe": "MB496",
+      "op": "champion-heuristic",
+      "sim": 1595024813,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB497",
+      "foe": "MB495",
+      "op": "champion-heuristic",
+      "sim": 1595024598,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB158",
+      "foe": "MB475",
+      "op": "champion-heuristic",
+      "sim": 1595024571,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB516",
+      "foe": "MB472",
+      "op": "champion-heuristic",
+      "sim": 1595024391,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB263",
+      "foe": "MB290",
+      "op": "champion-heuristic",
+      "sim": 1595024814,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB57",
+      "foe": "MB107",
+      "op": "champion-heuristic",
+      "sim": 1595024617,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB497",
+      "foe": "MB507",
+      "op": "champion-heuristic",
+      "sim": 1595024507,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB130",
+      "foe": "MB301",
+      "op": "champion-heuristic",
+      "sim": 1595024967,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB258",
+      "foe": "MB553",
+      "op": "champion-heuristic",
+      "sim": 1595024221,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB481",
+      "foe": "MB488",
+      "op": "champion-heuristic",
+      "sim": 1595024211,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB67",
+      "foe": "MB104",
+      "op": "champion-heuristic",
+      "sim": 1595024229,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB473",
+      "foe": "MB49",
+      "op": "champion-bc-reply",
+      "sim": 1595024421,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB81",
+      "foe": "MB251",
+      "op": "champion-bc-reply",
+      "sim": 1595024502,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB557",
+      "foe": "MB105",
+      "op": "champion-bc-reply",
+      "sim": 1595024555,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB237",
+      "foe": "MB231",
+      "op": "champion-bc-reply",
+      "sim": 1595024907,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB525",
+      "foe": "MB342",
+      "op": "champion-bc-reply",
+      "sim": 1595024314,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB481",
+      "foe": "MB75",
+      "op": "champion-bc-reply",
+      "sim": 1595024395,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB363",
+      "foe": "MB145",
+      "op": "champion-bc-reply",
+      "sim": 1595024719,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB12",
+      "foe": "MB68",
+      "op": "champion-bc-reply",
+      "sim": 1595024386,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB62",
+      "foe": "MB118",
+      "op": "champion-bc-reply",
+      "sim": 1595024430,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB557",
+      "foe": "MB527",
+      "op": "champion-bc-reply",
+      "sim": 1595024691,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB434",
+      "foe": "MB69",
+      "op": "champion-bc-reply",
+      "sim": 1595024773,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB568",
+      "foe": "MB67",
+      "op": "champion-bc-reply",
+      "sim": 1595024276,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB86",
+      "foe": "MB281",
+      "op": "champion-bc-reply",
+      "sim": 1595024538,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB164",
+      "foe": "MB253",
+      "op": "champion-bc-reply",
+      "sim": 1595024809,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB9",
+      "foe": "MB480",
+      "op": "champion-bc-reply",
+      "sim": 1595024818,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB81",
+      "foe": "MB284",
+      "op": "champion-bc-reply",
+      "sim": 1595024250,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB95",
+      "foe": "MB155",
+      "op": "champion-bc-reply",
+      "sim": 1595024476,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB341",
+      "foe": "MB152",
+      "op": "champion-bc-reply",
+      "sim": 1595024961,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB277",
+      "foe": "MB309",
+      "op": "champion-bc-reply",
+      "sim": 1595024817,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB268",
+      "foe": "MB49",
+      "op": "champion-bc-reply",
+      "sim": 1595024349,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB520",
+      "foe": "MB139",
+      "op": "champion-bc-reply",
+      "sim": 1595024753,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB1",
+      "foe": "MB278",
+      "op": "champion-bc-reply",
+      "sim": 1595024359,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB74",
+      "foe": "MB563",
+      "op": "champion-bc-reply",
+      "sim": 1595024206,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB58",
+      "foe": "MB7",
+      "op": "champion-bc-reply",
+      "sim": 1595024322,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB337",
+      "foe": "MB389",
+      "op": "champion-bc-reply",
+      "sim": 1595024763,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB551",
+      "foe": "MB521",
+      "op": "champion-bc-reply",
+      "sim": 1595024908,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB254",
+      "foe": "MB210",
+      "op": "champion-bc-reply",
+      "sim": 1595024988,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB13",
+      "foe": "MB206",
+      "op": "champion-bc-reply",
+      "sim": 1595024618,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB230",
+      "foe": "MB536",
+      "op": "champion-bc-reply",
+      "sim": 1595024530,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB330",
+      "foe": "MB459",
+      "op": "champion-bc-reply",
+      "sim": 1595024881,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB84",
+      "foe": "MB441",
+      "op": "champion-bc-reply",
+      "sim": 1595025006,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB231",
+      "foe": "MB525",
+      "op": "champion-bc-reply",
+      "sim": 1595024548,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB145",
+      "foe": "MB98",
+      "op": "champion-bc-reply",
+      "sim": 1595024521,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB370",
+      "foe": "MB363",
+      "op": "champion-bc-reply",
+      "sim": 1595024692,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB91",
+      "foe": "MB76",
+      "op": "champion-bc-reply",
+      "sim": 1595024465,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB25",
+      "foe": "MB288",
+      "op": "champion-bc-reply",
+      "sim": 1595024573,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB328",
+      "foe": "MB383",
+      "op": "champion-bc-reply",
+      "sim": 1595025015,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB56",
+      "foe": "MB279",
+      "op": "champion-bc-reply",
+      "sim": 1595024539,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB6",
+      "foe": "MB212",
+      "op": "champion-bc-reply",
+      "sim": 1595025007,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB251",
+      "foe": "MB530",
+      "op": "champion-bc-reply",
+      "sim": 1595024899,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB50",
+      "foe": "MB507",
+      "op": "champion-bc-reply",
+      "sim": 1595024898,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB452",
+      "foe": "MB55",
+      "op": "champion-bc-reply",
+      "sim": 1595024420,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB511",
+      "foe": "MB38",
+      "op": "champion-bc-reply",
+      "sim": 1595024484,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB528",
+      "foe": "MB532",
+      "op": "champion-bc-reply",
+      "sim": 1595024870,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB451",
+      "foe": "MB33",
+      "op": "champion-bc-reply",
+      "sim": 1595024926,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB285",
+      "foe": "MB7",
+      "op": "champion-bc-reply",
+      "sim": 1595024762,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB533",
+      "foe": "MB337",
+      "op": "champion-bc-reply",
+      "sim": 1595024628,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB425",
+      "foe": "MB130",
+      "op": "champion-bc-reply",
+      "sim": 1595024619,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB563",
+      "foe": "MB268",
+      "op": "champion-bc-reply",
+      "sim": 1595024863,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB484",
+      "foe": "MB460",
+      "op": "champion-bc-reply",
+      "sim": 1595024746,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB377",
+      "foe": "MB274",
+      "op": "champion-bc-reply",
+      "sim": 1595024215,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB277",
+      "foe": "MB322",
+      "op": "champion-bc-reply",
+      "sim": 1595024393,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB210",
+      "foe": "MB178",
+      "op": "champion-bc-reply",
+      "sim": 1595024357,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB209",
+      "foe": "MB441",
+      "op": "champion-bc-reply",
+      "sim": 1595024934,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB558",
+      "foe": "MB379",
+      "op": "champion-bc-reply",
+      "sim": 1595024268,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB149",
+      "foe": "MB122",
+      "op": "champion-bc-reply",
+      "sim": 1595025023,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB85",
+      "foe": "MB91",
+      "op": "champion-bc-reply",
+      "sim": 1595024233,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB456",
+      "foe": "MB117",
+      "op": "champion-bc-reply",
+      "sim": 1595024404,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB138",
+      "foe": "MB8",
+      "op": "champion-bc-reply",
+      "sim": 1595024962,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB104",
+      "foe": "MB138",
+      "op": "champion-bc-reply",
+      "sim": 1595024466,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB561",
+      "foe": "MB568",
+      "op": "champion-bc-reply",
+      "sim": 1595024780,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB81",
+      "foe": "MB281",
+      "op": "champion-bc-reply",
+      "sim": 1595024412,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB25",
+      "foe": "MB311",
+      "op": "champion-bc-reply",
+      "sim": 1595024214,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB286",
+      "foe": "MB45",
+      "op": "champion-bc-reply",
+      "sim": 1595024367,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB85",
+      "foe": "MB45",
+      "op": "champion-bc-reply",
+      "sim": 1595024223,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB227",
+      "foe": "MB402",
+      "op": "champion-bc-reply",
+      "sim": 1595024708,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB22",
+      "foe": "MB333",
+      "op": "champion-bc-reply",
+      "sim": 1595024449,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB71",
+      "foe": "MB561",
+      "op": "champion-bc-reply",
+      "sim": 1595024844,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB363",
+      "foe": "MB111",
+      "op": "champion-bc-reply",
+      "sim": 1595024583,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB162",
+      "foe": "MB43",
+      "op": "champion-bc-reply",
+      "sim": 1595024340,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB505",
+      "foe": "MB322",
+      "op": "champion-bc-reply",
+      "sim": 1595024313,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB454",
+      "foe": "MB222",
+      "op": "champion-bc-reply",
+      "sim": 1595024332,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB95",
+      "foe": "MB118",
+      "op": "champion-bc-reply",
+      "sim": 1595024431,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB268",
+      "foe": "MB304",
+      "op": "champion-bc-reply",
+      "sim": 1595024556,
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "own": "MB340",
+      "foe": "MB13",
+      "op": "champion-bc-reply",
+      "sim": 1595024906,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB348",
+      "foe": "MB431",
+      "op": "champion-bc-reply",
+      "sim": 1595024998,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB34",
+      "foe": "MB554",
+      "op": "champion-bc-reply",
+      "sim": 1595024267,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB49",
+      "foe": "MB171",
+      "op": "champion-bc-reply",
+      "sim": 1595024348,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB333",
+      "foe": "MB260",
+      "op": "champion-bc-reply",
+      "sim": 1595024701,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB491",
+      "foe": "MB209",
+      "op": "champion-bc-reply",
+      "sim": 1595024953,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB285",
+      "foe": "MB37",
+      "op": "champion-bc-reply",
+      "sim": 1595024277,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB507",
+      "foe": "MB305",
+      "op": "champion-bc-reply",
+      "sim": 1595024980,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB98",
+      "foe": "MB466",
+      "op": "champion-bc-reply",
+      "sim": 1595024735,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB515",
+      "foe": "MB335",
+      "op": "champion-bc-reply",
+      "sim": 1595024754,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB53",
+      "foe": "MB68",
+      "op": "champion-bc-reply",
+      "sim": 1595024916,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB103",
+      "foe": "MB492",
+      "op": "champion-bc-reply",
+      "sim": 1595024655,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB271",
+      "foe": "MB213",
+      "op": "champion-bc-reply",
+      "sim": 1595024771,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB13",
+      "foe": "MB252",
+      "op": "champion-bc-reply",
+      "sim": 1595024854,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB217",
+      "foe": "MB227",
+      "op": "champion-bc-reply",
+      "sim": 1595024591,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB276",
+      "foe": "MB470",
+      "op": "champion-bc-reply",
+      "sim": 1595024969,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB380",
+      "foe": "MB205",
+      "op": "champion-bc-reply",
+      "sim": 1595024483,
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "own": "MB232",
+      "foe": "MB363",
+      "op": "champion-bc-reply",
+      "sim": 1595024546,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB66",
+      "foe": "MB164",
+      "op": "champion-bc-reply",
+      "sim": 1595024422,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB296",
+      "foe": "MB247",
+      "op": "champion-bc-reply",
+      "sim": 1595024861,
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "own": "MB159",
+      "foe": "MB302",
+      "op": "champion-bc-reply",
+      "sim": 1595024358,
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "own": "MB128",
+      "foe": "MB129",
+      "op": "released-bc",
+      "sim": 1595024936,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB314",
+      "foe": "MB109",
+      "op": "released-bc",
+      "sim": 1595024864,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB165",
+      "foe": "MB216",
+      "op": "released-bc",
+      "sim": 1595024720,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB339",
+      "foe": "MB539",
+      "op": "released-bc",
+      "sim": 1595025008,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB255",
+      "foe": "MB351",
+      "op": "independent-ppo",
+      "sim": 1595024640,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB427",
+      "foe": "MB241",
+      "op": "independent-ppo",
+      "sim": 1595025000,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB381",
+      "foe": "MB73",
+      "op": "independent-ppo",
+      "sim": 1595024856,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB147",
+      "foe": "MB501",
+      "op": "independent-ppo",
+      "sim": 1595024712,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB244",
+      "foe": "MB339",
+      "op": "round2-reference",
+      "sim": 1595024416,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB440",
+      "foe": "MB444",
+      "op": "round2-reference",
+      "sim": 1595024560,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB352",
+      "foe": "MB556",
+      "op": "round2-reference",
+      "sim": 1595024848,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB361",
+      "foe": "MB352",
+      "op": "round2-reference",
+      "sim": 1595024704,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB128",
+      "foe": "MB73",
+      "op": "champion-heuristic",
+      "sim": 1595024840,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB198",
+      "foe": "MB128",
+      "op": "champion-heuristic",
+      "sim": 1595024912,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB215",
+      "foe": "MB457",
+      "op": "champion-heuristic",
+      "sim": 1595024768,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB36",
+      "foe": "MB40",
+      "op": "champion-heuristic",
+      "sim": 1595024968,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB108",
+      "foe": "MB27",
+      "op": "champion-heuristic",
+      "sim": 1595024904,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB190",
+      "foe": "MB29",
+      "op": "champion-heuristic",
+      "sim": 1595024696,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB319",
+      "foe": "MB109",
+      "op": "champion-heuristic",
+      "sim": 1595024616,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB438",
+      "foe": "MB165",
+      "op": "champion-heuristic",
+      "sim": 1595024680,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB339",
+      "foe": "MB463",
+      "op": "champion-heuristic",
+      "sim": 1595024760,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB556",
+      "foe": "MB463",
+      "op": "champion-heuristic",
+      "sim": 1595024688,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB463",
+      "foe": "MB19",
+      "op": "champion-heuristic",
+      "sim": 1595024552,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB215",
+      "foe": "MB10",
+      "op": "champion-heuristic",
+      "sim": 1595024984,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB318",
+      "foe": "MB4",
+      "op": "champion-heuristic",
+      "sim": 1595024824,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB172",
+      "foe": "MB445",
+      "op": "champion-heuristic",
+      "sim": 1595024832,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB352",
+      "foe": "MB73",
+      "op": "champion-heuristic",
+      "sim": 1595024976,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB10",
+      "foe": "MB556",
+      "op": "champion-bc-reply",
+      "sim": 1595024600,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB339",
+      "foe": "MB245",
+      "op": "champion-bc-reply",
+      "sim": 1595024744,
+      "seed": 3,
+      "validation": true
+    },
+    {
+      "own": "MB556",
+      "foe": "MB245",
+      "op": "champion-bc-reply",
+      "sim": 1595024944,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB444",
+      "foe": "MB245",
+      "op": "champion-bc-reply",
+      "sim": 1595024656,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB198",
+      "foe": "MB319",
+      "op": "champion-bc-reply",
+      "sim": 1595024952,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB462",
+      "foe": "MB165",
+      "op": "champion-bc-reply",
+      "sim": 1595024888,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB314",
+      "foe": "MB10",
+      "op": "champion-bc-reply",
+      "sim": 1595024816,
+      "seed": 4,
+      "validation": true
+    },
+    {
+      "own": "MB314",
+      "foe": "MB351",
+      "op": "champion-bc-reply",
+      "sim": 1595024736,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB438",
+      "foe": "MB471",
+      "op": "champion-bc-reply",
+      "sim": 1595024800,
+      "seed": 2,
+      "validation": true
+    },
+    {
+      "own": "MB73",
+      "foe": "MB444",
+      "op": "champion-bc-reply",
+      "sim": 1595025016,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB108",
+      "foe": "MB4",
+      "op": "champion-bc-reply",
+      "sim": 1595024728,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB79",
+      "foe": "MB318",
+      "op": "champion-bc-reply",
+      "sim": 1595024664,
+      "seed": 5,
+      "validation": true
+    },
+    {
+      "own": "MB165",
+      "foe": "MB198",
+      "op": "champion-bc-reply",
+      "sim": 1595024872,
+      "seed": 3,
+      "validation": true
+    }
+  ]
+}

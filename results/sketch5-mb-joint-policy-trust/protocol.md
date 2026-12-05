@@ -1,0 +1,8 @@
+# Separate the joint training signal from the size of the policy update
+
+Reuse the eight tactical-head checkpoints. The earlier 48-board tuning selected raw correction scales of 52 for terminal-only and 28 for tactical effects, so their direct comparison combines training objective and strength. First test the terminal-only policy at 28 against the already evaluated tactical head at 28.
+
+Then apply the same conservative rule to both heads. At every request form Carol’s original distribution over all legal command pairs, including its original mechanics bias. Add the largest nonnegative multiple of the learned correction satisfying two bounds: forward KL from the changed distribution to Carol’s distribution at most 0.05 nats, and a change of at most 2 in log odds between any pair of orders. Use the unchanged parent when all corrections are equal. Use the same corrected prior in search and in the standalone actor. All heads, preview choices, eight proposals, eight worlds, three-turn horizon, archived leaf and official opponent weights are frozen. The set of proposals can change with the new prior.
+
+Record realized KL, correction strength and changed greedy decisions on the 88 earlier validation positions across four archived policy seeds. This audit has no role in selecting the thresholds. Evaluate the three new participants on all 640 matched games per mode and the fresh-pair confirmation if a searched participant reaches 70%. A scalar-matched comparison and an outcome with both trust limits are separate tests. Both are follow-ups proposed after seeing the first tactical league scores.
+

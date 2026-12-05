@@ -1,0 +1,8 @@
+# Does feedback about paired commands transfer to full games?
+
+We will branch 40 middle-game positions on training rosters only. We select the earliest eligible fixture indices within each opponent stratum, then its first position on turn two or later with four distinct legal commands and 12 complete cheap draws. This uses four positions each against released BC, independent PPO and round 2, and 14 each against the two previous champions. Selection uses availability only.
+
+Each fixture reuses its teams, seat, preview lineups, public observations, four legal command pairs and opposing opening policy. For each of six new simulator seeds we force each command once. Carol’s frozen three-turn search plays every subsequent learner turn. The original opposing policy plays until terminal. Simulator and opponent RNG seeds are matched across commands in a draw. The archived cheap returns use the two-sided heuristic continuation after the opposing first order. Their twelve draws are independent of the six deployment-policy draws.
+
+Our primary effect is the mean realized win-score difference between the cheap teacher’s selected command and the original actor-prior choice, against full-strength continuations. Ties favor the original order of the four commands. A second estimate uses three deployment-policy draws to select, scores on the other three and swaps the halves. We also report within-board centered correlation between cheap and deployed returns, number of changed choices, draw completeness, and means by opponent. Intervals resample whole fixtures within opponent strata, with the frozen league weights. This small training-roster diagnostic does not select a submission or score the benchmark.
+

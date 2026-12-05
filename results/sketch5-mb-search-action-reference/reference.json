@@ -1,0 +1,957 @@
+{
+  "cases": [
+    {
+      "index": 1,
+      "parent_order": "switch Garchomp, move closecombat 2",
+      "parent_action": [
+        6,
+        16
+      ],
+      "member": 1,
+      "deployed": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "independent-ppo",
+      "own": "MB532",
+      "foe": "MB227",
+      "seat": "p2",
+      "sim": 1595024001
+    },
+    {
+      "index": 2,
+      "parent_order": "move protect, move tailwind",
+      "parent_action": [
+        19,
+        24
+      ],
+      "member": null,
+      "deployed": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "round2-reference",
+      "own": "MB57",
+      "foe": "MB123",
+      "seat": "p1",
+      "sim": 1595024002
+    },
+    {
+      "index": 3,
+      "parent_order": "move ironhead 1, move rockslide",
+      "parent_action": [
+        15,
+        19
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB363",
+      "foe": "MB304",
+      "seat": "p2",
+      "sim": 1595024003
+    },
+    {
+      "index": 4,
+      "parent_order": "move waterspout, move psyshock 2",
+      "parent_action": [
+        9,
+        16
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB335",
+      "foe": "MB85",
+      "seat": "p1",
+      "sim": 1595024004
+    },
+    {
+      "index": 5,
+      "parent_order": "move psychic 1, move eruption",
+      "parent_action": [
+        10,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB24",
+      "foe": "MB210",
+      "seat": "p2",
+      "sim": 1595024005
+    },
+    {
+      "index": 6,
+      "parent_order": "move powergem 2, move hydropump 2",
+      "parent_action": [
+        21,
+        11
+      ],
+      "member": null,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB66",
+      "foe": "MB273",
+      "seat": "p1",
+      "sim": 1595024006
+    },
+    {
+      "index": 7,
+      "parent_order": "move knockoff 1, move protect",
+      "parent_action": [
+        15,
+        24
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB120",
+      "foe": "MB499",
+      "seat": "p2",
+      "sim": 1595024007
+    },
+    {
+      "index": 8,
+      "parent_order": "move coil, move waterfall 2",
+      "parent_action": [
+        24,
+        11
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB29",
+      "foe": "MB444",
+      "seat": "p1",
+      "sim": 1595024008
+    },
+    {
+      "index": 9,
+      "parent_order": "move kowtowcleave 2, move closecombat mega 1",
+      "parent_action": [
+        11,
+        35
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "released-bc",
+      "own": "MB380",
+      "foe": "MB554",
+      "seat": "p2",
+      "sim": 1595024009
+    },
+    {
+      "index": 10,
+      "parent_order": "move kowtowcleave 2, move blizzard",
+      "parent_action": [
+        11,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "independent-ppo",
+      "own": "MB480",
+      "foe": "MB49",
+      "seat": "p1",
+      "sim": 1595024010
+    },
+    {
+      "index": 11,
+      "parent_order": "move earthquake, move darkestlariat 1",
+      "parent_action": [
+        9,
+        15
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "round2-reference",
+      "own": "MB507",
+      "foe": "MB281",
+      "seat": "p2",
+      "sim": 1595024011
+    },
+    {
+      "index": 12,
+      "parent_order": "move hypervoice, move protect",
+      "parent_action": [
+        9,
+        24
+      ],
+      "member": 1,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB279",
+      "foe": "MB57",
+      "seat": "p1",
+      "sim": 1595024012
+    },
+    {
+      "index": 14,
+      "parent_order": "move disable 1, move protect",
+      "parent_action": [
+        20,
+        9
+      ],
+      "member": 2,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-heuristic",
+      "own": "MB325",
+      "foe": "MB570",
+      "seat": "p1",
+      "sim": 1595024014
+    },
+    {
+      "index": 16,
+      "parent_order": "move spiritbreak 2, move ironhead mega 1",
+      "parent_action": [
+        11,
+        30
+      ],
+      "member": 1,
+      "deployed": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB226",
+      "foe": "MB339",
+      "seat": "p1",
+      "sim": 1595024016
+    },
+    {
+      "index": 19,
+      "parent_order": "move wavecrash 2, move weatherball 1",
+      "parent_action": [
+        16,
+        10
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "independent-ppo",
+      "own": "MB276",
+      "foe": "MB566",
+      "seat": "p2",
+      "sim": 1595024019
+    },
+    {
+      "index": 20,
+      "parent_order": "move gunkshot 1, move matchagotcha",
+      "parent_action": [
+        15,
+        14
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "round2-reference",
+      "own": "MB483",
+      "foe": "MB285",
+      "seat": "p1",
+      "sim": 1595024020
+    },
+    {
+      "index": 21,
+      "parent_order": "move suckerpunch 2, move flareblitz 2",
+      "parent_action": [
+        16,
+        11
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "champion-heuristic",
+      "own": "MB529",
+      "foe": "MB156",
+      "seat": "p2",
+      "sim": 1595024021
+    },
+    {
+      "index": 22,
+      "parent_order": "move dazzlinggleam mega, move protect",
+      "parent_action": [
+        44,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB149",
+      "foe": "MB99",
+      "seat": "p1",
+      "sim": 1595024022
+    },
+    {
+      "index": 23,
+      "parent_order": "move gunkshot 1, move hypervoice",
+      "parent_action": [
+        10,
+        9
+      ],
+      "member": null,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-heuristic",
+      "own": "MB553",
+      "foe": "MB426",
+      "seat": "p2",
+      "sim": 1595024023
+    },
+    {
+      "index": 25,
+      "parent_order": "move earthquake, move protect",
+      "parent_action": [
+        9,
+        24
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB392",
+      "foe": "MB442",
+      "seat": "p2",
+      "sim": 1595024025
+    },
+    {
+      "index": 28,
+      "parent_order": "move lightscreen, move psyshock 1",
+      "parent_action": [
+        19,
+        15
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "independent-ppo",
+      "own": "MB6",
+      "foe": "MB229",
+      "seat": "p1",
+      "sim": 1595024028
+    },
+    {
+      "index": 29,
+      "parent_order": "move discharge, switch Sinistcha",
+      "parent_action": [
+        14,
+        4
+      ],
+      "member": null,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "round2-reference",
+      "own": "MB164",
+      "foe": "MB144",
+      "seat": "p2",
+      "sim": 1595024029
+    },
+    {
+      "index": 30,
+      "parent_order": "move wavecrash 2, move reflect",
+      "parent_action": [
+        16,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB85",
+      "foe": "MB1",
+      "seat": "p1",
+      "sim": 1595024030
+    },
+    {
+      "index": 31,
+      "parent_order": "move lowkick 1, move blizzard",
+      "parent_action": [
+        25,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB484",
+      "foe": "MB69",
+      "seat": "p2",
+      "sim": 1595024031
+    },
+    {
+      "index": 32,
+      "parent_order": "switch Hydreigon, move flareblitz 1",
+      "parent_action": [
+        6,
+        10
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB36",
+      "foe": "MB226",
+      "seat": "p2",
+      "sim": 1595024032
+    },
+    {
+      "index": 33,
+      "parent_order": "move hurricane 1, move wavecrash 1",
+      "parent_action": [
+        10,
+        10
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB47",
+      "foe": "MB75",
+      "seat": "p1",
+      "sim": 1595024033
+    },
+    {
+      "index": 34,
+      "parent_order": "move earthquake mega, move weatherball 1",
+      "parent_action": [
+        34,
+        15
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB153",
+      "foe": "MB348",
+      "seat": "p2",
+      "sim": 1595024034
+    },
+    {
+      "index": 35,
+      "parent_order": "move closecombat 2, move nastyplot",
+      "parent_action": [
+        16,
+        14
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB86",
+      "foe": "MB544",
+      "seat": "p1",
+      "sim": 1595024035
+    },
+    {
+      "index": 36,
+      "parent_order": "move swordsdance, move heatwave mega",
+      "parent_action": [
+        19,
+        29
+      ],
+      "member": 3,
+      "deployed": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "released-bc",
+      "own": "MB120",
+      "foe": "MB75",
+      "seat": "p2",
+      "sim": 1595024036
+    },
+    {
+      "index": 39,
+      "parent_order": "move ironhead 1, move protect",
+      "parent_action": [
+        20,
+        19
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB212",
+      "foe": "MB379",
+      "seat": "p1",
+      "sim": 1595024039
+    },
+    {
+      "index": 40,
+      "parent_order": "move tailwind, move dazzlinggleam",
+      "parent_action": [
+        9,
+        19
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB27",
+      "foe": "MB393",
+      "seat": "p2",
+      "sim": 1595024040
+    },
+    {
+      "index": 41,
+      "parent_order": "move weatherball 1, move foulplay 2",
+      "parent_action": [
+        10,
+        11
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-heuristic",
+      "own": "MB144",
+      "foe": "MB65",
+      "seat": "p1",
+      "sim": 1595024041
+    },
+    {
+      "index": 42,
+      "parent_order": "move twinbeam 1, move lastrespects 2",
+      "parent_action": [
+        10,
+        11
+      ],
+      "member": 0,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB394",
+      "foe": "MB431",
+      "seat": "p2",
+      "sim": 1595024042
+    },
+    {
+      "index": 43,
+      "parent_order": "move earthquake, move protect",
+      "parent_action": [
+        9,
+        9
+      ],
+      "member": null,
+      "deployed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB62",
+      "foe": "MB413",
+      "seat": "p1",
+      "sim": 1595024043
+    },
+    {
+      "index": 51,
+      "parent_order": "move aquajet 2, move blizzard",
+      "parent_action": [
+        21,
+        9
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB34",
+      "foe": "MB144",
+      "seat": "p1",
+      "sim": 1595024051
+    },
+    {
+      "index": 52,
+      "parent_order": "move weatherball 1, move dragonclaw 2",
+      "parent_action": [
+        15,
+        11
+      ],
+      "member": 1,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "champion-bc-reply",
+      "own": "MB475",
+      "foe": "MB230",
+      "seat": "p2",
+      "sim": 1595024052
+    },
+    {
+      "index": 53,
+      "parent_order": "move flashcannon 1, move moonblast mega 1",
+      "parent_action": [
+        20,
+        30
+      ],
+      "member": null,
+      "deployed": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB12",
+      "foe": "MB141",
+      "seat": "p1",
+      "sim": 1595024053
+    },
+    {
+      "index": 54,
+      "parent_order": "move bravebird 1, move earthquake",
+      "parent_action": [
+        10,
+        19
+      ],
+      "member": 0,
+      "deployed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "replayed": false,
+      "opponent": "released-bc",
+      "own": "MB341",
+      "foe": "MB43",
+      "seat": "p2",
+      "sim": 1595024054
+    },
+    {
+      "index": 61,
+      "parent_order": "switch Sinistcha, move icywind",
+      "parent_action": [
+        4,
+        14
+      ],
+      "member": null,
+      "deployed": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "replayed": true,
+      "opponent": "champion-bc-reply",
+      "own": "MB468",
+      "foe": "MB434",
+      "seat": "p1",
+      "sim": 1595024061
+    },
+    {
+      "index": 63,
+      "parent_order": "switch Archaludon, move bravebird 1",
+      "parent_action": [
+        4,
+        15
+      ],
+      "member": 1,
+      "deployed": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "replayed": true,
+      "opponent": "released-bc",
+      "own": "MB258",
+      "foe": "MB193",
+      "seat": "p1",
+      "sim": 1595024063
+    }
+  ],
+  "contained": 33,
+  "reference_repeats": 7,
+  "extra_games": 84,
+  "metrics": {
+    "actor_prior_vs_search": {
+      "gain": 0.008730158730158732,
+      "paired_95": [
+        -0.025297619047619044,
+        0.044742063492063486
+      ]
+    },
+    "cheap_choice_vs_search": {
+      "gain": 0.040674603174603176,
+      "paired_95": [
+        -0.013492063492063493,
+        0.10456349206349205
+      ]
+    },
+    "deployed_four_vs_search": {
+      "gain": 0.0435515873015873,
+      "paired_95": [
+        -0.005853174603174603,
+        0.10357142857142858
+      ]
+    },
+    "deployed_four_plus_search_vs_search": {
+      "gain": 0.03194444444444444,
+      "paired_95": [
+        -0.01746031746031746,
+        0.0918675595238095
+      ]
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "auxiliarylossonlyppo": {
+    "accuracy": 0.04040229885057471,
+    "by_opponent": {
+      "champion-bc-reply": {
+        "accuracy": 0.011494252873563218,
+        "frequency_accuracy": 0.034482758620689655,
+        "frequency_loss": 3.2122881666228578,
+        "joint": 87,
+        "loss": 3.1583637446165085,
+        "positions": 148
+      },
+      "champion-heuristic": {
+        "accuracy": 0.09230769230769231,
+        "frequency_accuracy": 0.06153846153846154,
+        "frequency_loss": 3.078061322371165,
+        "joint": 65,
+        "loss": 2.8638917325120983,
+        "positions": 132
+      },
+      "independent-ppo": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.0,
+        "frequency_loss": 3.2200531555434404,
+        "joint": 29,
+        "loss": 3.2488404663942627,
+        "positions": 59
+      },
+      "released-bc": {
+        "accuracy": 0.02857142857142857,
+        "frequency_accuracy": 0.02857142857142857,
+        "frequency_loss": 3.559533851487296,
+        "joint": 35,
+        "loss": 3.620968671781676,
+        "positions": 56
+      },
+      "round2-reference": {
+        "accuracy": 0.02857142857142857,
+        "frequency_accuracy": 0.05714285714285714,
+        "frequency_loss": 3.468356932031697,
+        "joint": 35,
+        "loss": 3.3050556593927842,
+        "positions": 58
+      }
+    },
+    "frequency_accuracy": 0.04120689655172414,
+    "frequency_loss": 3.239957043480341,
+    "loss": 3.1443005897831484
+  },
+  "beliefactionppo": {
+    "accuracy": 0.04120689655172414,
+    "by_opponent": {
+      "champion-bc-reply": {
+        "accuracy": 0.034482758620689655,
+        "frequency_accuracy": 0.034482758620689655,
+        "frequency_loss": 3.2122881666228578,
+        "joint": 87,
+        "loss": 3.157281919911101,
+        "positions": 148
+      },
+      "champion-heuristic": {
+        "accuracy": 0.06153846153846154,
+        "frequency_accuracy": 0.06153846153846154,
+        "frequency_loss": 3.078061322371165,
+        "joint": 65,
+        "loss": 2.872343117992083,
+        "positions": 132
+      },
+      "independent-ppo": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.0,
+        "frequency_loss": 3.2200531555434404,
+        "joint": 29,
+        "loss": 3.2244190129183106,
+        "positions": 59
+      },
+      "released-bc": {
+        "accuracy": 0.05714285714285714,
+        "frequency_accuracy": 0.02857142857142857,
+        "frequency_loss": 3.559533851487296,
+        "joint": 35,
+        "loss": 3.6222373438732967,
+        "positions": 56
+      },
+      "round2-reference": {
+        "accuracy": 0.02857142857142857,
+        "frequency_accuracy": 0.05714285714285714,
+        "frequency_loss": 3.468356932031697,
+        "joint": 35,
+        "loss": 3.310198730435865,
+        "positions": 58
+      }
+    },
+    "frequency_accuracy": 0.04120689655172414,
+    "frequency_loss": 3.239957043480341,
+    "loss": 3.14459456416174
+  },
+  "forecastinputonlyppo": {
+    "accuracy": 0.04954022988505748,
+    "by_opponent": {
+      "champion-bc-reply": {
+        "accuracy": 0.034482758620689655,
+        "frequency_accuracy": 0.034482758620689655,
+        "frequency_loss": 3.2122881666228578,
+        "joint": 87,
+        "loss": 3.9148341296492397,
+        "positions": 148
+      },
+      "champion-heuristic": {
+        "accuracy": 0.1076923076923077,
+        "frequency_accuracy": 0.06153846153846154,
+        "frequency_loss": 3.078061322371165,
+        "joint": 65,
+        "loss": 3.5296220945363697,
+        "positions": 132
+      },
+      "independent-ppo": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.0,
+        "frequency_loss": 3.2200531555434404,
+        "joint": 29,
+        "loss": 4.2892881833900836,
+        "positions": 59
+      },
+      "released-bc": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.02857142857142857,
+        "frequency_loss": 3.559533851487296,
+        "joint": 35,
+        "loss": 4.14996785564082,
+        "positions": 56
+      },
+      "round2-reference": {
+        "accuracy": 0.02857142857142857,
+        "frequency_accuracy": 0.05714285714285714,
+        "frequency_loss": 3.468356932031697,
+        "joint": 35,
+        "loss": 3.603743183201757,
+        "positions": 58
+      }
+    },
+    "frequency_accuracy": 0.04120689655172414,
+    "frequency_loss": 3.239957043480341,
+    "loss": 3.824464848787467
+  },
+  "searchterminalppo": {
+    "accuracy": 0.04954022988505748,
+    "by_opponent": {
+      "champion-bc-reply": {
+        "accuracy": 0.034482758620689655,
+        "frequency_accuracy": 0.034482758620689655,
+        "frequency_loss": 3.2122881666228578,
+        "joint": 87,
+        "loss": 3.9576082510017865,
+        "positions": 148
+      },
+      "champion-heuristic": {
+        "accuracy": 0.1076923076923077,
+        "frequency_accuracy": 0.06153846153846154,
+        "frequency_loss": 3.078061322371165,
+        "joint": 65,
+        "loss": 3.4414081684116162,
+        "positions": 132
+      },
+      "independent-ppo": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.0,
+        "frequency_loss": 3.2200531555434404,
+        "joint": 29,
+        "loss": 4.423292171652034,
+        "positions": 59
+      },
+      "released-bc": {
+        "accuracy": 0.0,
+        "frequency_accuracy": 0.02857142857142857,
+        "frequency_loss": 3.559533851487296,
+        "joint": 35,
+        "loss": 4.460736819675991,
+        "positions": 56
+      },
+      "round2-reference": {
+        "accuracy": 0.02857142857142857,
+        "frequency_accuracy": 0.05714285714285714,
+        "frequency_loss": 3.468356932031697,
+        "joint": 35,
+        "loss": 3.6892838025915213,
+        "positions": 58
+      }
+    },
+    "frequency_accuracy": 0.04120689655172414,
+    "frequency_loss": 3.239957043480341,
+    "loss": 3.871566828933303
+  }
+}

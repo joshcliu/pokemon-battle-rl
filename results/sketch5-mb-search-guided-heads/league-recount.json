@@ -1,0 +1,170 @@
+{
+  "confirmation": {
+    "by_opponent": {
+      "champion-bc-reply": [
+        {
+          "draws": 0,
+          "losses": 105,
+          "score": 0.58984375,
+          "wins": 151
+        },
+        {
+          "draws": 0,
+          "losses": 127,
+          "score": 0.50390625,
+          "wins": 129
+        }
+      ],
+      "champion-heuristic": [
+        {
+          "draws": 0,
+          "losses": 108,
+          "score": 0.578125,
+          "wins": 148
+        },
+        {
+          "draws": 0,
+          "losses": 124,
+          "score": 0.515625,
+          "wins": 132
+        }
+      ],
+      "independent-ppo": [
+        {
+          "draws": 0,
+          "losses": 52,
+          "score": 0.796875,
+          "wins": 204
+        },
+        {
+          "draws": 0,
+          "losses": 53,
+          "score": 0.79296875,
+          "wins": 203
+        }
+      ],
+      "released-bc": [
+        {
+          "draws": 0,
+          "losses": 34,
+          "score": 0.8671875,
+          "wins": 222
+        },
+        {
+          "draws": 0,
+          "losses": 50,
+          "score": 0.8046875,
+          "wins": 206
+        }
+      ],
+      "round2-reference": [
+        {
+          "draws": 0,
+          "losses": 66,
+          "score": 0.7421875,
+          "wins": 190
+        },
+        {
+          "draws": 0,
+          "losses": 86,
+          "score": 0.6640625,
+          "wins": 170
+        }
+      ]
+    },
+    "candidate": 0.6603190104166666,
+    "ci": [
+      0.014512809684684685,
+      0.11795606000453712
+    ],
+    "delta": 0.06510416666666663,
+    "games": 1280,
+    "label": "Independent confirmation",
+    "reference": 0.59521484375,
+    "reference_id": "round2-heuristic"
+  },
+  "screen": {
+    "by_opponent": {
+      "champion-bc-reply": [
+        {
+          "draws": 0,
+          "losses": 45,
+          "score": 0.6484375,
+          "wins": 83
+        },
+        {
+          "draws": 0,
+          "losses": 48,
+          "score": 0.625,
+          "wins": 80
+        }
+      ],
+      "champion-heuristic": [
+        {
+          "draws": 0,
+          "losses": 45,
+          "score": 0.6484375,
+          "wins": 83
+        },
+        {
+          "draws": 0,
+          "losses": 43,
+          "score": 0.6640625,
+          "wins": 85
+        }
+      ],
+      "independent-ppo": [
+        {
+          "draws": 0,
+          "losses": 24,
+          "score": 0.8125,
+          "wins": 104
+        },
+        {
+          "draws": 0,
+          "losses": 28,
+          "score": 0.78125,
+          "wins": 100
+        }
+      ],
+      "released-bc": [
+        {
+          "draws": 0,
+          "losses": 19,
+          "score": 0.8515625,
+          "wins": 109
+        },
+        {
+          "draws": 0,
+          "losses": 21,
+          "score": 0.8359375,
+          "wins": 107
+        }
+      ],
+      "round2-reference": [
+        {
+          "draws": 0,
+          "losses": 29,
+          "score": 0.7734375,
+          "wins": 99
+        },
+        {
+          "draws": 0,
+          "losses": 31,
+          "score": 0.7578125,
+          "wins": 97
+        }
+      ]
+    },
+    "candidate": 0.7058593750000001,
+    "ci": [
+      -0.015364583333333338,
+      0.03502604166666667
+    ],
+    "delta": 0.009830729166666718,
+    "games": 640,
+    "label": "Frozen development",
+    "reference": 0.6960286458333333,
+    "reference_id": "mb70-nativefallencounter-heuristic"
+  }
+}

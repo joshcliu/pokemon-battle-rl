@@ -1,0 +1,8 @@
+# How many of the eight search slots should joint PPO control?
+
+On 64 previously examined held positions, access to all six PPO alternatives gave a split-draw selector more repeatable winning moves than access to the original two. This prospective follow-up spends exactly the same eight search slots, eight public worlds and three turns. It asks how many incumbent shortlist entries can be replaced before the cost outweighs the benefit.
+
+The corrected 69.60% player contributes its native BC opening, public knockout counters, PPO transformer, final move selector and simulated opponent. Compare its original six protected entries and two outside PPO entries with four protected and four outsiders, two protected and six outsiders, and four protected with four outsiders picked by the frozen coverage-trained PPO head. The fixed wider sets use the nested order from the earlier terminal study. The learned set takes the highest-scoring two-move subset, then the highest-scoring disjoint subset from the same six. If the full six outside choices are unavailable, all players use the original allocation. Observe every complete game and record how often a newly offered physical action was executed.
+
+Use 64 fresh reciprocal roster pairs and all four original model seeds. Draw the pairings once before playing, disjoint from the other recent selection panels and the fitting teams. Promote the highest-scoring challenger to the frozen 640 if it gains at least one weighted percentage point on these 128 full games from preview. A weighted 70% on the 640 triggers the original separate 1,280-game check. The matched four-slot comparison isolates the trained shortlist ranking. No new PPO training is involved in this allocation control.
+

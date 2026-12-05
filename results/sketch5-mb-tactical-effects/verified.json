@@ -1,0 +1,246 @@
+{
+  "status": {
+    "recharge": 0,
+    "collect-v3": 0,
+    "fit-v3": 0,
+    "score-v3": 0
+  },
+  "checkpoint_seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "weights": {
+    "champion-bc-reply": 0.325,
+    "champion-heuristic": 0.325,
+    "independent-ppo": 0.11666666666666665,
+    "released-bc": 0.11666666666666665,
+    "round2-reference": 0.11666666666666665
+  },
+  "league": {
+    "tacticalterminal": {
+      "actor": {
+        "win_score": 0.32102864583333335,
+        "win_equivalents": {
+          "champion-bc-reply": 35.0,
+          "champion-heuristic": 34.0,
+          "independent-ppo": 42.0,
+          "released-bc": 65.0,
+          "round2-reference": 53.0
+        },
+        "paired_change": -0.11907552083333332,
+        "paired_95": [
+          -0.15755208333333334,
+          -0.08151041666666667
+        ],
+        "seconds_per_decision": 0.021271235484164208,
+        "champion_wins": 69,
+        "champion_draws": 0
+      },
+      "heuristic": {
+        "win_score": 0.5081380208333334,
+        "win_equivalents": {
+          "champion-bc-reply": 52.0,
+          "champion-heuristic": 53.0,
+          "independent-ppo": 87.0,
+          "released-bc": 93.0,
+          "round2-reference": 85.0
+        },
+        "paired_change": -0.0806640625,
+        "paired_95": [
+          -0.14394531249999998,
+          -0.013541666666666669
+        ],
+        "seconds_per_decision": 0.7022933640982956,
+        "champion_wins": 105,
+        "champion_draws": 0
+      }
+    },
+    "tacticaleffects": {
+      "actor": {
+        "win_score": 0.3914713541666667,
+        "win_equivalents": {
+          "champion-bc-reply": 39.0,
+          "champion-heuristic": 38.0,
+          "independent-ppo": 68.0,
+          "released-bc": 82.0,
+          "round2-reference": 65.0
+        },
+        "paired_change": -0.0486328125,
+        "paired_95": [
+          -0.09798177083333333,
+          0.003450520833333335
+        ],
+        "seconds_per_decision": 0.021397585049271584,
+        "champion_wins": 77,
+        "champion_draws": 0
+      },
+      "heuristic": {
+        "win_score": 0.5807291666666666,
+        "win_equivalents": {
+          "champion-bc-reply": 65.0,
+          "champion-heuristic": 65.0,
+          "independent-ppo": 85.0,
+          "released-bc": 99.0,
+          "round2-reference": 91.0
+        },
+        "paired_change": -0.008072916666666659,
+        "paired_95": [
+          -0.07434895833333333,
+          0.06158854166666666
+        ],
+        "seconds_per_decision": 0.7281910369638354,
+        "champion_wins": 130,
+        "champion_draws": 0
+      }
+    }
+  },
+  "paired_arms": {
+    "actor": {
+      "baseline": "mb70-tacticalterminal-actor",
+      "challenger": "mb70-tacticaleffects-actor",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "weighted_delta": 0.07044270833333333,
+      "paired_95_ci": [
+        0.010611979166666681,
+        0.12825520833333331
+      ],
+      "per_seed": {
+        "2": 0.22031249999999994,
+        "3": 0.04296874999999999,
+        "4": -0.035416666666666666,
+        "5": 0.053906249999999996
+      },
+      "per_opponent": {
+        "released-bc": {
+          "score_delta": 0.1328125,
+          "improved": 29,
+          "regressed": 12,
+          "tied": 87
+        },
+        "independent-ppo": {
+          "score_delta": 0.203125,
+          "improved": 35,
+          "regressed": 9,
+          "tied": 84
+        },
+        "round2-reference": {
+          "score_delta": 0.09375,
+          "improved": 24,
+          "regressed": 12,
+          "tied": 92
+        },
+        "champion-heuristic": {
+          "score_delta": 0.03125,
+          "improved": 18,
+          "regressed": 14,
+          "tied": 96
+        },
+        "champion-bc-reply": {
+          "score_delta": 0.03125,
+          "improved": 22,
+          "regressed": 18,
+          "tied": 88
+        }
+      },
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+    },
+    "heuristic": {
+      "baseline": "mb70-tacticalterminal-heuristic",
+      "challenger": "mb70-tacticaleffects-heuristic",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "weighted_delta": 0.07259114583333333,
+      "paired_95_ci": [
+        0.02669108072916666,
+        0.11953124999999998
+      ],
+      "per_seed": {
+        "2": 0.18437499999999998,
+        "3": 0.009374999999999988,
+        "4": -0.04427083333333333,
+        "5": 0.1408854166666667
+      },
+      "per_opponent": {
+        "released-bc": {
+          "score_delta": 0.046875,
+          "improved": 19,
+          "regressed": 13,
+          "tied": 96
+        },
+        "independent-ppo": {
+          "score_delta": -0.015625,
+          "improved": 15,
+          "regressed": 17,
+          "tied": 96
+        },
+        "round2-reference": {
+          "score_delta": 0.046875,
+          "improved": 19,
+          "regressed": 13,
+          "tied": 96
+        },
+        "champion-heuristic": {
+          "score_delta": 0.09375,
+          "improved": 27,
+          "regressed": 15,
+          "tied": 86
+        },
+        "champion-bc-reply": {
+          "score_delta": 0.1015625,
+          "improved": 28,
+          "regressed": 15,
+          "tied": 85
+        }
+      },
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+    }
+  },
+  "training_positions": 3871,
+  "validation_positions": 563,
+  "rosters": [
+    354,
+    64
+  ],
+  "fresh_terminal_draws": 27925,
+  "diagnostics": {
+    "tacticalterminal": {
+      "gain": -0.015989583333333335,
+      "paired_95": [
+        -0.05093880208333334,
+        0.01880208333333333
+      ],
+      "changed_per_seed": 18.5,
+      "eligible_boards": 34,
+      "replicated_slot_reversals": 12,
+      "parent_got_both": 0,
+      "learner_got_both": 1
+    },
+    "tacticaleffects": {
+      "gain": -0.015260416666666665,
+      "paired_95": [
+        -0.039531250000000004,
+        0.011666666666666665
+      ],
+      "changed_per_seed": 13.0,
+      "eligible_boards": 34,
+      "replicated_slot_reversals": 12,
+      "parent_got_both": 0,
+      "learner_got_both": 0
+    }
+  }
+}

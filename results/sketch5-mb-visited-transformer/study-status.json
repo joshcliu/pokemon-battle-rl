@@ -1,0 +1,62 @@
+{
+  "statuses": {
+    "sketch5-mb-visited-transformer": {
+      "roots": 0,
+      "smoke": 0,
+      "terminal": 0,
+      "fit": 0,
+      "score": 0,
+      "verify": 0,
+      "teacher": 0,
+      "structure": 0,
+      "interaction": 0,
+      "examples": 0
+    },
+    "sketch5-mb-joint-iql": {
+      "replay": 0,
+      "cache-v2": 0,
+      "fit-v2": 0,
+      "score-v2": 0,
+      "branch-predict": 0,
+      "branch-report": 0
+    },
+    "sketch5-mb-separated-joint-credit": {
+      "features": 0,
+      "fit": 0,
+      "score": 0
+    },
+    "sketch5-mb-hidden-bench-credit": {
+      "roots": 0,
+      "recover-report": 0
+    },
+    "sketch5-mb-marginal-teacher": {
+      "fit": 0,
+      "score": 0
+    },
+    "sketch5-mb-repeat-joint-rectangles": {
+      "terminal": 0
+    },
+    "sketch5-mb-joint-fallback": {
+      "score": 0,
+      "trace": 0
+    }
+  },
+  "hidden_reserve_collector_status": 1,
+  "weighted_scores": {
+    "sampledtransformer": 0.5544921875,
+    "visitedtransformer": 0.533984375,
+    "jointclone": 0.5784505208333333,
+    "jointiql": 0.5849609375,
+    "marginalteacher": 0.5606770833333333,
+    "jointsearchonly": 0.5374348958333333,
+    "jointfallbackonly": 0.587890625
+  },
+  "codes_verified": true,
+  "screen_games": 640,
+  "checkpoint_seeds": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "arm": "control",
+    "seed": 2,
+    "trainable": 957231,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/control-2/update-8.pt",
+    "sha256": "a25f9b78bf4ef12dab9436c308656c716f7f2c794d1bb90a94d3c171ec3d4189"
+  },
+  {
+    "arm": "control",
+    "seed": 3,
+    "trainable": 957231,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/control-3/update-8.pt",
+    "sha256": "9adff2afa9d7dad6586d4266a0ce2a5f5a1bd66ecf8ce3161bf8eaf9c8951f4e"
+  },
+  {
+    "arm": "control",
+    "seed": 4,
+    "trainable": 957231,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/control-4/update-8.pt",
+    "sha256": "67368a4b0071cce17881dea3aa106e607f9c11ab2e4d25358285e01432b62227"
+  },
+  {
+    "arm": "control",
+    "seed": 5,
+    "trainable": 957231,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/control-5/update-8.pt",
+    "sha256": "f92873d206646f4bb73b8cf05261cdfa1d8a9b30b58a88cf9a127291314b0dc1"
+  },
+  {
+    "arm": "pair",
+    "seed": 2,
+    "trainable": 990495,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/pair-2/update-8.pt",
+    "sha256": "3fcb3dbd0800e79165b647a5f447d6235bf4626de2a916d7c79ecd1072e33f97"
+  },
+  {
+    "arm": "pair",
+    "seed": 3,
+    "trainable": 990495,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/pair-3/update-8.pt",
+    "sha256": "a4e7b64d4fc003b056f0b0b8c2bbd4fcbb453a61ea63c0688db7665e49c31169"
+  },
+  {
+    "arm": "pair",
+    "seed": 4,
+    "trainable": 990495,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/pair-4/update-8.pt",
+    "sha256": "c72ed5b4e948f9cece6a39f8d290b53d09ee832572933ad8e84dad498016df5f"
+  },
+  {
+    "arm": "pair",
+    "seed": 5,
+    "trainable": 990495,
+    "steps": 16384,
+    "checkpoint": "runs/sketch5-mb-pair-ppo/models/pair-5/update-8.pt",
+    "sha256": "217274f1567562a92e1d01c4b9bb525277481a55a4e6e58a582a1f80e63af281"
+  }
+]

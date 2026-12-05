@@ -1,0 +1,1546 @@
+{
+  "hashes": {
+    "results/sketch5-mb-coupled-executed-moves/inputs.json": "4b99f6de9ea64f9e10097c636b23d3a5826657a70db8c4282255dd77c992daf2",
+    "results/sketch5-mb-joint-decision-sampling/protocol.md": "1f2b4db9f856a742a38bebab97bc56cb61538c1f6374af55dc499c5c456c3a4e",
+    "scripts/mb_coupled_executed_moves.py": "9eb15795217fa0534643997a74ce6904f7a3305cf72e22337541e4811380a3f5",
+    "scripts/mb_joint_decision_sampling.py": "7446852220d509e03278baa2dc250031f1306a46745ddc338d0624fbdc30dda7"
+  },
+  "training": [
+    {
+      "board": {
+        "digest": "d58d9a36d3e6329c4066675d8c491238bf8836dc3965ff156e207d1ba26edbdb",
+        "orders": [
+          "move gunkshot 2, move waterspout",
+          "move gunkshot 2, move waterspout",
+          "move gunkshot 2, move waterspout mega"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB480.txt",
+      "index": 6,
+      "lineup": "3412",
+      "offers": 5,
+      "op": "released-bc",
+      "opp_lineup": "6423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB483.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1920000186,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "e0131eb7e0221ef66a1b602c4964eed8414fca32f987de2dc2d8e04c1f78f96e",
+        "orders": [
+          "move hypnosis 1, move foulplay 2",
+          "move hypnosis 1, move foulplay 2",
+          "switch Venusaur, move partingshot 1"
+        ],
+        "turn": 8
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB24.txt",
+      "index": 13,
+      "lineup": "3426",
+      "offers": 12,
+      "op": "released-bc",
+      "opp_lineup": "6215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB180.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920000403,
+      "update": 0,
+      "variable": 8
+    },
+    {
+      "board": {
+        "digest": "dd02a02cc60a69584aa78ab42e535d6600d4b642bfb3f2c896a61a2ed0d13980",
+        "orders": [
+          "move ancientpower 2, switch Basculegion",
+          "move heatwave, switch Basculegion",
+          "move heatwave, switch Basculegion"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB537.txt",
+      "index": 79,
+      "lineup": "5326",
+      "offers": 5,
+      "op": "independent-ppo",
+      "opp_lineup": "1325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB488.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920002449,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "3ad59efb9cda01fb74bbf8f28f28721f7f385c0050bdd1f564034bd928f43dfb",
+        "orders": [
+          "move dualwingbeat 2, move protect mega",
+          "move dualwingbeat 2, move protect mega",
+          "move dualwingbeat 2, move leafstorm 1"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB377.txt",
+      "index": 73,
+      "lineup": "3146",
+      "offers": 9,
+      "op": "independent-ppo",
+      "opp_lineup": "6524",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB304.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920002263,
+      "update": 0,
+      "variable": 5
+    },
+    {
+      "board": {
+        "digest": "b706f3bc7d19bf5cd6bdb93f9249a4995c0e496a350df9b880c5fc8cfe9d76ba",
+        "orders": [
+          "move lastrespects 2, move icepunch 2",
+          "move lastrespects 2, move meteormash 2",
+          "move lastrespects 2, move meteormash 2"
+        ],
+        "turn": 6
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "index": 34,
+      "lineup": "4156",
+      "offers": 6,
+      "op": "round2-reference",
+      "opp_lineup": "3412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB57.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1920001054,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "2f98d69a9073277a6c1093498ae0c4df2470eac597112a1f7e199cb31979617b",
+        "orders": [
+          "move protect, move dragonclaw 2",
+          "move earthpower 2, move dragonclaw 2",
+          "move earthpower 2, move dragonclaw 2"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB99.txt",
+      "index": 111,
+      "lineup": "2346",
+      "offers": 6,
+      "op": "round2-reference",
+      "opp_lineup": "2415",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB570.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920003441,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "d4824c05c0338638814b19877fee716ec8645f321d58ce8b0c7a5aa80752d038",
+        "orders": [
+          "move protect, move psychic 1",
+          "move protect, move thunderbolt 2",
+          "move protect, move thunderbolt 2"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB18.txt",
+      "index": 29,
+      "lineup": "4325",
+      "offers": 4,
+      "op": "champion-heuristic",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB156.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920000899,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "aceee9e7bf7d53f3e3e2f12382b69ad3586f8e7f3420e8c019c36ef8e1c57b9e",
+        "orders": [
+          "move wavecrash mega 2, move flashcannon 2",
+          "move wavecrash mega 2, move protect",
+          "move wavecrash mega 2, move protect"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB150.txt",
+      "index": 27,
+      "lineup": "6325",
+      "offers": 5,
+      "op": "champion-heuristic",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB107.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920000837,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "b3a51a6f1266eac02c25e121a34228e887b8052ebc3ea0a240c2cdcfd77e8557",
+        "orders": [
+          "move direclaw 2, move hypnosis 1",
+          "move direclaw 2, move muddywater",
+          "move protect, move protect"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB127.txt",
+      "index": 101,
+      "lineup": "6245",
+      "offers": 4,
+      "op": "champion-heuristic",
+      "opp_lineup": "6413",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB286.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920003131,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "4f53b800d9ca432b91557fcd9c45b1e339f3f8e79e9fc15fa850daa223b696a9",
+        "orders": [
+          "move zapcannon mega 2, move coil",
+          "move fakeout mega 2, move muddywater",
+          "move protect mega, switch Sneasler"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "index": 64,
+      "lineup": "6435",
+      "offers": 12,
+      "op": "champion-heuristic",
+      "opp_lineup": "6234",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB286.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1920001984,
+      "update": 0,
+      "variable": 6
+    },
+    {
+      "board": {
+        "digest": "bc27a3d2f1e06c79c446842e27b566275dbb278d31597d0f245781b6e1d73e9c",
+        "orders": [
+          "move wavecrash mega 1, move dragonpulse 1",
+          "move highhorsepower mega 1, move dragonpulse 2",
+          "move highhorsepower mega 1, move dragonpulse 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB425.txt",
+      "index": 68,
+      "lineup": "4315",
+      "offers": 3,
+      "op": "champion-heuristic",
+      "opp_lineup": "5324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1920002108,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "42b4b791d02f257e55abc3d5ee146f6627c75f98e7560e3209e44575ac5def45",
+        "orders": [
+          "move heatwave mega, move fakeout 1",
+          "move protect mega, move flareblitz 2",
+          "move protect mega, move fakeout 1"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB378.txt",
+      "index": 100,
+      "lineup": "2435",
+      "offers": 8,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2463",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB511.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1920003100,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "d2640e3c490ccddfe60e0ed06c5d9a352f071925e4dac5b0cd4289cf2c19042b",
+        "orders": [
+          "move protect mega, move blizzard",
+          "move protect mega, move blizzard",
+          "switch Gholdengo, move protect"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB117.txt",
+      "index": 21,
+      "lineup": "1524",
+      "offers": 7,
+      "op": "champion-bc-reply",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB160.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920000651,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "893fb2caa175136aa1aa86e74807b8f1107a52c04050c9ff0e4d6968bdb4441a",
+        "orders": [
+          "move charm 1, move dualwingbeat 1",
+          "move charm 1, move protect",
+          "move charm 1, move protect"
+        ],
+        "turn": 6
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB89.txt",
+      "index": 85,
+      "lineup": "4312",
+      "offers": 6,
+      "op": "champion-bc-reply",
+      "opp_lineup": "3124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB278.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920002635,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "cb84cb2672482581658637458f466384aa3c6c743ec108ad2db836fd488ea0d7",
+        "orders": [
+          "move protect, move heatwave mega",
+          "move blizzard, move dragonpulse mega 2",
+          "move blizzard, move dragonpulse mega 2"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB278.txt",
+      "index": 97,
+      "lineup": "4315",
+      "offers": 5,
+      "op": "champion-bc-reply",
+      "opp_lineup": "6315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB510.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920003007,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "8785f22df09dce5c6654de150d0faf02fd2c2c54d47e8bd3b9e06927322280c3",
+        "orders": [
+          "move lightscreen, move ironhead 1",
+          "move lightscreen, move ironhead 1",
+          "switch Archaludon, move suckerpunch 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB171.txt",
+      "index": 37,
+      "lineup": "6423",
+      "offers": 4,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB107.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1920001147,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "f6c454101fe7c5a7bf7fef416b9351d3ad14fab5ef417366815592ae1c6578b5",
+        "orders": [
+          "move protect, move ragepowder",
+          "move highhorsepower 2, move matchagotcha",
+          "move highhorsepower 2, move matchagotcha"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB17.txt",
+      "index": 197,
+      "lineup": "1426",
+      "offers": 6,
+      "op": "released-bc",
+      "opp_lineup": "6215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB285.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920006107,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "fe8c1bccff4614e915160ee9e0992710ae35edd93fab25b561937ae6e6f49005",
+        "orders": [
+          "move closecombat mega 1, move dracometeor 2",
+          "move flareblitz mega 2, switch Ninetales",
+          "move closecombat mega 1, move tailwind"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB131.txt",
+      "index": 169,
+      "lineup": "3614",
+      "offers": 5,
+      "op": "released-bc",
+      "opp_lineup": "1436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB262.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920005239,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "7429319e504ad1a7278b68f80a04c7403cb8f6c8effd1be70dbf7bd935fe4fec",
+        "orders": [
+          "switch Sinistcha, move closecombat 2",
+          "switch Sinistcha, move closecombat 2",
+          "move reflect, move closecombat 2"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB134.txt",
+      "index": 248,
+      "lineup": "5123",
+      "offers": 4,
+      "op": "independent-ppo",
+      "opp_lineup": "3216",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB81.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920007688,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "28a5c6fcde17eb4487cf6a28faa9c0b583dc160bad0cdb53dfe1e80b5e747bf3",
+        "orders": [
+          "move ancientpower 2, switch Blastoise",
+          "move ancientpower 2, switch Blastoise",
+          "move ancientpower 2, switch Maushold"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB483.txt",
+      "index": 157,
+      "lineup": "2136",
+      "offers": 5,
+      "op": "independent-ppo",
+      "opp_lineup": "3415",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB470.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920004867,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "e9bf358eec741b249c8f27d8cb3b460e6e1d4bf979843f40f55bc9701de4fa72",
+        "orders": [
+          "move closecombat 1, move throatchop 1",
+          "move closecombat 1, move flareblitz 1",
+          "move closecombat 1, move flareblitz 1"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB413.txt",
+      "index": 186,
+      "lineup": "1243",
+      "offers": 6,
+      "op": "round2-reference",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB231.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920005766,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "5878f49c6890e53eff4b458ec1450ef1d74fc017c8eebe0783cf9cc5bfa6fd32",
+        "orders": [
+          "move fakeout 1, move throatchop 2",
+          "move fakeout 1, move throatchop 2",
+          "move fakeout 2, move flareblitz 1"
+        ],
+        "turn": 6
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB120.txt",
+      "index": 199,
+      "lineup": "6134",
+      "offers": 7,
+      "op": "round2-reference",
+      "opp_lineup": "4235",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB7.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920006169,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "9589208e9e4c98e240c55a61feb36ced40bfc8bf764d77fe5a3747568fda3680",
+        "orders": [
+          "move fakeout 1, move flareblitz 2",
+          "move lightscreen, move flareblitz 2",
+          "move lightscreen, move flareblitz 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB563.txt",
+      "index": 153,
+      "lineup": "5236",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB6.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920004743,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "8f6102bf0e2198d9e18d5bd4333a743103b10c2bc47bd236ca8cc5d5381af1bd",
+        "orders": [
+          "move shadowball 1, move toxic 1",
+          "move shadowball 1, move wideguard",
+          "move shadowball 1, move wideguard"
+        ],
+        "turn": 7
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB286.txt",
+      "index": 211,
+      "lineup": "4123",
+      "offers": 11,
+      "op": "champion-heuristic",
+      "opp_lineup": "4623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB271.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920006541,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "8548a3bd5e2b09bbd657f5adf0faf3128410ac7dd315d5b3b1f45f70eba7082a",
+        "orders": [
+          "move thunderbolt 1, move suckerpunch 2",
+          "move thunderbolt 1, move suckerpunch 2",
+          "move twinbeam 2, move fakeout 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB45.txt",
+      "index": 140,
+      "lineup": "4312",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB349.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920004340,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "24d492b74390e84e4e41a484bde2881ba93b658d4eaa6b95c598ece2c96c427b",
+        "orders": [
+          "move heatwave mega, switch Floette",
+          "move heatwave mega, move aquajet 2",
+          "move heatwave mega, move aquajet 1"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB16.txt",
+      "index": 177,
+      "lineup": "2514",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "2635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB143.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920005487,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "ca15da2905aba4ffc35f08c85ea3a1359a90aa7c1c1f093cbdc221b874b48bf3",
+        "orders": [
+          "move dragonpulse mega 2, switch Kingambit",
+          "move dragonpulse mega 2, move agility",
+          "move dragonpulse mega 2, move agility"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB512.txt",
+      "index": 134,
+      "lineup": "2134",
+      "offers": 9,
+      "op": "champion-heuristic",
+      "opp_lineup": "6413",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB160.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920004154,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "47a09bb42459dc19dad0904ebe27f92395d1974d93a498df179ebfa2281118cd",
+        "orders": [
+          "move psychic 2, move protect",
+          "move psychic 2, move protect",
+          "move thunderbolt 1, move protect"
+        ],
+        "turn": 7
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB285.txt",
+      "index": 133,
+      "lineup": "4216",
+      "offers": 11,
+      "op": "champion-bc-reply",
+      "opp_lineup": "1234",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB277.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920004123,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "e39299369a12a3f62df35f6f11505b9156fd192ad28f5800666293774e4cd61d",
+        "orders": [
+          "move weatherball 2, switch Swampert",
+          "switch Swampert, move dragonpulse 2",
+          "switch Swampert, move dragonpulse 2"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB349.txt",
+      "index": 226,
+      "lineup": "2314",
+      "offers": 4,
+      "op": "champion-bc-reply",
+      "opp_lineup": "6512",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920007006,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "2eaeb7ffbf079b9c75bc6bfbf412e1da7e7e33b92f3c759b758397987e8ead6f",
+        "orders": [
+          "move dragonpulse 2, move playrough 2",
+          "move dragonpulse 2, move playrough 2",
+          "move dragonpulse 2, move suckerpunch 1"
+        ],
+        "turn": 7
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB134.txt",
+      "index": 231,
+      "lineup": "4326",
+      "offers": 7,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB256.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920007161,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "8ef680943e848c11bc576af36d98e07a0c9cf64666347d5bedc5a4af6555da3e",
+        "orders": [
+          "move wavecrash 1, move tailwind",
+          "move wavecrash 1, move tailwind",
+          "move icepunch 2, move protect"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB137.txt",
+      "index": 137,
+      "lineup": "4315",
+      "offers": 4,
+      "op": "champion-bc-reply",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1920004247,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "3fcea3afe3aaf2380eefdaa13572b194df8a9ba845971e51cb979bff59f4c629",
+        "orders": [
+          "move spiritbreak 2, move protect",
+          "move spiritbreak 2, move protect",
+          "move lightscreen, move wavecrash 2"
+        ],
+        "turn": 8
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB473.txt",
+      "index": 246,
+      "lineup": "3216",
+      "offers": 9,
+      "op": "champion-bc-reply",
+      "opp_lineup": "1324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB166.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1920007626,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "3a440e8ca9d8cf4011a1629fb7d2eef8481a7eae7aa3d30f2996d54e4ce52c1e",
+        "orders": [
+          "switch Toxapex, move lastrespects 1",
+          "switch Toxapex, move lastrespects 1",
+          "move zapcannon 1, move wavecrash 2"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB271.txt",
+      "index": 336,
+      "lineup": "1326",
+      "offers": 9,
+      "op": "released-bc",
+      "opp_lineup": "6143",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB554.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920010416,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "2dc8bfcb2f0bcf645b7283f3c1ff0a9cfefe086d4347c9e220570c339724762d",
+        "orders": [
+          "move rockslide, move protect mega",
+          "move rockslide, move protect mega",
+          "move protect, move protect mega"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB349.txt",
+      "index": 258,
+      "lineup": "6124",
+      "offers": 5,
+      "op": "released-bc",
+      "opp_lineup": "6412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB537.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920007998,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "5fbefdb37f7ebfb46ed04bdc8c798a05be6b994f2d8208e175be3c276ca83a6a",
+        "orders": [
+          "move spikyshield, move dragonpulse 1",
+          "move spikyshield, move dragonpulse 1",
+          "move powergem 2, move dragonpulse 1"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB330.txt",
+      "index": 376,
+      "lineup": "3215",
+      "offers": 9,
+      "op": "independent-ppo",
+      "opp_lineup": "6314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB110.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920011656,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "38f79494c469b114ad6f641dc14ba5627b4841789de11e6c992462bcdae91fb3",
+        "orders": [
+          "move heatwave, move shellsmash",
+          "move heatwave, move shellsmash",
+          "move heatwave, switch Farigiraf"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB294.txt",
+      "index": 365,
+      "lineup": "3645",
+      "offers": 8,
+      "op": "independent-ppo",
+      "opp_lineup": "6213",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB238.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920011315,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "e89a813f339e0744e1e1a7d32fd1243e4da5aea2880134fff439d80a0bb5de95",
+        "orders": [
+          "move bravebird 2, move weatherball 2",
+          "move bravebird 2, move weatherball 2",
+          "switch Farigiraf, move weatherball 1"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB213.txt",
+      "index": 337,
+      "lineup": "6423",
+      "offers": 5,
+      "op": "round2-reference",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB205.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920010447,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "6da7fb57e970c638ee67889f5cbef2c2743cf6b0bc2da6b5bd5b33c11c004cad",
+        "orders": [
+          "move psychicfangs 1, switch Garchomp",
+          "move psychicfangs 1, switch Garchomp",
+          "switch Garchomp, move protect"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB325.txt",
+      "index": 317,
+      "lineup": "4356",
+      "offers": 11,
+      "op": "round2-reference",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB104.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920009827,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "39041842aab0a4bd5b4b311fe2ddacc839dec53e4aa9d8fa18b14f03833f2e93",
+        "orders": [
+          "move hypnosis 2, move rockslide",
+          "move hypnosis 2, move rockslide",
+          "move coil, move rockslide"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB484.txt",
+      "index": 359,
+      "lineup": "6245",
+      "offers": 3,
+      "op": "champion-heuristic",
+      "opp_lineup": "3615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB286.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920011129,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "f21ec00a3aee905188392a190e24d764d0154195a02a78c33aa7a716caa2cdfd",
+        "orders": [
+          "move tailwind mega, move protect",
+          "move tailwind mega, move protect",
+          "move tailwind, move protect mega"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB225.txt",
+      "index": 264,
+      "lineup": "6325",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "5124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB262.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920008184,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "b45c50e3ae19448ad507dbad5fe8a1eae1b233cc06aa69443f1a8d974f310f77",
+        "orders": [
+          "move bitterblade 2, move protect",
+          "move bitterblade 1, move blizzard",
+          "move bitterblade 1, move blizzard"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB375.txt",
+      "index": 367,
+      "lineup": "2436",
+      "offers": 3,
+      "op": "champion-heuristic",
+      "opp_lineup": "2635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB497.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920011377,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "a88b42b4994db65e47476daa65fbedd1f5f09a0c5e61b740d50587454f8d2490",
+        "orders": [
+          "move nastyplot, move suckerpunch 1",
+          "move heatwave, move suckerpunch 1",
+          "move heatwave, move suckerpunch 1"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB389.txt",
+      "index": 310,
+      "lineup": "6314",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB529.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920009610,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "b2a17361fe5de9f4b43b86b20ad028f5c154366022f19e9eb1af63eff7d5b77a",
+        "orders": [
+          "move spiritbreak 1, move flareblitz 2",
+          "move spiritbreak 1, move flareblitz 2",
+          "move spiritbreak 1, move throatchop 1"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB425.txt",
+      "index": 352,
+      "lineup": "5264",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB6.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920010912,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "cda4cfc97f9684ced1e1da40b1fdf7aa0218088bc21fd620efbac2b1bdd688f8",
+        "orders": [
+          "move matchagotcha, move psychic 2",
+          "move matchagotcha, switch Maushold",
+          "switch Whimsicott, switch Maushold"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB65.txt",
+      "index": 303,
+      "lineup": "4326",
+      "offers": 16,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB260.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920009393,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "2e216d831ed3a5b199607d155c297c6932dea36af623bba1f96fcccdad5c4e91",
+        "orders": [
+          "move protect, move waterspout mega",
+          "move protect, move waterspout mega",
+          "move heatwave, move fakeout mega 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB363.txt",
+      "index": 274,
+      "lineup": "2614",
+      "offers": 5,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB392.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1920008494,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "6e1520bd03f1e79cc3c9ecfd2fd6dc81a533a76accf3bd91b24c9ef6458e262d",
+        "orders": [
+          "move kowtowcleave 1, move blizzard",
+          "move kowtowcleave 1, switch Sneasler",
+          "move kowtowcleave 1, switch Sneasler"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB218.txt",
+      "index": 333,
+      "lineup": "3615",
+      "offers": 6,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB137.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920010323,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "54aeae177539694f765c6a8b453bbc70f37fa511558a996b63b04e99694c9de6",
+        "orders": [
+          "move dragonpulse 2, switch Venusaur",
+          "move protect, move protect",
+          "move protect, move zapcannon 2"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB532.txt",
+      "index": 353,
+      "lineup": "4135",
+      "offers": 8,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2364",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB388.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920010943,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "8eb3f51fdee39e7e5c6f6ed540c3f1d0dd4bdd4e84483679307ca74b058565dc",
+        "orders": [
+          "move willowisp 1, move protect",
+          "move willowisp 1, move protect",
+          "move willowisp 2, move whirlpool 1"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB111.txt",
+      "index": 289,
+      "lineup": "2314",
+      "offers": 6,
+      "op": "champion-bc-reply",
+      "opp_lineup": "1364",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB218.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1920008959,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "b62c7c55781d5e1692e3de0b6ca6b7d4b73d6b19f31d9bb0a85f23cd1c7b60a3",
+        "orders": [
+          "move flamethrower 1, move wavecrash 1",
+          "move flamethrower 1, move wavecrash 1",
+          "move flamethrower 1, move wavecrash 2"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB499.txt",
+      "index": 502,
+      "lineup": "6243",
+      "offers": 6,
+      "op": "released-bc",
+      "opp_lineup": "2135",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB56.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920015562,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "6118398767b888cf95f7cf4ad276bb3887fa412fa09915d63a46f4138ba36b4c",
+        "orders": [
+          "move hurricane 2, move drainpunch 2",
+          "move hurricane 2, move drainpunch 2",
+          "move muddywater, move drainpunch 2"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB564.txt",
+      "index": 510,
+      "lineup": "2435",
+      "offers": 7,
+      "op": "released-bc",
+      "opp_lineup": "4615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB150.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920015810,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "1fce7c2decf0a7fbe8ac120b8bbf1c9845d4e43bbe8d64e8b38d36d15d7cf4bd",
+        "orders": [
+          "move zapcannon mega 1, move protect",
+          "move zapcannon mega 1, move protect",
+          "move zapcannon mega 1, move moonblast 2"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB470.txt",
+      "index": 402,
+      "lineup": "1346",
+      "offers": 6,
+      "op": "independent-ppo",
+      "opp_lineup": "2146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB127.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920012462,
+      "update": 0,
+      "variable": 4
+    },
+    {
+      "board": {
+        "digest": "0f2c03caff14d1120f93e194059d07aca1a11518f0cfb15509cd20e46006304b",
+        "orders": [
+          "move protect, move earthquake",
+          "move protect, move earthquake",
+          "move heatwave, move protect"
+        ],
+        "turn": 6
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB258.txt",
+      "index": 394,
+      "lineup": "2346",
+      "offers": 6,
+      "op": "independent-ppo",
+      "opp_lineup": "1235",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB470.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920012214,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "8c4e38c23dc9c976feced0903d1ed668a3411dee4dce7d811a37b87dd8e8f56a",
+        "orders": [
+          "move wavecrash 2, move protect",
+          "move wavecrash 2, move protect",
+          "switch Sableye, move protect"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB171.txt",
+      "index": 397,
+      "lineup": "2345",
+      "offers": 7,
+      "op": "round2-reference",
+      "opp_lineup": "1436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB154.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920012307,
+      "update": 0,
+      "variable": 3
+    },
+    {
+      "board": {
+        "digest": "764f764c23ddb03e2909c9893dce76c24be1fa2b731184de008de2e166569cb1",
+        "orders": [
+          "move protect, move protect",
+          "move protect, move protect",
+          "move hypervoice, move heatwave"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB145.txt",
+      "index": 393,
+      "lineup": "4126",
+      "offers": 8,
+      "op": "round2-reference",
+      "opp_lineup": "4123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB213.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920012183,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "bddd536288670381853c129d07973ef347099321ddc69c238765f4aafd167588",
+        "orders": [
+          "move psychicfangs mega 1, move trickroom",
+          "move psychicfangs mega 1, move trickroom",
+          "move meteormash mega 1, move ragepowder"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB6.txt",
+      "index": 405,
+      "lineup": "6314",
+      "offers": 4,
+      "op": "champion-heuristic",
+      "opp_lineup": "5314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB97.txt",
+      "reward": -1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920012555,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "6ad29245a4790b55e120daea55cfea10b105ff13133f1f4fa04ba7b9a6d875d1",
+        "orders": [
+          "switch Incineroar, move protect",
+          "switch Incineroar, move protect",
+          "move rockslide, move heatwave"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB455.txt",
+      "index": 435,
+      "lineup": "5316",
+      "offers": 7,
+      "op": "champion-heuristic",
+      "opp_lineup": "6243",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB476.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920013485,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "b1bd7c614fcb5330b334882516f69e4531f614a44b343808d3eef041dd16fb61",
+        "orders": [
+          "move blizzard, move zapcannon 2",
+          "move blizzard, move zapcannon 2",
+          "move blizzard, move focusblast 2"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB310.txt",
+      "index": 442,
+      "lineup": "2436",
+      "offers": 5,
+      "op": "champion-heuristic",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB378.txt",
+      "reward": -1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920013702,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "18c10d48c0c86e5513c87d24ceb183fe36f05588c20e31f60c75dfac638ced37",
+        "orders": [
+          "switch Charizard, move tailwind",
+          "switch Charizard, move protect",
+          "switch Charizard, move protect"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB122.txt",
+      "index": 494,
+      "lineup": "6314",
+      "offers": 5,
+      "op": "champion-heuristic",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB512.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920015314,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "fe75c8a4e473a6f836f1dc277a0a4f45feff30cacf392e7f614c2118b66f8f68",
+        "orders": [
+          "switch Kingambit, move flareblitz 1",
+          "switch Kingambit, move flareblitz 1",
+          "move fakeout 1, switch Kingambit"
+        ],
+        "turn": 5
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB337.txt",
+      "index": 492,
+      "lineup": "1456",
+      "offers": 6,
+      "op": "champion-heuristic",
+      "opp_lineup": "6324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB169.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920015252,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "86553854dfe809601dc22b567b78a372d0c2750faf85d17b81633035a4935f7d",
+        "orders": [
+          "move kowtowcleave 1, move trickroom",
+          "move kowtowcleave 1, move trickroom",
+          "move protect, switch Sneasler"
+        ],
+        "turn": 4
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB65.txt",
+      "index": 449,
+      "lineup": "3526",
+      "offers": 6,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB17.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920013919,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "db90fc5628a4187f52bb22681301a27c06658736989f3bee12d2ef58f215006e",
+        "orders": [
+          "move protect mega, move skillswap 1",
+          "move protect mega, move trickroom",
+          "move protect mega, move trickroom"
+        ],
+        "turn": 7
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB388.txt",
+      "index": 431,
+      "lineup": "6345",
+      "offers": 8,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB238.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920013361,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "4dc893eff18ae6923e37890adb604d7d0e11df7cf910746d3e1de124657ed13b",
+        "orders": [
+          "move dazzlinggleam mega, move wideguard",
+          "move dazzlinggleam mega, move wideguard",
+          "move dazzlinggleam mega, switch Maushold"
+        ],
+        "turn": 1
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB527.txt",
+      "index": 465,
+      "lineup": "6342",
+      "offers": 5,
+      "op": "champion-bc-reply",
+      "opp_lineup": "3124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB150.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920014415,
+      "update": 0,
+      "variable": 2
+    },
+    {
+      "board": {
+        "digest": "9e7187b7cea1f11e63e5523ec67b4b39ad2a14c39f7f36e4c7c13d0ca040bb2e",
+        "orders": [
+          "move protect mega, switch Incineroar",
+          "switch Incineroar, move detect",
+          "switch Incineroar, move detect"
+        ],
+        "turn": 3
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB332.txt",
+      "index": 470,
+      "lineup": "3614",
+      "offers": 5,
+      "op": "champion-bc-reply",
+      "opp_lineup": "6325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB134.txt",
+      "reward": 1,
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1920014570,
+      "update": 0,
+      "variable": 1
+    },
+    {
+      "board": {
+        "digest": "8afbcdc5f9bf3df125d0b5c70c382ce9918f1524a58f2fe0f1f589f876fdcf6a",
+        "orders": [
+          "move protect, move wavecrash 2",
+          "move moonblast 2, move wavecrash 2",
+          "move moonblast 2, move wavecrash 2"
+        ],
+        "turn": 2
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB392.txt",
+      "index": 455,
+      "lineup": "3215",
+      "offers": 5,
+      "op": "champion-bc-reply",
+      "opp_lineup": "2146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB127.txt",
+      "reward": 1,
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1920014105,
+      "update": 0,
+      "variable": 1
+    }
+  ]
+}

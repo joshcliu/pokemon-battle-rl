@@ -1,0 +1,6 @@
+# Do the four training orders beat the move the deployed parent would actually play?
+
+Use every one of the 40 training-roster positions in the completed continuation-credit pilot. The parent’s original reference there was its actor-prior move. Here obtain Carol’s actual eight-candidate, eight-world, three-turn searched command. If it is one of the four previously played commands, reuse the six recorded terminal outcomes. If it is different, force that fifth command and play six additional games with exactly the same simulator seeds, opponent RNG, lineups and public root. Check the public observation against the saved position before acting. The remainder of every branch uses Carol’s deployed search and the same archived opponent.
+
+Compare the cheap teacher’s command, the deployed teacher’s independent three-draw selection among the original four, and the three-draw selection among those four plus the parent’s searched command. Measure on the other three draws and swap the halves. Resolve ties in the augmented choice set in favor of keeping the searched move. Report how often the deployed reference is represented in the four actions, then report weighted paired win differences and fixture-bootstrap intervals. This is a retrospective training-roster diagnostic; it never provides hidden simulator information to a submitted actor.
+

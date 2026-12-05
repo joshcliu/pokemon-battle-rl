@@ -1,0 +1,8 @@
+# Should the terminal labels use the deployed continuation?
+
+The archived joint training games sample subsequent shortlists with the initial probabilities 0.50, 0.25 and 0.25. Full-game evaluation uses the learned greedy decision. This experiment changes only the policy that plays from the second decision of each counterfactual onward.
+
+Use the same 80 held training-roster boards, fixed PPO backbones and fitted twelve-draw proposer as in the move-menu diagnostic. Lock all restored root moves before inspecting its scores. After the forced first move, follow the complete greedy policy with both fitted heads. The control uses the archived sampled policy. Keep the native opening fours, checkpoint, opponent, first order, root simulator/RNG state, and six continuation RNG keys paired. Reuse identical physical moves within each root and draw. No fresh roster observations or private referee inputs enter either policy.
+
+For the narrow and expanded menus, choose the best move on three outcomes, then score it using the remaining three outcomes. Compute all 20 balanced splits, comparing all four combinations of labeling and scoring continuation. The primary contrast is the gain from choosing using greedy-continuation labels rather than sampled labels, with both scored under the greedy continuation on the expanded menu. Report whether move rankings change, full terminal outcomes differ, both champion deltas, and paired bootstrap intervals by board and opponent. These are single-intervention diagnostics on fitting-roster matchups. They do not select any new player for the official league.
+

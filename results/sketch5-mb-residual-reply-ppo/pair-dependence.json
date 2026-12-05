@@ -1,0 +1,4849 @@
+{
+  "complete": 250,
+  "fixtures": 64,
+  "metrics": {
+    "different_top_pair": {
+      "interval": [
+        0.008340522203250178,
+        0.0386366955432242
+      ],
+      "mean": 0.022385103879113383
+    },
+    "independent_exact": {
+      "interval": [
+        0.24127081827344715,
+        0.35231500293460544
+      ],
+      "mean": 0.2934141940657578
+    },
+    "joint_exact": {
+      "interval": [
+        0.2378775135572804,
+        0.35284405425191334
+      ],
+      "mean": 0.29174752739909116
+    },
+    "joint_log_likelihood_gain": {
+      "interval": [
+        -0.012419304670283838,
+        0.008147852543163367
+      ],
+      "mean": -0.001007991238008253
+    },
+    "paired_accuracy_difference": {
+      "interval": [
+        -0.013405845501711595,
+        0.010144927536231883
+      ],
+      "mean": -0.0016666666666666674
+    },
+    "probability_moved": {
+      "interval": [
+        0.00784980280794618,
+        0.012447905555095498
+      ],
+      "mean": 0.009981531705452493
+    }
+  },
+  "positions": 369,
+  "rows": [
+    {
+      "independent_pick": 128,
+      "index": 0,
+      "joint_pick": 128,
+      "known": 0.9999999936421774,
+      "probability_moved": 0.00842640052548441,
+      "row": 0,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 142,
+      "index": 0,
+      "joint_pick": 142,
+      "known": 0.9999999965159899,
+      "probability_moved": 1.118147716144205e-05,
+      "row": 1,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 134,
+      "index": 0,
+      "joint_pick": 134,
+      "known": 1.0000000136995482,
+      "probability_moved": 0.0007353739556014509,
+      "row": 2,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 129,
+      "index": 0,
+      "joint_pick": 129,
+      "known": 1.000000001755931,
+      "probability_moved": 0.013390666536548461,
+      "row": 3,
+      "supported": false,
+      "y": [
+        11,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 0,
+      "joint_pick": 49,
+      "known": 0.9999999926764455,
+      "probability_moved": 1.7021240924778647e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 8,
+      "joint_pick": 66,
+      "known": 0.9999999981036608,
+      "probability_moved": 0.010803655633710565,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        3
+      ]
+    },
+    {
+      "independent_pick": 339,
+      "index": 8,
+      "joint_pick": 339,
+      "known": 0.9999999957829762,
+      "probability_moved": 0.011753710905293386,
+      "row": 1,
+      "supported": true,
+      "y": [
+        16,
+        3
+      ]
+    },
+    {
+      "independent_pick": 280,
+      "index": 8,
+      "joint_pick": 280,
+      "known": 0.9999999996289262,
+      "probability_moved": 0.00651679575330481,
+      "row": 2,
+      "supported": true,
+      "y": [
+        13,
+        8
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 8,
+      "joint_pick": 66,
+      "known": 0.9999999948668118,
+      "probability_moved": 0.002035124597271813,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 280,
+      "index": 8,
+      "joint_pick": 280,
+      "known": 0.9999999999522515,
+      "probability_moved": 0.003141139819161958,
+      "row": 4,
+      "supported": true,
+      "y": [
+        13,
+        2
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 8,
+      "joint_pick": 49,
+      "known": 1.0000000094508625,
+      "probability_moved": 0.00029058097084171927,
+      "row": 5,
+      "supported": true,
+      "y": [
+        2,
+        0
+      ]
+    },
+    {
+      "independent_pick": 255,
+      "index": 16,
+      "joint_pick": 255,
+      "known": 0.9999999955753083,
+      "probability_moved": 0.05033349894573624,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        2
+      ]
+    },
+    {
+      "independent_pick": 169,
+      "index": 16,
+      "joint_pick": 169,
+      "known": 0.9999999984801585,
+      "probability_moved": 0.0027789569029185992,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        1
+      ]
+    },
+    {
+      "independent_pick": 155,
+      "index": 16,
+      "joint_pick": 155,
+      "known": 1.0000000054361635,
+      "probability_moved": 0.00787743929315813,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        8
+      ]
+    },
+    {
+      "independent_pick": 265,
+      "index": 16,
+      "joint_pick": 265,
+      "known": 1.000000001884473,
+      "probability_moved": 0.015948167475143535,
+      "row": 3,
+      "supported": true,
+      "y": [
+        12,
+        16
+      ]
+    },
+    {
+      "independent_pick": 253,
+      "index": 16,
+      "joint_pick": 253,
+      "known": 1.000000001132624,
+      "probability_moved": 0.00942759271280715,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        8
+      ]
+    },
+    {
+      "independent_pick": 260,
+      "index": 16,
+      "joint_pick": 260,
+      "known": 0.9999999995307007,
+      "probability_moved": 6.315567806947197e-06,
+      "row": 5,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 253,
+      "index": 16,
+      "joint_pick": 253,
+      "known": 1.0000000001358178,
+      "probability_moved": 4.21280287117939e-07,
+      "row": 6,
+      "supported": true,
+      "y": [
+        13,
+        1
+      ]
+    },
+    {
+      "independent_pick": 184,
+      "index": 24,
+      "joint_pick": 184,
+      "known": 0.9999999988334216,
+      "probability_moved": 0.02464566453017784,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 170,
+      "index": 24,
+      "joint_pick": 170,
+      "known": 1.0000000039966228,
+      "probability_moved": 0.004345948571868395,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        2
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 24,
+      "joint_pick": 171,
+      "known": 0.999999997832371,
+      "probability_moved": 0.0035242878339365826,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 24,
+      "joint_pick": 24,
+      "known": 0.9999999948668118,
+      "probability_moved": 0.002117938238423243,
+      "row": 3,
+      "supported": true,
+      "y": [
+        8,
+        2
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 24,
+      "joint_pick": 28,
+      "known": 1.0000000036852725,
+      "probability_moved": 0.00016799888766320782,
+      "row": 4,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 37,
+      "index": 24,
+      "joint_pick": 37,
+      "known": 1.000000001445187,
+      "probability_moved": 0.005838996711492376,
+      "row": 5,
+      "supported": true,
+      "y": [
+        1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 238,
+      "index": 24,
+      "joint_pick": 238,
+      "known": 0.9999999906551693,
+      "probability_moved": 0.0341557333412804,
+      "row": 6,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 238,
+      "index": 24,
+      "joint_pick": 238,
+      "known": 1.0000000069709736,
+      "probability_moved": 0.012951139830265102,
+      "row": 7,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 164,
+      "index": 32,
+      "joint_pick": 164,
+      "known": 0.9999999974853987,
+      "probability_moved": 0.008434976372103211,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        11
+      ]
+    },
+    {
+      "independent_pick": 164,
+      "index": 32,
+      "joint_pick": 164,
+      "known": 0.9999999991582068,
+      "probability_moved": 0.004028223695030767,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        2
+      ]
+    },
+    {
+      "independent_pick": 164,
+      "index": 32,
+      "joint_pick": 164,
+      "known": 0.9999999950447697,
+      "probability_moved": 0.017567787188220642,
+      "row": 2,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 65,
+      "index": 32,
+      "joint_pick": 65,
+      "known": 0.9999999937772374,
+      "probability_moved": 0.01967897561113861,
+      "row": 3,
+      "supported": true,
+      "y": [
+        3,
+        2
+      ]
+    },
+    {
+      "independent_pick": 158,
+      "index": 32,
+      "joint_pick": 158,
+      "known": 0.9999999987345897,
+      "probability_moved": 0.009989595778868394,
+      "row": 4,
+      "supported": true,
+      "y": [
+        7,
+        3
+      ]
+    },
+    {
+      "independent_pick": 154,
+      "index": 32,
+      "joint_pick": 154,
+      "known": 0.9999999969461633,
+      "probability_moved": 0.005004354772257784,
+      "row": 5,
+      "supported": true,
+      "y": [
+        7,
+        3
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 32,
+      "joint_pick": 171,
+      "known": 1.0000000003337086,
+      "probability_moved": 0.016781390411719405,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        3
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 40,
+      "joint_pick": 76,
+      "known": 0.9999999991836148,
+      "probability_moved": 0.008600115295083966,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        13
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 40,
+      "joint_pick": 76,
+      "known": 1.0000000109977258,
+      "probability_moved": 4.357688574774452e-05,
+      "row": 1,
+      "supported": true,
+      "y": [
+        3,
+        2
+      ]
+    },
+    {
+      "independent_pick": 133,
+      "index": 40,
+      "joint_pick": 133,
+      "known": 1.0000000005541854,
+      "probability_moved": 0.0025350024417942676,
+      "row": 2,
+      "supported": true,
+      "y": [
+        12,
+        7
+      ]
+    },
+    {
+      "independent_pick": 133,
+      "index": 40,
+      "joint_pick": 133,
+      "known": 1.000000001418082,
+      "probability_moved": 0.0004897596153171791,
+      "row": 3,
+      "supported": true,
+      "y": [
+        6,
+        16
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 40,
+      "joint_pick": 28,
+      "known": 0.9999999981196196,
+      "probability_moved": 1.6138746295755192e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        1,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 48,
+      "joint_pick": 66,
+      "known": 0.9999999975794059,
+      "probability_moved": 0.0022539833053256473,
+      "row": 0,
+      "supported": true,
+      "y": [
+        2,
+        3
+      ]
+    },
+    {
+      "independent_pick": 168,
+      "index": 48,
+      "joint_pick": 168,
+      "known": 1.0000000040448631,
+      "probability_moved": 0.015778256572798285,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        17
+      ]
+    },
+    {
+      "independent_pick": 336,
+      "index": 48,
+      "joint_pick": 336,
+      "known": 0.9999999974949056,
+      "probability_moved": 0.10652411671110207,
+      "row": 2,
+      "supported": true,
+      "y": [
+        12,
+        0
+      ]
+    },
+    {
+      "independent_pick": 275,
+      "index": 48,
+      "joint_pick": 275,
+      "known": 0.9999999974241406,
+      "probability_moved": 0.012451063238373705,
+      "row": 3,
+      "supported": true,
+      "y": [
+        8,
+        3
+      ]
+    },
+    {
+      "independent_pick": 270,
+      "index": 48,
+      "joint_pick": 270,
+      "known": 1.0000000017274315,
+      "probability_moved": 0.010400153973528704,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        17
+      ]
+    },
+    {
+      "independent_pick": 255,
+      "index": 48,
+      "joint_pick": 255,
+      "known": 0.9999999890097513,
+      "probability_moved": 0.0002417178877053714,
+      "row": 5,
+      "supported": true,
+      "y": [
+        12,
+        3
+      ]
+    },
+    {
+      "independent_pick": 280,
+      "index": 48,
+      "joint_pick": 280,
+      "known": 0.9999999952225047,
+      "probability_moved": 0.02348088778588643,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 48,
+      "joint_pick": 49,
+      "known": 0.9999999957712664,
+      "probability_moved": 2.6747702466671468e-05,
+      "row": 7,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 53,
+      "index": 56,
+      "joint_pick": 53,
+      "known": 0.9999999984302121,
+      "probability_moved": 0.02283014111128963,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        11
+      ]
+    },
+    {
+      "independent_pick": 174,
+      "index": 56,
+      "joint_pick": 174,
+      "known": 0.999999999748828,
+      "probability_moved": 0.037735565805339766,
+      "row": 1,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 170,
+      "index": 56,
+      "joint_pick": 170,
+      "known": 0.9999999996750073,
+      "probability_moved": 0.00637116247108309,
+      "row": 2,
+      "supported": true,
+      "y": [
+        8,
+        2
+      ]
+    },
+    {
+      "independent_pick": 179,
+      "index": 56,
+      "joint_pick": 179,
+      "known": 1.000000006023555,
+      "probability_moved": 0.004361684052180183,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        11
+      ]
+    },
+    {
+      "independent_pick": 70,
+      "index": 56,
+      "joint_pick": 175,
+      "known": 1.0000000023507785,
+      "probability_moved": 0.14594185848641483,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        7
+      ]
+    },
+    {
+      "independent_pick": 242,
+      "index": 56,
+      "joint_pick": 242,
+      "known": 1.0000000041130381,
+      "probability_moved": 7.768129533284652e-05,
+      "row": 5,
+      "supported": false,
+      "y": [
+        -1,
+        11
+      ]
+    },
+    {
+      "independent_pick": 160,
+      "index": 64,
+      "joint_pick": 160,
+      "known": 1.0000000080073626,
+      "probability_moved": 0.001695723115116777,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        13
+      ]
+    },
+    {
+      "independent_pick": 160,
+      "index": 64,
+      "joint_pick": 160,
+      "known": 0.9999999924844964,
+      "probability_moved": 0.0011324469608739477,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        13
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 64,
+      "joint_pick": 176,
+      "known": 0.9999999915500365,
+      "probability_moved": 0.0008004641888998133,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 64,
+      "joint_pick": 176,
+      "known": 1.0000000030206213,
+      "probability_moved": 0.0009264428337706083,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 175,
+      "index": 64,
+      "joint_pick": 175,
+      "known": 0.9999999931266454,
+      "probability_moved": 0.00015907613092166085,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        8
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 64,
+      "joint_pick": 176,
+      "known": 1.0000000113880863,
+      "probability_moved": 0.0002843466143438013,
+      "row": 5,
+      "supported": true,
+      "y": [
+        7,
+        8
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 64,
+      "joint_pick": 176,
+      "known": 1.0000000052459654,
+      "probability_moved": 0.00012736835808103633,
+      "row": 6,
+      "supported": true,
+      "y": [
+        16,
+        12
+      ]
+    },
+    {
+      "independent_pick": 175,
+      "index": 64,
+      "joint_pick": 175,
+      "known": 1.000000000989682,
+      "probability_moved": 0.00018531294965192616,
+      "row": 7,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 72,
+      "joint_pick": 29,
+      "known": 1.0000000000149787,
+      "probability_moved": 0.014917974461030119,
+      "row": 0,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 181,
+      "index": 72,
+      "joint_pick": 181,
+      "known": 0.9999999967076585,
+      "probability_moved": 0.006792030642219868,
+      "row": 1,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 336,
+      "index": 72,
+      "joint_pick": 336,
+      "known": 1.0000000087208374,
+      "probability_moved": 0.07335425823055666,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        0
+      ]
+    },
+    {
+      "independent_pick": 155,
+      "index": 72,
+      "joint_pick": 155,
+      "known": 0.9999999956714116,
+      "probability_moved": 0.00023618016410000646,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        7
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 72,
+      "joint_pick": 176,
+      "known": 1.0000000054415257,
+      "probability_moved": 0.0001804015824342088,
+      "row": 4,
+      "supported": true,
+      "y": [
+        13,
+        0
+      ]
+    },
+    {
+      "independent_pick": 55,
+      "index": 72,
+      "joint_pick": 55,
+      "known": 0.9999999976689652,
+      "probability_moved": 4.955961381322089e-06,
+      "row": 5,
+      "supported": true,
+      "y": [
+        3,
+        13
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 80,
+      "joint_pick": 49,
+      "known": 1.0000000045425281,
+      "probability_moved": 0.027940349234589094,
+      "row": 0,
+      "supported": true,
+      "y": [
+        6,
+        8
+      ]
+    },
+    {
+      "independent_pick": 8,
+      "index": 80,
+      "joint_pick": 8,
+      "known": 0.9999999948380791,
+      "probability_moved": 0.01099667263097069,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        7
+      ]
+    },
+    {
+      "independent_pick": 175,
+      "index": 80,
+      "joint_pick": 175,
+      "known": 1.0000000060101932,
+      "probability_moved": 0.003874904828652535,
+      "row": 2,
+      "supported": true,
+      "y": [
+        8,
+        7
+      ]
+    },
+    {
+      "independent_pick": 239,
+      "index": 80,
+      "joint_pick": 239,
+      "known": 1.0000000024035702,
+      "probability_moved": 0.015447413789361862,
+      "row": 3,
+      "supported": true,
+      "y": [
+        11,
+        7
+      ]
+    },
+    {
+      "independent_pick": 379,
+      "index": 80,
+      "joint_pick": 379,
+      "known": 0.9999999928769228,
+      "probability_moved": 0.0005597753180737089,
+      "row": 4,
+      "supported": false,
+      "y": [
+        18,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 381,
+      "index": 80,
+      "joint_pick": 381,
+      "known": 1.0000000056857061,
+      "probability_moved": 2.4360061603456396e-05,
+      "row": 5,
+      "supported": true,
+      "y": [
+        18,
+        2
+      ]
+    },
+    {
+      "independent_pick": 369,
+      "index": 80,
+      "joint_pick": 369,
+      "known": 0.9999999978463164,
+      "probability_moved": 6.612628560010786e-06,
+      "row": 6,
+      "supported": true,
+      "y": [
+        17,
+        12
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 80,
+      "joint_pick": 149,
+      "known": 1.0000000139175427,
+      "probability_moved": 1.9744882641748324e-05,
+      "row": 7,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 243,
+      "index": 88,
+      "joint_pick": 243,
+      "known": 1.0000000038429184,
+      "probability_moved": 0.005548449768406993,
+      "row": 0,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 239,
+      "index": 88,
+      "joint_pick": 239,
+      "known": 0.9999999999127455,
+      "probability_moved": 0.00021698967872099234,
+      "row": 1,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 88,
+      "joint_pick": 24,
+      "known": 0.9999999984279763,
+      "probability_moved": 3.2576320003602746e-05,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 88,
+      "joint_pick": 27,
+      "known": 1.0000000155541784,
+      "probability_moved": 0.0002640114373448506,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        6
+      ]
+    },
+    {
+      "independent_pick": 54,
+      "index": 88,
+      "joint_pick": 54,
+      "known": 1.0000000108169238,
+      "probability_moved": 7.931750017323768e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        2,
+        16
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 88,
+      "joint_pick": 76,
+      "known": 0.999999993649908,
+      "probability_moved": 0.00017017111570180723,
+      "row": 5,
+      "supported": true,
+      "y": [
+        3,
+        3
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 96,
+      "joint_pick": 27,
+      "known": 1.000000000458385,
+      "probability_moved": 0.003204009396672784,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 96,
+      "joint_pick": 27,
+      "known": 0.9999999997547396,
+      "probability_moved": 0.0008156216409054496,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        6
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 96,
+      "joint_pick": 27,
+      "known": 1.0000000063873813,
+      "probability_moved": 0.036339570050557345,
+      "row": 2,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 96,
+      "joint_pick": 24,
+      "known": 0.9999999976217377,
+      "probability_moved": 1.0612925288419153e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        16,
+        2
+      ]
+    },
+    {
+      "independent_pick": 23,
+      "index": 96,
+      "joint_pick": 23,
+      "known": 1.0000000033690044,
+      "probability_moved": 0.0034730443172815424,
+      "row": 4,
+      "supported": true,
+      "y": [
+        1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 96,
+      "joint_pick": 24,
+      "known": 1.0000000024175097,
+      "probability_moved": 0.016473912698447668,
+      "row": 5,
+      "supported": true,
+      "y": [
+        16,
+        3
+      ]
+    },
+    {
+      "independent_pick": 21,
+      "index": 96,
+      "joint_pick": 21,
+      "known": 0.9999999948842884,
+      "probability_moved": 0.1809331872317999,
+      "row": 6,
+      "supported": false,
+      "y": [
+        0,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 34,
+      "index": 96,
+      "joint_pick": 34,
+      "known": 1.0000000069234107,
+      "probability_moved": 5.6580940146862105e-05,
+      "row": 7,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 96,
+      "joint_pick": 24,
+      "known": 0.9999999947322493,
+      "probability_moved": 1.6964272921965414e-06,
+      "row": 8,
+      "supported": true,
+      "y": [
+        1,
+        3
+      ]
+    },
+    {
+      "independent_pick": 349,
+      "index": 104,
+      "joint_pick": 349,
+      "known": 1.000000001544322,
+      "probability_moved": 0.022546719657844615,
+      "row": 0,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 133,
+      "index": 104,
+      "joint_pick": 133,
+      "known": 0.9999999978232003,
+      "probability_moved": 0.0021666087688780177,
+      "row": 1,
+      "supported": true,
+      "y": [
+        6,
+        7
+      ]
+    },
+    {
+      "independent_pick": 143,
+      "index": 112,
+      "joint_pick": 143,
+      "known": 0.9999999984458418,
+      "probability_moved": 0.034683755561426825,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        17
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 112,
+      "joint_pick": 28,
+      "known": 1.0000000008963572,
+      "probability_moved": 0.018298134582529435,
+      "row": 1,
+      "supported": false,
+      "y": [
+        6,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 21,
+      "index": 112,
+      "joint_pick": 21,
+      "known": 0.9999999990567404,
+      "probability_moved": 0.10970337155354033,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        0
+      ]
+    },
+    {
+      "independent_pick": 144,
+      "index": 112,
+      "joint_pick": 144,
+      "known": 0.9999999996666181,
+      "probability_moved": 0.014560244970495927,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 120,
+      "joint_pick": 37,
+      "known": 0.9999999996669733,
+      "probability_moved": 0.022612922686398217,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 120,
+      "joint_pick": 28,
+      "known": 1.0000000066398844,
+      "probability_moved": 0.004502098239076676,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 21,
+      "index": 120,
+      "joint_pick": 21,
+      "known": 1.000000002117455,
+      "probability_moved": 0.1311600022102612,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 39,
+      "index": 120,
+      "joint_pick": 39,
+      "known": 1.0000000137302911,
+      "probability_moved": 0.01390801008460642,
+      "row": 3,
+      "supported": false,
+      "y": [
+        1,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 284,
+      "index": 128,
+      "joint_pick": 284,
+      "known": 1.0000000053872402,
+      "probability_moved": 0.004301465755124173,
+      "row": 0,
+      "supported": true,
+      "y": [
+        13,
+        11
+      ]
+    },
+    {
+      "independent_pick": 147,
+      "index": 128,
+      "joint_pick": 147,
+      "known": 1.0000000014144228,
+      "probability_moved": 0.02409988349655008,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        0
+      ]
+    },
+    {
+      "independent_pick": 260,
+      "index": 128,
+      "joint_pick": 260,
+      "known": 1.0000000000745528,
+      "probability_moved": 3.37314630095944e-06,
+      "row": 2,
+      "supported": true,
+      "y": [
+        13,
+        7
+      ]
+    },
+    {
+      "independent_pick": 337,
+      "index": 128,
+      "joint_pick": 337,
+      "known": 1.0000000043915178,
+      "probability_moved": 2.051370424491319e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        16,
+        1
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 128,
+      "joint_pick": 274,
+      "known": 0.9999999994279467,
+      "probability_moved": 0.003786310752194512,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 239,
+      "index": 128,
+      "joint_pick": 239,
+      "known": 1.0000000054133125,
+      "probability_moved": 1.3735118876247242e-06,
+      "row": 5,
+      "supported": true,
+      "y": [
+        11,
+        8
+      ]
+    },
+    {
+      "independent_pick": 391,
+      "index": 136,
+      "joint_pick": 391,
+      "known": 0.9999999981112828,
+      "probability_moved": 0.010489067774276689,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        3
+      ]
+    },
+    {
+      "independent_pick": 0,
+      "index": 136,
+      "joint_pick": 16,
+      "known": 0.999999990872217,
+      "probability_moved": 0.17282668266683482,
+      "row": 1,
+      "supported": true,
+      "y": [
+        17,
+        0
+      ]
+    },
+    {
+      "independent_pick": 357,
+      "index": 136,
+      "joint_pick": 357,
+      "known": 1.0000000040536179,
+      "probability_moved": 0.0011673489232495817,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 180,
+      "index": 136,
+      "joint_pick": 180,
+      "known": 1.0000000007372971,
+      "probability_moved": 0.00026592465573160916,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 75,
+      "index": 136,
+      "joint_pick": 75,
+      "known": 1.0000000111040919,
+      "probability_moved": 0.0002399472080519339,
+      "row": 4,
+      "supported": true,
+      "y": [
+        2,
+        13
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 144,
+      "joint_pick": 153,
+      "known": 0.9999999995005736,
+      "probability_moved": 0.0014762779451625823,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        0
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 144,
+      "joint_pick": 149,
+      "known": 1.0000000041383903,
+      "probability_moved": 0.020837726878518485,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        16
+      ]
+    },
+    {
+      "independent_pick": 129,
+      "index": 144,
+      "joint_pick": 129,
+      "known": 1.0000000029276634,
+      "probability_moved": 0.0005559373682131939,
+      "row": 2,
+      "supported": true,
+      "y": [
+        6,
+        3
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 144,
+      "joint_pick": 153,
+      "known": 1.0000000047569606,
+      "probability_moved": 4.358555027644635e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        11,
+        6
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 144,
+      "joint_pick": 153,
+      "known": 1.000000009440555,
+      "probability_moved": 6.321765857567342e-06,
+      "row": 4,
+      "supported": true,
+      "y": [
+        7,
+        6
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 144,
+      "joint_pick": 153,
+      "known": 1.00000000543893,
+      "probability_moved": 6.350152589529827e-05,
+      "row": 5,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 144,
+      "joint_pick": 149,
+      "known": 0.9999999908274427,
+      "probability_moved": 5.571154777103973e-05,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        6
+      ]
+    },
+    {
+      "independent_pick": 352,
+      "index": 152,
+      "joint_pick": 352,
+      "known": 1.0000000049831215,
+      "probability_moved": 0.008583421317009173,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        0
+      ]
+    },
+    {
+      "independent_pick": 338,
+      "index": 152,
+      "joint_pick": 338,
+      "known": 1.0000000044625874,
+      "probability_moved": 0.023893210816192407,
+      "row": 1,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 152,
+      "joint_pick": 171,
+      "known": 0.9999999978681444,
+      "probability_moved": 7.87011377642607e-07,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        3
+      ]
+    },
+    {
+      "independent_pick": 170,
+      "index": 152,
+      "joint_pick": 170,
+      "known": 1.0000000116221295,
+      "probability_moved": 2.945952578454206e-06,
+      "row": 3,
+      "supported": true,
+      "y": [
+        16,
+        2
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 152,
+      "joint_pick": 171,
+      "known": 1.0000000021245796,
+      "probability_moved": 6.455250940161871e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 147,
+      "index": 160,
+      "joint_pick": 147,
+      "known": 0.9999999998594831,
+      "probability_moved": 0.00855534809577463,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        0
+      ]
+    },
+    {
+      "independent_pick": 155,
+      "index": 160,
+      "joint_pick": 155,
+      "known": 0.9999999925088711,
+      "probability_moved": 0.01064050239679087,
+      "row": 1,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 352,
+      "index": 160,
+      "joint_pick": 352,
+      "known": 0.9999999974033926,
+      "probability_moved": 0.0034743499013959104,
+      "row": 2,
+      "supported": true,
+      "y": [
+        16,
+        16
+      ]
+    },
+    {
+      "independent_pick": 75,
+      "index": 160,
+      "joint_pick": 75,
+      "known": 0.9999999983465386,
+      "probability_moved": 0.0004450160825233087,
+      "row": 3,
+      "supported": true,
+      "y": [
+        2,
+        12
+      ]
+    },
+    {
+      "independent_pick": 79,
+      "index": 160,
+      "joint_pick": 79,
+      "known": 0.9999999955033065,
+      "probability_moved": 6.684004784873024e-06,
+      "row": 4,
+      "supported": true,
+      "y": [
+        16,
+        16
+      ]
+    },
+    {
+      "independent_pick": 75,
+      "index": 160,
+      "joint_pick": 75,
+      "known": 0.9999999990101666,
+      "probability_moved": 4.022756746490168e-06,
+      "row": 5,
+      "supported": true,
+      "y": [
+        6,
+        3
+      ]
+    },
+    {
+      "independent_pick": 50,
+      "index": 168,
+      "joint_pick": 50,
+      "known": 0.9999999956504175,
+      "probability_moved": 0.001112539091039941,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 50,
+      "index": 168,
+      "joint_pick": 50,
+      "known": 0.9999999974438464,
+      "probability_moved": 0.0010886475100301515,
+      "row": 1,
+      "supported": true,
+      "y": [
+        2,
+        7
+      ]
+    },
+    {
+      "independent_pick": 16,
+      "index": 168,
+      "joint_pick": 16,
+      "known": 1.0000000098528687,
+      "probability_moved": 0.032365121680143286,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 184,
+      "index": 168,
+      "joint_pick": 184,
+      "known": 0.9999999910893773,
+      "probability_moved": 4.892036983938542e-06,
+      "row": 3,
+      "supported": true,
+      "y": [
+        8,
+        1
+      ]
+    },
+    {
+      "independent_pick": 184,
+      "index": 168,
+      "joint_pick": 184,
+      "known": 0.9999999991123331,
+      "probability_moved": 7.932696421003056e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        16
+      ]
+    },
+    {
+      "independent_pick": 344,
+      "index": 176,
+      "joint_pick": 344,
+      "known": 1.000000000535389,
+      "probability_moved": 0.003067710949190714,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 134,
+      "index": 176,
+      "joint_pick": 134,
+      "known": 1.0000000004608864,
+      "probability_moved": 0.01038090515452435,
+      "row": 1,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 50,
+      "index": 176,
+      "joint_pick": 50,
+      "known": 1.0000000062937033,
+      "probability_moved": 0.002333638637552418,
+      "row": 2,
+      "supported": true,
+      "y": [
+        2,
+        8
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 176,
+      "joint_pick": 149,
+      "known": 0.9999999981034002,
+      "probability_moved": 0.016080067334850446,
+      "row": 3,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 175,
+      "index": 184,
+      "joint_pick": 175,
+      "known": 1.0000000009109695,
+      "probability_moved": 0.00011856733799070674,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        16
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 184,
+      "joint_pick": 64,
+      "known": 0.9999999952369858,
+      "probability_moved": 0.014187193422009319,
+      "row": 1,
+      "supported": true,
+      "y": [
+        3,
+        7
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 184,
+      "joint_pick": 64,
+      "known": 0.9999999945052451,
+      "probability_moved": 0.0034179996136499136,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 184,
+      "joint_pick": 22,
+      "known": 0.9999999995903862,
+      "probability_moved": 0.00074373536024019,
+      "row": 3,
+      "supported": true,
+      "y": [
+        1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 184,
+      "joint_pick": 176,
+      "known": 0.9999999987776391,
+      "probability_moved": 0.023548595212370172,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        1
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 192,
+      "joint_pick": 29,
+      "known": 1.0000000020183961,
+      "probability_moved": 0.0011290683347570081,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 192,
+      "joint_pick": 22,
+      "known": 0.9999999856962004,
+      "probability_moved": 0.00012186224364727464,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 192,
+      "joint_pick": 27,
+      "known": 1.0000000187089124,
+      "probability_moved": 1.6152360531141254e-07,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 192,
+      "joint_pick": 27,
+      "known": 0.9999999940797959,
+      "probability_moved": 4.1453693403887664e-07,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        6
+      ]
+    },
+    {
+      "independent_pick": 43,
+      "index": 200,
+      "joint_pick": 43,
+      "known": 1.0000000081563485,
+      "probability_moved": 0.004955557653887137,
+      "row": 0,
+      "supported": true,
+      "y": [
+        16,
+        1
+      ]
+    },
+    {
+      "independent_pick": 43,
+      "index": 200,
+      "joint_pick": 43,
+      "known": 1.0000000029831426,
+      "probability_moved": 0.005532751830122102,
+      "row": 1,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 45,
+      "index": 200,
+      "joint_pick": 45,
+      "known": 1.000000003821145,
+      "probability_moved": 0.000778344514736991,
+      "row": 2,
+      "supported": false,
+      "y": [
+        11,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 239,
+      "index": 200,
+      "joint_pick": 239,
+      "known": 0.9999999927367753,
+      "probability_moved": 0.00037010297527200197,
+      "row": 3,
+      "supported": true,
+      "y": [
+        11,
+        8
+      ]
+    },
+    {
+      "independent_pick": 347,
+      "index": 208,
+      "joint_pick": 32,
+      "known": 1.0000000018664728,
+      "probability_moved": 0.01834151814258768,
+      "row": 0,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 21,
+      "index": 208,
+      "joint_pick": 21,
+      "known": 1.0000000036452548,
+      "probability_moved": 0.011344270124862192,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        2
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 208,
+      "joint_pick": 155,
+      "known": 1.0000000047002686,
+      "probability_moved": 0.003119142614426,
+      "row": 2,
+      "supported": true,
+      "y": [
+        12,
+        12
+      ]
+    },
+    {
+      "independent_pick": 281,
+      "index": 208,
+      "joint_pick": 281,
+      "known": 0.9999999924095373,
+      "probability_moved": 0.0017426923112412419,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 150,
+      "index": 208,
+      "joint_pick": 150,
+      "known": 0.9999999984286229,
+      "probability_moved": 0.0008092425773354535,
+      "row": 4,
+      "supported": true,
+      "y": [
+        7,
+        16
+      ]
+    },
+    {
+      "independent_pick": 175,
+      "index": 208,
+      "joint_pick": 175,
+      "known": 0.9999999977815317,
+      "probability_moved": 0.00028152086927702287,
+      "row": 5,
+      "supported": true,
+      "y": [
+        11,
+        7
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 208,
+      "joint_pick": 176,
+      "known": 1.0000000067102328,
+      "probability_moved": 0.002518104993522194,
+      "row": 6,
+      "supported": true,
+      "y": [
+        3,
+        7
+      ]
+    },
+    {
+      "independent_pick": 339,
+      "index": 216,
+      "joint_pick": 339,
+      "known": 1.0000000029820058,
+      "probability_moved": 0.011156264808877544,
+      "row": 0,
+      "supported": true,
+      "y": [
+        16,
+        3
+      ]
+    },
+    {
+      "independent_pick": 45,
+      "index": 216,
+      "joint_pick": 45,
+      "known": 1.0000000003225673,
+      "probability_moved": 0.025105753275402817,
+      "row": 1,
+      "supported": true,
+      "y": [
+        11,
+        3
+      ]
+    },
+    {
+      "independent_pick": 63,
+      "index": 216,
+      "joint_pick": 63,
+      "known": 1.000000001818838,
+      "probability_moved": 0.0225416845101306,
+      "row": 2,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 65,
+      "index": 216,
+      "joint_pick": 65,
+      "known": 1.000000000093261,
+      "probability_moved": 0.006951867786619714,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        12
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 216,
+      "joint_pick": 76,
+      "known": 0.9999999987665148,
+      "probability_moved": 0.0018047413703796641,
+      "row": 4,
+      "supported": true,
+      "y": [
+        3,
+        7
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 216,
+      "joint_pick": 76,
+      "known": 0.999999997815981,
+      "probability_moved": 0.0003155472739924469,
+      "row": 5,
+      "supported": false,
+      "y": [
+        0,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 150,
+      "index": 216,
+      "joint_pick": 150,
+      "known": 0.9999999975961487,
+      "probability_moved": 9.848074149960005e-05,
+      "row": 6,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 391,
+      "index": 224,
+      "joint_pick": 391,
+      "known": 1.0000000026527687,
+      "probability_moved": 0.0008994176038326772,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        3
+      ]
+    },
+    {
+      "independent_pick": 34,
+      "index": 224,
+      "joint_pick": 34,
+      "known": 1.0000000048055557,
+      "probability_moved": 0.00449987262622598,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 224,
+      "joint_pick": 33,
+      "known": 1.000000001859803,
+      "probability_moved": 0.0046714138390490535,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 180,
+      "index": 224,
+      "joint_pick": 180,
+      "known": 1.00000000142001,
+      "probability_moved": 0.003473735046834108,
+      "row": 3,
+      "supported": true,
+      "y": [
+        3,
+        12
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 224,
+      "joint_pick": 76,
+      "known": 0.9999999945041831,
+      "probability_moved": 0.005007266437039882,
+      "row": 4,
+      "supported": true,
+      "y": [
+        3,
+        0
+      ]
+    },
+    {
+      "independent_pick": 65,
+      "index": 224,
+      "joint_pick": 65,
+      "known": 1.0000000038252448,
+      "probability_moved": 8.347019941812123e-05,
+      "row": 5,
+      "supported": true,
+      "y": [
+        3,
+        2
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 224,
+      "joint_pick": 66,
+      "known": 0.9999999935139195,
+      "probability_moved": 8.366890976959911e-06,
+      "row": 6,
+      "supported": true,
+      "y": [
+        2,
+        2
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 224,
+      "joint_pick": 76,
+      "known": 0.9999999983334933,
+      "probability_moved": 7.311264320682197e-06,
+      "row": 7,
+      "supported": true,
+      "y": [
+        2,
+        7
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 224,
+      "joint_pick": 76,
+      "known": 1.0000000230743638,
+      "probability_moved": 2.1267130154369686e-07,
+      "row": 8,
+      "supported": true,
+      "y": [
+        3,
+        8
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 224,
+      "joint_pick": 76,
+      "known": 0.9999999877298393,
+      "probability_moved": 6.326190746357982e-09,
+      "row": 9,
+      "supported": true,
+      "y": [
+        3,
+        8
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 224,
+      "joint_pick": 76,
+      "known": 1.0000000170691257,
+      "probability_moved": 2.2286565252258565e-08,
+      "row": 10,
+      "supported": false,
+      "y": [
+        3,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 154,
+      "index": 232,
+      "joint_pick": 154,
+      "known": 0.9999999958808984,
+      "probability_moved": 0.009767969360085168,
+      "row": 0,
+      "supported": true,
+      "y": [
+        0,
+        7
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 232,
+      "joint_pick": 29,
+      "known": 1.000000001432151,
+      "probability_moved": 0.017756680639089015,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 232,
+      "joint_pick": 28,
+      "known": 0.9999999987101849,
+      "probability_moved": 0.01111184254992276,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 232,
+      "joint_pick": 29,
+      "known": 0.9999999953253487,
+      "probability_moved": 0.00271657553927381,
+      "row": 3,
+      "supported": true,
+      "y": [
+        1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 232,
+      "joint_pick": 28,
+      "known": 1.0000000130542808,
+      "probability_moved": 0.006150835443564387,
+      "row": 4,
+      "supported": true,
+      "y": [
+        6,
+        7
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 232,
+      "joint_pick": 24,
+      "known": 0.9999999992105586,
+      "probability_moved": 0.0010079720821101737,
+      "row": 5,
+      "supported": false,
+      "y": [
+        1,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 38,
+      "index": 232,
+      "joint_pick": 38,
+      "known": 0.9999999908197205,
+      "probability_moved": 0.00014911030347977347,
+      "row": 6,
+      "supported": true,
+      "y": [
+        1,
+        17
+      ]
+    },
+    {
+      "independent_pick": 38,
+      "index": 232,
+      "joint_pick": 38,
+      "known": 1.0000000099966069,
+      "probability_moved": 0.0002911229195415682,
+      "row": 7,
+      "supported": true,
+      "y": [
+        1,
+        17
+      ]
+    },
+    {
+      "independent_pick": 232,
+      "index": 240,
+      "joint_pick": 232,
+      "known": 0.999999996103412,
+      "probability_moved": 8.950257981612873e-06,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        1
+      ]
+    },
+    {
+      "independent_pick": 232,
+      "index": 240,
+      "joint_pick": 232,
+      "known": 0.9999999961922488,
+      "probability_moved": 0.004872424364380344,
+      "row": 1,
+      "supported": true,
+      "y": [
+        18,
+        1
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 240,
+      "joint_pick": 66,
+      "known": 0.9999999981453889,
+      "probability_moved": 5.180157793061594e-05,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 65,
+      "index": 240,
+      "joint_pick": 65,
+      "known": 0.9999999956983932,
+      "probability_moved": 7.432880465368052e-05,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 381,
+      "index": 240,
+      "joint_pick": 381,
+      "known": 0.9999999971672272,
+      "probability_moved": 3.4934688521347495e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 142,
+      "index": 240,
+      "joint_pick": 142,
+      "known": 1.000000001057439,
+      "probability_moved": 1.7291831513442798e-06,
+      "row": 5,
+      "supported": true,
+      "y": [
+        3,
+        16
+      ]
+    },
+    {
+      "independent_pick": 239,
+      "index": 240,
+      "joint_pick": 239,
+      "known": 1.000000006344635,
+      "probability_moved": 3.454317250235501e-05,
+      "row": 6,
+      "supported": true,
+      "y": [
+        6,
+        2
+      ]
+    },
+    {
+      "independent_pick": 184,
+      "index": 248,
+      "joint_pick": 184,
+      "known": 1.000000002153077,
+      "probability_moved": 0.007765967815370191,
+      "row": 0,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 53,
+      "index": 248,
+      "joint_pick": 53,
+      "known": 1.0000000022555373,
+      "probability_moved": 0.0027475395983016307,
+      "row": 1,
+      "supported": false,
+      "y": [
+        -1,
+        11
+      ]
+    },
+    {
+      "independent_pick": 284,
+      "index": 248,
+      "joint_pick": 284,
+      "known": 1.000000003100619,
+      "probability_moved": 0.02938931382714905,
+      "row": 2,
+      "supported": true,
+      "y": [
+        0,
+        11
+      ]
+    },
+    {
+      "independent_pick": 357,
+      "index": 248,
+      "joint_pick": 357,
+      "known": 1.0000000040590182,
+      "probability_moved": 0.01610814233432307,
+      "row": 3,
+      "supported": true,
+      "y": [
+        17,
+        11
+      ]
+    },
+    {
+      "independent_pick": 370,
+      "index": 248,
+      "joint_pick": 370,
+      "known": 0.9999999860935227,
+      "probability_moved": 7.202206138475883e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        17,
+        13
+      ]
+    },
+    {
+      "independent_pick": 160,
+      "index": 248,
+      "joint_pick": 160,
+      "known": 1.000000007369863,
+      "probability_moved": 7.239558099431005e-05,
+      "row": 5,
+      "supported": true,
+      "y": [
+        7,
+        12
+      ]
+    },
+    {
+      "independent_pick": 76,
+      "index": 248,
+      "joint_pick": 76,
+      "known": 1.0000000010333565,
+      "probability_moved": 9.047279781843103e-06,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 256,
+      "joint_pick": 24,
+      "known": 1.0000000069044988,
+      "probability_moved": 0.00031973121255109984,
+      "row": 0,
+      "supported": false,
+      "y": [
+        0,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 37,
+      "index": 256,
+      "joint_pick": 37,
+      "known": 0.9999999982618798,
+      "probability_moved": 0.005043899630336989,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 337,
+      "index": 256,
+      "joint_pick": 337,
+      "known": 0.9999999954963674,
+      "probability_moved": 3.799602094192214e-05,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 380,
+      "index": 264,
+      "joint_pick": 380,
+      "known": 1.0000000031423042,
+      "probability_moved": 0.02806243791991627,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        2
+      ]
+    },
+    {
+      "independent_pick": 390,
+      "index": 264,
+      "joint_pick": 390,
+      "known": 0.9999999931786381,
+      "probability_moved": 0.004268552416292497,
+      "row": 1,
+      "supported": true,
+      "y": [
+        17,
+        8
+      ]
+    },
+    {
+      "independent_pick": 352,
+      "index": 264,
+      "joint_pick": 352,
+      "known": 1.0000000001779579,
+      "probability_moved": 0.003552639456275578,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 264,
+      "joint_pick": 33,
+      "known": 1.0000000060153624,
+      "probability_moved": 5.40035741658912e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 264,
+      "joint_pick": 29,
+      "known": 1.0000000077173656,
+      "probability_moved": 0.0004859441963309103,
+      "row": 4,
+      "supported": true,
+      "y": [
+        13,
+        8
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 264,
+      "joint_pick": 29,
+      "known": 1.0000000014745942,
+      "probability_moved": 6.283175281111364e-05,
+      "row": 5,
+      "supported": true,
+      "y": [
+        8,
+        8
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 264,
+      "joint_pick": 176,
+      "known": 1.0000000048506386,
+      "probability_moved": 0.00017811135294109248,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 233,
+      "index": 272,
+      "joint_pick": 233,
+      "known": 0.9999999980844481,
+      "probability_moved": 0.011699232036452798,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        13
+      ]
+    },
+    {
+      "independent_pick": 233,
+      "index": 272,
+      "joint_pick": 233,
+      "known": 1.0000000052241644,
+      "probability_moved": 0.007504310431659984,
+      "row": 1,
+      "supported": true,
+      "y": [
+        6,
+        2
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 272,
+      "joint_pick": 66,
+      "known": 0.9999999959605655,
+      "probability_moved": 0.0045135960252567515,
+      "row": 2,
+      "supported": true,
+      "y": [
+        6,
+        8
+      ]
+    },
+    {
+      "independent_pick": 234,
+      "index": 272,
+      "joint_pick": 234,
+      "known": 1.0000000047761541,
+      "probability_moved": 0.014979119005143888,
+      "row": 3,
+      "supported": true,
+      "y": [
+        11,
+        8
+      ]
+    },
+    {
+      "independent_pick": 234,
+      "index": 272,
+      "joint_pick": 234,
+      "known": 1.0000000016651398,
+      "probability_moved": 0.0031896877879236596,
+      "row": 4,
+      "supported": true,
+      "y": [
+        11,
+        7
+      ]
+    },
+    {
+      "independent_pick": 255,
+      "index": 272,
+      "joint_pick": 255,
+      "known": 0.9999999959948771,
+      "probability_moved": 0.020543609136064272,
+      "row": 5,
+      "supported": true,
+      "y": [
+        12,
+        3
+      ]
+    },
+    {
+      "independent_pick": 252,
+      "index": 272,
+      "joint_pick": 252,
+      "known": 0.9999999884851086,
+      "probability_moved": 0.01429646042777389,
+      "row": 6,
+      "supported": true,
+      "y": [
+        12,
+        0
+      ]
+    },
+    {
+      "independent_pick": 359,
+      "index": 280,
+      "joint_pick": 359,
+      "known": 0.9999999974082474,
+      "probability_moved": 0.033409094884724655,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 234,
+      "index": 280,
+      "joint_pick": 234,
+      "known": 1.0000000127860231,
+      "probability_moved": 0.012694739770651234,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        3
+      ]
+    },
+    {
+      "independent_pick": 234,
+      "index": 280,
+      "joint_pick": 234,
+      "known": 1.000000003380185,
+      "probability_moved": 0.03757778876761688,
+      "row": 2,
+      "supported": true,
+      "y": [
+        11,
+        2
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 280,
+      "joint_pick": 24,
+      "known": 1.0000000018590072,
+      "probability_moved": 1.7090674987595962e-06,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 337,
+      "index": 286,
+      "joint_pick": 337,
+      "known": 0.9999999874493071,
+      "probability_moved": 0.008165308046687808,
+      "row": 0,
+      "supported": true,
+      "y": [
+        2,
+        1
+      ]
+    },
+    {
+      "independent_pick": 43,
+      "index": 286,
+      "joint_pick": 43,
+      "known": 0.9999999998336061,
+      "probability_moved": 0.007349308997382925,
+      "row": 1,
+      "supported": true,
+      "y": [
+        2,
+        13
+      ]
+    },
+    {
+      "independent_pick": 174,
+      "index": 286,
+      "joint_pick": 174,
+      "known": 0.999999995495052,
+      "probability_moved": 0.004257815774968829,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        12
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 286,
+      "joint_pick": 153,
+      "known": 1.000000003641707,
+      "probability_moved": 0.008997416904917139,
+      "row": 3,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 286,
+      "joint_pick": 149,
+      "known": 0.9999999974552157,
+      "probability_moved": 0.009738070264280994,
+      "row": 4,
+      "supported": false,
+      "y": [
+        0,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 286,
+      "joint_pick": 149,
+      "known": 0.9999999977978858,
+      "probability_moved": 2.2950637971999423e-05,
+      "row": 5,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 289,
+      "joint_pick": 149,
+      "known": 1.0000000075159885,
+      "probability_moved": 0.008599480355345397,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        16
+      ]
+    },
+    {
+      "independent_pick": 23,
+      "index": 289,
+      "joint_pick": 23,
+      "known": 0.9999999884014416,
+      "probability_moved": 0.0482891081668901,
+      "row": 1,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 276,
+      "index": 289,
+      "joint_pick": 276,
+      "known": 0.999999996523305,
+      "probability_moved": 0.006914624311345978,
+      "row": 2,
+      "supported": false,
+      "y": [
+        12,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 44,
+      "index": 289,
+      "joint_pick": 44,
+      "known": 1.0000000007914118,
+      "probability_moved": 0.0220442869955626,
+      "row": 3,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 163,
+      "index": 289,
+      "joint_pick": 163,
+      "known": 1.0000000047236124,
+      "probability_moved": 0.0020284152344718673,
+      "row": 4,
+      "supported": false,
+      "y": [
+        7,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 384,
+      "index": 293,
+      "joint_pick": 384,
+      "known": 1.000000011716717,
+      "probability_moved": 0.00011666035847525042,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        6
+      ]
+    },
+    {
+      "independent_pick": 179,
+      "index": 293,
+      "joint_pick": 179,
+      "known": 0.9999999973783384,
+      "probability_moved": 0.007578105431597834,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        3
+      ]
+    },
+    {
+      "independent_pick": 165,
+      "index": 293,
+      "joint_pick": 165,
+      "known": 1.000000000860382,
+      "probability_moved": 0.07285599678539403,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        3
+      ]
+    },
+    {
+      "independent_pick": 358,
+      "index": 295,
+      "joint_pick": 358,
+      "known": 0.999999998036363,
+      "probability_moved": 0.005311506629120412,
+      "row": 0,
+      "supported": true,
+      "y": [
+        17,
+        1
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 295,
+      "joint_pick": 153,
+      "known": 1.0000000028910563,
+      "probability_moved": 0.0010403539334047731,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        6
+      ]
+    },
+    {
+      "independent_pick": 265,
+      "index": 295,
+      "joint_pick": 265,
+      "known": 1.0000000059971703,
+      "probability_moved": 0.007421308631455656,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 27,
+      "index": 295,
+      "joint_pick": 27,
+      "known": 0.9999999976032541,
+      "probability_moved": 1.7456483475284818e-05,
+      "row": 3,
+      "supported": false,
+      "y": [
+        1,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 254,
+      "index": 296,
+      "joint_pick": 254,
+      "known": 1.000000007877437,
+      "probability_moved": 0.00690300209006772,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 281,
+      "index": 296,
+      "joint_pick": 281,
+      "known": 1.0000000061953025,
+      "probability_moved": 0.0024958840762815252,
+      "row": 1,
+      "supported": true,
+      "y": [
+        13,
+        8
+      ]
+    },
+    {
+      "independent_pick": 181,
+      "index": 296,
+      "joint_pick": 181,
+      "known": 0.9999999980908687,
+      "probability_moved": 0.0021616179495092206,
+      "row": 2,
+      "supported": true,
+      "y": [
+        8,
+        13
+      ]
+    },
+    {
+      "independent_pick": 284,
+      "index": 296,
+      "joint_pick": 284,
+      "known": 1.0000000115493703,
+      "probability_moved": 5.054152724754097e-07,
+      "row": 3,
+      "supported": false,
+      "y": [
+        12,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 280,
+      "index": 296,
+      "joint_pick": 280,
+      "known": 0.9999999969635004,
+      "probability_moved": 5.194296641751361e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        13,
+        7
+      ]
+    },
+    {
+      "independent_pick": 280,
+      "index": 296,
+      "joint_pick": 280,
+      "known": 0.9999999970797262,
+      "probability_moved": 1.8032817629565887e-06,
+      "row": 5,
+      "supported": true,
+      "y": [
+        13,
+        7
+      ]
+    },
+    {
+      "independent_pick": 16,
+      "index": 297,
+      "joint_pick": 16,
+      "known": 0.9999999932782278,
+      "probability_moved": 0.016503334544228164,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        16
+      ]
+    },
+    {
+      "independent_pick": 254,
+      "index": 297,
+      "joint_pick": 254,
+      "known": 1.0000000018484343,
+      "probability_moved": 0.03447611589177239,
+      "row": 1,
+      "supported": true,
+      "y": [
+        12,
+        7
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 297,
+      "joint_pick": 171,
+      "known": 1.0000000004796825,
+      "probability_moved": 0.008276478051694021,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        2
+      ]
+    },
+    {
+      "independent_pick": 232,
+      "index": 298,
+      "joint_pick": 232,
+      "known": 0.9999999851404929,
+      "probability_moved": 0.0018662233995850128,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 298,
+      "joint_pick": 148,
+      "known": 1.0000000013667474,
+      "probability_moved": 0.0037618521512944743,
+      "row": 1,
+      "supported": true,
+      "y": [
+        16,
+        8
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 298,
+      "joint_pick": 64,
+      "known": 1.000000002173203,
+      "probability_moved": 0.017440679233045406,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 298,
+      "joint_pick": 274,
+      "known": 0.9999999935978725,
+      "probability_moved": 5.091670463589965e-06,
+      "row": 3,
+      "supported": true,
+      "y": [
+        12,
+        1
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 298,
+      "joint_pick": 64,
+      "known": 0.9999999977167637,
+      "probability_moved": 3.3654482509269844e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        2,
+        8
+      ]
+    },
+    {
+      "independent_pick": 71,
+      "index": 298,
+      "joint_pick": 71,
+      "known": 1.0000000067219066,
+      "probability_moved": 4.426568518360302e-05,
+      "row": 5,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 299,
+      "joint_pick": 49,
+      "known": 0.9999999981913952,
+      "probability_moved": 0.004246602795674886,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        8
+      ]
+    },
+    {
+      "independent_pick": 343,
+      "index": 299,
+      "joint_pick": 343,
+      "known": 0.9999999985379873,
+      "probability_moved": 0.005218144373337997,
+      "row": 1,
+      "supported": true,
+      "y": [
+        6,
+        7
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 299,
+      "joint_pick": 171,
+      "known": 0.999999996129797,
+      "probability_moved": 1.0861397123605664e-06,
+      "row": 2,
+      "supported": true,
+      "y": [
+        16,
+        3
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 299,
+      "joint_pick": 171,
+      "known": 1.0000000063032528,
+      "probability_moved": 1.054403032493486e-06,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        3
+      ]
+    },
+    {
+      "independent_pick": 29,
+      "index": 300,
+      "joint_pick": 29,
+      "known": 1.000000004200653,
+      "probability_moved": 0.020002612469580558,
+      "row": 0,
+      "supported": true,
+      "y": [
+        0,
+        0
+      ]
+    },
+    {
+      "independent_pick": 336,
+      "index": 300,
+      "joint_pick": 336,
+      "known": 0.9999999970147873,
+      "probability_moved": 0.00855276543004772,
+      "row": 1,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 8,
+      "index": 300,
+      "joint_pick": 8,
+      "known": 1.0000000004826386,
+      "probability_moved": 0.0046937369976118365,
+      "row": 2,
+      "supported": true,
+      "y": [
+        0,
+        3
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 301,
+      "joint_pick": 176,
+      "known": 0.9999999968115351,
+      "probability_moved": 0.015651511118851186,
+      "row": 0,
+      "supported": true,
+      "y": [
+        2,
+        7
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 301,
+      "joint_pick": 148,
+      "known": 1.0000000032922571,
+      "probability_moved": 0.011281253965537986,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        1
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 301,
+      "joint_pick": 22,
+      "known": 0.9997204910796427,
+      "probability_moved": 1.846797633760855e-06,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 126,
+      "index": 302,
+      "joint_pick": 126,
+      "known": 0.9999999968482978,
+      "probability_moved": 0.05836095183532136,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 63,
+      "index": 302,
+      "joint_pick": 63,
+      "known": 0.999999994287767,
+      "probability_moved": 0.016549614542171274,
+      "row": 1,
+      "supported": true,
+      "y": [
+        3,
+        0
+      ]
+    },
+    {
+      "independent_pick": 281,
+      "index": 302,
+      "joint_pick": 281,
+      "known": 1.0000000045280708,
+      "probability_moved": 0.007900375492820555,
+      "row": 2,
+      "supported": true,
+      "y": [
+        13,
+        16
+      ]
+    },
+    {
+      "independent_pick": 281,
+      "index": 302,
+      "joint_pick": 281,
+      "known": 1.0000000025162685,
+      "probability_moved": 0.013500615287967772,
+      "row": 3,
+      "supported": true,
+      "y": [
+        13,
+        0
+      ]
+    },
+    {
+      "independent_pick": 180,
+      "index": 302,
+      "joint_pick": 180,
+      "known": 0.9999999928029979,
+      "probability_moved": 1.5485380900039925e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        12
+      ]
+    },
+    {
+      "independent_pick": 171,
+      "index": 302,
+      "joint_pick": 171,
+      "known": 0.9999999977468742,
+      "probability_moved": 0.000696633543905449,
+      "row": 5,
+      "supported": true,
+      "y": [
+        16,
+        8
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 302,
+      "joint_pick": 176,
+      "known": 0.9999999980822263,
+      "probability_moved": 0.0009446796339289197,
+      "row": 6,
+      "supported": true,
+      "y": [
+        8,
+        7
+      ]
+    },
+    {
+      "independent_pick": 344,
+      "index": 302,
+      "joint_pick": 344,
+      "known": 1.0000000098591835,
+      "probability_moved": 0.0016274040657988645,
+      "row": 7,
+      "supported": true,
+      "y": [
+        16,
+        3
+      ]
+    },
+    {
+      "independent_pick": 44,
+      "index": 303,
+      "joint_pick": 44,
+      "known": 1.0000000023758278,
+      "probability_moved": 0.007372755632982911,
+      "row": 0,
+      "supported": true,
+      "y": [
+        2,
+        0
+      ]
+    },
+    {
+      "independent_pick": 1,
+      "index": 303,
+      "joint_pick": 1,
+      "known": 0.9999999999467937,
+      "probability_moved": 0.003710424349408455,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        1
+      ]
+    },
+    {
+      "independent_pick": 127,
+      "index": 303,
+      "joint_pick": 127,
+      "known": 1.0000000062024734,
+      "probability_moved": 9.857281800198467e-05,
+      "row": 2,
+      "supported": true,
+      "y": [
+        12,
+        8
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 303,
+      "joint_pick": 274,
+      "known": 0.9999999968201952,
+      "probability_moved": 0.00065636368985508,
+      "row": 3,
+      "supported": true,
+      "y": [
+        12,
+        1
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 303,
+      "joint_pick": 274,
+      "known": 0.9999999931606084,
+      "probability_moved": 0.01785688311182578,
+      "row": 4,
+      "supported": false,
+      "y": [
+        13,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 45,
+      "index": 303,
+      "joint_pick": 45,
+      "known": 0.9999999926385499,
+      "probability_moved": 0.0009798179972493168,
+      "row": 5,
+      "supported": true,
+      "y": [
+        2,
+        2
+      ]
+    },
+    {
+      "independent_pick": 49,
+      "index": 303,
+      "joint_pick": 49,
+      "known": 1.0000000005596423,
+      "probability_moved": 0.0012853561647967232,
+      "row": 6,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 304,
+      "joint_pick": 22,
+      "known": 0.9999999990092572,
+      "probability_moved": 0.010508839703344326,
+      "row": 0,
+      "supported": false,
+      "y": [
+        0,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 304,
+      "joint_pick": 22,
+      "known": 0.9999999969998802,
+      "probability_moved": 0.009908770223673728,
+      "row": 1,
+      "supported": true,
+      "y": [
+        12,
+        1
+      ]
+    },
+    {
+      "independent_pick": 132,
+      "index": 304,
+      "joint_pick": 132,
+      "known": 1.0000000064072396,
+      "probability_moved": 0.0002227275654812685,
+      "row": 2,
+      "supported": true,
+      "y": [
+        6,
+        6
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 304,
+      "joint_pick": 22,
+      "known": 1.0000000031186314,
+      "probability_moved": 0.0012829520252595316,
+      "row": 3,
+      "supported": true,
+      "y": [
+        1,
+        1
+      ]
+    },
+    {
+      "independent_pick": 6,
+      "index": 304,
+      "joint_pick": 6,
+      "known": 1.0000000077094124,
+      "probability_moved": 0.03907268437816688,
+      "row": 4,
+      "supported": false,
+      "y": [
+        12,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 137,
+      "index": 304,
+      "joint_pick": 137,
+      "known": 1.0000000101184316,
+      "probability_moved": 0.0003303779925808093,
+      "row": 5,
+      "supported": true,
+      "y": [
+        6,
+        1
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 305,
+      "joint_pick": 148,
+      "known": 0.9999999964242138,
+      "probability_moved": 0.001199962152242576,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        1
+      ]
+    },
+    {
+      "independent_pick": 63,
+      "index": 305,
+      "joint_pick": 63,
+      "known": 1.0000000030117917,
+      "probability_moved": 0.05901216486064008,
+      "row": 1,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 305,
+      "joint_pick": 33,
+      "known": 0.9999999968623854,
+      "probability_moved": 8.663594383094337e-07,
+      "row": 2,
+      "supported": true,
+      "y": [
+        1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 34,
+      "index": 305,
+      "joint_pick": 34,
+      "known": 1.000000002134281,
+      "probability_moved": 6.44339662809921e-05,
+      "row": 3,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 306,
+      "joint_pick": 148,
+      "known": 1.0000000013107333,
+      "probability_moved": 0.004105690475043739,
+      "row": 0,
+      "supported": true,
+      "y": [
+        7,
+        1
+      ]
+    },
+    {
+      "independent_pick": 159,
+      "index": 306,
+      "joint_pick": 159,
+      "known": 1.000000000918893,
+      "probability_moved": 0.003347415937167312,
+      "row": 1,
+      "supported": true,
+      "y": [
+        7,
+        12
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 306,
+      "joint_pick": 153,
+      "known": 1.0000000112270027,
+      "probability_moved": 0.003281871029905053,
+      "row": 2,
+      "supported": true,
+      "y": [
+        8,
+        1
+      ]
+    },
+    {
+      "independent_pick": 155,
+      "index": 306,
+      "joint_pick": 155,
+      "known": 0.9999999990589761,
+      "probability_moved": 0.0003423737068573211,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        8
+      ]
+    },
+    {
+      "independent_pick": 164,
+      "index": 306,
+      "joint_pick": 164,
+      "known": 1.0000000042685617,
+      "probability_moved": 0.00029048140915930343,
+      "row": 4,
+      "supported": true,
+      "y": [
+        7,
+        7
+      ]
+    },
+    {
+      "independent_pick": 164,
+      "index": 306,
+      "joint_pick": 164,
+      "known": 1.0000000163320997,
+      "probability_moved": 0.00021238640691653476,
+      "row": 5,
+      "supported": true,
+      "y": [
+        7,
+        7
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 307,
+      "joint_pick": 176,
+      "known": 0.9999999994324753,
+      "probability_moved": 0.011519812989663673,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        8
+      ]
+    },
+    {
+      "independent_pick": 63,
+      "index": 307,
+      "joint_pick": 63,
+      "known": 0.9999999975091972,
+      "probability_moved": 0.019255584542399506,
+      "row": 1,
+      "supported": false,
+      "y": [
+        6,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 134,
+      "index": 307,
+      "joint_pick": 134,
+      "known": 1.0000000023671114,
+      "probability_moved": 0.06254331076432745,
+      "row": 2,
+      "supported": true,
+      "y": [
+        6,
+        16
+      ]
+    },
+    {
+      "independent_pick": 134,
+      "index": 307,
+      "joint_pick": 134,
+      "known": 0.9999999904733461,
+      "probability_moved": 4.0855409007677296e-05,
+      "row": 3,
+      "supported": false,
+      "y": [
+        6,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 134,
+      "index": 307,
+      "joint_pick": 134,
+      "known": 1.000000001428513,
+      "probability_moved": 1.995012435462715e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        -1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 34,
+      "index": 308,
+      "joint_pick": 34,
+      "known": 0.9999999942980745,
+      "probability_moved": 4.251259813089912e-05,
+      "row": 0,
+      "supported": true,
+      "y": [
+        16,
+        0
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 308,
+      "joint_pick": 22,
+      "known": 0.9999999970536539,
+      "probability_moved": 0.013095616144031,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        16
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 308,
+      "joint_pick": 148,
+      "known": 1.0000000077022073,
+      "probability_moved": 0.00039428439106147537,
+      "row": 2,
+      "supported": true,
+      "y": [
+        8,
+        0
+      ]
+    },
+    {
+      "independent_pick": 273,
+      "index": 308,
+      "joint_pick": 273,
+      "known": 0.9999999928932084,
+      "probability_moved": 0.001965095893071193,
+      "row": 3,
+      "supported": true,
+      "y": [
+        7,
+        0
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 308,
+      "joint_pick": 274,
+      "known": 0.9999999956805065,
+      "probability_moved": 1.2435207872582197e-05,
+      "row": 4,
+      "supported": false,
+      "y": [
+        12,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 148,
+      "index": 308,
+      "joint_pick": 148,
+      "known": 0.9999999938857703,
+      "probability_moved": 0.00014690019938078238,
+      "row": 5,
+      "supported": true,
+      "y": [
+        17,
+        1
+      ]
+    },
+    {
+      "independent_pick": 274,
+      "index": 308,
+      "joint_pick": 274,
+      "known": 1.0000000034863963,
+      "probability_moved": 3.996248466387559e-06,
+      "row": 6,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 144,
+      "index": 309,
+      "joint_pick": 144,
+      "known": 0.9999999992554269,
+      "probability_moved": 0.013294149073582229,
+      "row": 0,
+      "supported": true,
+      "y": [
+        6,
+        12
+      ]
+    },
+    {
+      "independent_pick": 144,
+      "index": 309,
+      "joint_pick": 144,
+      "known": 0.9999999948763046,
+      "probability_moved": 0.0020690037371456074,
+      "row": 1,
+      "supported": false,
+      "y": [
+        -1,
+        18
+      ]
+    },
+    {
+      "independent_pick": 144,
+      "index": 309,
+      "joint_pick": 144,
+      "known": 1.0000000098140966,
+      "probability_moved": 3.321213217086613e-06,
+      "row": 2,
+      "supported": true,
+      "y": [
+        6,
+        2
+      ]
+    },
+    {
+      "independent_pick": 259,
+      "index": 309,
+      "joint_pick": 259,
+      "known": 1.0000000002744402,
+      "probability_moved": 3.306497567843504e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        17,
+        2
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 310,
+      "joint_pick": 66,
+      "known": 1.0000000091792933,
+      "probability_moved": 0.0032129899356289106,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        7
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 310,
+      "joint_pick": 66,
+      "known": 0.9999999993845753,
+      "probability_moved": 0.012521291825674831,
+      "row": 1,
+      "supported": true,
+      "y": [
+        2,
+        3
+      ]
+    },
+    {
+      "independent_pick": 66,
+      "index": 310,
+      "joint_pick": 66,
+      "known": 1.000000000143397,
+      "probability_moved": 0.004588959046507699,
+      "row": 2,
+      "supported": true,
+      "y": [
+        3,
+        3
+      ]
+    },
+    {
+      "independent_pick": 58,
+      "index": 310,
+      "joint_pick": 58,
+      "known": 1.0000000145550985,
+      "probability_moved": 0.01118706409362608,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 28,
+      "index": 310,
+      "joint_pick": 28,
+      "known": 1.0000000080326572,
+      "probability_moved": 1.1061729137126715e-06,
+      "row": 4,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 384,
+      "index": 311,
+      "joint_pick": 48,
+      "known": 1.0000000035065737,
+      "probability_moved": 0.02867230525122697,
+      "row": 0,
+      "supported": true,
+      "y": [
+        18,
+        6
+      ]
+    },
+    {
+      "independent_pick": 43,
+      "index": 311,
+      "joint_pick": 43,
+      "known": 1.0000000136910494,
+      "probability_moved": 0.008154965824147846,
+      "row": 1,
+      "supported": true,
+      "y": [
+        2,
+        18
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 311,
+      "joint_pick": 64,
+      "known": 0.9999999957628188,
+      "probability_moved": 0.0033509221209226682,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        1
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 311,
+      "joint_pick": 64,
+      "known": 0.9999999975773435,
+      "probability_moved": 0.01771981132322806,
+      "row": 3,
+      "supported": true,
+      "y": [
+        3,
+        1
+      ]
+    },
+    {
+      "independent_pick": 81,
+      "index": 311,
+      "joint_pick": 81,
+      "known": 0.9999999979871257,
+      "probability_moved": 0.005603341529169525,
+      "row": 4,
+      "supported": true,
+      "y": [
+        2,
+        1
+      ]
+    },
+    {
+      "independent_pick": 384,
+      "index": 311,
+      "joint_pick": 384,
+      "known": 0.999999994095532,
+      "probability_moved": 0.011538017094843667,
+      "row": 5,
+      "supported": false,
+      "y": [
+        -1,
+        6
+      ]
+    },
+    {
+      "independent_pick": 143,
+      "index": 311,
+      "joint_pick": 143,
+      "known": 0.9999999750064953,
+      "probability_moved": 1.8698663689165977e-06,
+      "row": 6,
+      "supported": true,
+      "y": [
+        6,
+        1
+      ]
+    },
+    {
+      "independent_pick": 338,
+      "index": 312,
+      "joint_pick": 338,
+      "known": 0.9999999986951783,
+      "probability_moved": 0.004660490393479823,
+      "row": 0,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 2,
+      "index": 312,
+      "joint_pick": 2,
+      "known": 0.9999999976334948,
+      "probability_moved": 0.0033363683205461904,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        2
+      ]
+    },
+    {
+      "independent_pick": 37,
+      "index": 312,
+      "joint_pick": 37,
+      "known": 1.0000000041460833,
+      "probability_moved": 0.01999493985981022,
+      "row": 2,
+      "supported": true,
+      "y": [
+        0,
+        12
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 312,
+      "joint_pick": 22,
+      "known": 1.0000000032625092,
+      "probability_moved": 0.002558880533044491,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        8
+      ]
+    },
+    {
+      "independent_pick": 344,
+      "index": 312,
+      "joint_pick": 344,
+      "known": 1.0000000006508998,
+      "probability_moved": 0.0008067329352955184,
+      "row": 4,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 378,
+      "index": 313,
+      "joint_pick": 378,
+      "known": 0.9999999977781043,
+      "probability_moved": 0.02579445080223604,
+      "row": 0,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 176,
+      "index": 313,
+      "joint_pick": 176,
+      "known": 1.0000000009054855,
+      "probability_moved": 0.0013136712322746591,
+      "row": 1,
+      "supported": true,
+      "y": [
+        8,
+        7
+      ]
+    },
+    {
+      "independent_pick": 244,
+      "index": 313,
+      "joint_pick": 244,
+      "known": 1.0000000033801868,
+      "probability_moved": 0.008388689882682841,
+      "row": 2,
+      "supported": false,
+      "y": [
+        -1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 34,
+      "index": 313,
+      "joint_pick": 34,
+      "known": 1.0000000006208816,
+      "probability_moved": 2.6944933878960808e-05,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 313,
+      "joint_pick": 33,
+      "known": 0.9999999987145808,
+      "probability_moved": 7.768499245720023e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        1,
+        7
+      ]
+    },
+    {
+      "independent_pick": 33,
+      "index": 313,
+      "joint_pick": 33,
+      "known": 1.0000000110145872,
+      "probability_moved": 0.00026490573724362396,
+      "row": 5,
+      "supported": false,
+      "y": [
+        -1,
+        12
+      ]
+    },
+    {
+      "independent_pick": 70,
+      "index": 314,
+      "joint_pick": 70,
+      "known": 1.0000000043874024,
+      "probability_moved": 0.012778047387550812,
+      "row": 0,
+      "supported": true,
+      "y": [
+        13,
+        2
+      ]
+    },
+    {
+      "independent_pick": 71,
+      "index": 314,
+      "joint_pick": 71,
+      "known": 1.00000000157389,
+      "probability_moved": 0.005316307738893387,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        18
+      ]
+    },
+    {
+      "independent_pick": 158,
+      "index": 314,
+      "joint_pick": 158,
+      "known": 0.9999999921486354,
+      "probability_moved": 7.940669685747306e-05,
+      "row": 2,
+      "supported": true,
+      "y": [
+        2,
+        11
+      ]
+    },
+    {
+      "independent_pick": 174,
+      "index": 314,
+      "joint_pick": 174,
+      "known": 1.0000000072322095,
+      "probability_moved": 0.00022270553676665761,
+      "row": 3,
+      "supported": false,
+      "y": [
+        8,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 150,
+      "index": 314,
+      "joint_pick": 150,
+      "known": 1.0000000020361322,
+      "probability_moved": 0.0007365596872601435,
+      "row": 4,
+      "supported": false,
+      "y": [
+        18,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 394,
+      "index": 315,
+      "joint_pick": 394,
+      "known": 0.9999999999627107,
+      "probability_moved": 0.015060080322642746,
+      "row": 0,
+      "supported": true,
+      "y": [
+        3,
+        0
+      ]
+    },
+    {
+      "independent_pick": 45,
+      "index": 315,
+      "joint_pick": 45,
+      "known": 0.9999999995681559,
+      "probability_moved": 0.01044107848698691,
+      "row": 1,
+      "supported": true,
+      "y": [
+        0,
+        0
+      ]
+    },
+    {
+      "independent_pick": 344,
+      "index": 315,
+      "joint_pick": 344,
+      "known": 1.0000000019181243,
+      "probability_moved": 0.003731671403963769,
+      "row": 2,
+      "supported": true,
+      "y": [
+        3,
+        16
+      ]
+    },
+    {
+      "independent_pick": 71,
+      "index": 315,
+      "joint_pick": 71,
+      "known": 0.9999999982749916,
+      "probability_moved": 0.0019416901136889901,
+      "row": 3,
+      "supported": true,
+      "y": [
+        11,
+        0
+      ]
+    },
+    {
+      "independent_pick": 65,
+      "index": 315,
+      "joint_pick": 65,
+      "known": 0.9999999986369708,
+      "probability_moved": 0.002334308343089534,
+      "row": 4,
+      "supported": true,
+      "y": [
+        11,
+        18
+      ]
+    },
+    {
+      "independent_pick": 79,
+      "index": 315,
+      "joint_pick": 79,
+      "known": 1.00000000052421,
+      "probability_moved": 0.00027275317687116527,
+      "row": 5,
+      "supported": true,
+      "y": [
+        3,
+        8
+      ]
+    },
+    {
+      "independent_pick": 71,
+      "index": 315,
+      "joint_pick": 71,
+      "known": 1.000000001244511,
+      "probability_moved": 0.0008045065915511214,
+      "row": 6,
+      "supported": false,
+      "y": [
+        3,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 44,
+      "index": 315,
+      "joint_pick": 44,
+      "known": 1.0000000047548383,
+      "probability_moved": 7.242492965669548e-05,
+      "row": 7,
+      "supported": true,
+      "y": [
+        12,
+        13
+      ]
+    },
+    {
+      "independent_pick": 286,
+      "index": 315,
+      "joint_pick": 286,
+      "known": 0.999999989787625,
+      "probability_moved": 4.6354997105992795e-05,
+      "row": 8,
+      "supported": true,
+      "y": [
+        13,
+        12
+      ]
+    },
+    {
+      "independent_pick": 242,
+      "index": 316,
+      "joint_pick": 242,
+      "known": 1.000000012825827,
+      "probability_moved": 0.0024862516358734443,
+      "row": 0,
+      "supported": false,
+      "y": [
+        -1,
+        11
+      ]
+    },
+    {
+      "independent_pick": 242,
+      "index": 316,
+      "joint_pick": 242,
+      "known": 1.0000000011307673,
+      "probability_moved": 0.002787416082613932,
+      "row": 1,
+      "supported": true,
+      "y": [
+        11,
+        11
+      ]
+    },
+    {
+      "independent_pick": 179,
+      "index": 316,
+      "joint_pick": 179,
+      "known": 1.000000001084724,
+      "probability_moved": 0.005051116127526333,
+      "row": 2,
+      "supported": true,
+      "y": [
+        3,
+        11
+      ]
+    },
+    {
+      "independent_pick": 74,
+      "index": 316,
+      "joint_pick": 74,
+      "known": 1.0000000116877823,
+      "probability_moved": 0.002352025997488653,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        16
+      ]
+    },
+    {
+      "independent_pick": 375,
+      "index": 317,
+      "joint_pick": 260,
+      "known": 0.9999999999805975,
+      "probability_moved": 0.02694596168977955,
+      "row": 0,
+      "supported": true,
+      "y": [
+        17,
+        8
+      ]
+    },
+    {
+      "independent_pick": 11,
+      "index": 317,
+      "joint_pick": 11,
+      "known": 0.9999999955892414,
+      "probability_moved": 0.1188603211514771,
+      "row": 1,
+      "supported": true,
+      "y": [
+        12,
+        8
+      ]
+    },
+    {
+      "independent_pick": 337,
+      "index": 317,
+      "joint_pick": 337,
+      "known": 0.9999999883154185,
+      "probability_moved": 4.6732172296238365e-06,
+      "row": 2,
+      "supported": true,
+      "y": [
+        11,
+        1
+      ]
+    },
+    {
+      "independent_pick": 64,
+      "index": 317,
+      "joint_pick": 64,
+      "known": 0.999999993354019,
+      "probability_moved": 6.366327480007315e-05,
+      "row": 3,
+      "supported": true,
+      "y": [
+        2,
+        1
+      ]
+    },
+    {
+      "independent_pick": 69,
+      "index": 318,
+      "joint_pick": 69,
+      "known": 0.999999998206249,
+      "probability_moved": 0.025790993129734048,
+      "row": 0,
+      "supported": false,
+      "y": [
+        16,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 318,
+      "joint_pick": 24,
+      "known": 0.9999999971581086,
+      "probability_moved": 0.011876969571147452,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        2
+      ]
+    },
+    {
+      "independent_pick": 24,
+      "index": 318,
+      "joint_pick": 24,
+      "known": 1.0000000011615007,
+      "probability_moved": 0.011167991192310978,
+      "row": 2,
+      "supported": true,
+      "y": [
+        7,
+        3
+      ]
+    },
+    {
+      "independent_pick": 150,
+      "index": 318,
+      "joint_pick": 150,
+      "known": 1.00000000280617,
+      "probability_moved": 0.004099268455668645,
+      "row": 3,
+      "supported": false,
+      "y": [
+        -1,
+        3
+      ]
+    },
+    {
+      "independent_pick": 150,
+      "index": 318,
+      "joint_pick": 150,
+      "known": 0.9999999987664219,
+      "probability_moved": 8.347090952612683e-05,
+      "row": 4,
+      "supported": true,
+      "y": [
+        8,
+        3
+      ]
+    },
+    {
+      "independent_pick": 149,
+      "index": 318,
+      "joint_pick": 149,
+      "known": 1.0000000217384226,
+      "probability_moved": 8.479451963172713e-06,
+      "row": 5,
+      "supported": false,
+      "y": [
+        2,
+        -1
+      ]
+    },
+    {
+      "independent_pick": 22,
+      "index": 319,
+      "joint_pick": 22,
+      "known": 1.0000000062815766,
+      "probability_moved": 0.033449696947681726,
+      "row": 0,
+      "supported": true,
+      "y": [
+        1,
+        13
+      ]
+    },
+    {
+      "independent_pick": 37,
+      "index": 319,
+      "joint_pick": 37,
+      "known": 0.9999999998823719,
+      "probability_moved": 0.014587214888674309,
+      "row": 1,
+      "supported": true,
+      "y": [
+        1,
+        0
+      ]
+    },
+    {
+      "independent_pick": 242,
+      "index": 319,
+      "joint_pick": 242,
+      "known": 0.9999999929059413,
+      "probability_moved": 0.018339454876753813,
+      "row": 2,
+      "supported": true,
+      "y": [
+        11,
+        3
+      ]
+    },
+    {
+      "independent_pick": 247,
+      "index": 319,
+      "joint_pick": 247,
+      "known": 1.0000000008687568,
+      "probability_moved": 0.00042659422410306144,
+      "row": 3,
+      "supported": true,
+      "y": [
+        8,
+        6
+      ]
+    },
+    {
+      "independent_pick": 243,
+      "index": 319,
+      "joint_pick": 243,
+      "known": 1.0000000037131636,
+      "probability_moved": 0.014008282423812891,
+      "row": 4,
+      "supported": true,
+      "y": [
+        11,
+        0
+      ]
+    },
+    {
+      "independent_pick": 249,
+      "index": 319,
+      "joint_pick": 249,
+      "known": 1.0000000066507355,
+      "probability_moved": 0.003343669153996935,
+      "row": 5,
+      "supported": true,
+      "y": [
+        11,
+        18
+      ]
+    },
+    {
+      "independent_pick": 247,
+      "index": 319,
+      "joint_pick": 247,
+      "known": 0.9999999972633304,
+      "probability_moved": 0.0001488614321890179,
+      "row": 6,
+      "supported": true,
+      "y": [
+        11,
+        16
+      ]
+    },
+    {
+      "independent_pick": 243,
+      "index": 319,
+      "joint_pick": 243,
+      "known": 0.9999999918218236,
+      "probability_moved": 1.5452479801908433e-06,
+      "row": 7,
+      "supported": true,
+      "y": [
+        8,
+        12
+      ]
+    },
+    {
+      "independent_pick": 153,
+      "index": 319,
+      "joint_pick": 153,
+      "known": 0.9999999957541754,
+      "probability_moved": 0.00017556163111044209,
+      "row": 8,
+      "supported": true,
+      "y": [
+        7,
+        6
+      ]
+    },
+    {
+      "independent_pick": 237,
+      "index": 319,
+      "joint_pick": 237,
+      "known": 0.999999992089215,
+      "probability_moved": 0.00028478083689761365,
+      "row": 9,
+      "supported": true,
+      "y": [
+        8,
+        6
+      ]
+    }
+  ],
+  "supported": 250
+}

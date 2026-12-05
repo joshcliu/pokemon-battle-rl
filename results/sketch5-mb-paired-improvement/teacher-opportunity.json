@@ -1,0 +1,64 @@
+{
+  "heldout": 48,
+  "training_target_recovery": [
+    {
+      "seed": 2,
+      "teacher_changed": 5,
+      "learner_changed": 3,
+      "learner_agreed_with_changed_teacher": 0
+    },
+    {
+      "seed": 3,
+      "teacher_changed": 7,
+      "learner_changed": 2,
+      "learner_agreed_with_changed_teacher": 0
+    },
+    {
+      "seed": 4,
+      "teacher_changed": 5,
+      "learner_changed": 1,
+      "learner_agreed_with_changed_teacher": 0
+    },
+    {
+      "seed": 5,
+      "teacher_changed": 14,
+      "learner_changed": 0,
+      "learner_agreed_with_changed_teacher": 0
+    }
+  ],
+  "heldout_teacher": {
+    "4": {
+      "change": 0.13955805759803921,
+      "gain": 0.05172104779411765,
+      "paired_95": [
+        0.011904871323529412,
+        0.10272321155024507
+      ]
+    },
+    "8": {
+      "change": 0.24070618872549018,
+      "gain": 0.06307215073529412,
+      "paired_95": [
+        0.008766831341911767,
+        0.1262952090992647
+      ]
+    },
+    "16": {
+      "change": 0.3068880208333333,
+      "gain": 0.08638020833333332,
+      "paired_95": [
+        0.024949678308823532,
+        0.1557873774509804
+      ]
+    },
+    "direct": {
+      "change": 0.5108072916666666,
+      "gain": 0.08806257659313725,
+      "paired_95": [
+        0.025772441789215686,
+        0.1577079312193627
+      ]
+    }
+  },
+  "note": "Four-draw teacher recovery is descriptive and uses the same labels that define the teacher. The concentration sweep selects with two deployed draws and scores on the other two, then reverses the split. No new policy was selected on these data."
+}

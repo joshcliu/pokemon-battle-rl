@@ -1,0 +1,31 @@
+{
+  "candidate": "bc-reply-search",
+  "split": "development",
+  "panel": "screen",
+  "seeds": [
+    2
+  ],
+  "opponents": {
+    "released-bc": {
+      "wins": 25,
+      "draws": 0,
+      "games": 32,
+      "score": 0.78125
+    },
+    "independent-ppo": {
+      "wins": 23,
+      "draws": 0,
+      "games": 32,
+      "score": 0.71875
+    },
+    "round2-reference": {
+      "wins": 24,
+      "draws": 0,
+      "games": 32,
+      "score": 0.75
+    }
+  },
+  "macro": 0.75,
+  "median_decision_s": 2.06370755500393,
+  "games": 96
+}

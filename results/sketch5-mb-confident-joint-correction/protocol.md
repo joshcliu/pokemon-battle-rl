@@ -1,0 +1,8 @@
+# Can terminal feedback correct joint moves when search prefers one pair strongly?
+
+A retrospective comparison on 64 held-out boards suggested more room to improve when the search score favored one move pair by a wider margin. To test transfer, use a fresh panel of 64 unordered roster pairs, played in both directions. Exclude all unordered pairs used in the prior 128- and 256-game panels, all fitting pairs, development rosters and final reserve rosters. Lock the pairs, seeds and model formula before playing a panel game.
+
+Use all eight matched terminal draws per command from the fitting portion of the existing four-command archive. Fit on positions whose margin exceeds the median of the 155 fitting boards. Compare the frozen incumbent, a learned sum of individual allied action values, and the same sum plus a learned partner interaction. Reuse the established ridge fitting procedure, transformer embeddings and 0.10 maximum absolute contribution per component. Apply the correction only to complete legal four-command rectangles with a margin above the fitting threshold inside the usual eight-move shortlist. The policy continues to use the same preview, eight worlds, three turns and opponent forecast. Forced replacements use the original actor.
+
+Use all four checkpoint seeds, both roster directions, five frozen opponents and the official opponent weights. Bootstrap whole reciprocal pairs within opponent. Advance the stronger correction only for a gain of at least one weighted point over the matched incumbent. Ties favor the additive rule. Keep the original 640-game league, 1,280-game confirmation and 70% thresholds. This is a fitted action-value improvement step using archived terminal rewards.
+

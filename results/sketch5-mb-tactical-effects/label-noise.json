@@ -1,0 +1,722 @@
+{
+  "validation48": {
+    "positions": 48,
+    "with_strict_comparisons": {
+      "champion-bc-reply": 14,
+      "champion-heuristic": 10,
+      "independent-ppo": 2,
+      "released-bc": 3,
+      "round2-reference": 2
+    },
+    "rankings": {
+      "independent_two_draw_teacher": 0.6527110890652557,
+      "tacticalterminal": 0.5500606261022928,
+      "tacticaleffects": 0.5526614858906526
+    },
+    "teacher_minus_effects": 0.1000496031746031,
+    "paired_95": [
+      -0.0011918774801587951,
+      0.20602963789682527
+    ],
+    "rows": [
+      {
+        "sim": 1595024048,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 1.0,
+          "tacticaleffects": 0.9166666666666666
+        }
+      },
+      {
+        "sim": 1595024056,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.7333333333333334,
+          "tacticalterminal": 0.645,
+          "tacticaleffects": 0.6866666666666666
+        }
+      },
+      {
+        "sim": 1595024064,
+        "op": "independent-ppo",
+        "scores": {}
+      },
+      {
+        "sim": 1595024072,
+        "op": "released-bc",
+        "scores": {}
+      },
+      {
+        "sim": 1595024088,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 1.0,
+          "tacticaleffects": 0.8333333333333334
+        }
+      },
+      {
+        "sim": 1595024096,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 1.0,
+          "tacticalterminal": 0.0625,
+          "tacticaleffects": 0.1875
+        }
+      },
+      {
+        "sim": 1595024104,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024120,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.8125,
+          "tacticaleffects": 0.9375
+        }
+      },
+      {
+        "sim": 1595024128,
+        "op": "round2-reference",
+        "scores": {}
+      },
+      {
+        "sim": 1595024136,
+        "op": "independent-ppo",
+        "scores": {
+          "independent_two_draw_teacher": 0.3666666666666666,
+          "tacticalterminal": 0.3625,
+          "tacticaleffects": 0.2708333333333333
+        }
+      },
+      {
+        "sim": 1595024144,
+        "op": "released-bc",
+        "scores": {}
+      },
+      {
+        "sim": 1595024152,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.8666666666666667,
+          "tacticalterminal": 0.22916666666666666,
+          "tacticaleffects": 0.2833333333333334
+        }
+      },
+      {
+        "sim": 1595024160,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.7666666666666667,
+          "tacticalterminal": 0.5555555555555557,
+          "tacticaleffects": 0.611111111111111
+        }
+      },
+      {
+        "sim": 1595024168,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.3333333333333333,
+          "tacticaleffects": 0.5
+        }
+      },
+      {
+        "sim": 1595024176,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.4375,
+          "tacticaleffects": 0.5625
+        }
+      },
+      {
+        "sim": 1595024184,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024192,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.6666666666666666,
+          "tacticaleffects": 0.6666666666666666
+        }
+      },
+      {
+        "sim": 1595024200,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.8333333333333334,
+          "tacticalterminal": 0.41250000000000003,
+          "tacticaleffects": 0.45625
+        }
+      },
+      {
+        "sim": 1595024208,
+        "op": "independent-ppo",
+        "scores": {}
+      },
+      {
+        "sim": 1595024224,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 1.0,
+          "tacticaleffects": 0.75
+        }
+      },
+      {
+        "sim": 1595024232,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.3333333333333333,
+          "tacticaleffects": 0.3333333333333333
+        }
+      },
+      {
+        "sim": 1595024240,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.26666666666666666,
+          "tacticalterminal": 0.7,
+          "tacticaleffects": 0.5083333333333333
+        }
+      },
+      {
+        "sim": 1595024248,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024256,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 1.0,
+          "tacticaleffects": 1.0
+        }
+      },
+      {
+        "sim": 1595024272,
+        "op": "round2-reference",
+        "scores": {}
+      },
+      {
+        "sim": 1595024280,
+        "op": "independent-ppo",
+        "scores": {}
+      },
+      {
+        "sim": 1595024288,
+        "op": "released-bc",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.4166666666666667,
+          "tacticaleffects": 0.5
+        }
+      },
+      {
+        "sim": 1595024296,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.8638888888888888,
+          "tacticalterminal": 0.7958333333333333,
+          "tacticaleffects": 0.7833333333333333
+        }
+      },
+      {
+        "sim": 1595024304,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024312,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024320,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 0.5,
+          "tacticaleffects": 0.41666666666666663
+        }
+      },
+      {
+        "sim": 1595024328,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.8638888888888889,
+          "tacticalterminal": 0.7916666666666666,
+          "tacticaleffects": 0.8458333333333332
+        }
+      },
+      {
+        "sim": 1595024344,
+        "op": "round2-reference",
+        "scores": {}
+      },
+      {
+        "sim": 1595024360,
+        "op": "released-bc",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.5,
+          "tacticaleffects": 0.5
+        }
+      },
+      {
+        "sim": 1595024368,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.725,
+          "tacticalterminal": 0.4055555555555556,
+          "tacticaleffects": 0.461111111111111
+        }
+      },
+      {
+        "sim": 1595024376,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.49999999999999994,
+          "tacticaleffects": 0.5833333333333334
+        }
+      },
+      {
+        "sim": 1595024392,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024400,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024408,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024424,
+        "op": "independent-ppo",
+        "scores": {
+          "independent_two_draw_teacher": 0.7083333333333334,
+          "tacticalterminal": 0.44027777777777777,
+          "tacticaleffects": 0.5270833333333333
+        }
+      },
+      {
+        "sim": 1595024472,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.3666666666666666,
+          "tacticalterminal": 0.6833333333333332,
+          "tacticaleffects": 0.7291666666666666
+        }
+      },
+      {
+        "sim": 1595024480,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 1.0,
+          "tacticalterminal": 0.3125,
+          "tacticaleffects": 0.1875
+        }
+      },
+      {
+        "sim": 1595024512,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 0.16666666666666666,
+          "tacticaleffects": 0.16666666666666666
+        }
+      },
+      {
+        "sim": 1595024520,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.25555555555555554,
+          "tacticalterminal": 0.5277777777777777,
+          "tacticaleffects": 0.5638888888888888
+        }
+      },
+      {
+        "sim": 1595024544,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 0.6666666666666666,
+          "tacticaleffects": 0.5833333333333333
+        }
+      },
+      {
+        "sim": 1595024576,
+        "op": "released-bc",
+        "scores": {
+          "independent_two_draw_teacher": 0.6305555555555555,
+          "tacticalterminal": 0.5138888888888888,
+          "tacticaleffects": 0.41805555555555546
+        }
+      },
+      {
+        "sim": 1595024584,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024592,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.395,
+          "tacticaleffects": 0.40499999999999997
+        }
+      }
+    ]
+  },
+  "validation40": {
+    "positions": 40,
+    "with_strict_comparisons": {
+      "champion-bc-reply": 8,
+      "champion-heuristic": 12,
+      "independent-ppo": 2,
+      "released-bc": 2,
+      "round2-reference": 4
+    },
+    "rankings": {
+      "independent_two_draw_teacher": 0.6214409722222223,
+      "tacticalterminal": 0.5020710358796296,
+      "tacticaleffects": 0.5291543692129629
+    },
+    "teacher_minus_effects": 0.0922866030092594,
+    "paired_95": [
+      -0.009445547598379563,
+      0.19581631582754622
+    ],
+    "rows": [
+      {
+        "sim": 1595024936,
+        "op": "released-bc",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 1.0,
+          "tacticaleffects": 1.0
+        }
+      },
+      {
+        "sim": 1595024864,
+        "op": "released-bc",
+        "scores": {}
+      },
+      {
+        "sim": 1595024720,
+        "op": "released-bc",
+        "scores": {
+          "independent_two_draw_teacher": 0.6333333333333333,
+          "tacticalterminal": 0.3354166666666667,
+          "tacticaleffects": 0.26458333333333334
+        }
+      },
+      {
+        "sim": 1595025008,
+        "op": "released-bc",
+        "scores": {}
+      },
+      {
+        "sim": 1595024640,
+        "op": "independent-ppo",
+        "scores": {}
+      },
+      {
+        "sim": 1595025000,
+        "op": "independent-ppo",
+        "scores": {
+          "independent_two_draw_teacher": 0.7555555555555555,
+          "tacticalterminal": 0.29444444444444445,
+          "tacticaleffects": 0.44861111111111107
+        }
+      },
+      {
+        "sim": 1595024856,
+        "op": "independent-ppo",
+        "scores": {
+          "independent_two_draw_teacher": 0.638888888888889,
+          "tacticalterminal": 0.5277777777777777,
+          "tacticaleffects": 0.611111111111111
+        }
+      },
+      {
+        "sim": 1595024712,
+        "op": "independent-ppo",
+        "scores": {}
+      },
+      {
+        "sim": 1595024416,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.8333333333333334,
+          "tacticaleffects": 0.8333333333333334
+        }
+      },
+      {
+        "sim": 1595024560,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.8666666666666667,
+          "tacticalterminal": 0.6625000000000001,
+          "tacticaleffects": 0.6625000000000001
+        }
+      },
+      {
+        "sim": 1595024848,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.16666666666666666,
+          "tacticaleffects": 0.5833333333333333
+        }
+      },
+      {
+        "sim": 1595024704,
+        "op": "round2-reference",
+        "scores": {
+          "independent_two_draw_teacher": 0.638888888888889,
+          "tacticalterminal": 0.5694444444444444,
+          "tacticaleffects": 0.5416666666666666
+        }
+      },
+      {
+        "sim": 1595024840,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.275,
+          "tacticalterminal": 0.41041666666666665,
+          "tacticaleffects": 0.34375
+        }
+      },
+      {
+        "sim": 1595024912,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.638888888888889,
+          "tacticalterminal": 0.18055555555555555,
+          "tacticaleffects": 0.1111111111111111
+        }
+      },
+      {
+        "sim": 1595024768,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.3666666666666666,
+          "tacticalterminal": 0.5,
+          "tacticaleffects": 0.5
+        }
+      },
+      {
+        "sim": 1595024968,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.0625,
+          "tacticaleffects": 0.4375
+        }
+      },
+      {
+        "sim": 1595024904,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024696,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.7083333333333334,
+          "tacticalterminal": 0.3513888888888889,
+          "tacticaleffects": 0.3513888888888889
+        }
+      },
+      {
+        "sim": 1595024616,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.49999999999999994,
+          "tacticaleffects": 0.4166666666666667
+        }
+      },
+      {
+        "sim": 1595024680,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.5,
+          "tacticaleffects": 0.5
+        }
+      },
+      {
+        "sim": 1595024760,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.25,
+          "tacticaleffects": 0.25
+        }
+      },
+      {
+        "sim": 1595024688,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024552,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.5,
+          "tacticaleffects": 0.6666666666666666
+        }
+      },
+      {
+        "sim": 1595024984,
+        "op": "champion-heuristic",
+        "scores": {}
+      },
+      {
+        "sim": 1595024824,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.8333333333333334,
+          "tacticaleffects": 0.6666666666666666
+        }
+      },
+      {
+        "sim": 1595024832,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.8972222222222221,
+          "tacticalterminal": 0.5375,
+          "tacticaleffects": 0.4416666666666667
+        }
+      },
+      {
+        "sim": 1595024976,
+        "op": "champion-heuristic",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 0.8125,
+          "tacticaleffects": 0.9375
+        }
+      },
+      {
+        "sim": 1595024600,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.0,
+          "tacticaleffects": 0.3333333333333333
+        }
+      },
+      {
+        "sim": 1595024744,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024944,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.25,
+          "tacticaleffects": 0.25
+        }
+      },
+      {
+        "sim": 1595024656,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024952,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024888,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.725,
+          "tacticalterminal": 0.8194444444444445,
+          "tacticaleffects": 0.7166666666666667
+        }
+      },
+      {
+        "sim": 1595024816,
+        "op": "champion-bc-reply",
+        "scores": {}
+      },
+      {
+        "sim": 1595024736,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.5,
+          "tacticalterminal": 0.6666666666666666,
+          "tacticaleffects": 0.4166666666666667
+        }
+      },
+      {
+        "sim": 1595024800,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.7902777777777777,
+          "tacticalterminal": 0.7722222222222221,
+          "tacticaleffects": 0.7993055555555554
+        }
+      },
+      {
+        "sim": 1595025016,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.9,
+          "tacticalterminal": 0.3125,
+          "tacticaleffects": 0.25
+        }
+      },
+      {
+        "sim": 1595024728,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.7902777777777779,
+          "tacticalterminal": 0.49652777777777773,
+          "tacticaleffects": 0.4791666666666667
+        }
+      },
+      {
+        "sim": 1595024664,
+        "op": "champion-bc-reply",
+        "scores": {
+          "independent_two_draw_teacher": 0.638888888888889,
+          "tacticalterminal": 0.7152777777777777,
+          "tacticaleffects": 0.8125
+        }
+      },
+      {
+        "sim": 1595024872,
+        "op": "champion-bc-reply",
+        "scores": {}
+      }
+    ]
+  }
+}

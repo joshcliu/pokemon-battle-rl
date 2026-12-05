@@ -1,0 +1,8 @@
+# Replicate the joint proposer and constrain the final decision
+
+On the first 128-game panel, the separately fitted proposer with the original search selector gained 2.19 weighted points, with an interval crossing zero. Adding the final chooser hurt both separately fitted and jointly fitted policies. This follow-up freezes all eight two-head checkpoints. Its 64 new reciprocal team pairs are drawn before any outcomes and exclude all panels used to choose this test.
+
+All four arms keep the 69.60% corrected simulator, native BC preview, fixed opponents, four checkpoint seeds, eight candidates, eight worlds and three turns. Compare the corrected incumbent with separate training used only for the two outside PPO slots, joint training used only for those slots, and the same jointly trained proposer with a constrained final chooser. In the last arm a proposed switch from the existing selector is accepted only when both orders were actually searched and the alternative is within 0.01 of the incumbent order's backed-up win estimate or better. Use the existing simulations. Missing comparisons keep the search decision. The margin is fixed ahead of play.
+
+The primary replication is separate proposer versus incumbent. The joint-versus-separate proposer contrast isolates how training changed candidate generation when the final policy is identical. The constrained-versus-proposer-only contrast measures the effect of limited final authority. The highest-scoring alternative needs a one-point gain over the corrected incumbent to advance to the original 640. A 70% weighted score there triggers the separate 1,280 games. All decisions use complete games from preview and original league weights.
+

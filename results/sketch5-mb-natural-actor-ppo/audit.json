@@ -1,0 +1,79 @@
+{
+  "budgets": {
+    "pairedreturnppo-2": {
+      "auxiliary": 1216,
+      "decisions": 1144,
+      "episodes": 128
+    },
+    "pairedreturnppo-3": {
+      "auxiliary": 1216,
+      "decisions": 1114,
+      "episodes": 128
+    },
+    "pairedreturnppo-4": {
+      "auxiliary": 1216,
+      "decisions": 1194,
+      "episodes": 128
+    },
+    "pairedreturnppo-5": {
+      "auxiliary": 1216,
+      "decisions": 1110,
+      "episodes": 128
+    },
+    "terminalbudgetppo-2": {
+      "auxiliary": 0,
+      "decisions": 11332,
+      "episodes": 1344
+    },
+    "terminalbudgetppo-3": {
+      "auxiliary": 0,
+      "decisions": 11575,
+      "episodes": 1344
+    },
+    "terminalbudgetppo-4": {
+      "auxiliary": 0,
+      "decisions": 11617,
+      "episodes": 1344
+    },
+    "terminalbudgetppo-5": {
+      "auxiliary": 0,
+      "decisions": 11577,
+      "episodes": 1344
+    },
+    "terminalshortppo-2": {
+      "auxiliary": 0,
+      "decisions": 1144,
+      "episodes": 128
+    },
+    "terminalshortppo-3": {
+      "auxiliary": 0,
+      "decisions": 1110,
+      "episodes": 128
+    },
+    "terminalshortppo-4": {
+      "auxiliary": 0,
+      "decisions": 1193,
+      "episodes": 128
+    },
+    "terminalshortppo-5": {
+      "auxiliary": 0,
+      "decisions": 1116,
+      "episodes": 128
+    }
+  },
+  "stages": {
+    "collect0": 0,
+    "collect1": 0,
+    "collect2": 0,
+    "collect3": 0,
+    "fit0": 0,
+    "fit1": 0,
+    "fit2": 0,
+    "fit3": 0,
+    "lock": 0,
+    "parity": 0,
+    "roots": 0,
+    "screen": 0,
+    "select": 0
+  }
+}

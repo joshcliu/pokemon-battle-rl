@@ -1,0 +1,102 @@
+{
+  "draws": {
+    "additive_vs_incumbent": {
+      "interval": [
+        0.0109375,
+        0.103125
+      ],
+      "value": 0.0546875
+    },
+    "different": {
+      "interval": [
+        0.11249999999999999,
+        0.23125
+      ],
+      "value": 0.16875
+    },
+    "free_vs_additive": {
+      "interval": [
+        -0.0203125,
+        0.018750000000000003
+      ],
+      "value": 0.0
+    },
+    "free_vs_incumbent": {
+      "interval": [
+        0.009375000000000001,
+        0.10625000000000001
+      ],
+      "value": 0.0546875
+    }
+  },
+  "duplicate_strata": 26,
+  "eligible": 521,
+  "example": {
+    "active": [
+      [
+        "Sneasler",
+        "Dragonite"
+      ],
+      [
+        "Milotic",
+        "Staraptor"
+      ]
+    ],
+    "foe": "MB562",
+    "index": 24,
+    "key": "1_3_7_0_5",
+    "lineups": [
+      "2634",
+      "4325"
+    ],
+    "op": "champion-bc-reply",
+    "orders": [
+      "move direclaw 1, move thunderbolt mega 1",
+      "move direclaw 1, move thunderbolt 2",
+      "move direclaw 2, move thunderbolt mega 1",
+      "move direclaw 2, move thunderbolt 2"
+    ],
+    "own": "MB352",
+    "repeated": true,
+    "request": 1,
+    "seat": "p1",
+    "seed": 5,
+    "sim": 1859271128,
+    "turn": 2,
+    "win_equivalents": [
+      [
+        3.0,
+        3.0
+      ],
+      [
+        1.0,
+        2.0
+      ],
+      [
+        2.0,
+        1.0
+      ],
+      [
+        2.0,
+        3.0
+      ]
+    ]
+  },
+  "requests": 1256,
+  "tactics": {
+    "random": {
+      "guard": 45,
+      "support": 37,
+      "switch": 14,
+      "target": 131
+    },
+    "targeted": {
+      "guard": 42,
+      "support": 39,
+      "switch": 10,
+      "target": 131
+    }
+  },
+  "training_rosters": 148,
+  "validation_rosters": 48
+}

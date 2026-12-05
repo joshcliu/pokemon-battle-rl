@@ -1,0 +1,8 @@
+# Does the best joint move depend on who plays the remaining turns?
+
+Use both routes of every matched fitting matchup where the mixed-collection assignment selected a challenger trajectory and the selected public observation differs between the incumbent and challenger routes. Select by public divergence before reading terminal returns. This diagnostic concerns the reachable positions where changing collection actually provided different observations.
+
+Replay the same four joint orders from each recorded decision. Match the native fours, prefix, simulator reseed, opponent, and opponent and policy random draws to the completed incumbent-continuation study. Change only the policy playing our later moves to the frozen direct-return joint actor that generated the challenger trajectories. Verify one incumbent reproduction before running the challenger branches. Instrument decisions made after the forced root choice.
+
+For each of six ways of dividing four draws into two selection draws and two independent scoring draws, select an order with incumbent or challenger continuation labels and score each selected order on the same remaining challenger-continuation draws. Average within board then within original matchup, then weight the five opponent strata by the frozen league weights. Report where the choices differ, differences in eventual wins and matchup-bootstrap uncertainty. Also report same-board terminal scores for the frozen choice, then how often the challenger actually changed a later decision. This is a fitting-roster diagnostic under the measured continuations. The frozen full-game development and confirmation thresholds are unchanged.
+

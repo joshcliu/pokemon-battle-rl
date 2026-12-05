@@ -1,0 +1,8 @@
+# Reconciling learned opponent replies with public move restrictions
+
+Ninety-six of the 274 fitting rosters carry Choice Scarf and 66 carry Encore. The deployed planner reconstructs each Pokémon's last move but drops both move-lock conditions when it clones a battle. Check the resulting move request directly against running native Showdown battles. Candidate forecasts may use public switch, move and item events, the open team sheet and publicly active Encore. The opposing player's private request is unavailable to every policy. The normal PPO joint proposer and final search selector stay frozen.
+
+Compare the 70.59% development reference, public Choice lock only, public Encore only and both together. Each alternative adds the native condition to the active simulated Pokémon and applies its native request restriction. Keep the archived search champions and all other characteristics of the benchmark unchanged. On eligible learner-side requests log whether an inferred restriction agrees with the engine's actual legal moves. Report the exposure count, mismatches and fallback-to-Struggle cases.
+
+Lock 64 fresh validation roster pairs in both directions, then score each arm from native preview through battle end. Require the native probe to pass before launching candidate games. If a kind of public move lock excludes a legal native move in the primary learner-side diagnostic, its variants are ineligible for promotion. The eligible best alternative must beat the unchanged proposer by one weighted percentage point on the new panel before playing the original 640. Seventy percent on the 640 triggers the 1,280-game check with identical checkpoints. No scoring uses self-selected opponent matchups.
+

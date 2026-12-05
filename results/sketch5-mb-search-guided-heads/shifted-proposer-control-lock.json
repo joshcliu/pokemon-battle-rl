@@ -1,0 +1,30 @@
+{
+  "games": 1280,
+  "joint": "jointproposerwithsearch",
+  "reason": "Secondary comparison after the separate proposer scored higher on another 256 validation games. Reuse the jointly trained player and both 640-game score sets. The original study nomination and primary confirmation remain fixed.",
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "separate": "replicatedseparateproposer",
+  "shifts": [
+    5,
+    9
+  ],
+  "versions": {
+    "results/sketch5-mb-search-guided-heads/proposer-credit-lock.json": "03fd8eb497fa1f4601d0d5fa382860c614a0477b4b98970965731011914989b3",
+    "results/sketch5-mb-search-guided-heads/proposer-credit.json": "d7d23afd73b8a1a2661e295871d0790e396ff3a4975045bc21bddfb4c9b4e2b0",
+    "results/sketch5-mb-search-guided-heads/verified.json": "73077d977020c36500f9c77754d57b793810f270d0343c3169278c1441d0db13",
+    "results/sketch5-mb-search-guided-heads/versions/jointproposerwithsearch-2.json": "64ca2b7088a03a350606655de707b7b4382c3b7f5c09ed8f0330d8ccaac6b0dd",
+    "results/sketch5-mb-search-guided-heads/versions/jointproposerwithsearch-3.json": "898f8d4829b886de5f801450503fdf8793200c57e803f8f45258aa9a2337e182",
+    "results/sketch5-mb-search-guided-heads/versions/jointproposerwithsearch-4.json": "7ed21a0caf122174b3ad725851d5194795d777c7192c2919c06d881e04ee8c94",
+    "results/sketch5-mb-search-guided-heads/versions/jointproposerwithsearch-5.json": "8f848f88ca26f86083aa0e0d0043886071ede51b1a0c3605342d1bd626a0eb6a",
+    "results/sketch5-mb-search-guided-heads/versions/replicatedseparateproposer-2.json": "14cd6a797d1350e8d4adf790d9ae61b8cbb27c8ac971678053f46441c53044cc",
+    "results/sketch5-mb-search-guided-heads/versions/replicatedseparateproposer-3.json": "b1bbc531b7ef4065727c424f0ba7d2245c6d5c009139f08f4b94e8144a5d093c",
+    "results/sketch5-mb-search-guided-heads/versions/replicatedseparateproposer-4.json": "a56c5fb03f7e4d0f1b7aee22a0feec0d19f271ad0f66aff6580f57f9f2ea6aee",
+    "results/sketch5-mb-search-guided-heads/versions/replicatedseparateproposer-5.json": "b72f508a8c85740c6865c3b970abc681c3242e8972f98e3c2bcc423510dc029a",
+    "scripts/compare_mb_guided_training_shift.py": "9768da126c9c1edc5391922dd7b9257083bb314d72637cade46028249288191c"
+  }
+}

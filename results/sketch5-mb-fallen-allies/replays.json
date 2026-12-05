@@ -1,0 +1,133 @@
+{
+  "examples": [
+    {
+      "corrected": {
+        "action": [
+          11,
+          3
+        ],
+        "active": [
+          "Dragalge",
+          "Sinistcha",
+          "Kangaskhan",
+          "Vileplume"
+        ],
+        "digest": "efb0b16e7454684da1047c7727e90be4b6bc16e74e2deb6127be5f3c4cbefcb5",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move dracometeor 2, switch Incineroar",
+        "step": 3,
+        "turn": 4
+      },
+      "digests": [
+        "142f9824f277953619590af7f94fdab8acf27a03e4b3e8ca63d38ce3e80994da",
+        "a354279960fa28247b759391f894567f6094330640282ba5e4a6695102559bfc"
+      ],
+      "fixture": {
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+        "lineup": "3124",
+        "op": "released-bc",
+        "opp_lineup": "2615",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+        "seat": "p2",
+        "seed": 2,
+        "sim": 1840730037
+      },
+      "original": {
+        "action": [
+          10,
+          14
+        ],
+        "active": [
+          "Dragalge",
+          "Sinistcha",
+          "Kangaskhan",
+          "Vileplume"
+        ],
+        "digest": "efb0b16e7454684da1047c7727e90be4b6bc16e74e2deb6127be5f3c4cbefcb5",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move dracometeor 1, move lifedew",
+        "step": 3,
+        "turn": 4
+      },
+      "score": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "corrected": {
+        "action": [
+          11,
+          16
+        ],
+        "active": [
+          "Basculegion",
+          "Garchomp",
+          "Sinistcha",
+          "Mawile"
+        ],
+        "digest": "13c05ece8b737273e89ad719c5ce45691bb3392cb51f2194a18d25761f2b06b3",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move liquidation 2, move stompingtantrum 2",
+        "step": 1,
+        "turn": 2
+      },
+      "digests": [
+        "20b5789840420ec6c7051b1f0d0a763828289670d70b862ef13f493d749fe04b",
+        "63b37ce77c8c0865ebfe732e94cd0620be48829d2687d5abc89cdd62f51ec777"
+      ],
+      "fixture": {
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+        "lineup": "6534",
+        "op": "champion-bc-reply",
+        "opp_lineup": "4136",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+        "seat": "p1",
+        "seed": 2,
+        "sim": 1840730482
+      },
+      "original": {
+        "action": [
+          24,
+          16
+        ],
+        "active": [
+          "Basculegion",
+          "Garchomp",
+          "Sinistcha",
+          "Mawile"
+        ],
+        "digest": "13c05ece8b737273e89ad719c5ce45691bb3392cb51f2194a18d25761f2b06b3",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move protect, move stompingtantrum 2",
+        "step": 1,
+        "turn": 2
+      },
+      "score": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "identical": [
+    66,
+    66,
+    66,
+    66
+  ],
+  "no_exposure": 66
+}

@@ -1,0 +1,8536 @@
+{
+  "files": {
+    "results/sketch5-mb-natural-actor-ppo/inputs.json": "77b468aaf97f26ecbb11d47421303119a7a14f44725fd70ab38ff94fb07096a7",
+    "results/sketch5-mb-ppo-shortlist/inputs.json": "c2c65c4973c765e39b835f7bbff35484661c68205e801620b7dd4bfe5e56006a",
+    "results/sketch5-mb-ppo-step-size/protocol.md": "fc3c7857d88425cd3a2748dad64d19e35bac5ab0fa45fdadec52051fbe9db4ad",
+    "scripts/mb_ppo_update_scale.py": "0a65e1b8738c63a4ac8619089ec6a61f62e1c24af0de9fedc4cf391def1fdcaf"
+  },
+  "scales": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "schedule": {
+    "2": [
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 131,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 116,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 66,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 241,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 157,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 285,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 157,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 223,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 26,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 210,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 250,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 62,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 42,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 223,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 89,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 233,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 103,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 129,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 39,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 156,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 156,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 186,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 125,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 278,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 220,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 247,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 278,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 187,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 61,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 266,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 284,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 111,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 125,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 130,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 25,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 105,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 17,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 203,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 33,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 134,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 131,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 212,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 17,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 242,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 23,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 165,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 12,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 242,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 260,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 102,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 165,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 147,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 23,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 60,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 106,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 103,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 186,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 33,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 122,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 283,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 51,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 185,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 220,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 204,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 282,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 122,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 60,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 133,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 89,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 273,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 187,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 202,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 174,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 247,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 140,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 197,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 211,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 22,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 204,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 140,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 97,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 15,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 69,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 53,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 249,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 241,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 142,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 238,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 66,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 67,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 285,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 185,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 53,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 124,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 26,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 93,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 151,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 134,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 57,
+        "key": "9",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 123,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 12,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 121,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 210,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 233,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 174,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 61,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 283,
+        "key": "10",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 51,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 123,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 284,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 269,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 246,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 269,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 222,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 57,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 4,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 116,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 133,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 175,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 222,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 255,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 142,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 167,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 238,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 114,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 42,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 203,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 124,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 206,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 106,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 121,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 246,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 114,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 231,
+        "key": "4",
+        "op": "champion-bc-reply"
+      }
+    ],
+    "3": [
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 223,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 269,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 242,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 204,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 165,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 124,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 222,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 186,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 249,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 269,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 285,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 203,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 142,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 23,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 25,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 133,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 142,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 175,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 123,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 186,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 233,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 185,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 273,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 69,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 206,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 246,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 4,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 202,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 103,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 283,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 246,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 147,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 125,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 151,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 66,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 33,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 17,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 89,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 247,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 133,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 105,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 57,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 61,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 167,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 61,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 156,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 41,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 53,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 255,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 122,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 157,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 15,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 116,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 12,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 212,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 204,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 260,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 12,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 187,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 165,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 220,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 134,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 4,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 102,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 285,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 42,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 106,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 185,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 17,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 238,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 241,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 197,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 53,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 122,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 140,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 284,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 156,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 278,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 97,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 202,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 283,
+        "key": "10",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 93,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 51,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 131,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 51,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 66,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 130,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 39,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 89,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 220,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 157,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 250,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 116,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 210,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 233,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 187,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 231,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 212,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 131,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 57,
+        "key": "9",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 26,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 241,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 284,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 222,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 247,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 210,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 23,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 242,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 123,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 278,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 60,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 174,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 203,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 129,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 266,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 140,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 114,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 211,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 60,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 134,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 26,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 125,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 124,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 282,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 114,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 106,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 258,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 174,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 42,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 121,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 33,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 223,
+        "key": "3",
+        "op": "champion-bc-reply"
+      }
+    ],
+    "4": [
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 269,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 116,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 204,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 121,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 106,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 33,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 142,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 103,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 134,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 246,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 42,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 102,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 233,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 22,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 250,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 25,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 206,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 133,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 41,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 186,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 61,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 129,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 211,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 62,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 151,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 142,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 179,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 15,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 174,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 131,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 53,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 116,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 260,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 156,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 39,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 23,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 284,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 66,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 231,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 179,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 247,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 203,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 223,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 133,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 12,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 115,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 147,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 210,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 242,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 174,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 186,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 125,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 187,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 241,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 212,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 241,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 197,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "index": 60,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 210,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 220,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 266,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 125,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 114,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 130,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 238,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 134,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 165,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 26,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 222,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 105,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 233,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 4,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 242,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 42,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 202,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 278,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 26,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 33,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 57,
+        "key": "9",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 185,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 97,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 283,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 103,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 238,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 124,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 57,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 123,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 61,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 213,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 220,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 138,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 69,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 202,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 60,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 269,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 175,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 114,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 278,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 203,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 285,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 247,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 17,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 66,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 282,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 212,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 121,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 246,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 51,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 124,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 89,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 156,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 223,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 4,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 106,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 122,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 17,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 285,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 140,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 157,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 123,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 222,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 165,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 93,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 273,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 187,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 284,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 23,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 51,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 140,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 53,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 167,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 255,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 249,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 283,
+        "key": "10",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 204,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 89,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 157,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 12,
+        "key": "6",
+        "op": "champion-heuristic"
+      }
+    ],
+    "5": [
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 4,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 23,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 223,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 124,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 273,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 233,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 138,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 242,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 121,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 142,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 213,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 249,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 266,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 268,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 69,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 204,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 213,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 33,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 238,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 23,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 115,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 41,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 186,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 17,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 125,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 121,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 42,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 282,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 53,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 186,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 142,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 220,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 60,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 278,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 204,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 247,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 283,
+        "key": "10",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 123,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 62,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 285,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 187,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 103,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 93,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 122,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 268,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 220,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 157,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 278,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 12,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 60,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 231,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 223,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 206,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 129,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 42,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 106,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 197,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 15,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 210,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 255,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 111,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 140,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 202,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 241,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 33,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 57,
+        "key": "9",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 165,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 175,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 134,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 174,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 151,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 185,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 246,
+        "key": "8",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 57,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 241,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 222,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 26,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 269,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 130,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 222,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 114,
+        "key": "7",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 212,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 238,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 125,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 147,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 66,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 114,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 25,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 61,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 203,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 174,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 247,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 66,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 246,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 211,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 285,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 17,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "index": 89,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 102,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 187,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 140,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 210,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "index": 260,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 97,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 138,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 284,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 103,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 134,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 131,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 12,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 185,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 233,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 242,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 165,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 106,
+        "key": "0",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 67,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 122,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "index": 133,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 203,
+        "key": "7",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 22,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 53,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 67,
+        "key": "0",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "index": 156,
+        "key": "6",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 212,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 124,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 156,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": true,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "index": 167,
+        "key": "2",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 39,
+        "key": "4",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 202,
+        "key": "3",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ],
+        "index": 284,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 89,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "1",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 51,
+        "key": "3",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 61,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "index": 51,
+        "key": "6",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 111,
+        "key": "5",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 116,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 123,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "index": 250,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "index": 133,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 269,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "index": 116,
+        "key": "4",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "index": 26,
+        "key": "5",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 179,
+        "key": "2",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "index": 258,
+        "key": "8",
+        "op": "champion-bc-reply"
+      },
+      {
+        "check": false,
+        "draws": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "index": 283,
+        "key": "1",
+        "op": "champion-heuristic"
+      },
+      {
+        "check": false,
+        "draws": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "index": 105,
+        "key": "7",
+        "op": "champion-bc-reply"
+      }
+    ]
+  }
+}

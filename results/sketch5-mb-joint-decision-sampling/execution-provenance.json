@@ -1,0 +1,7 @@
+{
+  "archive": "runs/sketch5-mb-joint-decision-sampling/original-replay-source.py",
+  "executed": "c45849ee3637cd4400b3341e652fb2172fea9ca02a731b5597e38d2fc47ca4af",
+  "modified_function": "replay",
+  "original": "7446852220d509e03278baa2dc250031f1306a46745ddc338d0624fbdc30dda7",
+  "reason": "Replay uses the original on-policy actor, RNG and ordering for every search call. The previous independent reconstruction diverged on the eight released-BC games. Sampling rule, target computation, and schedules remain locked."
+}

@@ -1,0 +1,5 @@
+# Does the PPO actor use the current opponent forecast?
+
+The belief-PPO checkpoint qualified for the development league on the 128-game selection panel. This follow-up replays those same openings to test the mechanism of the selected policy. Preserve its trained shared encoder, learned value and policy heads, eight candidate actions, incumbent search, lineups, seeds and weights. Compare the original state-specific 64-dimensional reply embedding with two interventions at the actor input. Replace it with zero, or replace it with the same checkpoint’s mean reply embedding over the 1,806 public forecast fitting positions. The latter keeps a typical embedding magnitude while removing information about the current board.
+
+Run the two interventions from native BC preview on all 128 fixtures. Reuse the verified original results. Compare paired weighted wins, changed full transcripts and reversals in both directions. This is a post-selection diagnostic of the executed policy. It does not test the causal effect of the auxiliary loss during training. It cannot promote a new league submission.

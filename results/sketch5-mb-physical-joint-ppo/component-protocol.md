@@ -1,0 +1,6 @@
+# What changed the full-game score when PPO learned probabilities over physical orders?
+
+This is a diagnostic specified after the three primary scores were available. Freeze the physical-order PPO weights and replay the same 256-game selection matrix. Cross the original and learned shortlist proposer with the original and learned final chooser. Reuse the original/original and learned/learned game records. Evaluate the two mixed pairs at the same native preview and eight-candidate, eight-world, three-turn search budget. Report paired effects of each learned component, their interaction and separate champion results.
+
+Independently, replay every baseline-versus-physical fixture with a changed native transcript, verify both original hashes and find the first different submitted joint order on an identical public board. Force only that one order into the ordinary policy's replay and return control to ordinary search for the rest of the game. Identical transcripts contribute their original result. Compare this one-turn intervention with ordinary and sustained learned play on all 256 fixtures using the same weighted paired bootstrap. The extra replay computations diagnose the frozen system offline. No candidate from this post-result analysis may advance on this panel.
+

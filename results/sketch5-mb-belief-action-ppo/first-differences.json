@@ -1,0 +1,491 @@
+{
+  "cases": [
+    {
+      "available_examples": 14,
+      "fixture": {
+        "digests": [
+          "2a8a794776be2e19c94ff3f30bb599eca15771490afc9187e456074a122f6e4c",
+          "2a8a794776be2e19c94ff3f30bb599eca15771490afc9187e456074a122f6e4c",
+          "2a8a794776be2e19c94ff3f30bb599eca15771490afc9187e456074a122f6e4c",
+          "1e297f6e2056a9dbbc77bca512c77a628113155c81d0043b3460d3855da83a7f",
+          "2a8a794776be2e19c94ff3f30bb599eca15771490afc9187e456074a122f6e4c",
+          "98e58cd2632977398d55525488186024904b4416e147c04cc233734f53ca8c56"
+        ],
+        "direction": 0,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+        "index": 6,
+        "lineup": "6324",
+        "op": "champion-heuristic",
+        "opp_lineup": "2314",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB319.txt",
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "seat": "p1",
+        "seed": 2,
+        "sim": 1456600258,
+        "source": 400000
+      },
+      "kind": "gain",
+      "paired": {
+        "arm": "pairedbeliefactionppo",
+        "decisions": [
+          {
+            "command": "move sludgebomb 1, move fakeout mega 2",
+            "forced": false,
+            "observation": "b22c522ed0c9d7741bc0c612ac3d92b841288c44fa4c6b9f43da9f7d5e326971",
+            "opponent_public_events": [
+              "|switch|p2a: Sinistcha|Sinistcha, L50|100/100",
+              "|cant|p2b: Incineroar|flinch"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move sludgebomb 1, move closecombat 1",
+            "forced": false,
+            "observation": "76e28a7a486d4eb12c4c0b0c07a40b79a112763da622f6999ab5f39503145201",
+            "opponent_public_events": [
+              "|switch|p2b: Dragalge|Dragalge, L50, M|100/100",
+              "|faint|p2a: Sinistcha",
+              "|switch|p2a: Incineroar|Incineroar, L50, F|87/100"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move spikyshield, switch Sylveon",
+            "forced": false,
+            "observation": "b6386dc05483fddd29d5ebcd22905e6c4371f436a5f64e08dd31eebe3f424027",
+            "opponent_public_events": [
+              "|move|p2a: Incineroar|Fake Out|p1a: Glimmora",
+              "|move|p2b: Dragalge|Draco Meteor|p1b: Sylveon"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "move earthpower 1, move hypervoice",
+            "forced": false,
+            "observation": "3d5b949fa6657d13fbd8eca4c1c04d15b0149cc4790fafc411088d2a9ff524c8",
+            "opponent_public_events": [
+              "|move|p2a: Incineroar|Flare Blitz|p1a: Glimmora",
+              "|faint|p2a: Incineroar",
+              "|move|p2b: Dragalge|Sludge Bomb|p1b: Sylveon"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "pass, switch Lopunny",
+            "forced": true,
+            "observation": "567b005b30a96f3f133475725ede2329db36e63e26e7d90dcea98f699b5522c9",
+            "opponent_public_events": [
+              "|switch|p2a: Grimmsnarl|Grimmsnarl, L50, M|100/100"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move sludgebomb 1, move fakeout 1",
+            "forced": false,
+            "observation": "2a3c1d3c368d29643bf708f74f5c045234b5bde1c1bb183eb0f354776cc03a32",
+            "opponent_public_events": [
+              "|faint|p2a: Grimmsnarl",
+              "|move|p2b: Dragalge|Draco Meteor|p1a: Glimmora|[miss]"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move earthpower 2, move closecombat 2",
+            "forced": false,
+            "observation": "2091b0188b29a84277e9d6e4c9f7f8d2242fbcf291306fdd009da7b4c5194b94",
+            "opponent_public_events": [
+              "|faint|p2b: Dragalge"
+            ],
+            "turn": 6
+          }
+        ],
+        "digest": "1e297f6e2056a9dbbc77bca512c77a628113155c81d0043b3460d3855da83a7f",
+        "score": 1.0
+      },
+      "reason": "different_command",
+      "shared_actions": 0,
+      "terminal": {
+        "arm": "searchterminalppo",
+        "decisions": [
+          {
+            "command": "move powergem 2, move fakeout mega 2",
+            "forced": false,
+            "observation": "b22c522ed0c9d7741bc0c612ac3d92b841288c44fa4c6b9f43da9f7d5e326971",
+            "opponent_public_events": [
+              "|switch|p2a: Sinistcha|Sinistcha, L50|100/100",
+              "|cant|p2b: Incineroar|flinch"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move sludgebomb 1, move closecombat 2",
+            "forced": false,
+            "observation": "890c3d614e7ad8d61e1f63feb0a166c72edd7e78bfd367a365727de6406c2168",
+            "opponent_public_events": [
+              "|switch|p2b: Dragalge|Dragalge, L50, M|100/100",
+              "|move|p2a: Sinistcha|Trick Room|p2a: Sinistcha"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move spikyshield, switch Sylveon",
+            "forced": false,
+            "observation": "1bd11d1b011b2d967dc9730fbdb252841dc7d955e676ec7198677f563ce92662",
+            "opponent_public_events": [
+              "|move|p2b: Dragalge|Draco Meteor|p1a: Glimmora",
+              "|move|p2a: Sinistcha|Matcha Gotcha|p1a: Glimmora|[spread] p1b"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "move sludgebomb 1, move protect",
+            "forced": false,
+            "observation": "f9fc98a980ebe89c60ae548ec01c211ceb7b50a9b0a9b87069fa5247955b4e93",
+            "opponent_public_events": [
+              "|move|p2b: Dragalge|Sludge Bomb|p1b: Sylveon",
+              "|move|p2a: Sinistcha|Matcha Gotcha|p1a: Glimmora|[spread] p1a"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move sludgebomb 1, move hypervoice",
+            "forced": false,
+            "observation": "7d44e89b155a5bf62caebde6ba753b5ff45b999861b41460b6c48d85151b32d7",
+            "opponent_public_events": [
+              "|move|p2b: Dragalge|Sludge Bomb|p1b: Sylveon",
+              "|move|p2a: Sinistcha|Matcha Gotcha|p1a: Glimmora"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "pass, switch Lopunny",
+            "forced": true,
+            "observation": "adb1070198f3765386ab95a5e68d6aa766c123b08cb2839e14baf2fe69cc0dc2",
+            "opponent_public_events": [],
+            "turn": 5
+          },
+          {
+            "command": "move powergem 1, move fakeout 1",
+            "forced": false,
+            "observation": "7d54623cdd1afc0e921897e2308b40c96071cfbf1817902a670a009c9cb4ca22",
+            "opponent_public_events": [
+              "|move|p2b: Dragalge|Draco Meteor|p1b: Lopunny",
+              "|cant|p2a: Sinistcha|flinch",
+              "|faint|p2a: Sinistcha",
+              "|switch|p2a: Grimmsnarl|Grimmsnarl, L50, M|100/100"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move sludgebomb 1, move closecombat 1",
+            "forced": false,
+            "observation": "8634fa7a713091359cd2a34d84a1b98cdaef8d7a55d7c6f35c2bbb946ca55a80",
+            "opponent_public_events": [
+              "|faint|p2a: Grimmsnarl",
+              "|move|p2b: Dragalge|Draco Meteor|p1a: Glimmora"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "switch Ninetales, pass",
+            "forced": true,
+            "observation": "d659eeef85b40a74ab665e1155dd68471da1b3f9916ad91bf51a43dcb11db824",
+            "opponent_public_events": [
+              "|switch|p2a: Incineroar|Incineroar, L50, F|43/100"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move blizzard, move closecombat 1",
+            "forced": false,
+            "observation": "2318f151c7d95e72937ede730f27aa47a94cdf9cfa1d59205fdd9ee1d4cc8b17",
+            "opponent_public_events": [
+              "|move|p2a: Incineroar|Fake Out|p1b: Lopunny",
+              "|move|p2b: Dragalge|Sludge Bomb|p1a: Ninetales"
+            ],
+            "turn": 8
+          },
+          {
+            "command": "move blizzard, pass",
+            "forced": false,
+            "observation": "6862a42f5d260ffd0b3ac2c01c3dab8a52e18fb4702fd20f366f4b02e64d4ee6",
+            "opponent_public_events": [
+              "|move|p2b: Dragalge|Protect|p2b: Dragalge",
+              "|move|p2a: Incineroar|Flare Blitz|p1a: Ninetales"
+            ],
+            "turn": 9
+          }
+        ],
+        "digest": "2a8a794776be2e19c94ff3f30bb599eca15771490afc9187e456074a122f6e4c",
+        "score": 0.0
+      }
+    },
+    {
+      "available_examples": 14,
+      "fixture": {
+        "digests": [
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "d61699a341ce10ef82dc833d5ff16df9a2294177233d217e63440b2396838869",
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "7232f2fd7acea5482af4ec5c304bb72180737ea119ba33a987ab2433450d5fff",
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "7232f2fd7acea5482af4ec5c304bb72180737ea119ba33a987ab2433450d5fff"
+        ],
+        "direction": 0,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+        "index": 2,
+        "lineup": "4213",
+        "op": "independent-ppo",
+        "opp_lineup": "4325",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+        "scores": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seat": "p1",
+        "seed": 2,
+        "sim": 1456600086,
+        "source": 400096
+      },
+      "kind": "loss",
+      "paired": {
+        "arm": "pairedbeliefactionppo",
+        "decisions": [
+          {
+            "command": "move flipturn 2, move heatwave mega",
+            "forced": false,
+            "observation": "08fd1ca736d7948dd5f431926a332f261c8daec0d06c31b343f3c16a27189c30",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Spiky Shield|p2b: Glimmora",
+              "|move|p2a: Kingambit|Sucker Punch|p1a: Basculegion",
+              "|faint|p2a: Kingambit"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "switch Incineroar, pass",
+            "forced": true,
+            "observation": "deb35b21540496ed4f987ecd89ead5ee74c16203df3f37362035a146d3056e31",
+            "opponent_public_events": [
+              "|switch|p2a: Whimsicott|Whimsicott, L50, F|100/100"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move fakeout 2, move heatwave",
+            "forced": false,
+            "observation": "6bb784bc06462cffb7b3783072fbc4044d89af5d692aa103b302407ca962ac49",
+            "opponent_public_events": [
+              "|move|p2a: Whimsicott|Moonblast|p1a: Incineroar",
+              "|faint|p2a: Whimsicott",
+              "|cant|p2b: Glimmora|flinch",
+              "|switch|p2a: Basculegion|Basculegion, L50, M|100/100"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move throatchop 1, move protect",
+            "forced": false,
+            "observation": "721dd5bdbc8126b24e6b7a43419f9b2d8abd1624fc4f92d1c732e6b417a49514",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Power Gem|p1a: Incineroar",
+              "|move|p2a: Basculegion|Wave Crash|p1b: Charizard"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "switch Whimsicott, pass",
+            "forced": true,
+            "observation": "7a78f27899a33d35479789ff652a696b20edaf6971348a54c3bac1c913ba1fb3",
+            "opponent_public_events": [],
+            "turn": 3
+          },
+          {
+            "command": "move moonblast 1, move weatherball 2",
+            "forced": false,
+            "observation": "7ac19690602b99d0a7d2940521b81343195054bff5e2278820e98a69fd95e529",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion",
+              "|faint|p2b: Glimmora"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move encore 1, move solarbeam 1",
+            "forced": false,
+            "observation": "a90041a55b0fa7d716ede6b43a9517359364c9a97599f47d089a6b9ea98759f0",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move moonblast 1, move solarbeam 1",
+            "forced": false,
+            "observation": "889fb49c0e83c82d10d23de91101b0abc288262e8743af2a1634c70af72e0b78",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Aqua Jet|p1a: Whimsicott"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move moonblast 1, move solarbeam 1",
+            "forced": false,
+            "observation": "dc03e2af6c5564e67b5b850d87011368a6b2f418e26b10e5ec8f2a391ec151b6",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move moonblast 1, move protect",
+            "forced": false,
+            "observation": "89f241f02967206252202198c29b3ccde7e5e55044b402ac930d965a4700aef3",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Aqua Jet|p1a: Whimsicott"
+            ],
+            "turn": 8
+          },
+          {
+            "command": "pass, move weatherball 1",
+            "forced": false,
+            "observation": "2e2720468e5cc1ae4adb8e3f8e25eee987b54719aa264b73b32921aeb6533577",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 9
+          },
+          {
+            "command": "pass, move heatwave",
+            "forced": false,
+            "observation": "a1a9cfdd23f4cbddcd42f56209ba87e05985bb7eba94aa8eb71601266ef27cca",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Last Respects|p1b: Charizard"
+            ],
+            "turn": 10
+          }
+        ],
+        "digest": "7232f2fd7acea5482af4ec5c304bb72180737ea119ba33a987ab2433450d5fff",
+        "score": 0.0
+      },
+      "reason": "different_command",
+      "shared_actions": 7,
+      "terminal": {
+        "arm": "searchterminalppo",
+        "decisions": [
+          {
+            "command": "move flipturn 2, move heatwave mega",
+            "forced": false,
+            "observation": "08fd1ca736d7948dd5f431926a332f261c8daec0d06c31b343f3c16a27189c30",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Spiky Shield|p2b: Glimmora",
+              "|move|p2a: Kingambit|Sucker Punch|p1a: Basculegion",
+              "|faint|p2a: Kingambit"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "switch Incineroar, pass",
+            "forced": true,
+            "observation": "deb35b21540496ed4f987ecd89ead5ee74c16203df3f37362035a146d3056e31",
+            "opponent_public_events": [
+              "|switch|p2a: Whimsicott|Whimsicott, L50, F|100/100"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move fakeout 2, move heatwave",
+            "forced": false,
+            "observation": "6bb784bc06462cffb7b3783072fbc4044d89af5d692aa103b302407ca962ac49",
+            "opponent_public_events": [
+              "|move|p2a: Whimsicott|Moonblast|p1a: Incineroar",
+              "|faint|p2a: Whimsicott",
+              "|cant|p2b: Glimmora|flinch",
+              "|switch|p2a: Basculegion|Basculegion, L50, M|100/100"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move throatchop 1, move protect",
+            "forced": false,
+            "observation": "721dd5bdbc8126b24e6b7a43419f9b2d8abd1624fc4f92d1c732e6b417a49514",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Power Gem|p1a: Incineroar",
+              "|move|p2a: Basculegion|Wave Crash|p1b: Charizard"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "switch Whimsicott, pass",
+            "forced": true,
+            "observation": "7a78f27899a33d35479789ff652a696b20edaf6971348a54c3bac1c913ba1fb3",
+            "opponent_public_events": [],
+            "turn": 3
+          },
+          {
+            "command": "move moonblast 1, move weatherball 2",
+            "forced": false,
+            "observation": "7ac19690602b99d0a7d2940521b81343195054bff5e2278820e98a69fd95e529",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion",
+              "|faint|p2b: Glimmora"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move encore 1, move solarbeam 1",
+            "forced": false,
+            "observation": "a90041a55b0fa7d716ede6b43a9517359364c9a97599f47d089a6b9ea98759f0",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move encore 1, move heatwave",
+            "forced": false,
+            "observation": "889fb49c0e83c82d10d23de91101b0abc288262e8743af2a1634c70af72e0b78",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect||[still]"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move moonblast 1, move heatwave",
+            "forced": false,
+            "observation": "f22d0c970e33d3aaa93dc444f7339e30675af1356f02564f8afa911b6a918a5c",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move moonblast 1, move heatwave",
+            "forced": false,
+            "observation": "bcdac03be0933276e5822b97d0cd302cb0fc9f650798627820be7201ed1cf373",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect||[still]",
+              "|faint|p2a: Basculegion"
+            ],
+            "turn": 8
+          }
+        ],
+        "digest": "d61699a341ce10ef82dc833d5ff16df9a2294177233d217e63440b2396838869",
+        "score": 1.0
+      }
+    }
+  ],
+  "control": "searchterminalppo",
+  "treatment": "pairedbeliefactionppo"
+}

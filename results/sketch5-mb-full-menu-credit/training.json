@@ -1,0 +1,2086 @@
+{
+  "boards": 64,
+  "changed_targets": 7,
+  "chooser_boards": 64,
+  "effects": {
+    "allorderschooser": {
+      "delta": -0.02652777777777778,
+      "interval": [
+        -0.05361111111111111,
+        -0.005416666666666667
+      ]
+    },
+    "allordersjoint": {
+      "delta": -0.03194444444444444,
+      "interval": [
+        -0.06444444444444446,
+        -0.004305555555555554
+      ]
+    },
+    "allordersseparate": {
+      "delta": -0.011944444444444447,
+      "interval": [
+        -0.04986111111111111,
+        0.02486111111111111
+      ]
+    },
+    "jointproposerwithsearch": {
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "proposer_boards": 55,
+  "rows": [
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB341.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10013,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB325.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB12.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10018,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB115.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB312.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10042,
+      "kept": 63,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB43.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB136.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10039,
+      "kept": 60,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB570.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB510.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10091,
+      "kept": 63,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB574.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB132.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10095,
+      "kept": 63,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB470.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB69.txt",
+      "gains": [
+        0.0,
+        0.0,
+        -0.3333333333333333,
+        0.0
+      ],
+      "index": 10110,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB55.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB95.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10111,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB58.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB329.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10106,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB294.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB338.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10171,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB425.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB164.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10126,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB483.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB136.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10199,
+      "kept": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB99.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB7.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10244,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB113.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB436.txt",
+      "gains": [
+        0.0,
+        0.0,
+        -0.6666666666666667,
+        -0.6666666666666667
+      ],
+      "index": 10233,
+      "kept": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB296.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB67.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10210,
+      "kept": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB311.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB221.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10212,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB116.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 2
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB111.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10265,
+      "kept": 61,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB442.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB84.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10285,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB262.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB340.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10300,
+      "kept": 62,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB434.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB103.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10289,
+      "kept": 63,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB349.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB569.txt",
+      "gains": [
+        0.0,
+        -0.3333333333333333,
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "index": 10347,
+      "kept": 63,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB553.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB95.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10348,
+      "kept": 60,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB111.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB350.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10383,
+      "kept": 60,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB452.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB389.txt",
+      "gains": [
+        0.0,
+        -0.6666666666666666,
+        0.33333333333333337,
+        0.33333333333333337
+      ],
+      "index": 10361,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB167.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB100.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10375,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB237.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB296.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "index": 10398,
+      "kept": 60,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB174.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB294.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10385,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB285.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB252.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        -0.33333333333333337
+      ],
+      "index": 10434,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB156.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB434.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10496,
+      "kept": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB274.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB484.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10432,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB284.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB365.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10476,
+      "kept": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB157.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB142.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10498,
+      "kept": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB452.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "seed": 3
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB551.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10520,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB104.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB85.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10542,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB327.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB338.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10569,
+      "kept": 62,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB57.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB31.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10547,
+      "kept": 61,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB365.txt",
+      "gains": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "index": 10600,
+      "kept": 62,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB377.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB174.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10594,
+      "kept": 62,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB328.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB225.txt",
+      "gains": [
+        0.0,
+        -0.3333333333333333,
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "index": 10635,
+      "kept": 61,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB274.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB250.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10662,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB258.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB225.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10675,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB392.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB94.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10686,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB348.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB350.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10612,
+      "kept": 61,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB163.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB87.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10719,
+      "kept": 60,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB296.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB20.txt",
+      "gains": [
+        0.0,
+        0.0,
+        -0.33333333333333337,
+        0.0
+      ],
+      "index": 10735,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB354.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB279.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10764,
+      "kept": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB311.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB467.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10713,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB133.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB97.txt",
+      "gains": [
+        0.0,
+        -0.3333333333333333,
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "index": 10729,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB213.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "seed": 4
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB141.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10786,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB16.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB126.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10772,
+      "kept": 63,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB497.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10818,
+      "kept": 61,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB211.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB570.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10803,
+      "kept": 60,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB378.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10841,
+      "kept": 63,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB277.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB350.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10854,
+      "kept": 61,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB166.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB117.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10878,
+      "kept": 63,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB151.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB492.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.33333333333333337,
+        0.0
+      ],
+      "index": 10933,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB280.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB387.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10882,
+      "kept": 61,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB136.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB87.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        -0.3333333333333333
+      ],
+      "index": 10880,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB82.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB492.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10942,
+      "kept": 62,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB218.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB111.txt",
+      "gains": [
+        0.0,
+        0.0,
+        -0.3333333333333333,
+        -0.3333333333333333
+      ],
+      "index": 10994,
+      "kept": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB304.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB453.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 11015,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB169.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB74.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 10971,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB455.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB480.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 11016,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB402.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    },
+    {
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB251.txt",
+      "gains": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 11017,
+      "kept": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB512.txt",
+      "picks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "seed": 5
+    }
+  ]
+}

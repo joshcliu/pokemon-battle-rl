@@ -1,0 +1,83 @@
+{
+  "runtime_repairs": [
+    "The first proposal-panel worker could not parse a legal one-token command. The parser now encodes a single token directly. Successful games were retained and every missing game was played with its original fixture.",
+    "The two-head feature collector initially closed the shared simulator after a replay. The recovery gave each replay its own simulator. All 128 fitting boards were restored and their exact public observation digests checked before extracting features."
+  ],
+  "studies": {
+    "sketch5-mb-champion-proposal-coverage": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": null,
+      "screen": null,
+      "weighted_scores": {
+        "coveredpairproposal": 0.6418750000000001,
+        "jointterminaloverride": 0.6345833333333334,
+        "meanpairproposal": 0.6085416666666666,
+        "tacticaldiverseproposal": 0.625625
+      }
+    },
+    "sketch5-mb-coupled-shortlist-choice": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": null,
+      "screen": null,
+      "weighted_scores": {
+        "coupledshortlistchoice": 0.46895833333333337,
+        "independentshortlistchoice": 0.5039583333333333,
+        "independentshortlistonly": 0.6833333333333332,
+        "nativefallencounter": 0.6614583333333334
+      }
+    },
+    "sketch5-mb-fallen-allies": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": "nativefallencounter",
+      "screen": 0.6960286458333333,
+      "weighted_scores": {
+        "jointterminaloverride": 0.6979166666666666,
+        "nativeandrankfallen": 0.7060416666666667,
+        "nativefallencounter": 0.7133333333333334,
+        "rankfallenpower": 0.7052083333333333
+      }
+    },
+    "sketch5-mb-fallen-ppo-proposals": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": null,
+      "screen": null,
+      "weighted_scores": {
+        "fallenchallengerproposals": 0.6914583333333332,
+        "jointterminaloverride": 0.6833333333333333,
+        "nativefallencounter": 0.6987500000000001,
+        "selectedchallengerproposals": 0.6995833333333333
+      }
+    },
+    "sketch5-mb-joint-proposal-width": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": null,
+      "screen": null,
+      "weighted_scores": {
+        "fourjointoutsiders": 0.6597916666666667,
+        "fourlearnedjointoutsiders": 0.6272916666666666,
+        "nativefallencounter": 0.6889583333333333,
+        "sixjointoutsiders": 0.63875
+      }
+    },
+    "sketch5-mb-pessimistic-proposals": {
+      "confirmation": null,
+      "full_games": 512,
+      "promoted": null,
+      "screen": null,
+      "weighted_scores": {
+        "bootstrappedpairmean": 0.6654166666666665,
+        "coveredpairproposal": 0.6752083333333333,
+        "jointterminaloverride": 0.6816666666666666,
+        "pessimisticpairvalue": 0.6110416666666667
+      }
+    }
+  },
+  "training_rosters": 170,
+  "unique_full_game_roster_pairs": 384,
+  "validation_rosters": 58
+}

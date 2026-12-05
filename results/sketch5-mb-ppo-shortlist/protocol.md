@@ -1,0 +1,8 @@
+# Does the trained proposal improve the shortlist or the final decision?
+
+Use the final PPO-with-paired-returns checkpoint regardless of its primary validation score. Play four variants on the archived 256-game reciprocal panel, which uses 128 matchups from separate training-validation rosters in both directions, five opposing policies and all four checkpoint seeds. Reuse the incumbent's exact full-game outcomes after checking the records. Compare the incumbent, the complete trained proposal, the trained eight-command shortlist with incumbent prior scores, and the incumbent's eight commands with trained prior scores. All four use the identical public opponent model, eight worlds, three simulated turns, frozen leaf and native BC previews.
+
+In the two mixed arms, score just one eight-command shortlist with the battle simulator. Recompute the public policy priors for the alternative network on the same legal moves. At a searched request the final rule adds 0.025 times the prior log-score difference to the original simulated value. At a request without usable search the final prior chooses the action. Verify the adapter before interpreting play by recomputing the incumbent using its own prior on complete games against each opponent. Require identical command transcripts.
+
+Report paired effects stratified by opponent with whole reciprocal matchups as units. A mixed arm can enter the frozen 640-game league only if it gains a full weighted point over the incumbent and equals or exceeds the complete trained proposal on this panel. Ties between mixed arms favor the trained shortlist. The full proposal follows its primary study's selection. The locked 70% development and independent 70% confirmation requirements remain in force.
+

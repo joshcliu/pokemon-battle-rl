@@ -1,0 +1,969 @@
+{
+  "status": {
+    "smoke": 0,
+    "math-smoke": 0,
+    "collect": 0,
+    "fit": 0,
+    "parity": 0,
+    "score-tokenunary": 0,
+    "score-tokenjoint": 0
+  },
+  "predictions": {
+    "tokenunary": [
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.955461492417359,
+            "top1": 0.234375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.628040165407583,
+            "top1": 0.2288135593220339
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 1.9546670470711296,
+            "top1": 0.37790697674418605
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9191132793707322,
+            "top1": 0.44404332129963897
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.2369101999141274,
+            "top1": 0.3122923588039867
+          }
+        },
+        "weighted_nll": 2.2301606463387875,
+        "weighted_top1": 0.34393690857473735
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.8938930474493145,
+            "top1": 0.234375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.637106127378627,
+            "top1": 0.23728813559322035
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.0086848574746963,
+            "top1": 0.36046511627906974
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9462885091128332,
+            "top1": 0.4404332129963899
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.2487353036149096,
+            "top1": 0.33222591362126247
+          }
+        },
+        "weighted_nll": 2.2430125429051575,
+        "weighted_top1": 0.34819584553583754
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.9432196368363233,
+            "top1": 0.234375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.5554220153115175,
+            "top1": 0.2457627118644068
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.0322657771253336,
+            "top1": 0.38372093023255816
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9289795249996418,
+            "top1": 0.45126353790613716
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.2368982163785645,
+            "top1": 0.32558139534883723
+          }
+        },
+        "weighted_nll": 2.232516132696454,
+        "weighted_top1": 0.3532581115525126
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.9990663880860433,
+            "top1": 0.2421875
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.618707707119656,
+            "top1": 0.2033898305084746
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.117212775279062,
+            "top1": 0.36627906976744184
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9054435934293141,
+            "top1": 0.4584837545126354
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.21511976971291,
+            "top1": 0.3222591362126246
+          }
+        },
+        "weighted_nll": 2.2415982279111115,
+        "weighted_top1": 0.34845801951789973
+      }
+    ],
+    "tokenjoint": [
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.9599036655637327,
+            "top1": 0.234375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.614236976606129,
+            "top1": 0.23728813559322035
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 1.9485237921320016,
+            "top1": 0.37790697674418605
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9313214895607977,
+            "top1": 0.4548736462093863
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.237114230891069,
+            "top1": 0.3089700996677741
+          }
+        },
+        "weighted_nll": 2.2323857931487407,
+        "weighted_top1": 0.34736573051610786
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.9005495834162796,
+            "top1": 0.2109375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.637944568663129,
+            "top1": 0.2542372881355932
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.0162264952548976,
+            "top1": 0.36046511627906974
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9469215071588648,
+            "top1": 0.4368231046931408
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.243743976581221,
+            "top1": 0.3289036544850498
+          }
+        },
+        "weighted_nll": 2.2433503577378637,
+        "weighted_top1": 0.34518585224795595
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 2.951668498948845,
+            "top1": 0.234375
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.5634606435477476,
+            "top1": 0.23728813559322035
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.0377811628746603,
+            "top1": 0.37790697674418605
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9357251652687895,
+            "top1": 0.44765342960288806
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.2446790841035544,
+            "top1": 0.3222591362126246
+          }
+        },
+        "weighted_nll": 2.2398042500059914,
+        "weighted_top1": 0.3493380969960723
+      },
+      {
+        "by_opponent": {
+          "released-bc": {
+            "n": 128,
+            "supported": 124,
+            "nll": 3.0031646268448493,
+            "top1": 0.2265625
+          },
+          "independent-ppo": {
+            "n": 118,
+            "supported": 116,
+            "nll": 2.617856822811581,
+            "top1": 0.19491525423728814
+          },
+          "round2-reference": {
+            "n": 172,
+            "supported": 165,
+            "nll": 2.13035241947086,
+            "top1": 0.3546511627906977
+          },
+          "champion-heuristic": {
+            "n": 277,
+            "supported": 277,
+            "nll": 1.9082178993130419,
+            "top1": 0.4584837545126354
+          },
+          "champion-bc-reply": {
+            "n": 301,
+            "supported": 300,
+            "nll": 2.2199569448580343,
+            "top1": 0.32558139534883723
+          }
+        },
+        "weighted_nll": 2.2459837757537837,
+        "weighted_top1": 0.3453695473582436
+      }
+    ]
+  },
+  "screen": {
+    "tokenunary": {
+      "label": "mb70-tokenunary-heuristic",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "wins": 423,
+      "draws": 0,
+      "weighted_score": 0.5889973958333333,
+      "interval": [
+        0.5328776041666667,
+        0.6447265624999998
+      ],
+      "per_opponent": {
+        "released-bc": {
+          "wins": 110,
+          "draws": 0,
+          "games": 128,
+          "score": 0.859375
+        },
+        "independent-ppo": {
+          "wins": 100,
+          "draws": 0,
+          "games": 128,
+          "score": 0.78125
+        },
+        "round2-reference": {
+          "wins": 88,
+          "draws": 0,
+          "games": 128,
+          "score": 0.6875
+        },
+        "champion-heuristic": {
+          "wins": 56,
+          "draws": 0,
+          "games": 128,
+          "score": 0.4375
+        },
+        "champion-bc-reply": {
+          "wins": 69,
+          "draws": 0,
+          "games": 128,
+          "score": 0.5390625
+        }
+      },
+      "per_seed": {
+        "2": 0.5671875,
+        "3": 0.6085937499999999,
+        "4": 0.6325520833333333,
+        "5": 0.5476562500000002
+      },
+      "per_pair": {
+        "1-0": 0.5062500000000001,
+        "1-1": 0.5208333333333334,
+        "1-2": 0.7239583333333333,
+        "1-3": 0.48333333333333345,
+        "1-4": 0.6135416666666667,
+        "1-5": 0.5062500000000001,
+        "1-6": 0.3927083333333334,
+        "1-7": 0.4072916666666667,
+        "1-8": 0.63125,
+        "1-9": 0.6833333333333332,
+        "1-10": 0.5177083333333334,
+        "1-11": 0.7124999999999998,
+        "1-12": 0.6833333333333332,
+        "1-13": 0.7937499999999997,
+        "1-14": 0.5760416666666665,
+        "1-15": 0.6718749999999997
+      },
+      "median_candidate_decision_s": 0.753353258012794,
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed",
+      "against_parent": {
+        "baseline": "round2-heuristic",
+        "challenger": "mb70-tokenunary-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": 0.00019531250000000278,
+        "paired_95_ci": [
+          -0.05078124999999999,
+          0.05208333333333333
+        ],
+        "per_seed": {
+          "2": 0.03854166666666667,
+          "3": 0.02604166666666667,
+          "4": -0.020312500000000004,
+          "5": -0.04348958333333333
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": -0.0234375,
+            "improved": 4,
+            "regressed": 7,
+            "tied": 117
+          },
+          "independent-ppo": {
+            "score_delta": 0.015625,
+            "improved": 12,
+            "regressed": 10,
+            "tied": 106
+          },
+          "round2-reference": {
+            "score_delta": 0.03125,
+            "improved": 16,
+            "regressed": 12,
+            "tied": 100
+          },
+          "champion-heuristic": {
+            "score_delta": -0.015625,
+            "improved": 15,
+            "regressed": 17,
+            "tied": 96
+          },
+          "champion-bc-reply": {
+            "score_delta": 0.0078125,
+            "improved": 17,
+            "regressed": 16,
+            "tied": 95
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      },
+      "against_context": {
+        "baseline": "mb70-context-heuristic",
+        "challenger": "mb70-tokenunary-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": -0.010546874999999995,
+        "paired_95_ci": [
+          -0.05319010416666667,
+          0.03411458333333334
+        ],
+        "per_seed": {
+          "2": -0.000781249999999999,
+          "3": 0.04348958333333333,
+          "4": -8.673617379884035e-19,
+          "5": -0.08489583333333334
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": -0.0390625,
+            "improved": 3,
+            "regressed": 8,
+            "tied": 117
+          },
+          "independent-ppo": {
+            "score_delta": 0.015625,
+            "improved": 12,
+            "regressed": 10,
+            "tied": 106
+          },
+          "round2-reference": {
+            "score_delta": -0.0234375,
+            "improved": 11,
+            "regressed": 14,
+            "tied": 103
+          },
+          "champion-heuristic": {
+            "score_delta": -0.015625,
+            "improved": 13,
+            "regressed": 15,
+            "tied": 100
+          },
+          "champion-bc-reply": {
+            "score_delta": 0.0,
+            "improved": 16,
+            "regressed": 16,
+            "tied": 96
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      },
+      "against_mechanics": {
+        "baseline": "mb70-learnedreply-heuristic",
+        "challenger": "mb70-tokenunary-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": -0.01848958333333333,
+        "paired_95_ci": [
+          -0.04010416666666666,
+          0.0024088541666666668
+        ],
+        "per_seed": {
+          "2": -0.03411458333333333,
+          "3": 0.016666666666666663,
+          "4": -0.01953125,
+          "5": -0.03697916666666666
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": 0.0,
+            "improved": 5,
+            "regressed": 5,
+            "tied": 118
+          },
+          "independent-ppo": {
+            "score_delta": 0.0,
+            "improved": 7,
+            "regressed": 7,
+            "tied": 114
+          },
+          "round2-reference": {
+            "score_delta": 0.015625,
+            "improved": 8,
+            "regressed": 6,
+            "tied": 114
+          },
+          "champion-heuristic": {
+            "score_delta": -0.0546875,
+            "improved": 3,
+            "regressed": 10,
+            "tied": 115
+          },
+          "champion-bc-reply": {
+            "score_delta": -0.0078125,
+            "improved": 4,
+            "regressed": 5,
+            "tied": 119
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      }
+    },
+    "tokenjoint": {
+      "label": "mb70-tokenjoint-heuristic",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "wins": 416,
+      "draws": 0,
+      "weighted_score": 0.5809895833333333,
+      "interval": [
+        0.5234375,
+        0.6388671874999999
+      ],
+      "per_opponent": {
+        "released-bc": {
+          "wins": 107,
+          "draws": 0,
+          "games": 128,
+          "score": 0.8359375
+        },
+        "independent-ppo": {
+          "wins": 98,
+          "draws": 0,
+          "games": 128,
+          "score": 0.765625
+        },
+        "round2-reference": {
+          "wins": 87,
+          "draws": 0,
+          "games": 128,
+          "score": 0.6796875
+        },
+        "champion-heuristic": {
+          "wins": 56,
+          "draws": 0,
+          "games": 128,
+          "score": 0.4375
+        },
+        "champion-bc-reply": {
+          "wins": 68,
+          "draws": 0,
+          "games": 128,
+          "score": 0.53125
+        }
+      },
+      "per_seed": {
+        "2": 0.5460937499999998,
+        "3": 0.5809895833333333,
+        "4": 0.6325520833333333,
+        "5": 0.5643229166666667
+      },
+      "per_pair": {
+        "1-0": 0.5062500000000001,
+        "1-1": 0.6020833333333332,
+        "1-2": 0.7645833333333333,
+        "1-3": 0.4020833333333334,
+        "1-4": 0.5729166666666669,
+        "1-5": 0.5062500000000001,
+        "1-6": 0.3927083333333334,
+        "1-7": 0.4072916666666667,
+        "1-8": 0.6020833333333334,
+        "1-9": 0.6281249999999999,
+        "1-10": 0.5583333333333335,
+        "1-11": 0.6833333333333331,
+        "1-12": 0.6833333333333332,
+        "1-13": 0.7937499999999997,
+        "1-14": 0.5354166666666667,
+        "1-15": 0.6572916666666664
+      },
+      "median_candidate_decision_s": 0.9012651599477977,
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed",
+      "against_parent": {
+        "baseline": "round2-heuristic",
+        "challenger": "mb70-tokenjoint-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": -0.0078125,
+        "paired_95_ci": [
+          -0.057356770833333334,
+          0.043164062499999996
+        ],
+        "per_seed": {
+          "2": 0.017447916666666664,
+          "3": -0.0015625,
+          "4": -0.020312500000000004,
+          "5": -0.026822916666666675
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": -0.046875,
+            "improved": 4,
+            "regressed": 10,
+            "tied": 114
+          },
+          "independent-ppo": {
+            "score_delta": 0.0,
+            "improved": 11,
+            "regressed": 11,
+            "tied": 106
+          },
+          "round2-reference": {
+            "score_delta": 0.0234375,
+            "improved": 18,
+            "regressed": 15,
+            "tied": 95
+          },
+          "champion-heuristic": {
+            "score_delta": -0.015625,
+            "improved": 14,
+            "regressed": 16,
+            "tied": 98
+          },
+          "champion-bc-reply": {
+            "score_delta": 0.0,
+            "improved": 15,
+            "regressed": 15,
+            "tied": 98
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      },
+      "against_context": {
+        "baseline": "mb70-context-heuristic",
+        "challenger": "mb70-tokenjoint-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": -0.0185546875,
+        "paired_95_ci": [
+          -0.062109374999999994,
+          0.02591145833333334
+        ],
+        "per_seed": {
+          "2": -0.021875,
+          "3": 0.01588541666666666,
+          "4": 2.6020852139652106e-18,
+          "5": -0.06822916666666667
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": -0.0625,
+            "improved": 2,
+            "regressed": 10,
+            "tied": 116
+          },
+          "independent-ppo": {
+            "score_delta": 0.0,
+            "improved": 10,
+            "regressed": 10,
+            "tied": 108
+          },
+          "round2-reference": {
+            "score_delta": -0.03125,
+            "improved": 12,
+            "regressed": 16,
+            "tied": 100
+          },
+          "champion-heuristic": {
+            "score_delta": -0.015625,
+            "improved": 12,
+            "regressed": 14,
+            "tied": 102
+          },
+          "champion-bc-reply": {
+            "score_delta": -0.0078125,
+            "improved": 14,
+            "regressed": 15,
+            "tied": 99
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      },
+      "against_mechanics": {
+        "baseline": "mb70-learnedreply-heuristic",
+        "challenger": "mb70-tokenjoint-heuristic",
+        "panel": "screen",
+        "seeds": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "games": 640,
+        "weighted_delta": -0.026497395833333333,
+        "paired_95_ci": [
+          -0.05553385416666666,
+          0.003971354166666669
+        ],
+        "per_seed": {
+          "2": -0.05520833333333333,
+          "3": -0.0109375,
+          "4": -0.01953125,
+          "5": -0.0203125
+        },
+        "per_opponent": {
+          "released-bc": {
+            "score_delta": -0.0234375,
+            "improved": 5,
+            "regressed": 8,
+            "tied": 115
+          },
+          "independent-ppo": {
+            "score_delta": -0.015625,
+            "improved": 5,
+            "regressed": 7,
+            "tied": 116
+          },
+          "round2-reference": {
+            "score_delta": 0.0078125,
+            "improved": 8,
+            "regressed": 7,
+            "tied": 113
+          },
+          "champion-heuristic": {
+            "score_delta": -0.0546875,
+            "improved": 5,
+            "regressed": 12,
+            "tied": 111
+          },
+          "champion-bc-reply": {
+            "score_delta": -0.015625,
+            "improved": 5,
+            "regressed": 7,
+            "tied": 116
+          }
+        },
+        "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+      }
+    }
+  },
+  "confirmation": {
+    "tokenunary": null,
+    "tokenjoint": null
+  },
+  "joint_minus_additive": {
+    "baseline": "mb70-tokenunary-heuristic",
+    "challenger": "mb70-tokenjoint-heuristic",
+    "panel": "screen",
+    "seeds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "games": 640,
+    "weighted_delta": -0.008007812499999998,
+    "paired_95_ci": [
+      -0.026497395833333333,
+      0.011393229166666671
+    ],
+    "per_seed": {
+      "2": -0.021093749999999998,
+      "3": -0.027604166666666666,
+      "4": 0.0,
+      "5": 0.01666666666666667
+    },
+    "per_opponent": {
+      "released-bc": {
+        "score_delta": -0.0234375,
+        "improved": 0,
+        "regressed": 3,
+        "tied": 125
+      },
+      "independent-ppo": {
+        "score_delta": -0.015625,
+        "improved": 2,
+        "regressed": 4,
+        "tied": 122
+      },
+      "round2-reference": {
+        "score_delta": -0.0078125,
+        "improved": 2,
+        "regressed": 3,
+        "tied": 123
+      },
+      "champion-heuristic": {
+        "score_delta": 0.0,
+        "improved": 2,
+        "regressed": 2,
+        "tied": 124
+      },
+      "champion-bc-reply": {
+        "score_delta": -0.0078125,
+        "improved": 2,
+        "regressed": 3,
+        "tied": 123
+      }
+    },
+    "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+  },
+  "parity": [
+    {
+      "seed": 2,
+      "arm": "tokenunary",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 0
+    },
+    {
+      "seed": 2,
+      "arm": "tokenunary",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 0
+    },
+    {
+      "seed": 2,
+      "arm": "tokenjoint",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 6.763922377750475e-08
+    },
+    {
+      "seed": 2,
+      "arm": "tokenjoint",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 5.598084096281042e-08
+    },
+    {
+      "seed": 3,
+      "arm": "tokenunary",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 0
+    },
+    {
+      "seed": 3,
+      "arm": "tokenunary",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 0
+    },
+    {
+      "seed": 3,
+      "arm": "tokenjoint",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 1.2254751258211627e-07
+    },
+    {
+      "seed": 3,
+      "arm": "tokenjoint",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 4.098657468976086e-08
+    },
+    {
+      "seed": 4,
+      "arm": "tokenunary",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 0
+    },
+    {
+      "seed": 4,
+      "arm": "tokenunary",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 0
+    },
+    {
+      "seed": 4,
+      "arm": "tokenjoint",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 9.86374879552443e-08
+    },
+    {
+      "seed": 4,
+      "arm": "tokenjoint",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 5.3897105889433305e-08
+    },
+    {
+      "seed": 5,
+      "arm": "tokenunary",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 0
+    },
+    {
+      "seed": 5,
+      "arm": "tokenunary",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 0
+    },
+    {
+      "seed": 5,
+      "arm": "tokenjoint",
+      "seat": "p1",
+      "joint_orders": 768,
+      "max_error": 4.251799123888844e-08
+    },
+    {
+      "seed": 5,
+      "arm": "tokenjoint",
+      "seat": "p2",
+      "joint_orders": 1152,
+      "max_error": 4.506005024662585e-08
+    }
+  ]
+}

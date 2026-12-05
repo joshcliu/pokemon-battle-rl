@@ -1,0 +1,72 @@
+{
+  "heldout_roots": 266,
+  "heldout_fixtures": 143,
+  "per_seed": [
+    {
+      "seed": 2,
+      "before": {
+        "error": 0.017259573563933372,
+        "correlation": 0.10868613544345183
+      },
+      "after": {
+        "error": 0.017311941832304,
+        "correlation": 0.10427650844922963
+      },
+      "heldout_selections_changed": 6,
+      "ppo_rollout_probe": 256,
+      "rollout_top1_changed": 0.0546875,
+      "rollout_forward_kl": 0.01597049820344105
+    },
+    {
+      "seed": 3,
+      "before": {
+        "error": 0.01728043146431446,
+        "correlation": 0.09433476614426255
+      },
+      "after": {
+        "error": 0.01723301038146019,
+        "correlation": 0.10979716162123772
+      },
+      "heldout_selections_changed": 1,
+      "ppo_rollout_probe": 256,
+      "rollout_top1_changed": 0.1171875,
+      "rollout_forward_kl": 0.02341401439360094
+    },
+    {
+      "seed": 4,
+      "before": {
+        "error": 0.017301810905337334,
+        "correlation": 0.08811696068509857
+      },
+      "after": {
+        "error": 0.017277246341109276,
+        "correlation": 0.09597462200324473
+      },
+      "heldout_selections_changed": 3,
+      "ppo_rollout_probe": 256,
+      "rollout_top1_changed": 0.11328125,
+      "rollout_forward_kl": 0.022876105890957586
+    },
+    {
+      "seed": 5,
+      "before": {
+        "error": 0.017315136268734932,
+        "correlation": 0.08676759876720164
+      },
+      "after": {
+        "error": 0.017301147803664207,
+        "correlation": 0.08865417703674118
+      },
+      "heldout_selections_changed": 3,
+      "ppo_rollout_probe": 256,
+      "rollout_top1_changed": 0.1015625,
+      "rollout_forward_kl": 0.021713273640642287
+    }
+  ],
+  "branch_gain_after_minus_before": 0.00015664173406548798,
+  "paired_fixture_95": [
+    -0.0007381886859813074,
+    0.0009363298112533512
+  ],
+  "definition": "Selection on the same four commands with the archived fixture prior fixed. This isolates scorer and encoder drift. Targets use the heuristic follow-up policies. Warm-start epoch selection used these validation rosters. Full-policy KL and top choice changes use every eighth decision in the held first PPO collection batch."
+}

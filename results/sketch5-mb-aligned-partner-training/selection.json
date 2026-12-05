@@ -1,0 +1,7874 @@
+{
+  "by_opponent": {
+    "champion-bc-reply": [
+      0.5,
+      0.475,
+      0.475,
+      0.55
+    ],
+    "champion-heuristic": [
+      0.475,
+      0.5,
+      0.5,
+      0.475
+    ],
+    "independent-ppo": [
+      0.9375,
+      0.875,
+      0.8125,
+      0.875
+    ],
+    "released-bc": [
+      0.875,
+      0.875,
+      0.8125,
+      0.8125
+    ],
+    "round2-reference": [
+      0.75,
+      0.75,
+      0.75,
+      0.6875
+    ]
+  },
+  "fixtures": [
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move heatwave, move matchagotcha",
+            "old": "move psyshock 1, move matchagotcha",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 0,
+      "lineup": "2456",
+      "op": "released-bc",
+      "opp_lineup": "6235",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300000,
+      "source": 1420128
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trailblaze 1, move waterfall 1",
+            "old": "move liquidation 1, move waterfall 1",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trailblaze 2, move tripleaxel 1",
+            "old": "move trailblaze 2, move lifedew",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 0,
+      "lineup": "6235",
+      "op": "released-bc",
+      "opp_lineup": "4325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300001,
+      "source": 1420128
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "index": 1,
+      "lineup": "5326",
+      "op": "released-bc",
+      "opp_lineup": "2146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300039,
+      "source": 1420704
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move muddywater, move poisonjab 2",
+            "old": "move muddywater, move leechlife 2",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 1,
+      "lineup": "2146",
+      "op": "released-bc",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300040,
+      "source": 1420704
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move eruption, move wavecrash 1",
+            "old": "move eruption, switch Kangaskhan",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "index": 2,
+      "lineup": "2534",
+      "op": "independent-ppo",
+      "opp_lineup": "3416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300078,
+      "source": 1420192
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 10,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 10,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower 2, move partingshot 2",
+            "old": "move flamethrower 2, move partingshot 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 10,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower 2, move flareblitz 2",
+            "old": "move flamethrower 2, move fakeout 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 2,
+      "lineup": "3416",
+      "op": "independent-ppo",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300079,
+      "source": 1420192
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move heatwave, move dragonclaw 2",
+            "old": "move heatwave, move stompingtantrum 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 3,
+      "lineup": "2315",
+      "op": "independent-ppo",
+      "opp_lineup": "4135",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300117,
+      "source": 1420480
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move zapcannon mega 2",
+            "old": "move tailwind, move zapcannon mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move tailwind, move zapcannon mega 2",
+            "old": "move tailwind, move zapcannon mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 3,
+      "lineup": "4135",
+      "op": "independent-ppo",
+      "opp_lineup": "2135",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300118,
+      "source": 1420480
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move playrough 2, move waterfall 2",
+            "old": "move playrough 1, move waterfall 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 4,
+      "lineup": "3216",
+      "op": "round2-reference",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300156,
+      "source": 1420256
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move matchagotcha",
+            "old": "move bravebird 1, move matchagotcha",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 4
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 4,
+      "lineup": "3645",
+      "op": "round2-reference",
+      "opp_lineup": "6325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300157,
+      "source": 1420256
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move ragefist 2, move banefulbunker",
+            "old": "move ragefist 2, move wideguard",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move ragefist 2, move banefulbunker",
+            "old": "move ragefist 2, move wideguard",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 5,
+      "lineup": "2156",
+      "op": "round2-reference",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300195,
+      "source": 1420544
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move gunkshot 1, move lifedew",
+            "old": "move closecombat 1, move lifedew",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move gunkshot 1, move lifedew",
+            "old": "move closecombat 1, move lifedew",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 5,
+      "lineup": "4316",
+      "op": "round2-reference",
+      "opp_lineup": "2653",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300196,
+      "source": 1420544
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move earthquake, move weatherball 1",
+            "old": "move earthquake, move protect",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move earthquake, move weatherball 1",
+            "old": "move earthquake, move protect",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 6,
+      "lineup": "5314",
+      "op": "champion-heuristic",
+      "opp_lineup": "5612",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300234,
+      "source": 1420032
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Farigiraf, move rockslide",
+            "old": "move sleeppowder 1, move rockslide",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Farigiraf, move rockslide",
+            "old": "move sleeppowder 1, move rockslide",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 6,
+      "lineup": "6312",
+      "op": "champion-heuristic",
+      "opp_lineup": "6415",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300235,
+      "source": 1420032
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move partingshot 1",
+            "old": "move closecombat 1, move partingshot 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move partingshot 1",
+            "old": "move closecombat 1, move partingshot 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 7,
+      "lineup": "4312",
+      "op": "champion-heuristic",
+      "opp_lineup": "2134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300273,
+      "source": 1420096
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move partingshot 2, move protect",
+            "old": "move partingshot 2, move dragonpulse 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move dragonpulse 1",
+            "old": "move fakeout 1, move dragonpulse 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 7,
+      "lineup": "2314",
+      "op": "champion-heuristic",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300274,
+      "source": 1420096
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move protect",
+            "old": "move waterfall 1, move protect",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 8,
+      "lineup": "4315",
+      "op": "champion-heuristic",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300312,
+      "source": 1420320
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower 1, move spiritbreak 2",
+            "old": "move flamethrower mega 1, move spiritbreak 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 8,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300313,
+      "source": 1420320
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 13,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move hypervoice, move leafstorm 2",
+            "old": "move hypervoice, move sleeppowder 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move hypervoice, move leafstorm 2",
+            "old": "move hypervoice, move sleeppowder 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "index": 9,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "2643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300351,
+      "source": 1420384
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move zapcannon 2, move matchagotcha",
+            "old": "move zapcannon 2, move ragepowder",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 9,
+      "lineup": "2316",
+      "op": "champion-heuristic",
+      "opp_lineup": "2354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300352,
+      "source": 1420384
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "index": 10,
+      "lineup": "4316",
+      "op": "champion-heuristic",
+      "opp_lineup": "4215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300390,
+      "source": 1420448
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move bravebird 1, move faketears 1",
+            "old": "move bravebird 1, switch Farigiraf",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move bravebird 1, move tailwind",
+            "old": "move closecombat 2, move tailwind",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 10,
+      "lineup": "2315",
+      "op": "champion-heuristic",
+      "opp_lineup": "4316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300391,
+      "source": 1420448
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Sinistcha, move waterspout",
+            "old": "switch Sinistcha, move darkpulse 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Sinistcha, move waterspout",
+            "old": "switch Sinistcha, move darkpulse 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 11,
+      "lineup": "6345",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3624",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300429,
+      "source": 1420000
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 11,
+      "lineup": "6325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300430,
+      "source": 1420000
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move extremespeed 1, switch Incineroar",
+            "old": "move extremespeed 1, move doubleedge 1",
+            "turn": 10
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flareblitz 2, move doubleedge 2",
+            "old": "move fakeout 2, move doubleedge 2",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 12,
+      "lineup": "1346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300468,
+      "source": 1420064
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sleeppowder 2, move partingshot 1",
+            "old": "move sleeppowder 2, move partingshot 2",
+            "turn": 9
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 12,
+      "lineup": "4235",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300469,
+      "source": 1420064
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move direclaw 2, move trickroom",
+            "old": "move direclaw 2, move matchagotcha",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flareblitz 2, move matchagotcha",
+            "old": "move flareblitz 1, move matchagotcha",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 12
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 13,
+      "lineup": "6234",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2514",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300507,
+      "source": 1420224
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 13,
+      "lineup": "6124",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1235",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300508,
+      "source": 1420224
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 14,
+      "lineup": "4325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300546,
+      "source": 1420288
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 14,
+      "lineup": "1326",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3452",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300547,
+      "source": 1420288
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move paraboliccharge, move lightscreen",
+            "old": "move thunderbolt 2, move lightscreen",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 15,
+      "lineup": "1245",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2536",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1513300585,
+      "source": 1420352
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 9,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 15,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge 2, move psychic 2",
+            "old": "move doubleedge 2, move hypervoice",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 22
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge 2, move psychic 2",
+            "old": "move doubleedge 2, move hypervoice",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "index": 15,
+      "lineup": "2314",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300586,
+      "source": 1420352
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move weatherball 1, move wavecrash mega 2",
+            "old": "move weatherball 1, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move weatherball 1, move wavecrash mega 2",
+            "old": "move weatherball 1, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move weatherball 1, move wavecrash mega 2",
+            "old": "move weatherball 1, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 16,
+      "lineup": "1243",
+      "op": "released-bc",
+      "opp_lineup": "5423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300624,
+      "source": 1420200
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 3,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 3
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 3
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 3
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 16,
+      "lineup": "1324",
+      "op": "released-bc",
+      "opp_lineup": "4126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300625,
+      "source": 1420200
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 6,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flipturn 1, move trickroom",
+            "old": "move flipturn 1, move hypervoice",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flipturn 1, move trickroom",
+            "old": "move flipturn 1, move hypervoice",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flipturn 1, move trickroom",
+            "old": "move flipturn 1, move hypervoice",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 17,
+      "lineup": "5324",
+      "op": "released-bc",
+      "opp_lineup": "5623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300663,
+      "source": 1420488
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dualwingbeat 2, move protect",
+            "old": "move rockslide, move protect",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 17,
+      "lineup": "4356",
+      "op": "released-bc",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300664,
+      "source": 1420488
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 18,
+      "lineup": "2346",
+      "op": "independent-ppo",
+      "opp_lineup": "3416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300702,
+      "source": 1420840
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move tripleaxel 2, move darkpulse 1",
+            "old": "move tripleaxel 2, move waterspout",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move knockoff 2, move darkpulse 1",
+            "old": "move tripleaxel 2, move waterspout",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move knockoff 2, move waterspout",
+            "old": "move tripleaxel 2, move waterspout",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 18,
+      "lineup": "2315",
+      "op": "independent-ppo",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300703,
+      "source": 1420840
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move heatwave mega",
+            "old": "move thunderbolt 2, move heatwave mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dazzlinggleam, move trickroom",
+            "old": "move moonblast 2, move trickroom",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dazzlinggleam, move trickroom",
+            "old": "move moonblast 2, move trickroom",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 19,
+      "lineup": "4156",
+      "op": "independent-ppo",
+      "opp_lineup": "1423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300741,
+      "source": 1421416
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move matchagotcha, move protect",
+            "old": "move protect, move zapcannon 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move matchagotcha, move protect",
+            "old": "move protect, move zapcannon 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move matchagotcha, move protect",
+            "old": "move protect, move zapcannon 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 19,
+      "lineup": "1236",
+      "op": "independent-ppo",
+      "opp_lineup": "1456",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300742,
+      "source": 1421416
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sludgebomb 1, move matchagotcha",
+            "old": "move powergem 1, move matchagotcha",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move earthpower 2, move ragepowder",
+            "old": "move earthpower 2, move matchagotcha",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sludgebomb 1, move matchagotcha",
+            "old": "move powergem 1, move matchagotcha",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 20,
+      "lineup": "6315",
+      "op": "round2-reference",
+      "opp_lineup": "4216",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300780,
+      "source": 1420040
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move ironhead 1, move closecombat 2",
+            "old": "move highhorsepower 1, move closecombat 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move ironhead 1, move closecombat 2",
+            "old": "move highhorsepower 1, move closecombat 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 20,
+      "lineup": "4312",
+      "op": "round2-reference",
+      "opp_lineup": "3126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300781,
+      "source": 1420040
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move swordsdance",
+            "old": "move closecombat 1, move swordsdance",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move swordsdance",
+            "old": "move closecombat 1, move swordsdance",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 4
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 21,
+      "lineup": "4326",
+      "op": "round2-reference",
+      "opp_lineup": "1325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300819,
+      "source": 1420328
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move thunderbolt 1, move darkpulse 1",
+            "old": "move hypervoice, move waterpulse 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move thunderbolt 1, move waterpulse 1",
+            "old": "move hypervoice, move waterpulse 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 21,
+      "lineup": "1245",
+      "op": "round2-reference",
+      "opp_lineup": "4623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300820,
+      "source": 1420328
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dualwingbeat 1, move fakeout mega 1",
+            "old": "move dualwingbeat 2, move fakeout mega 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dualwingbeat 1, move fakeout mega 1",
+            "old": "move dualwingbeat 2, move fakeout mega 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dualwingbeat 1, move zapcannon 1",
+            "old": "move dualwingbeat 2, move zapcannon 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 22,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "4126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300858,
+      "source": 1420104
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move fakeout 1",
+            "old": "move fakeout 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move fakeout 2",
+            "old": "move fakeout 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move fakeout 2",
+            "old": "move fakeout 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 22,
+      "lineup": "4213",
+      "op": "champion-heuristic",
+      "opp_lineup": "2635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300859,
+      "source": 1420104
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move paraboliccharge, move hypervoice",
+            "old": "move sleeptalk, move hypervoice",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move paraboliccharge, move mysticalfire 1",
+            "old": "move thunderbolt 1, move hypervoice",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move paraboliccharge, move hypervoice",
+            "old": "move sleeptalk, move hypervoice",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 23,
+      "lineup": "2316",
+      "op": "champion-heuristic",
+      "opp_lineup": "2413",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300897,
+      "source": 1420232
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move dazzlinggleam mega",
+            "old": "move matchagotcha, move dazzlinggleam mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move moonblast mega 1",
+            "old": "move matchagotcha, move dazzlinggleam mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move moonblast mega 1",
+            "old": "move matchagotcha, move dazzlinggleam mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "index": 23,
+      "lineup": "4135",
+      "op": "champion-heuristic",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300898,
+      "source": 1420232
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect mega, move protect",
+            "old": "move protect mega, move leafstorm 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect mega, move protect",
+            "old": "move protect mega, move leafstorm 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move protect",
+            "old": "move protect, move earthpower 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 24,
+      "lineup": "2315",
+      "op": "champion-heuristic",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300936,
+      "source": 1420392
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move waterfall 2",
+            "old": "move closecombat 1, move waterfall 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flashcannon 1, move protect",
+            "old": "move aurasphere 1, move protect",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 24,
+      "lineup": "2314",
+      "op": "champion-heuristic",
+      "opp_lineup": "5316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300937,
+      "source": 1420392
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge mega 1, move psychic 2",
+            "old": "move doubleedge mega 2, move hypervoice",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge mega 1, move psychic 2",
+            "old": "move doubleedge mega 2, move hypervoice",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move wavecrash 1, move trickroom",
+            "old": "move wavecrash 1, move hypervoice",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 25,
+      "lineup": "2354",
+      "op": "champion-heuristic",
+      "opp_lineup": "5316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513300975,
+      "source": 1420456
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move protect",
+            "old": "move thunderbolt 1, move eruption",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move protect",
+            "old": "move thunderbolt 1, move eruption",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move protect",
+            "old": "move thunderbolt 1, move protect",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 25,
+      "lineup": "5613",
+      "op": "champion-heuristic",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300976,
+      "source": 1420456
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flashcannon 2, move earthpower 2",
+            "old": "move flashcannon 1, move earthpower 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flashcannon 2, move fakeout 1",
+            "old": "move dragonpulse 2, move fakeout 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flashcannon 1, move protect",
+            "old": "move flashcannon 2, move protect",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 26,
+      "lineup": "5324",
+      "op": "champion-heuristic",
+      "opp_lineup": "5312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301014,
+      "source": 1420520
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Incineroar, move superpower mega 1",
+            "old": "move protect, move superpower mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Incineroar, move superpower mega 1",
+            "old": "move protect, move superpower mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Incineroar, move superpower mega 1",
+            "old": "move protect, move superpower mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 26,
+      "lineup": "3146",
+      "op": "champion-heuristic",
+      "opp_lineup": "5314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301015,
+      "source": 1420520
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move lightscreen, move earthquake mega",
+            "old": "move reflect, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move lightscreen, move earthquake mega",
+            "old": "move reflect, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move lightscreen, move earthquake mega",
+            "old": "move reflect, move earthquake mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 27,
+      "lineup": "6134",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3612",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301053,
+      "source": 1420008
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move dragonpulse 1",
+            "old": "move fakeout 2, move dragonpulse 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move dragonpulse 1",
+            "old": "move fakeout 2, move dragonpulse 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move dragonpulse 1",
+            "old": "move fakeout 2, move dragonpulse 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 27,
+      "lineup": "5123",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1634",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301054,
+      "source": 1420008
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move perishsong mega",
+            "old": "move fakeout 2, move sludgebomb mega 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move shadowball 2",
+            "old": "move weatherball 2, move sludgebomb 2",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move shadowball 2",
+            "old": "move weatherball 2, move sludgebomb 2",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 12
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 28,
+      "lineup": "2146",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6421",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301092,
+      "source": 1420072
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 10,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move protect",
+            "old": "move closecombat 2, move protect",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move protect",
+            "old": "move closecombat 2, move protect",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 1, move protect",
+            "old": "move closecombat 2, move protect",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 28,
+      "lineup": "4325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301093,
+      "source": 1420072
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move knockoff 2, move dragonclaw 1",
+            "old": "move closecombat 1, move dragonclaw 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move knockoff 2, move dragonclaw 1",
+            "old": "move closecombat 1, move dragonclaw 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move knockoff 2, move dragonclaw 1",
+            "old": "move closecombat 1, move dragonclaw 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 29,
+      "lineup": "4126",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301131,
+      "source": 1420136
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 29,
+      "lineup": "3415",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301132,
+      "source": 1420136
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move hypervoice, move moonblast mega 2",
+            "old": "move hypervoice, move lightofruin mega 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 30,
+      "lineup": "3645",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301170,
+      "source": 1420296
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move waterspout, move knockoff 2",
+            "old": "move waterspout mega, move knockoff 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move waterspout, move knockoff 2",
+            "old": "move waterspout mega, move knockoff 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move weatherball 1",
+            "old": "move protect, move weatherball 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "index": 30,
+      "lineup": "3154",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301171,
+      "source": 1420296
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move kowtowcleave 1, move aquajet 1",
+            "old": "move suckerpunch 1, move aquajet 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move kowtowcleave 1, move aquajet 1",
+            "old": "move suckerpunch 1, move aquajet 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move kowtowcleave 1, move aquajet 1",
+            "old": "move suckerpunch 1, move aquajet 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 31,
+      "lineup": "2643",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1513301209,
+      "source": 1420360
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dazzlinggleam mega, move thunderbolt 2",
+            "old": "move dazzlinggleam mega, move psychic 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 2, move trickroom",
+            "old": "move fakeout 1, move trickroom",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dazzlinggleam mega, move thunderbolt 2",
+            "old": "move dazzlinggleam mega, move psychic 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 31,
+      "lineup": "2436",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2415",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513301210,
+      "source": 1420360
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move roar -2, move bravebird 1",
+            "old": "move roar -2, move roost",
+            "turn": 10
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move roar -2, move bravebird 1",
+            "old": "move roar -2, move roost",
+            "turn": 10
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move hypervoice, move closecombat 2",
+            "old": "move detect, move closecombat 2",
+            "turn": 8
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 32,
+      "lineup": "3214",
+      "op": "released-bc",
+      "opp_lineup": "3125",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301248,
+      "source": 1420272
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move trickroom",
+            "old": "move fakeout 1, move psychicfangs 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move trickroom",
+            "old": "move fakeout 1, move psychicfangs 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move trickroom",
+            "old": "move fakeout 1, move psychicfangs 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 32,
+      "lineup": "2134",
+      "op": "released-bc",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301249,
+      "source": 1420272
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move spiritbreak 2, move suckerpunch 1",
+            "old": "move spiritbreak 1, move suckerpunch 1",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move direclaw 1, move spiritbreak 2",
+            "old": "move direclaw 2, move partingshot 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 33,
+      "lineup": "4236",
+      "op": "released-bc",
+      "opp_lineup": "5326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301287,
+      "source": 1420560
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move rockslide, move earthquake",
+            "old": "move rockslide, move meteormash 1",
+            "turn": 8
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move rockslide, move earthquake",
+            "old": "move rockslide, move meteormash 1",
+            "turn": 8
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "first_change": {
+            "new": "move accelerock 1, move meteormash mega 2",
+            "old": "move rockslide, move meteormash mega 2",
+            "turn": 7
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 33,
+      "lineup": "5214",
+      "op": "released-bc",
+      "opp_lineup": "4123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301288,
+      "source": 1420560
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 10,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Farigiraf, move moonblast mega 2",
+            "old": "switch Farigiraf, move dazzlinggleam mega",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move psychic 1, move protect",
+            "old": "move psychic 1, move dazzlinggleam",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 34,
+      "lineup": "5324",
+      "op": "independent-ppo",
+      "opp_lineup": "3214",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301326,
+      "source": 1420048
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move discharge, move trickroom",
+            "old": "switch Dragalge, move trickroom",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move discharge mega, move fakeout 1",
+            "old": "move thunderbolt mega 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 34,
+      "lineup": "5314",
+      "op": "independent-ppo",
+      "opp_lineup": "3512",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301327,
+      "source": 1420048
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sludgebomb mega 2, switch Incineroar",
+            "old": "move shadowball mega 1, switch Incineroar",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sludgebomb mega 2, switch Incineroar",
+            "old": "move shadowball mega 1, switch Incineroar",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move sludgebomb mega 2, switch Incineroar",
+            "old": "move shadowball mega 1, switch Incineroar",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 35,
+      "lineup": "1324",
+      "op": "independent-ppo",
+      "opp_lineup": "5213",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301365,
+      "source": 1420336
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move direclaw 2, move protect",
+            "old": "move closecombat 2, move infestation 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move direclaw 2, move protect",
+            "old": "move closecombat 2, move infestation 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move toxic 1",
+            "old": "move closecombat 2, move toxic 2",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 35,
+      "lineup": "2513",
+      "op": "independent-ppo",
+      "opp_lineup": "1324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301366,
+      "source": 1420336
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 16,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 9,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flareblitz 1, move weatherball 2",
+            "old": "move flareblitz 2, move weatherball 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 16
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 9,
+          "fallback": 0,
+          "search": 0,
+          "searched": 16
+        },
+        {
+          "changed": 6,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 13,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dualwingbeat 2, move weatherball 2",
+            "old": "move rockslide, move weatherball 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 45
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 36,
+      "lineup": "5423",
+      "op": "round2-reference",
+      "opp_lineup": "4136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301404,
+      "source": 1420112
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move tailwind, move ironhead mega 1",
+            "old": "move moonblast 2, move ironhead mega 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 36,
+      "lineup": "4321",
+      "op": "round2-reference",
+      "opp_lineup": "2654",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301405,
+      "source": 1420112
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 13,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 12,
+          "fallback": 0,
+          "first_change": {
+            "new": "move matchagotcha, move eeriespell 1",
+            "old": "move matchagotcha, move eeriespell 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 14
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 11,
+          "fallback": 0,
+          "first_change": {
+            "new": "move matchagotcha, move eeriespell 1",
+            "old": "move matchagotcha, move eeriespell 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "first_change": {
+            "new": "move trickroom, move fakeout 2",
+            "old": "move thunderbolt 2, move fakeout 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 12
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 37,
+      "lineup": "4613",
+      "op": "round2-reference",
+      "opp_lineup": "3146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301443,
+      "source": 1420400
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move heatwave, move partingshot 1",
+            "old": "move nastyplot, move partingshot 1",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move heatwave, move partingshot 1",
+            "old": "move nastyplot, move partingshot 1",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "index": 37,
+      "lineup": "3412",
+      "op": "round2-reference",
+      "opp_lineup": "4613",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301444,
+      "source": 1420400
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 10,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move lightscreen, move flashcannon 2",
+            "old": "move raindance, move flashcannon 2",
+            "turn": 8
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 38,
+      "lineup": "2134",
+      "op": "champion-heuristic",
+      "opp_lineup": "2614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301482,
+      "source": 1420016
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move earthquake",
+            "old": "switch Dragonite, move earthquake",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move earthquake",
+            "old": "switch Dragonite, move earthquake",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 38,
+      "lineup": "2614",
+      "op": "champion-heuristic",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301483,
+      "source": 1420016
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 39,
+      "lineup": "5326",
+      "op": "champion-heuristic",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301521,
+      "source": 1420176
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move makeitrain, move rockslide",
+            "old": "move protect, move rockslide",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 39,
+      "lineup": "1326",
+      "op": "champion-heuristic",
+      "opp_lineup": "5316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301522,
+      "source": 1420176
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Gholdengo, move closecombat 2",
+            "old": "move highhorsepower 2, move closecombat 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Gholdengo, move closecombat 2",
+            "old": "move highhorsepower 2, move closecombat 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "switch Gholdengo, move closecombat 2",
+            "old": "move highhorsepower 2, move closecombat 2",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 40,
+      "lineup": "2345",
+      "op": "champion-heuristic",
+      "opp_lineup": "1356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301560,
+      "source": 1420240
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 19,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower 1, move lightscreen",
+            "old": "move flamethrower 1, move reflect",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 15
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower 1, move lightscreen",
+            "old": "move flamethrower 1, move reflect",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 15
+        },
+        {
+          "changed": 5,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move calmmind, move lightscreen",
+            "old": "move flamethrower 1, move reflect",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 17
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 40,
+      "lineup": "1654",
+      "op": "champion-heuristic",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301561,
+      "source": 1420240
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move banefulbunker, move stompingtantrum 1",
+            "old": "move infestation 2, move stompingtantrum 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 16
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "first_change": {
+            "new": "move banefulbunker, move stompingtantrum 1",
+            "old": "move infestation 2, move stompingtantrum 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 16
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move infestation 2, move fakeout 1",
+            "old": "move infestation 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 41,
+      "lineup": "5316",
+      "op": "champion-heuristic",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301599,
+      "source": 1420464
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 9,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, switch Excadrill",
+            "old": "move closecombat 2, switch Milotic",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 41,
+      "lineup": "3524",
+      "op": "champion-heuristic",
+      "opp_lineup": "6345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301600,
+      "source": 1420464
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move throatchop 1",
+            "old": "move closecombat 2, move throatchop 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat 2, move throatchop 1",
+            "old": "move closecombat 2, move throatchop 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move closecombat mega 1, move wideguard",
+            "old": "move closecombat mega 1, switch Incineroar",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 42,
+      "lineup": "6124",
+      "op": "champion-heuristic",
+      "opp_lineup": "2156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301638,
+      "source": 1420528
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move freezedry 1, move moonblast 1",
+            "old": "move freezedry 1, move protect",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move freezedry 1, move moonblast mega 1",
+            "old": "move freezedry 2, move moonblast mega 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 42,
+      "lineup": "1436",
+      "op": "champion-heuristic",
+      "opp_lineup": "4615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301639,
+      "source": 1420528
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dracometeor 2, move closecombat 1",
+            "old": "move dracometeor 1, move closecombat 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dracometeor 2, move closecombat 2",
+            "old": "move dracometeor 1, move closecombat 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move thunderbolt mega 1, move fakeout 2",
+            "old": "move thunderbolt mega 1, move fakeout 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 43,
+      "lineup": "6234",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301677,
+      "source": 1420080
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move fakeout 1, move swagger 1",
+            "old": "move fakeout 2, move swagger 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 43,
+      "lineup": "6432",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6234",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301678,
+      "source": 1420080
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge mega 1, move hypervoice",
+            "old": "move doubleedge mega 1, move psychic 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move doubleedge mega 1, move hypervoice",
+            "old": "move doubleedge mega 1, move psychic 1",
+            "turn": 2
+          },
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 44,
+      "lineup": "2346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301716,
+      "source": 1420144
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move weatherball 1, move wavecrash 1",
+            "old": "move weatherball 2, move wavecrash 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "first_change": {
+            "new": "move weatherball 1, move wavecrash 1",
+            "old": "move weatherball 2, move wavecrash 1",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 44,
+      "lineup": "2316",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301717,
+      "source": 1420144
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move earthpower 1, move bravebird 1",
+            "old": "move powergem 1, move bravebird 1",
+            "turn": 6
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move powergem 1, move closecombat mega 1",
+            "old": "move powergem 1, move bravebird mega 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move spikyshield, move closecombat mega 1",
+            "old": "move powergem 1, move bravebird mega 1",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 45,
+      "lineup": "3214",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301755,
+      "source": 1420208
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower mega 1, move protect",
+            "old": "move flamethrower mega 1, move suckerpunch 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "first_change": {
+            "new": "move dragonpulse 1, move freezedry 1",
+            "old": "move dragonpulse 1, move blizzard",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move flamethrower mega 1, move protect",
+            "old": "move flamethrower mega 1, move suckerpunch 2",
+            "turn": 1
+          },
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 45,
+      "lineup": "2345",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301756,
+      "source": 1420208
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move aquajet 1, move suckerpunch 2",
+            "old": "move aquajet 2, move suckerpunch 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "first_change": {
+            "new": "move aquajet 1, move suckerpunch 2",
+            "old": "move aquajet 2, move suckerpunch 2",
+            "turn": 5
+          },
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed": 4,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move aquajet 2, move suckerpunch 2",
+            "old": "move psychocut 2, move kowtowcleave 1",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 46,
+      "lineup": "2413",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301794,
+      "source": 1420368
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 46,
+      "lineup": "3426",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4321",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301795,
+      "source": 1420368
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed": 3,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move freezedry 1, move flareblitz 2",
+            "old": "move freezedry 2, move flareblitz 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed": 1,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "first_change": {
+            "new": "move freezedry 1, move flareblitz 2",
+            "old": "move freezedry 2, move flareblitz 2",
+            "turn": 4
+          },
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed": 2,
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "first_change": {
+            "new": "move protect, move flareblitz 1",
+            "old": "move protect, move throatchop 1",
+            "turn": 3
+          },
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 47,
+      "lineup": "1346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1513301833,
+      "source": 1420432
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 47,
+      "lineup": "6523",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1513301834,
+      "source": 1420432
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 48,
+      "lineup": "2435",
+      "op": "released-bc",
+      "opp_lineup": "6245",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513301872,
+      "source": 1420056
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 48,
+      "lineup": "4216",
+      "op": "released-bc",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513301873,
+      "source": 1420056
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 49,
+      "lineup": "4356",
+      "op": "released-bc",
+      "opp_lineup": "2416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513301911,
+      "source": 1420344
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 49,
+      "lineup": "5213",
+      "op": "released-bc",
+      "opp_lineup": "6425",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513301912,
+      "source": 1420344
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 12,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 12
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 12
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 50,
+      "lineup": "4326",
+      "op": "independent-ppo",
+      "opp_lineup": "4216",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513301950,
+      "source": 1420408
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 50,
+      "lineup": "4135",
+      "op": "independent-ppo",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513301951,
+      "source": 1420408
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 51,
+      "lineup": "3216",
+      "op": "independent-ppo",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513301989,
+      "source": 1420696
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 51,
+      "lineup": "6345",
+      "op": "independent-ppo",
+      "opp_lineup": "6124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513301990,
+      "source": 1420696
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 52,
+      "lineup": "4123",
+      "op": "round2-reference",
+      "opp_lineup": "3156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302028,
+      "source": 1420472
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 52,
+      "lineup": "2134",
+      "op": "round2-reference",
+      "opp_lineup": "1624",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302029,
+      "source": 1420472
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 53,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 29,
+          "fallback": 0,
+          "search": 0,
+          "searched": 53
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 29,
+          "fallback": 0,
+          "search": 0,
+          "searched": 53
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 29,
+          "fallback": 0,
+          "search": 0,
+          "searched": 53
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 53,
+      "lineup": "1256",
+      "op": "round2-reference",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302067,
+      "source": 1420760
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 6,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 53,
+      "lineup": "2134",
+      "op": "round2-reference",
+      "opp_lineup": "1354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302068,
+      "source": 1420760
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 54,
+      "lineup": "4312",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302106,
+      "source": 1420024
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "index": 54,
+      "lineup": "4135",
+      "op": "champion-heuristic",
+      "opp_lineup": "4612",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302107,
+      "source": 1420024
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 9,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 9
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 55,
+      "lineup": "3246",
+      "op": "champion-heuristic",
+      "opp_lineup": "1265",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302145,
+      "source": 1420088
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 55,
+      "lineup": "6245",
+      "op": "champion-heuristic",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302146,
+      "source": 1420088
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 56,
+      "lineup": "6123",
+      "op": "champion-heuristic",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302184,
+      "source": 1420248
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 13,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 56,
+      "lineup": "4326",
+      "op": "champion-heuristic",
+      "opp_lineup": "6123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302185,
+      "source": 1420248
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "index": 57,
+      "lineup": "4256",
+      "op": "champion-heuristic",
+      "opp_lineup": "6314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302223,
+      "source": 1420312
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 5,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 2,
+          "fallback": 0,
+          "search": 0,
+          "searched": 5
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 57,
+      "lineup": "4316",
+      "op": "champion-heuristic",
+      "opp_lineup": "4256",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302224,
+      "source": 1420312
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "index": 58,
+      "lineup": "5236",
+      "op": "champion-heuristic",
+      "opp_lineup": "6413",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302262,
+      "source": 1420376
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 58,
+      "lineup": "4613",
+      "op": "champion-heuristic",
+      "opp_lineup": "5326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302263,
+      "source": 1420376
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 6,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 6
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 59,
+      "lineup": "4615",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302301,
+      "source": 1420216
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 59,
+      "lineup": "3425",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302302,
+      "source": 1420216
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 8,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 5,
+          "fallback": 0,
+          "search": 0,
+          "searched": 8
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 60,
+      "lineup": "2436",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2634",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302340,
+      "source": 1420280
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 10,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 10
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 60,
+      "lineup": "2634",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302341,
+      "source": 1420280
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "index": 61,
+      "lineup": "6315",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3214",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302379,
+      "source": 1420440
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 3,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 61,
+      "lineup": "5346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB291.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302380,
+      "source": 1420440
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 13,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 8,
+          "fallback": 0,
+          "search": 0,
+          "searched": 13
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 62,
+      "lineup": "1634",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1365",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302418,
+      "source": 1420504
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 11,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 7,
+          "fallback": 0,
+          "search": 0,
+          "searched": 11
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 62,
+      "lineup": "4613",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302419,
+      "source": 1420504
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 7,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 4,
+          "fallback": 0,
+          "search": 0,
+          "searched": 7
+        }
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 63,
+      "lineup": "3612",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1513302457,
+      "source": 1420728
+    },
+    {
+      "audit": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "ensemble_calls": 4,
+          "fallback": 0,
+          "search": 0
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "eligible": 1,
+          "fallback": 0,
+          "search": 0,
+          "searched": 4
+        }
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 63,
+      "lineup": "3614",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1513302458,
+      "source": 1420728
+    }
+  ],
+  "order": [
+    "publicrosterensemble",
+    "canonicalwidejoint",
+    "widealignedadd",
+    "widealignedjoint"
+  ],
+  "paired": {
+    "alignment": {
+      "delta": 0.0016666666666667052,
+      "improved": 7,
+      "interval": [
+        -0.05437499999999995,
+        0.05687500000000012
+      ],
+      "worsened": 7
+    },
+    "canonicalwidejoint": {
+      "delta": -0.007291666666666696,
+      "improved": 4,
+      "interval": [
+        -0.0641666666666666,
+        0.04958333333333331
+      ],
+      "worsened": 5
+    },
+    "partner": {
+      "delta": 0.016249999999999987,
+      "improved": 8,
+      "interval": [
+        -0.04375000000000007,
+        0.07791666666666686
+      ],
+      "worsened": 6
+    },
+    "widealignedadd": {
+      "delta": -0.021874999999999978,
+      "improved": 3,
+      "interval": [
+        -0.07624999999999993,
+        0.033333333333333326
+      ],
+      "worsened": 6
+    },
+    "widealignedjoint": {
+      "delta": -0.005624999999999991,
+      "improved": 7,
+      "interval": [
+        -0.0641666666666667,
+        0.05125000000000013
+      ],
+      "worsened": 8
+    }
+  },
+  "scores": {
+    "canonicalwidejoint": 0.6085416666666666,
+    "publicrosterensemble": 0.6158333333333333,
+    "widealignedadd": 0.5939583333333334,
+    "widealignedjoint": 0.6102083333333334
+  },
+  "selected": null
+}

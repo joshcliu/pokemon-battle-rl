@@ -221,6 +221,10 @@ The early M-C experiments used closed sheets and fixed lineup selection. The fin
 
 Tests exercise action legality, deterministic seeds, a hidden-information check, terminal/truncated handling, and a short train/save/load/evaluate cycle. They do not certify every Pokémon mechanic or equivalence to the official client. The pinned poke-env action mapper uses an upstream private helper, so upgrades require rerunning integration tests.
 
+## Five-opponent doubles league
+
+We also evaluate complete battles against released BC, an independent PPO bot, Carol’s round-2 actor and two frozen search champions. Both players use native BC team preview. The league assigns 65% of the score to the champions. Our joint-training studies compare how PPO proposes moves for both active Pokémon, how the critic assigns them credit and how well those choices transfer to fresh matchups. [Joint-training findings](results/sketch5-mb-seventy/joint-training-findings.md) · [League leaderboard](results/sketch5-mb-seventy/joint-training.md) · [Opponent weights and exact team matrix](results/sketch5-mb-benchmark-league/README.md)
+
 ## Repository map
 
 - `simulator/bridge.cjs`: seeded simulator transport and player-perspective messages.

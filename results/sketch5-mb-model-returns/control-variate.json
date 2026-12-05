@@ -1,0 +1,97 @@
+{
+  "all": {
+    "decisions": 8192,
+    "pearson": -0.010348524743818656,
+    "coefficients": [
+      0.0,
+      0.22273367814121056
+    ],
+    "advantage_variance_reduction": -0.0001751481332785687
+  },
+  "by_opponent": {
+    "released-bc": {
+      "decisions": 1664,
+      "pearson": -0.02291771807249902,
+      "coefficients": [
+        0.0,
+        0.03538128377818437
+      ],
+      "advantage_variance_reduction": -4.980008302024608e-05
+    },
+    "independent-ppo": {
+      "decisions": 1664,
+      "pearson": 0.003396265304312248,
+      "coefficients": [
+        0.0,
+        0.4097885892379803
+      ],
+      "advantage_variance_reduction": -0.0001415100102515332
+    },
+    "round2-reference": {
+      "decisions": 1664,
+      "pearson": 0.0029993474834405843,
+      "coefficients": [
+        0.6852265064956434,
+        0.0
+      ],
+      "advantage_variance_reduction": -0.0003983123449078363
+    },
+    "champion-heuristic": {
+      "decisions": 1664,
+      "pearson": 0.004728926842756349,
+      "coefficients": [
+        0.0,
+        1.0
+      ],
+      "advantage_variance_reduction": -0.0013627690853919017
+    },
+    "champion-bc-reply": {
+      "decisions": 1536,
+      "pearson": -0.03629630614421132,
+      "coefficients": [
+        0.0,
+        0.0
+      ],
+      "advantage_variance_reduction": 0.0
+    }
+  },
+  "by_seed": {
+    "2": {
+      "decisions": 2048,
+      "pearson": -0.02297639532432162,
+      "coefficients": [
+        0.0,
+        0.7673181577422055
+      ],
+      "advantage_variance_reduction": -0.0017500212604024679
+    },
+    "3": {
+      "decisions": 2048,
+      "pearson": 0.0018654960435446147,
+      "coefficients": [
+        0.0,
+        0.2772129854058197
+      ],
+      "advantage_variance_reduction": -4.099841235549739e-05
+    },
+    "4": {
+      "decisions": 2048,
+      "pearson": -0.0050812750831352735,
+      "coefficients": [
+        0.0,
+        0.3531042479932411
+      ],
+      "advantage_variance_reduction": -0.0001978653498639904
+    },
+    "5": {
+      "decisions": 2048,
+      "pearson": -0.017401700800705168,
+      "coefficients": [
+        0.0,
+        0.0
+      ],
+      "advantage_variance_reduction": 0.0
+    }
+  },
+  "note": "On-policy update-zero decisions only. Estimate clipped coefficients on alternate shards and apply out of fold. This measures variance of sampled GAE advantages, not variance of parameter gradients."
+}

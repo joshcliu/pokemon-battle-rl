@@ -1,0 +1,6 @@
+# Hedge the allied joint decision against the two most probable opposing pairs
+
+Keep the trained modal-reply transformer, public opponent predictor, original eight allied proposals, eight hypothetical worlds, three turns, and original value function. In the six model-controlled worlds, truncate each world's legal joint-reply distribution to its top two. Allocate strata to the two orders in proportion to their probabilities, normalized within the pair. Retain two heuristic worlds. Change no future simulated turn. Compare with the original modal decoder on fresh full games from native preview.
+
+Use 64 prior prediction-validation fixtures and two newly generated battle seeds per fixture, in both conditions. These matchups were used to measure top-two coverage. New games and their control do not reuse the outcomes that motivated the two-reply test. Record the exact team matrix, seats, four checkpoint seeds, submitted fours and five frozen opponents. Use the original opponent weights and a paired bootstrap over roster fixtures within opponent. Enter the 640-game development league on a one-point or greater validation gain. A 70% screen triggers the separate 1,280-game confirmation. This tests public opponent modeling for selecting our allied move pair.
+

@@ -1,0 +1,8 @@
+# Where do we lose the benefit of joint decisions?
+
+On the 40 saved training-roster battle positions in the deployed-continuation pilot, recover the exact eight proposals made by Carol’s original search and the command it selected. Use all returned proposals on searchable positions and its single fallback command elsewhere. Add the original four measured joint commands as an expanded diagnostic set. Freeze the original predictor, search and positions.
+
+Measure each distinct available order on the same six battle and opponent draws, continuing with Carol’s searched actor and its actual frozen opponent. Reuse existing matched endings when available, and play each missing candidate to terminal. Verify reconstructed observations and the original selected action. Record both lineups, team pair, seed, game state, orders and all six outcomes. The extra continuations here are available only for diagnostic labeling.
+
+Choose on draws 1–3 and score on 4–6, then swap the halves and average. Give the deployed action first priority for ties and keep all original proposals before other commands. Compare selecting among the original shortlist to the actual parent, and enlarging this exact shortlist with the four experimental orders. Report paired changes by frozen opponent and 95% intervals by resampling positions within opponent, plus the overlap of the four experimentally labeled actions with actual proposals. This is a retrospective 40-position training diagnostic. Selecting with three noisy draws estimates an achievable teacher under that budget and does not bound the best possible search.
+

@@ -1,0 +1,2602 @@
+{
+  "metrics": {
+    "true_world": {
+      "gain": 0.016418650793650794,
+      "paired_95": [
+        -0.017410714285714286,
+        0.050248015873015875
+      ]
+    },
+    "other_world": {
+      "gain": -0.02465277777777778,
+      "paired_95": [
+        -0.055605158730158734,
+        0.006299603174603175
+      ]
+    },
+    "mixed_worlds": {
+      "gain": 0.008457341269841268,
+      "paired_95": [
+        -0.018874007936507935,
+        0.03819444444444444
+      ]
+    },
+    "true_minus_other": {
+      "gain": 0.04107142857142857,
+      "paired_95": [
+        -0.005357142857142855,
+        0.08943452380952381
+      ]
+    },
+    "true_minus_mixed": {
+      "gain": 0.007961309523809525,
+      "paired_95": [
+        -0.012127976190476186,
+        0.030208333333333337
+      ]
+    }
+  },
+  "terminal_games": 640,
+  "fixtures": [
+    {
+      "index": 720,
+      "eligible": true,
+      "own": "MB165",
+      "foe": "MB216",
+      "sim": 1595024720,
+      "seat": "p1",
+      "op": "released-bc",
+      "seed": 4,
+      "native": "5423",
+      "alternative": "5416",
+      "lineup": "2145",
+      "digest": "4dbeaf8a0e6ffd6f634b5d3f9ced2f6ae8a567c68432024dc55ffa9b2b03e11a",
+      "opponent_sheet": [
+        "pelipper",
+        "swampert",
+        "archaludon",
+        "politoed",
+        "floetteeternal",
+        "sinistcha"
+      ],
+      "alternative_options": [
+        "5412",
+        "5413",
+        "5416",
+        "5426",
+        "5436"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        13,
+        1,
+        43
+      ],
+      "rectangle": true,
+      "orders": [
+        "move finalgambit 1, move trickroom",
+        "move uturn 1, move trickroom",
+        "move finalgambit 1, switch Vileplume",
+        "move uturn 1, switch Vileplume"
+      ],
+      "actions": [
+        [
+          10,
+          24
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          25,
+          4
+        ]
+      ],
+      "base": [
+        0.4886968304791533,
+        0.395114424783601,
+        0.3204492872302573,
+        0.3526701356803999
+      ],
+      "measures": [
+        -0.08333333333333333,
+        0.041666666666666664,
+        -0.020833333333333332,
+        -0.125,
+        -0.0625
+      ],
+      "outcomes": {
+        "native": [
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 864,
+      "eligible": true,
+      "own": "MB314",
+      "foe": "MB109",
+      "sim": 1595024864,
+      "seat": "p2",
+      "op": "released-bc",
+      "seed": 2,
+      "native": "6315",
+      "alternative": "6324",
+      "lineup": "1325",
+      "digest": "dde76d8301b8980a7d3cc7e0b5a193e92c7484a246241d0d7035317d60b763dc",
+      "opponent_sheet": [
+        "swampertmega",
+        "pelipper",
+        "basculegion",
+        "archaludon",
+        "sinistchamasterpiece",
+        "grimmsnarl"
+      ],
+      "alternative_options": [
+        "6312",
+        "6314",
+        "6324",
+        "6325",
+        "6345"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        4,
+        1,
+        2
+      ],
+      "rectangle": true,
+      "orders": [
+        "move trickroom, move hypervoice",
+        "move hypervoice, move hypervoice",
+        "move trickroom, move hyperbeam 2",
+        "move hypervoice, move hyperbeam 2"
+      ],
+      "actions": [
+        [
+          19,
+          9
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          24,
+          21
+        ]
+      ],
+      "base": [
+        0.885925582707986,
+        0.8318239486100776,
+        0.7124763757820702,
+        0.7215137528352931
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 640,
+      "eligible": true,
+      "own": "MB255",
+      "foe": "MB351",
+      "sim": 1595024640,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "seed": 2,
+      "native": "2436",
+      "alternative": "2415",
+      "lineup": "1325",
+      "digest": "a11b1d8191b7692626f99deda86801e9a7e80239f80d3a4ddb818b06253f54d8",
+      "opponent_sheet": [
+        "metagross",
+        "hydreigon",
+        "milotic",
+        "lycanrocdusk",
+        "talonflame",
+        "venusaur"
+      ],
+      "alternative_options": [
+        "2413",
+        "2415",
+        "2416",
+        "2435",
+        "2456"
+      ],
+      "alternative_mass": [
+        1,
+        6,
+        1,
+        2,
+        3
+      ],
+      "rectangle": true,
+      "orders": [
+        "move paraboliccharge, move scaleshot 1",
+        "move thunderbolt 1, move scaleshot 1",
+        "move paraboliccharge, move earthquake",
+        "move thunderbolt 1, move earthquake"
+      ],
+      "actions": [
+        [
+          9,
+          15
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          25,
+          9
+        ]
+      ],
+      "base": [
+        0.7793424079979876,
+        0.723826508290247,
+        0.34959539374894966,
+        0.3238248636325465
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 712,
+      "eligible": true,
+      "own": "MB147",
+      "foe": "MB501",
+      "sim": 1595024712,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "seed": 3,
+      "native": "4612",
+      "alternative": "4625",
+      "lineup": "4312",
+      "digest": "ced89688bf5a901817612e8f3976d00a34389a3faddfaa085115e958e9027a2f",
+      "opponent_sheet": [
+        "slowkinggalar",
+        "dragonite",
+        "sinistcha",
+        "farigiraf",
+        "mawile",
+        "incineroar"
+      ],
+      "alternative_options": [
+        "4613",
+        "4615",
+        "4623",
+        "4625",
+        "4635"
+      ],
+      "alternative_mass": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "rectangle": false,
+      "orders": [
+        "move darkestlariat 1, move darkpulse 1",
+        "move darkestlariat 1, move snarl",
+        "move partingshot 1, move darkpulse 1",
+        "move flareblitz 1, move darkpulse 1"
+      ],
+      "actions": [
+        [
+          25,
+          15
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          20,
+          15
+        ]
+      ],
+      "base": [
+        0.8379962740122033,
+        0.8327166325310145,
+        0.7957804242542935,
+        0.7931334470168405
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 416,
+      "eligible": true,
+      "own": "MB244",
+      "foe": "MB339",
+      "sim": 1595024416,
+      "seat": "p2",
+      "op": "round2-reference",
+      "seed": 2,
+      "native": "4623",
+      "alternative": "4635",
+      "lineup": "4623",
+      "digest": "4e6fcb048d9566b0b193bd63eed17a05439970748e78fe386510049e4b7d5034",
+      "opponent_sheet": [
+        "lycanrocdusk",
+        "hydreigon",
+        "talonflame",
+        "venusaur",
+        "metagross",
+        "primarina"
+      ],
+      "alternative_options": [
+        "4612",
+        "4613",
+        "4615",
+        "4625",
+        "4635"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "rectangle": false,
+      "orders": [
+        "move flareblitz mega 1, move direclaw 2",
+        "move flareblitz 1, move direclaw 2",
+        "move rockslide mega, move direclaw 2",
+        "move flareblitz mega 1, move fakeout 2"
+      ],
+      "actions": [
+        [
+          30,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          39,
+          11
+        ],
+        [
+          30,
+          26
+        ]
+      ],
+      "base": [
+        0.923732059262738,
+        0.7721316669196403,
+        0.7501834911044779,
+        0.7139470239250303
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 560,
+      "eligible": true,
+      "own": "MB440",
+      "foe": "MB444",
+      "sim": 1595024560,
+      "seat": "p2",
+      "op": "round2-reference",
+      "seed": 4,
+      "native": "5216",
+      "alternative": "5236",
+      "lineup": "5132",
+      "digest": "6f9d4973b306d2ffc4edb3e1e20fc7670977343467dbd22202b04000e77f220c",
+      "opponent_sheet": [
+        "charizard",
+        "incineroar",
+        "venusaur",
+        "pelipper",
+        "archaludon",
+        "hydreigon"
+      ],
+      "alternative_options": [
+        "5213",
+        "5214",
+        "5234",
+        "5236",
+        "5246"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move tailwind, move superpower mega 2",
+        "move moonblast 1, move superpower mega 2",
+        "move tailwind, move superpower 2",
+        "move moonblast 1, move superpower 2"
+      ],
+      "actions": [
+        [
+          14,
+          31
+        ],
+        [
+          10,
+          31
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "base": [
+        0.7144535980759952,
+        0.6926899498700934,
+        0.6491534055821004,
+        0.6054587576052782
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 552,
+      "eligible": true,
+      "own": "MB463",
+      "foe": "MB19",
+      "sim": 1595024552,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 3,
+      "native": "2315",
+      "alternative": "2316",
+      "lineup": "1246",
+      "digest": "f1b6e9ce887a3b9ee04d28f82f8ed0c88b6d61c951da73b8609416e945cc0b74",
+      "opponent_sheet": [
+        "eelektross",
+        "grimmsnarl",
+        "gholdengo",
+        "sneasler",
+        "aerodactyl",
+        "kingambit"
+      ],
+      "alternative_options": [
+        "2314",
+        "2316",
+        "2345",
+        "2346",
+        "2356"
+      ],
+      "alternative_mass": [
+        25,
+        24,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move superpower mega 1, move lightscreen",
+        "move storedpower mega 1, move lightscreen",
+        "move superpower mega 1, move taunt 1",
+        "move storedpower mega 1, move taunt 1"
+      ],
+      "actions": [
+        [
+          30,
+          9
+        ],
+        [
+          45,
+          9
+        ],
+        [
+          30,
+          25
+        ],
+        [
+          45,
+          25
+        ]
+      ],
+      "base": [
+        0.5843016326461128,
+        0.3299063309950004,
+        0.47378286811543024,
+        0.2349433043858969
+      ],
+      "measures": [
+        0.20833333333333334,
+        -0.08333333333333333,
+        0.25,
+        0.2916666666666667,
+        -0.041666666666666664
+      ],
+      "outcomes": {
+        "native": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 616,
+      "eligible": true,
+      "own": "MB319",
+      "foe": "MB109",
+      "sim": 1595024616,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 3,
+      "native": "4635",
+      "alternative": "4625",
+      "lineup": "3624",
+      "digest": "cf5a452780318da15024e997ea1bd2c27b742c8600634ef8aa2aa83fa312e2c5",
+      "opponent_sheet": [
+        "swampertmega",
+        "pelipper",
+        "basculegion",
+        "archaludon",
+        "sinistchamasterpiece",
+        "grimmsnarl"
+      ],
+      "alternative_options": [
+        "4612",
+        "4613",
+        "4615",
+        "4623",
+        "4625"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move closecombat mega 2, move earthpower 1",
+        "move fakeout mega 2, move earthpower 1",
+        "move closecombat mega 2, move earthpower 2",
+        "move fakeout mega 2, move earthpower 2"
+      ],
+      "actions": [
+        [
+          36,
+          25
+        ],
+        [
+          31,
+          25
+        ],
+        [
+          36,
+          26
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "base": [
+        0.7658817368723724,
+        0.7340431601188864,
+        0.7493174214494531,
+        0.7563582084454051
+      ],
+      "measures": [
+        -0.08333333333333333,
+        -0.041666666666666664,
+        -0.0625,
+        -0.041666666666666664,
+        -0.020833333333333332
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 680,
+      "eligible": true,
+      "own": "MB438",
+      "foe": "MB165",
+      "sim": 1595024680,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 3,
+      "native": "2156",
+      "alternative": "2146",
+      "lineup": "2134",
+      "digest": "79b17ac25a7618c11319cc6d544d08b9e2a8e6577a5c6dc221b47ba3fb1e932e",
+      "opponent_sheet": [
+        "farigiraf",
+        "staraptor",
+        "torkoal",
+        "vileplume",
+        "mawile",
+        "kingambit"
+      ],
+      "alternative_options": [
+        "2134",
+        "2135",
+        "2136",
+        "2145",
+        "2146"
+      ],
+      "alternative_mass": [
+        22,
+        2,
+        7,
+        11,
+        22
+      ],
+      "rectangle": true,
+      "orders": [
+        "move playrough mega 1, move rockslide",
+        "move playrough mega 2, move rockslide",
+        "move playrough mega 1, move raindance",
+        "move playrough mega 2, move raindance"
+      ],
+      "actions": [
+        [
+          35,
+          9
+        ],
+        [
+          36,
+          9
+        ],
+        [
+          35,
+          14
+        ],
+        [
+          36,
+          14
+        ]
+      ],
+      "base": [
+        0.8119641866851055,
+        0.7115151808908702,
+        0.48312724563588655,
+        0.5193455802556234
+      ],
+      "measures": [
+        0.125,
+        0.0,
+        0.125,
+        0.125,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 688,
+      "eligible": true,
+      "own": "MB556",
+      "foe": "MB463",
+      "sim": 1595024688,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 4,
+      "native": "1356",
+      "alternative": "1325",
+      "lineup": "3145",
+      "digest": "9aafcc8cadca71b25f44823e0ce131eb27a998932061f0e50d187903cc108379",
+      "opponent_sheet": [
+        "malamar",
+        "whimsicott",
+        "audino",
+        "dragapult",
+        "chandelure",
+        "overqwil"
+      ],
+      "alternative_options": [
+        "1324",
+        "1325",
+        "1326",
+        "1345",
+        "1346"
+      ],
+      "alternative_mass": [
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "rectangle": false,
+      "orders": [
+        "move dazzlinggleam mega, move freezedry 1",
+        "move dazzlinggleam mega, move freezedry 2",
+        "move dazzlinggleam mega, move sheercold 2",
+        "move dazzlinggleam mega, move protect"
+      ],
+      "actions": [
+        [
+          34,
+          10
+        ],
+        [
+          34,
+          11
+        ],
+        [
+          34,
+          21
+        ],
+        [
+          34,
+          14
+        ]
+      ],
+      "base": [
+        0.9861856885841991,
+        0.9027924847193904,
+        0.8828255675945083,
+        0.878964833239701
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 696,
+      "eligible": true,
+      "own": "MB190",
+      "foe": "MB29",
+      "sim": 1595024696,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 5,
+      "native": "6214",
+      "alternative": "6213",
+      "lineup": "2536",
+      "digest": "f7b324b92569f68ee7e5ff60e5994889a78026dcf7fabe75f1ebe5d03f0a9b4c",
+      "opponent_sheet": [
+        "dragonite",
+        "gyarados",
+        "azumarill",
+        "garchomp",
+        "milotic",
+        "politoed"
+      ],
+      "alternative_options": [
+        "6213",
+        "6215",
+        "6234",
+        "6235",
+        "6245"
+      ],
+      "alternative_mass": [
+        6,
+        3,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move dragonpulse mega 1, move blizzard",
+        "move dragonpulse mega 2, move blizzard",
+        "move dragonpulse mega 1, move icywind",
+        "move dragonpulse mega 2, move icywind"
+      ],
+      "actions": [
+        [
+          35,
+          9
+        ],
+        [
+          36,
+          9
+        ],
+        [
+          35,
+          14
+        ],
+        [
+          36,
+          14
+        ]
+      ],
+      "base": [
+        0.7571129515011558,
+        0.6685347972659417,
+        0.7065018609491478,
+        0.689836713945493
+      ],
+      "measures": [
+        0.25,
+        0.0,
+        0.16666666666666666,
+        0.25,
+        0.08333333333333333
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 760,
+      "eligible": true,
+      "own": "MB339",
+      "foe": "MB463",
+      "sim": 1595024760,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "seed": 5,
+      "native": "3154",
+      "alternative": "3125",
+      "lineup": "4326",
+      "digest": "b9a328bbd3e816001507c86b68b08bf8c68e51792799fd472604469f79f39e91",
+      "opponent_sheet": [
+        "malamar",
+        "whimsicott",
+        "audino",
+        "dragapult",
+        "chandelure",
+        "overqwil"
+      ],
+      "alternative_options": [
+        "3124",
+        "3125",
+        "3126",
+        "3146",
+        "3156"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move earthpower mega 1, move taunt 2",
+        "move sludgebomb mega 1, move taunt 2",
+        "move earthpower mega 1, move taunt 1",
+        "move sludgebomb mega 1, move taunt 1"
+      ],
+      "actions": [
+        [
+          40,
+          16
+        ],
+        [
+          35,
+          16
+        ],
+        [
+          40,
+          15
+        ],
+        [
+          35,
+          15
+        ]
+      ],
+      "base": [
+        0.8511926873913799,
+        0.8240153308137748,
+        0.8478456284558872,
+        0.819564013857019
+      ],
+      "measures": [
+        0.16666666666666666,
+        -0.20833333333333334,
+        0.0,
+        0.375,
+        0.16666666666666666
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 768,
+      "eligible": true,
+      "own": "MB215",
+      "foe": "MB457",
+      "sim": 1595024768,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "seed": 2,
+      "native": "4213",
+      "alternative": "4236",
+      "lineup": "6214",
+      "digest": "2105dbc6c72188cd20cac5d61ab55189a192eb8766e8b945e76dadf93146ca77",
+      "opponent_sheet": [
+        "gengar",
+        "incineroar",
+        "archaludon",
+        "politoed",
+        "aerodactyl",
+        "kingambit"
+      ],
+      "alternative_options": [
+        "4215",
+        "4216",
+        "4235",
+        "4236",
+        "4256"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        6,
+        4,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move muddywater, move spikyshield",
+        "move coil, move spikyshield",
+        "move muddywater, move powergem 2",
+        "move coil, move powergem 2"
+      ],
+      "actions": [
+        [
+          9,
+          24
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "base": [
+        0.8929191984385791,
+        0.748008286842877,
+        0.7612063520752922,
+        0.6944479897052589
+      ],
+      "measures": [
+        -0.08333333333333333,
+        0.0,
+        -0.041666666666666664,
+        -0.08333333333333333,
+        -0.041666666666666664
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 600,
+      "eligible": true,
+      "own": "MB10",
+      "foe": "MB556",
+      "sim": 1595024600,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "seed": 5,
+      "native": "1245",
+      "alternative": "1235",
+      "lineup": "2315",
+      "digest": "c411d8dfea426db9a32e1de07497a33d13064053a6cbc470a66095ae4594c575",
+      "opponent_sheet": [
+        "mrrime",
+        "raichu",
+        "floetteeternal",
+        "incineroar",
+        "ceruledge",
+        "sinistcha"
+      ],
+      "alternative_options": [
+        "1234",
+        "1235",
+        "1236",
+        "1246",
+        "1256"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move fakeout 2, move fakeout 1",
+        "move closecombat 2, move fakeout 1",
+        "move fakeout 2, move flareblitz 1",
+        "move closecombat 2, move flareblitz 1"
+      ],
+      "actions": [
+        [
+          21,
+          20
+        ],
+        [
+          11,
+          20
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          11,
+          25
+        ]
+      ],
+      "base": [
+        0.8787776088846502,
+        0.8658853495504033,
+        0.837659072396388,
+        0.8038482576755461
+      ],
+      "measures": [
+        0.08333333333333333,
+        0.0,
+        0.0,
+        0.08333333333333333,
+        0.08333333333333333
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 656,
+      "eligible": true,
+      "own": "MB444",
+      "foe": "MB245",
+      "sim": 1595024656,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "seed": 4,
+      "native": "2316",
+      "alternative": "2315",
+      "lineup": "5314",
+      "digest": "8ebbfcef3c86d3699f50847612f8d1a15e93243787e226d3d201b19370e8fc93",
+      "opponent_sheet": [
+        "pelipper",
+        "swampert",
+        "archaludon",
+        "incineroar",
+        "whimsicott",
+        "staraptor"
+      ],
+      "alternative_options": [
+        "2314",
+        "2315",
+        "2345",
+        "2346",
+        "2356"
+      ],
+      "alternative_mass": [
+        1,
+        6,
+        2,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move protect, move leafstorm 1",
+        "move dragonpulse 2, move leafstorm 1",
+        "move protect, move earthpower 2",
+        "move dragonpulse 2, move earthpower 2"
+      ],
+      "actions": [
+        [
+          24,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          11,
+          21
+        ]
+      ],
+      "base": [
+        0.8541782156877866,
+        0.844197553979906,
+        0.6658271239014462,
+        0.6180129003089258
+      ],
+      "measures": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 664,
+      "eligible": true,
+      "own": "MB79",
+      "foe": "MB318",
+      "sim": 1595024664,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "seed": 5,
+      "native": "1245",
+      "alternative": "1246",
+      "lineup": "1435",
+      "digest": "8b8ed3eae8c188b7260e165c9682a3893460c309545c7635761f533bc1ecb7c1",
+      "opponent_sheet": [
+        "raichu",
+        "gholdengo",
+        "whimsicott",
+        "sinistcha",
+        "kommoo",
+        "incineroar"
+      ],
+      "alternative_options": [
+        "1234",
+        "1235",
+        "1236",
+        "1246",
+        "1256"
+      ],
+      "alternative_mass": [
+        1,
+        5,
+        7,
+        1,
+        8
+      ],
+      "rectangle": false,
+      "orders": [
+        "move closecombat mega 1, move earthquake",
+        "move tailwind mega, move earthquake",
+        "move closecombat mega 2, move earthquake",
+        "move protect mega, move earthquake"
+      ],
+      "actions": [
+        [
+          35,
+          14
+        ],
+        [
+          39,
+          14
+        ],
+        [
+          36,
+          14
+        ],
+        [
+          44,
+          14
+        ]
+      ],
+      "base": [
+        0.9146918278359001,
+        0.9104302922491143,
+        0.8620229076830064,
+        0.8493649220183619
+      ],
+      "measures": [
+        -0.08333333333333333,
+        0.0,
+        -0.041666666666666664,
+        -0.08333333333333333,
+        -0.041666666666666664
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 728,
+      "eligible": true,
+      "own": "MB108",
+      "foe": "MB4",
+      "sim": 1595024728,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "seed": 5,
+      "native": "3215",
+      "alternative": "3214",
+      "lineup": "1326",
+      "digest": "928bd59bff1db600f8dc69e91d932452c03b5645ea071aa2bd4ae7ef793091e7",
+      "opponent_sheet": [
+        "staraptor",
+        "whimsicott",
+        "glimmora",
+        "kingambit",
+        "basculegion",
+        "garchomp"
+      ],
+      "alternative_options": [
+        "3214",
+        "3216",
+        "3245",
+        "3246",
+        "3256"
+      ],
+      "alternative_mass": [
+        7,
+        7,
+        4,
+        3,
+        5
+      ],
+      "rectangle": false,
+      "orders": [
+        "move zapcannon mega 2, move stompingtantrum 1",
+        "move zapcannon mega 2, move rockslide",
+        "move zapcannon mega 2, move stompingtantrum 2",
+        "move zapcannon mega 2, move protect"
+      ],
+      "actions": [
+        [
+          31,
+          15
+        ],
+        [
+          31,
+          19
+        ],
+        [
+          31,
+          16
+        ],
+        [
+          31,
+          24
+        ]
+      ],
+      "base": [
+        0.7175312520108729,
+        0.6882452138082006,
+        0.6456720208686133,
+        0.5524228739419061
+      ],
+      "measures": [
+        0.0,
+        0.16666666666666666,
+        0.041666666666666664,
+        -0.16666666666666666,
+        -0.041666666666666664
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 736,
+      "eligible": true,
+      "own": "MB314",
+      "foe": "MB351",
+      "sim": 1595024736,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "seed": 2,
+      "native": "5326",
+      "alternative": "5316",
+      "lineup": "1453",
+      "digest": "e585c6de4c210545a626971310ac9238575e1ff32c9be5199084b965f5a998e5",
+      "opponent_sheet": [
+        "metagross",
+        "hydreigon",
+        "milotic",
+        "lycanrocdusk",
+        "talonflame",
+        "venusaur"
+      ],
+      "alternative_options": [
+        "5312",
+        "5314",
+        "5316",
+        "5324",
+        "5346"
+      ],
+      "alternative_mass": [
+        1,
+        1,
+        33,
+        1,
+        1
+      ],
+      "rectangle": false,
+      "orders": [
+        "move trickroom, move waterpulse mega 1",
+        "move trickroom, move waterpulse mega 2",
+        "move trickroom, move fakeout mega 2",
+        "move trickroom, move fakeout mega 1"
+      ],
+      "actions": [
+        [
+          19,
+          30
+        ],
+        [
+          19,
+          31
+        ],
+        [
+          19,
+          46
+        ],
+        [
+          19,
+          45
+        ]
+      ],
+      "base": [
+        0.9218017465416143,
+        0.899370500713852,
+        0.816624488884663,
+        0.815406855884558
+      ],
+      "measures": [
+        0.0,
+        -0.16666666666666666,
+        -0.08333333333333333,
+        0.16666666666666666,
+        0.08333333333333333
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 744,
+      "eligible": true,
+      "own": "MB339",
+      "foe": "MB245",
+      "sim": 1595024744,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "seed": 3,
+      "native": "4635",
+      "alternative": "4623",
+      "lineup": "4623",
+      "digest": "e87ba0970a9a4e262f0d040bc9dedd5aecea4289b6689f77beafa3784aaf5311",
+      "opponent_sheet": [
+        "pelipper",
+        "swampert",
+        "archaludon",
+        "incineroar",
+        "whimsicott",
+        "staraptor"
+      ],
+      "alternative_options": [
+        "4612",
+        "4613",
+        "4615",
+        "4623",
+        "4625"
+      ],
+      "alternative_mass": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rectangle": false,
+      "orders": [
+        "move earthpower mega 1, move hypervoice",
+        "move earthpower mega 1, move moonblast 2",
+        "move earthpower mega 1, move icebeam 2",
+        "move earthpower mega 1, move protect"
+      ],
+      "actions": [
+        [
+          40,
+          19
+        ],
+        [
+          40,
+          16
+        ],
+        [
+          40,
+          26
+        ],
+        [
+          40,
+          9
+        ]
+      ],
+      "base": [
+        0.8453045492712744,
+        0.7821405096690326,
+        0.7472573543855133,
+        0.7153670794478416
+      ],
+      "measures": [
+        -0.041666666666666664,
+        -0.125,
+        -0.041666666666666664,
+        0.08333333333333333,
+        0.0
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    {
+      "index": 800,
+      "eligible": true,
+      "own": "MB438",
+      "foe": "MB471",
+      "sim": 1595024800,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "seed": 2,
+      "native": "2356",
+      "alternative": "2315",
+      "lineup": "4523",
+      "digest": "6dbaefdb7067dbee90acff602ed278c40bd90b9a710a2384bab4447e73f3c13d",
+      "opponent_sheet": [
+        "mausholdfour",
+        "blastoise",
+        "sinistcha",
+        "whimsicott",
+        "kingambit",
+        "basculegion"
+      ],
+      "alternative_options": [
+        "2314",
+        "2315",
+        "2316",
+        "2345",
+        "2346"
+      ],
+      "alternative_mass": [
+        1,
+        5,
+        1,
+        1,
+        1
+      ],
+      "rectangle": true,
+      "orders": [
+        "move clangoroussoul, move eruption",
+        "move clangingscales, move eruption",
+        "move clangoroussoul, move weatherball 2",
+        "move clangingscales, move weatherball 2"
+      ],
+      "actions": [
+        [
+          24,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "base": [
+        0.9273676502463173,
+        0.9067494932746841,
+        0.7984045921450896,
+        0.7730559335737787
+      ],
+      "measures": [
+        -0.08333333333333333,
+        -0.125,
+        -0.10416666666666667,
+        0.041666666666666664,
+        0.020833333333333332
+      ],
+      "outcomes": {
+        "native": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ],
+        "alternative": [
+          [
+            1.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  ]
+}

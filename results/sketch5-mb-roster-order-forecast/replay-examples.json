@@ -1,0 +1,1340 @@
+[
+  {
+    "active": [
+      {
+        "hp": 0.485,
+        "name": "Milotic"
+      },
+      {
+        "hp": 0.005,
+        "name": "Excadrill"
+      }
+    ],
+    "baseline": "move scald 2, move protect",
+    "challenger": "move scald 1, move rockslide",
+    "fixture": {
+      "calls": 7,
+      "digests": [
+        "a79c19ae7002d8fe1b57bd20acf4a53bad382853f647b42ac1cfebefc7097059",
+        "e717b343ea609bd1788307774bf083e37127f71409eef5c80efba9190f5e22b2"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 14,
+      "lineup": "4325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "scores": [
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1513300546,
+      "source": 1420288
+    },
+    "opposing": [
+      {
+        "hp": 0.15,
+        "name": "Archaludon"
+      },
+      {
+        "hp": 0.47,
+        "name": "Pelipper"
+      }
+    ],
+    "paired_inputs": [
+      {
+        "choices": {
+          "p1": "move scald 2, move protect",
+          "p2": "move dragonpulse 1, move hurricane 1"
+        },
+        "op": "step"
+      },
+      {
+        "choices": {
+          "p1": "move scald 1, move rockslide",
+          "p2": "move dragonpulse 1, move hurricane 1"
+        },
+        "op": "step"
+      }
+    ],
+    "request": 8,
+    "requests": [
+      10,
+      9
+    ],
+    "transcripts": [
+      [
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Staraptor"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 2, move protect",
+                "p2": "move hurricane 2, move earthquake mega"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 1.0,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 2, move protect",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Staraptor"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 1, move closecombat mega 2",
+                "p2": "move hurricane 2, move wavecrash 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.47,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 1, move closecombat mega 2",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, switch Gholdengo"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.27,
+              "name": "Swampert"
+            }
+          ],
+          "order": "pass, switch Gholdengo",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 2, move shadowball 1",
+                "p2": "switch Archaludon, move earthquake"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p2": "pass, switch Basculegion"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.27,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 2, move shadowball 1",
+          "turn": 3
+        },
+        {
+          "active": [
+            {
+              "hp": 0.55,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.553,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 1, move protect",
+                "p2": "move protect, move lastrespects 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.23,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 1.0,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 1, move protect",
+          "turn": 4
+        },
+        {
+          "active": [
+            {
+              "hp": 0.55,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.553,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 1, move shadowball 2",
+                "p2": "move dragonpulse 1, move wavecrash 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.29,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 1.0,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 1, move shadowball 2",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, switch Excadrill"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.09,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.83,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "pass, switch Excadrill",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Excadrill"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 2, move highhorsepower 2",
+                "p2": "move protect, move wavecrash 2"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p2": "pass, switch Pelipper"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.09,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.83,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 2, move highhorsepower 2",
+          "turn": 6
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.005,
+              "name": "Excadrill"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 2, move protect",
+                "p2": "move dragonpulse 1, move hurricane 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.15,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            }
+          ],
+          "order": "move scald 2, move protect",
+          "turn": 7
+        },
+        {
+          "active": [
+            null,
+            {
+              "hp": 0.005,
+              "name": "Excadrill"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, move rockslide",
+                "p2": "move dragonpulse 2, move hurricane 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.21,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.41,
+              "name": "Pelipper"
+            }
+          ],
+          "order": "pass, move rockslide",
+          "turn": 8
+        }
+      ],
+      [
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Staraptor"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 2, move protect",
+                "p2": "move hurricane 2, move earthquake mega"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 1.0,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 2, move protect",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Staraptor"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 1, move closecombat mega 2",
+                "p2": "move hurricane 2, move wavecrash 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.47,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 1, move closecombat mega 2",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, switch Gholdengo"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.27,
+              "name": "Swampert"
+            }
+          ],
+          "order": "pass, switch Gholdengo",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 0.698,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 2, move shadowball 1",
+                "p2": "switch Archaludon, move earthquake"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p2": "pass, switch Basculegion"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            },
+            {
+              "hp": 0.27,
+              "name": "Swampert"
+            }
+          ],
+          "order": "move scald 2, move shadowball 1",
+          "turn": 3
+        },
+        {
+          "active": [
+            {
+              "hp": 0.55,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.553,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 1, move protect",
+                "p2": "move protect, move lastrespects 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.23,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 1.0,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 1, move protect",
+          "turn": 4
+        },
+        {
+          "active": [
+            {
+              "hp": 0.55,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.553,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 1, move shadowball 2",
+                "p2": "move dragonpulse 1, move wavecrash 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.29,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 1.0,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 1, move shadowball 2",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, switch Excadrill"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.09,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.83,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "pass, switch Excadrill",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            {
+              "hp": 1.0,
+              "name": "Excadrill"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move icebeam 2, move highhorsepower 2",
+                "p2": "move protect, move wavecrash 2"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p2": "pass, switch Pelipper"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.09,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.83,
+              "name": "Basculegion"
+            }
+          ],
+          "order": "move icebeam 2, move highhorsepower 2",
+          "turn": 6
+        },
+        {
+          "active": [
+            {
+              "hp": 0.485,
+              "name": "Milotic"
+            },
+            {
+              "hp": 0.005,
+              "name": "Excadrill"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move scald 1, move rockslide",
+                "p2": "move dragonpulse 1, move hurricane 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.15,
+              "name": "Archaludon"
+            },
+            {
+              "hp": 0.47,
+              "name": "Pelipper"
+            }
+          ],
+          "order": "move scald 1, move rockslide",
+          "turn": 7
+        }
+      ]
+    ],
+    "turn": 7
+  },
+  {
+    "active": [
+      {
+        "hp": 1.0,
+        "name": "Talonflame"
+      },
+      {
+        "hp": 1.0,
+        "name": "Raichu"
+      }
+    ],
+    "baseline": "move dualwingbeat 1, move fakeout mega 1",
+    "challenger": "move dualwingbeat 2, move fakeout mega 1",
+    "fixture": {
+      "calls": 7,
+      "digests": [
+        "0132cfb9ef7478ddbaf0185995aab390ab090bf623192166b0efaad7072b86cf",
+        "e89c7a028d72cdc7aa786df7c0de0e5d21aa670f6cd8e9aabdd7fcc35419690f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 22,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "4126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "scores": [
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1513300858,
+      "source": 1420104
+    },
+    "opposing": [
+      {
+        "hp": 0.71,
+        "name": "Incineroar"
+      },
+      {
+        "hp": 1.0,
+        "name": "Mr. Rime"
+      }
+    ],
+    "paired_inputs": [
+      {
+        "choices": {
+          "p1": "move throatchop 2, switch Sinistcha",
+          "p2": "move dualwingbeat 1, move fakeout mega 1"
+        },
+        "op": "step"
+      },
+      {
+        "choices": {
+          "p1": "move throatchop 2, switch Sinistcha",
+          "p2": "move dualwingbeat 2, move fakeout mega 1"
+        },
+        "op": "step"
+      }
+    ],
+    "request": 2,
+    "requests": [
+      8,
+      9
+    ],
+    "transcripts": [
+      [
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move flareblitz 2, move protect",
+                "p2": "move tailwind, move makeitrain"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move tailwind, move makeitrain",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p2": "pass, switch Raichu"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.71,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "pass, switch Raichu",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move throatchop 2, switch Sinistcha",
+                "p2": "move dualwingbeat 1, move fakeout mega 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.71,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move dualwingbeat 1, move fakeout mega 1",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move throatchop 2, move matchagotcha",
+                "p2": "move dualwingbeat 2, move focusblast 1"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p1": "switch Raichu, pass"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.72,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Sinistcha"
+            }
+          ],
+          "order": "move dualwingbeat 2, move focusblast 1",
+          "turn": 3
+        },
+        {
+          "active": [
+            {
+              "hp": 0.915,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 0.521,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move protect mega, move matchagotcha",
+                "p2": "move dualwingbeat 2, move protect"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p1": "pass, switch Mr. Rime"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            },
+            {
+              "hp": 0.88,
+              "name": "Sinistcha"
+            }
+          ],
+          "order": "move dualwingbeat 2, move protect",
+          "turn": 4
+        },
+        {
+          "active": [
+            {
+              "hp": 0.915,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 0.521,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move zapcannon 1, move protect",
+                "p2": "move dualwingbeat 1, move focusblast 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move dualwingbeat 1, move focusblast 1",
+          "turn": 5
+        },
+        {
+          "active": [
+            null,
+            {
+              "hp": 0.521,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p2": "switch Sylveon, pass"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.28,
+              "name": "Raichu"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "switch Sylveon, pass",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Sylveon"
+            },
+            {
+              "hp": 0.521,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move focusblast 2, move freezedry 2",
+                "p2": "move hypervoice, move zapcannon 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.28,
+              "name": "Raichu"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move hypervoice, move zapcannon 2",
+          "turn": 6
+        }
+      ],
+      [
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Gholdengo"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move flareblitz 2, move protect",
+                "p2": "move tailwind, move makeitrain"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move tailwind, move makeitrain",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p2": "pass, switch Raichu"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.71,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "pass, switch Raichu",
+          "turn": 1
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move throatchop 2, switch Sinistcha",
+                "p2": "move dualwingbeat 2, move fakeout mega 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.71,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move dualwingbeat 2, move fakeout mega 1",
+          "turn": 2
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move throatchop 2, move matchagotcha",
+                "p2": "move dualwingbeat 2, move zapcannon 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.9,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 0.64,
+              "name": "Sinistcha"
+            }
+          ],
+          "order": "move dualwingbeat 2, move zapcannon 1",
+          "turn": 3
+        },
+        {
+          "active": [
+            {
+              "hp": 0.915,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 0.012,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "switch Raichu, move protect",
+                "p2": "move dualwingbeat 2, move zapcannon 1"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.35,
+              "name": "Incineroar"
+            },
+            {
+              "hp": 0.52,
+              "name": "Sinistcha"
+            }
+          ],
+          "order": "move dualwingbeat 2, move zapcannon 1",
+          "turn": 4
+        },
+        {
+          "active": [
+            {
+              "hp": 0.915,
+              "name": "Talonflame"
+            },
+            {
+              "hp": 0.012,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move zapcannon mega 1, move matchagotcha",
+                "p2": "move dualwingbeat 2, move zapcannon 2"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            },
+            {
+              "hp": 0.52,
+              "name": "Sinistcha"
+            }
+          ],
+          "order": "move dualwingbeat 2, move zapcannon 2",
+          "turn": 5
+        },
+        {
+          "active": [
+            null,
+            {
+              "hp": 0.012,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "pass, switch Incineroar",
+                "p2": "switch Sylveon, pass"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            },
+            null
+          ],
+          "order": "switch Sylveon, pass",
+          "turn": 5
+        },
+        {
+          "active": [
+            {
+              "hp": 1.0,
+              "name": "Sylveon"
+            },
+            {
+              "hp": 0.012,
+              "name": "Raichu"
+            }
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move zapcannon 1, move fakeout 2",
+                "p2": "move hypervoice, move focusblast 1"
+              },
+              "op": "step"
+            },
+            {
+              "choices": {
+                "p1": "pass, switch Mr. Rime"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 1.0,
+              "name": "Raichu"
+            },
+            {
+              "hp": 0.35,
+              "name": "Incineroar"
+            }
+          ],
+          "order": "move hypervoice, move focusblast 1",
+          "turn": 6
+        },
+        {
+          "active": [
+            {
+              "hp": 0.293,
+              "name": "Sylveon"
+            },
+            null
+          ],
+          "inputs": [
+            {
+              "choices": {
+                "p1": "move zapcannon 1, move freezedry 1",
+                "p2": "move hyperbeam 1, pass"
+              },
+              "op": "step"
+            }
+          ],
+          "opposing": [
+            {
+              "hp": 0.4,
+              "name": "Raichu"
+            },
+            {
+              "hp": 1.0,
+              "name": "Mr. Rime"
+            }
+          ],
+          "order": "move hyperbeam 1, pass",
+          "turn": 7
+        }
+      ]
+    ],
+    "turn": 2
+  }
+]

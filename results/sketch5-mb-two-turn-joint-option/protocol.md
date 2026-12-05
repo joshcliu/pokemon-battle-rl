@@ -1,0 +1,8 @@
+# Let shared PPO control two turns from the same disagreement
+
+A single corrected order often yields the same result as fixed search. Test a temporally extended joint action on the previously locked rollout board, opponent, lineup and random draws. On each disagreement the extended policy plays the PPO joint order, keeps shared PPO for every decision through the end of the next numbered battle turn, and returns to search afterward. It observes the actual resulting board before choosing the next move. This includes forced replacements while the option is active. Both controls are archived on these same random seeds: always use search, or play just the first PPO order and immediately resume search.
+
+Replay the third arm on the 220 training boards and 59 held boards with four and eight draws respectively. Verify every pre-action native state and that the first PPO order is exactly the one in the archived branch. Verify each draw's search and one-step score provenance. Count how often the two-turn option had another eligible request and how often it disagreed with search again.
+
+On held boards select among search, one PPO turn and the two-turn option with four draws, evaluate on the other four, and reverse the halves. Bootstrap whole boards within opponent. Advance to full policy training only if this three-choice repeatable improvement exceeds search by two percentage points, its paired 95% lower bound is positive, and it improves on the same-draw best-of-two procedure by a positive point estimate. This is a test of the value of longer-horizon credit. Older held scores for the original two arms are already known.
+

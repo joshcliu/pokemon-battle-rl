@@ -1,0 +1,1714 @@
+{
+  "ci": [
+    [
+      [
+        -0.06250000000000001,
+        0.026041666666666664
+      ],
+      [
+        -0.009375000000000001,
+        0.04661458333333333
+      ]
+    ],
+    [
+      [
+        -0.052083333333333336,
+        0.023437499999999997
+      ],
+      [
+        -0.019791666666666666,
+        0.0375
+      ]
+    ]
+  ],
+  "joint_ci": [
+    [
+      -0.01822916666666667,
+      0.03125
+    ],
+    [
+      -0.03776041666666666,
+      0.016666666666666677
+    ]
+  ],
+  "joint_difference": [
+    0.005208333333333332,
+    -0.009895833333333333
+  ],
+  "point": [
+    [
+      -0.018229166666666668,
+      0.01614583333333333
+    ],
+    [
+      -0.013020833333333336,
+      0.006249999999999999
+    ]
+  ],
+  "records": [
+    {
+      "foe": "MB19",
+      "index": 128,
+      "op": "champion-heuristic",
+      "own": "MB27",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move muddywater, move aquajet 2",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move muddywater, move aquajet 2",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move muddywater, move aquajet 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB198",
+      "index": 129,
+      "op": "champion-heuristic",
+      "own": "MB29",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.44999999999999996,
+          "order": "move rockslide, switch Milotic",
+          "selected": 1,
+          "subset": 2
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.5,
+          "independent_selection_gain": 0.44999999999999996,
+          "order": "move protect, move liquidation 2",
+          "selected": 4,
+          "subset": 2
+        }
+      },
+      "reference": "move rockslide, move trailblaze 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB323",
+      "index": 130,
+      "op": "champion-heuristic",
+      "own": "MB438",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move shadowball 2",
+          "selected": 5,
+          "subset": 12
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move shadowball 2",
+          "selected": 5,
+          "subset": 12
+        }
+      },
+      "reference": "move playrough 1, move muddywater",
+      "seed": 2
+    },
+    {
+      "foe": "MB438",
+      "index": 131,
+      "op": "champion-heuristic",
+      "own": "MB173",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 2, move protect",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 2, move protect",
+          "selected": 2,
+          "subset": 0
+        }
+      },
+      "reference": "move flareblitz 2, move protect",
+      "seed": 2
+    },
+    {
+      "foe": "MB508",
+      "index": 132,
+      "op": "champion-heuristic",
+      "own": "MB198",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move lightofruin 2, move protect",
+          "selected": 5,
+          "subset": 3
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.19999999999999998,
+          "order": "switch Swampert, move protect",
+          "selected": 3,
+          "subset": 11
+        }
+      },
+      "reference": "move moonblast 2, move flashcannon 1",
+      "seed": 2
+    },
+    {
+      "foe": "MB27",
+      "index": 133,
+      "op": "champion-heuristic",
+      "own": "MB172",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move dragonpulse 1, move matchagotcha",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.5,
+          "independent_selection_gain": 0.0,
+          "order": "move flashcannon 2, move trickroom",
+          "selected": 1,
+          "subset": 0
+        }
+      },
+      "reference": "move dragonpulse 1, move matchagotcha",
+      "seed": 2
+    },
+    {
+      "foe": "MB427",
+      "index": 134,
+      "op": "champion-heuristic",
+      "own": "MB244",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move wavecrash 1, move direclaw 2",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move wavecrash 1, move direclaw 2",
+          "selected": 0,
+          "subset": 14
+        }
+      },
+      "reference": "move wavecrash 1, move direclaw 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB562",
+      "index": 135,
+      "op": "champion-heuristic",
+      "own": "MB339",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move moonblast 1, move gigadrain mega 1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move moonblast 1, move gigadrain mega 1",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move moonblast 1, move gigadrain mega 1",
+      "seed": 2
+    },
+    {
+      "foe": "MB306",
+      "index": 136,
+      "op": "champion-bc-reply",
+      "own": "MB562",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.13333333333333333,
+          "order": "move scald 2, move knockoff mega 2",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.05,
+          "order": "move scald 2, move knockoff mega 2",
+          "selected": 0,
+          "subset": 2
+        }
+      },
+      "reference": "move scald 2, move knockoff mega 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB351",
+      "index": 137,
+      "op": "champion-bc-reply",
+      "own": "MB73",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move weatherball 1, move wavecrash 2",
+          "selected": 0,
+          "subset": 1
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move weatherball 1, move wavecrash 2",
+          "selected": 0,
+          "subset": 5
+        }
+      },
+      "reference": "move weatherball 1, move wavecrash 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB19",
+      "index": 138,
+      "op": "champion-bc-reply",
+      "own": "MB306",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.16666666666666663,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move shadowball 1",
+          "selected": 6,
+          "subset": 14
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move protect",
+          "selected": 4,
+          "subset": 9
+        }
+      },
+      "reference": "move fakeout 2, move shadowball 1",
+      "seed": 2
+    },
+    {
+      "foe": "MB486",
+      "index": 139,
+      "op": "champion-bc-reply",
+      "own": "MB29",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.05,
+          "order": "move waterfall 2, move icywind",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.05,
+          "order": "move waterfall 2, move icywind",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move waterfall 2, move icywind",
+      "seed": 2
+    },
+    {
+      "foe": "MB198",
+      "index": 140,
+      "op": "champion-bc-reply",
+      "own": "MB241",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.3333333333333333,
+          "independent_selection_gain": -0.1,
+          "order": "move detect, move reflect",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.3333333333333333,
+          "independent_selection_gain": -0.1,
+          "order": "move detect, move reflect",
+          "selected": 2,
+          "subset": 0
+        }
+      },
+      "reference": "move hypervoice, move partingshot 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB562",
+      "index": 141,
+      "op": "champion-bc-reply",
+      "own": "MB539",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.33333333333333337,
+          "independent_selection_gain": 0.19999999999999998,
+          "order": "switch Staraptor, move protect",
+          "selected": 3,
+          "subset": 11
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.33333333333333337,
+          "independent_selection_gain": 0.19999999999999998,
+          "order": "switch Staraptor, move protect",
+          "selected": 3,
+          "subset": 9
+        }
+      },
+      "reference": "move moonblast 1, move shadowsneak 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB339",
+      "index": 142,
+      "op": "champion-bc-reply",
+      "own": "MB381",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move tripleaxel 1, switch Milotic",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move tripleaxel 1, switch Milotic",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move tripleaxel 1, switch Milotic",
+      "seed": 2
+    },
+    {
+      "foe": "MB172",
+      "index": 143,
+      "op": "champion-bc-reply",
+      "own": "MB29",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666669,
+          "independent_selection_gain": -0.08333333333333333,
+          "order": "move waterfall 1, switch Milotic",
+          "selected": 1,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666669,
+          "independent_selection_gain": -0.08333333333333333,
+          "order": "move waterfall 1, switch Milotic",
+          "selected": 1,
+          "subset": 0
+        }
+      },
+      "reference": "move waterfall 1, move playrough 2",
+      "seed": 2
+    },
+    {
+      "foe": "MB241",
+      "index": 144,
+      "op": "champion-heuristic",
+      "own": "MB129",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.09999999999999999,
+          "order": "move protect, move trickroom",
+          "selected": 0,
+          "subset": 14
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.09999999999999999,
+          "order": "move protect, move trickroom",
+          "selected": 0,
+          "subset": 14
+        }
+      },
+      "reference": "move protect, move trickroom",
+      "seed": 3
+    },
+    {
+      "foe": "MB471",
+      "index": 145,
+      "op": "champion-heuristic",
+      "own": "MB172",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.08333333333333333,
+          "order": "move weatherball 1, move closecombat 1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.08333333333333333,
+          "order": "move weatherball 1, move closecombat 1",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move weatherball 1, move closecombat 1",
+      "seed": 3
+    },
+    {
+      "foe": "MB314",
+      "index": 146,
+      "op": "champion-heuristic",
+      "own": "MB463",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.08333333333333333,
+          "order": "switch Chandelure, move simplebeam -1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.33333333333333337,
+          "independent_selection_gain": 0.0,
+          "order": "switch Chandelure, move trickroom",
+          "selected": 5,
+          "subset": 3
+        }
+      },
+      "reference": "switch Chandelure, move simplebeam -1",
+      "seed": 3
+    },
+    {
+      "foe": "MB129",
+      "index": 147,
+      "op": "champion-heuristic",
+      "own": "MB562",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.5,
+          "independent_selection_gain": 0.0,
+          "order": "move ironhead 2, switch Gholdengo",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.5,
+          "independent_selection_gain": 0.0,
+          "order": "move ironhead 2, switch Gholdengo",
+          "selected": 2,
+          "subset": 8
+        }
+      },
+      "reference": "move rockslide, switch Gholdengo",
+      "seed": 3
+    },
+    {
+      "foe": "MB444",
+      "index": 148,
+      "op": "champion-heuristic",
+      "own": "MB19",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.3333333333333333,
+          "independent_selection_gain": 0.09999999999999999,
+          "order": "move nastyplot, move reflect",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.3333333333333333,
+          "independent_selection_gain": 0.09999999999999999,
+          "order": "move nastyplot, move reflect",
+          "selected": 2,
+          "subset": 0
+        }
+      },
+      "reference": "move shadowball 1, move spiritbreak 1",
+      "seed": 3
+    },
+    {
+      "foe": "MB244",
+      "index": 149,
+      "op": "champion-heuristic",
+      "own": "MB457",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move flashcannon 2, move flareblitz 1",
+          "selected": 0,
+          "subset": 12
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.6666666666666666,
+          "order": "move flashcannon 2, move flareblitz 1",
+          "selected": 0,
+          "subset": 10
+        }
+      },
+      "reference": "move flashcannon 2, move flareblitz 1",
+      "seed": 3
+    },
+    {
+      "foe": "MB215",
+      "index": 150,
+      "op": "champion-heuristic",
+      "own": "MB173",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move throatchop 2, move protect mega",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move throatchop 2, move protect mega",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move throatchop 2, move protect mega",
+      "seed": 3
+    },
+    {
+      "foe": "MB556",
+      "index": 151,
+      "op": "champion-heuristic",
+      "own": "MB318",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move clangoroussoul, move trickroom",
+          "selected": 1,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move clangoroussoul, move trickroom",
+          "selected": 1,
+          "subset": 0
+        }
+      },
+      "reference": "move clangingscales, move trickroom",
+      "seed": 3
+    },
+    {
+      "foe": "MB245",
+      "index": 152,
+      "op": "champion-bc-reply",
+      "own": "MB482",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hypervoice, move scaleshot 2",
+          "selected": 0,
+          "subset": 2
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hypervoice, move scaleshot 2",
+          "selected": 0,
+          "subset": 2
+        }
+      },
+      "reference": "move hypervoice, move scaleshot 2",
+      "seed": 3
+    },
+    {
+      "foe": "MB362",
+      "index": 153,
+      "op": "champion-bc-reply",
+      "own": "MB51",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": -0.09999999999999999,
+          "order": "move closecombat 2, switch Rotom",
+          "selected": 4,
+          "subset": 13
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.16666666666666666,
+          "independent_selection_gain": -0.16666666666666666,
+          "order": "switch Garchomp, move protect",
+          "selected": 3,
+          "subset": 9
+        }
+      },
+      "reference": "move closecombat 1, move meteormash 1",
+      "seed": 3
+    },
+    {
+      "foe": "MB313",
+      "index": 154,
+      "op": "champion-bc-reply",
+      "own": "MB79",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move rockslide",
+          "selected": 0,
+          "subset": 4
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move rockslide",
+          "selected": 0,
+          "subset": 4
+        }
+      },
+      "reference": "move protect, move rockslide",
+      "seed": 3
+    },
+    {
+      "foe": "MB306",
+      "index": 155,
+      "op": "champion-bc-reply",
+      "own": "MB444",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move weatherball mega 2, move sludgebomb 2",
+          "selected": 0,
+          "subset": 3
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move weatherball mega 2, move sludgebomb 2",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move weatherball mega 2, move sludgebomb 2",
+      "seed": 3
+    },
+    {
+      "foe": "MB318",
+      "index": 156,
+      "op": "champion-bc-reply",
+      "own": "MB287",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.6666666666666667,
+          "order": "move heatwave mega, move hypervoice",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.09999999999999999,
+          "order": "move heatwave mega, move hypervoice",
+          "selected": 0,
+          "subset": 6
+        }
+      },
+      "reference": "move heatwave mega, move hypervoice",
+      "seed": 3
+    },
+    {
+      "foe": "MB560",
+      "index": 157,
+      "op": "champion-bc-reply",
+      "own": "MB10",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.6666666666666667,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 2, move calmmind",
+          "selected": 2,
+          "subset": 8
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.6666666666666667,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 2, move calmmind",
+          "selected": 2,
+          "subset": 8
+        }
+      },
+      "reference": "move fakeout 2, move moonblast 2",
+      "seed": 3
+    },
+    {
+      "foe": "MB390",
+      "index": 158,
+      "op": "champion-bc-reply",
+      "own": "MB352",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.09999999999999999,
+          "order": "move yawn 1, switch Ninetales",
+          "selected": 1,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.09999999999999999,
+          "order": "move yawn 1, switch Ninetales",
+          "selected": 1,
+          "subset": 0
+        }
+      },
+      "reference": "move highhorsepower 2, move heatwave",
+      "seed": 3
+    },
+    {
+      "foe": "MB482",
+      "index": 159,
+      "op": "champion-bc-reply",
+      "own": "MB562",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat mega 2, move scald 1",
+          "selected": 0,
+          "subset": 3
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat mega 2, move scald 1",
+          "selected": 0,
+          "subset": 3
+        }
+      },
+      "reference": "move closecombat mega 2, move scald 1",
+      "seed": 3
+    },
+    {
+      "foe": "MB381",
+      "index": 160,
+      "op": "champion-heuristic",
+      "own": "MB560",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move direclaw 1, move protect",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move direclaw 1, move protect",
+          "selected": 2,
+          "subset": 5
+        }
+      },
+      "reference": "move closecombat 1, move protect",
+      "seed": 4
+    },
+    {
+      "foe": "MB190",
+      "index": 161,
+      "op": "champion-heuristic",
+      "own": "MB313",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move sleeppowder 2, move knockoff 1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move sleeppowder 2, move knockoff 1",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move sleeppowder 2, move knockoff 1",
+      "seed": 4
+    },
+    {
+      "foe": "MB323",
+      "index": 162,
+      "op": "champion-heuristic",
+      "own": "MB173",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.15,
+          "order": "move spikyshield, switch Incineroar",
+          "selected": 0,
+          "subset": 6
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move spikyshield, switch Incineroar",
+          "selected": 0,
+          "subset": 4
+        }
+      },
+      "reference": "move spikyshield, switch Incineroar",
+      "seed": 4
+    },
+    {
+      "foe": "MB27",
+      "index": 163,
+      "op": "champion-heuristic",
+      "own": "MB173",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.16666666666666666,
+          "independent_selection_gain": 0.0,
+          "order": "move stompingtantrum 1, move protect mega",
+          "selected": 1,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.16666666666666666,
+          "independent_selection_gain": 0.08333333333333333,
+          "order": "move stompingtantrum 1, move protect mega",
+          "selected": 1,
+          "subset": 4
+        }
+      },
+      "reference": "move earthquake, move closecombat mega 1",
+      "seed": 4
+    },
+    {
+      "foe": "MB244",
+      "index": 164,
+      "op": "champion-heuristic",
+      "own": "MB108",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move zapcannon mega 1, move protect",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move zapcannon mega 1, move protect",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move zapcannon mega 1, move protect",
+      "seed": 4
+    },
+    {
+      "foe": "MB51",
+      "index": 165,
+      "op": "champion-heuristic",
+      "own": "MB172",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666663,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move protect",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666663,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move protect",
+          "selected": 2,
+          "subset": 6
+        }
+      },
+      "reference": "move rockslide, move risingvoltage 2",
+      "seed": 4
+    },
+    {
+      "foe": "MB390",
+      "index": 166,
+      "op": "champion-heuristic",
+      "own": "MB245",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.3333333333333333,
+          "independent_selection_gain": 0.13333333333333333,
+          "order": "move protect mega, move protect",
+          "selected": 5,
+          "subset": 7
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.3333333333333333,
+          "independent_selection_gain": 0.13333333333333333,
+          "order": "move protect mega, move protect",
+          "selected": 5,
+          "subset": 7
+        }
+      },
+      "reference": "move earthquake mega, switch Pelipper",
+      "seed": 4
+    },
+    {
+      "foe": "MB556",
+      "index": 167,
+      "op": "champion-heuristic",
+      "own": "MB73",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move leafstorm 2, move wavecrash mega 2",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move leafstorm 2, move wavecrash mega 2",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move leafstorm 2, move wavecrash mega 2",
+      "seed": 4
+    },
+    {
+      "foe": "MB427",
+      "index": 168,
+      "op": "champion-bc-reply",
+      "own": "MB421",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 1, move protect",
+          "selected": 5,
+          "subset": 14
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move flareblitz 1, move protect",
+          "selected": 5,
+          "subset": 14
+        }
+      },
+      "reference": "move flareblitz 1, move makeitrain",
+      "seed": 4
+    },
+    {
+      "foe": "MB198",
+      "index": 169,
+      "op": "champion-bc-reply",
+      "own": "MB362",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat 1, switch Blastoise",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat 1, switch Blastoise",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move closecombat 1, switch Blastoise",
+      "seed": 4
+    },
+    {
+      "foe": "MB343",
+      "index": 170,
+      "op": "champion-bc-reply",
+      "own": "MB36",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666666,
+          "independent_selection_gain": 0.0,
+          "order": "move throatchop 1, move protect",
+          "selected": 3,
+          "subset": 1
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666666,
+          "independent_selection_gain": 0.0,
+          "order": "move throatchop 1, move protect",
+          "selected": 3,
+          "subset": 1
+        }
+      },
+      "reference": "move flareblitz 2, switch Sinistcha",
+      "seed": 4
+    },
+    {
+      "foe": "MB215",
+      "index": 171,
+      "op": "champion-bc-reply",
+      "own": "MB393",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move protect",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move protect",
+          "selected": 2,
+          "subset": 0
+        }
+      },
+      "reference": "move rockslide, move lastrespects 2",
+      "seed": 4
+    },
+    {
+      "foe": "MB486",
+      "index": 172,
+      "op": "champion-bc-reply",
+      "own": "MB216",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move raindance",
+          "selected": 1,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move raindance",
+          "selected": 1,
+          "subset": 0
+        }
+      },
+      "reference": "move protect, move icebeam 1",
+      "seed": 4
+    },
+    {
+      "foe": "MB445",
+      "index": 173,
+      "op": "champion-bc-reply",
+      "own": "MB313",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.33333333333333337,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move bravebird 2",
+          "selected": 2,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.33333333333333337,
+          "independent_selection_gain": 0.0,
+          "order": "move protect, move bravebird 2",
+          "selected": 2,
+          "subset": 8
+        }
+      },
+      "reference": "move earthpower 2, move bravebird 2",
+      "seed": 4
+    },
+    {
+      "foe": "MB486",
+      "index": 174,
+      "op": "champion-bc-reply",
+      "own": "MB10",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.05,
+          "order": "switch Sinistcha, move protect",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.05,
+          "order": "switch Sinistcha, move protect",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "switch Sinistcha, move protect",
+      "seed": 4
+    },
+    {
+      "foe": "MB313",
+      "index": 175,
+      "op": "champion-bc-reply",
+      "own": "MB428",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.3333333333333333,
+          "independent_selection_gain": -0.1,
+          "order": "move protect, move thunderbolt 2",
+          "selected": 6,
+          "subset": 4
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": -0.3333333333333333,
+          "independent_selection_gain": -0.1,
+          "order": "move protect, move thunderbolt 2",
+          "selected": 6,
+          "subset": 4
+        }
+      },
+      "reference": "move rockslide, move psychic 2",
+      "seed": 4
+    },
+    {
+      "foe": "MB381",
+      "index": 176,
+      "op": "champion-heuristic",
+      "own": "MB215",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move muddywater, switch Glimmora",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move muddywater, switch Glimmora",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move muddywater, switch Glimmora",
+      "seed": 5
+    },
+    {
+      "foe": "MB463",
+      "index": 177,
+      "op": "champion-heuristic",
+      "own": "MB109",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hurricane 2, switch Basculegion",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hurricane 2, switch Basculegion",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move hurricane 2, switch Basculegion",
+      "seed": 5
+    },
+    {
+      "foe": "MB362",
+      "index": 178,
+      "op": "champion-heuristic",
+      "own": "MB318",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move matchagotcha, move fakeout 1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move matchagotcha, move fakeout 1",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move matchagotcha, move fakeout 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB390",
+      "index": 179,
+      "op": "champion-heuristic",
+      "own": "MB486",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.15,
+          "order": "move protect mega, move closecombat 1",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.15,
+          "order": "move protect mega, move closecombat 1",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move protect mega, move closecombat 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB165",
+      "index": 180,
+      "op": "champion-heuristic",
+      "own": "MB36",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move reflect, move flareblitz 1",
+          "selected": 0,
+          "subset": 4
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move reflect, move flareblitz 1",
+          "selected": 0,
+          "subset": 11
+        }
+      },
+      "reference": "move reflect, move flareblitz 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB244",
+      "index": 181,
+      "op": "champion-heuristic",
+      "own": "MB471",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move moonblast 1, move darkpulse 2",
+          "selected": 0,
+          "subset": 12
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move moonblast 1, move darkpulse 2",
+          "selected": 0,
+          "subset": 12
+        }
+      },
+      "reference": "move moonblast 1, move darkpulse 2",
+      "seed": 5
+    },
+    {
+      "foe": "MB362",
+      "index": 182,
+      "op": "champion-heuristic",
+      "own": "MB445",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666666,
+          "independent_selection_gain": 0.05,
+          "order": "move protect, move wideguard",
+          "selected": 3,
+          "subset": 1
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.16666666666666666,
+          "independent_selection_gain": 0.05,
+          "order": "move protect, move wideguard",
+          "selected": 3,
+          "subset": 1
+        }
+      },
+      "reference": "move heatwave mega, move wideguard",
+      "seed": 5
+    },
+    {
+      "foe": "MB539",
+      "index": 183,
+      "op": "champion-heuristic",
+      "own": "MB79",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move knockoff 2, move ironhead 1",
+          "selected": 0,
+          "subset": 7
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move knockoff 2, move ironhead 1",
+          "selected": 0,
+          "subset": 7
+        }
+      },
+      "reference": "move knockoff 2, move ironhead 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB471",
+      "index": 184,
+      "op": "champion-bc-reply",
+      "own": "MB462",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.13333333333333333,
+          "order": "move protect, move flareblitz 2",
+          "selected": 0,
+          "subset": 14
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.13333333333333333,
+          "order": "move protect, move flareblitz 2",
+          "selected": 0,
+          "subset": 14
+        }
+      },
+      "reference": "move protect, move flareblitz 2",
+      "seed": 5
+    },
+    {
+      "foe": "MB172",
+      "index": 185,
+      "op": "champion-bc-reply",
+      "own": "MB198",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move dracometeor 1, move dazzlinggleam mega",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move dracometeor 1, move dazzlinggleam mega",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move dracometeor 1, move dazzlinggleam mega",
+      "seed": 5
+    },
+    {
+      "foe": "MB129",
+      "index": 186,
+      "op": "champion-bc-reply",
+      "own": "MB362",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move fakeout 2, move darkpulse 2",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move fakeout 2, move darkpulse 2",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move fakeout 2, move darkpulse 2",
+      "seed": 5
+    },
+    {
+      "foe": "MB172",
+      "index": 187,
+      "op": "champion-bc-reply",
+      "own": "MB351",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat 2, move willowisp 2",
+          "selected": 4,
+          "subset": 2
+        },
+        "independentshortlistchoice": {
+          "actually_changed": true,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move closecombat 2, move willowisp 2",
+          "selected": 4,
+          "subset": 2
+        }
+      },
+      "reference": "move closecombat 2, move tailwind",
+      "seed": 5
+    },
+    {
+      "foe": "MB323",
+      "index": 188,
+      "op": "champion-bc-reply",
+      "own": "MB29",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hurricane 2, move liquidation 1",
+          "selected": 0,
+          "subset": 4
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move hurricane 2, move liquidation 1",
+          "selected": 0,
+          "subset": 4
+        }
+      },
+      "reference": "move hurricane 2, move liquidation 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB562",
+      "index": 189,
+      "op": "champion-bc-reply",
+      "own": "MB343",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move darkpulse 1, move rockslide",
+          "selected": 0,
+          "subset": 0
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move darkpulse 1, move rockslide",
+          "selected": 0,
+          "subset": 0
+        }
+      },
+      "reference": "move darkpulse 1, move rockslide",
+      "seed": 5
+    },
+    {
+      "foe": "MB108",
+      "index": 190,
+      "op": "champion-bc-reply",
+      "own": "MB73",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.15000000000000002,
+          "order": "move protect, move highhorsepower mega 1",
+          "selected": 0,
+          "subset": 13
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": -0.15000000000000002,
+          "order": "move protect, move highhorsepower mega 1",
+          "selected": 0,
+          "subset": 13
+        }
+      },
+      "reference": "move protect, move highhorsepower mega 1",
+      "seed": 5
+    },
+    {
+      "foe": "MB241",
+      "index": 191,
+      "op": "champion-bc-reply",
+      "own": "MB216",
+      "policies": {
+        "coupledshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move flashcannon 1",
+          "selected": 0,
+          "subset": 2
+        },
+        "independentshortlistchoice": {
+          "actually_changed": false,
+          "gain": 0.0,
+          "independent_selection_gain": 0.0,
+          "order": "move rockslide, move flashcannon 1",
+          "selected": 0,
+          "subset": 2
+        }
+      },
+      "reference": "move rockslide, move flashcannon 1",
+      "seed": 5
+    }
+  ]
+}

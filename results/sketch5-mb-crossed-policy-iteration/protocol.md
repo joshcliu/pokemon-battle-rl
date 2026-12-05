@@ -1,0 +1,8 @@
+# Direct policy improvement on the matched four-action returns
+
+Use only the same 174 fitting rectangles as the crossed-allies value experiment. Fit one centralized allied actor per checkpoint seed on frozen transformer command embeddings, move types, and their interactions. The prior is a softmax of the incumbent’s four search scores at temperature 0.10. Optimize the exact expected terminal return over all four simulator interventions with a KL penalty of 0.10 to that prior, plus a squared coefficient penalty of 0.05. Keep the combined change within one logit in either direction. Weight both champion opponents equally and each eligible matchup equally within opponent. Keep the incumbent on ties and on turns lacking an eligible rectangle. Decode the highest-scoring of the same four orders.
+
+This is a single counterfactual policy-improvement step. The positions and subsequent actions come from the incumbent. The reward is the final win, half draw, or loss. The 70 held-out rectangles provide an independent branch diagnostic. The direct policy learner and both value heads reuse all terminal games. No checkpoint is selected by the branch diagnostic.
+
+Measure full-game effects on the original 64 training-validation matchups, two battle seeds each, against all five opponents. Compare with archived modal-reply games after checking seed, side, teams and submitted fours. Promote to the frozen 640-game league at a gain of at least one point on those 128 games. Confirm any 70% screen with the existing 1,280 independent games. The value-head comparison separately screens both prespecified heads on the original eight proposals.
+

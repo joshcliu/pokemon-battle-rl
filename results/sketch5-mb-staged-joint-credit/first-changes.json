@@ -1,0 +1,134 @@
+{
+  "changed_transcripts": 116,
+  "examples": [
+    {
+      "coupled": {
+        "action": [
+          15,
+          20
+        ],
+        "active": [
+          "Pelipper",
+          "Archaludon",
+          "Archaludon",
+          "Pelipper"
+        ],
+        "digest": "5fc21f6cbbda65ade06c4678aaa60d6156be0e3f164ab3e73b26854336712d28",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hurricane 1, move dragonpulse 1",
+        "step": 1,
+        "turn": 2
+      },
+      "fixture": {
+        "direction": 0,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+        "index": 4,
+        "lineup": "2435",
+        "op": "round2-reference",
+        "opp_lineup": "4325",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+        "seat": "p1",
+        "seed": 2,
+        "sim": 2015020212
+      },
+      "independent": {
+        "action": [
+          10,
+          20
+        ],
+        "active": [
+          "Pelipper",
+          "Archaludon",
+          "Archaludon",
+          "Pelipper"
+        ],
+        "digest": "5fc21f6cbbda65ade06c4678aaa60d6156be0e3f164ab3e73b26854336712d28",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move weatherball 1, move dragonpulse 1",
+        "step": 1,
+        "turn": 2
+      },
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "transcripts": [
+        "2074f71b8bc49bc36eb8f3eecad74e8b53809e5be67273a73fe79b493befe874",
+        "67f7aaa6d68e008b6c6941d302d34670ac6937ced54bf816860376bab8018cb1"
+      ]
+    },
+    {
+      "coupled": {
+        "action": [
+          21,
+          11
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Sneasler",
+          "Starmie"
+        ],
+        "digest": "9c779458d2a20345f307c99debf162ec4d429682beee15ef06dbf8f1d14fc555",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "move direclaw 2, move fakeout 2",
+        "step": 5,
+        "turn": 5
+      },
+      "fixture": {
+        "direction": 1,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+        "index": 26,
+        "lineup": "4316",
+        "op": "champion-heuristic",
+        "opp_lineup": "2413",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+        "seat": "p1",
+        "seed": 3,
+        "sim": 2015021379
+      },
+      "independent": {
+        "action": [
+          21,
+          10
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Sneasler",
+          "Starmie"
+        ],
+        "digest": "9c779458d2a20345f307c99debf162ec4d429682beee15ef06dbf8f1d14fc555",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "move direclaw 2, move fakeout 1",
+        "step": 5,
+        "turn": 5
+      },
+      "scores": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "transcripts": [
+        "8b057f6290b17fe29d5d791756d47455de331e2d9e7806067e0071b64022647f",
+        "0ca6fb9298e42124868b91f8a5c37d9abd4922a542494592f8bf537b72a6af3d"
+      ]
+    }
+  ],
+  "improved": 14,
+  "total": 256,
+  "worsened": 11
+}

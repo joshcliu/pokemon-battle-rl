@@ -1,0 +1,6 @@
+# Can better partner proposals improve an eight-move search?
+
+Use the frozen modal-reply challenger and its original search values. Keep the first six proposed allied pairs. For its last two slots, allow legal crossed combinations of two original proposals if they are among the 24 highest actor-plus-mechanics priors. Favor sets that give the first six proposals two usable alternatives per Pokémon. Count a square by its weakest prior rank. Retain the original last two proposals on equal utility. Keep eight worlds, three turns, native team preview and the actual opposing policies fixed.
+
+Use all 64 existing training-validation fixtures, twice each, against all five opponents. Reuse all 128 incumbent outcomes after matching both sides, both native fours, and battle seed. Compare the fraction of searched decisions admitting a complete square around the chosen move, how often an introduced move is selected, and whole-game weighted wins. Select the new proposal rule for the 640-game frozen league if it gains at least one point on these 128 full games. The 1,280-game confirmation remains contingent on a 70% league score. This companion experiment changes proposals only. The independent counterfactual-head comparison keeps the original proposals.
+

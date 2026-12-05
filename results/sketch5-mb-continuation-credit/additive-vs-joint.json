@@ -1,0 +1,61 @@
+{
+  "cheap_heuristic": {
+    "positions": 322,
+    "fixtures": 179,
+    "draws_per_order": 24,
+    "fraction_selections_different": 0.16149068322981366,
+    "effects": {
+      "additive_vs_parent": {
+        "mean": 0.05615941948772217,
+        "paired_95": [
+          0.04140125174606287,
+          0.07189831856128913
+        ]
+      },
+      "joint_vs_parent": {
+        "mean": 0.0539596265540545,
+        "paired_95": [
+          0.039020951923080666,
+          0.07020914703199596
+        ]
+      },
+      "joint_vs_additive": {
+        "mean": -0.0021997929336676687,
+        "paired_95": [
+          -0.007094943051690657,
+          0.002611940127811325
+        ]
+      }
+    }
+  },
+  "deployed": {
+    "positions": 40,
+    "fixtures": 40,
+    "draws_per_order": 6,
+    "fraction_selections_different": 0.1,
+    "effects": {
+      "additive_vs_parent": {
+        "mean": 0.02321428571428571,
+        "paired_95": [
+          -0.022321428571428572,
+          0.08224206349206349
+        ]
+      },
+      "joint_vs_parent": {
+        "mean": 0.03482142857142857,
+        "paired_95": [
+          -0.004861111111111111,
+          0.09097222222222222
+        ]
+      },
+      "joint_vs_additive": {
+        "mean": 0.01160714285714286,
+        "paired_95": [
+          0.0,
+          0.030952380952380953
+        ]
+      }
+    }
+  },
+  "method": "On one half of the draws, pick each slot independently by its mean across both partner choices or pick the highest observed joint-order return. Measure both choices on the other half, swap halves and average. Strict marginal gains and stable whole-pair ties favor earlier commands. Training-roster diagnostics. The cheap analysis weights positions equally and clusters fixtures. The six-draw deployed analysis weights frozen opponents and resamples whole fixtures within opponent."
+}

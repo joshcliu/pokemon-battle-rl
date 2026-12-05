@@ -1,0 +1,10 @@
+# Learning which reserve to bring in after a knockout
+
+Run a one-step policy-improvement experiment at mandatory replacement requests with at least two distinct legal orders. The frozen modal-reply incumbent supplies every ordinary battle move and both sides still use native BC team preview. At a replacement, compare the original transformer choice, greedy scoring of the public board after placing each reserve with the frozen position value, and a critic fitted to eventual battle wins. No hypothetical battle turns are added at play.
+
+Use 160 fitting matchup pairs, allocated 24 each to released BC, independent PPO and greedy round 2, and 44 each to the two champions. Include all 64 validation matchups from the roster-disjoint validation pool. Play two new full games per fitting matchup and one per validation matchup. Select one eligible replacement uniformly per game before reading returns. Preserve the original incumbent choice and up to three further legal alternatives in its prior order. Measure each order with four shared new terminal draws. The frozen incumbent and the actual archived rival make later decisions. Record unavailable requests and actual submitted teams, seats and fours.
+
+Build candidate representations from the frozen transformer, the estimated public board after the replacement, and each entrant’s matchup with the opposing active Pokémon. The frozen evaluation control combines its estimated post-entry win chance with its original move-prior gap. The learned critic estimates terminal win differences with a regularized correction to this score. Both are active only on mandatory replacement requests. Keep the same eight-world search for ordinary turns.
+
+Compare terminal outcomes on the roster-disjoint replacement positions, and full games against the five frozen policies on the same 128 paired native-preview validation games. Advance the better policy only for at least one point of improvement over the incumbent, breaking exact ties toward the frozen-value control. The required target is 70% on 640 frozen development games and on the independent 1,280-game confirmation. Keep the final reserve sealed.
+

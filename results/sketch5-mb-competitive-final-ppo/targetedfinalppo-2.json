@@ -1,0 +1,43 @@
+{
+  "arm": "targetedfinalppo",
+  "curves": [
+    {
+      "changed": 3,
+      "epoch": 1,
+      "expected_gain": 0.007651503197848797,
+      "kl": 0.016801845282316208
+    },
+    {
+      "changed": 6,
+      "epoch": 2,
+      "expected_gain": 0.00841607991605997,
+      "kl": 0.007865017279982567
+    },
+    {
+      "changed": 22,
+      "epoch": 3,
+      "expected_gain": 0.008474716916680336,
+      "kl": 0.005494043231010437
+    },
+    {
+      "changed": 26,
+      "epoch": 4,
+      "expected_gain": 0.012842361815273762,
+      "kl": 0.012405270710587502
+    },
+    {
+      "changed": 25,
+      "epoch": 5,
+      "expected_gain": 0.016227539628744125,
+      "kl": 0.01891361176967621
+    },
+    {
+      "changed": 27,
+      "epoch": 6,
+      "expected_gain": 0.015851465985178947,
+      "kl": 0.015085361897945404
+    }
+  ],
+  "seed": 2,
+  "sha256": "9b2e0fc1f0d5f07e1589660ea5730d68ccc206ae904fb7c6d6489172f29c1f74"
+}

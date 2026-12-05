@@ -1,0 +1,8 @@
+# Fresh replication of the expanded-menu proposer
+
+After the registered separate pair scored 68.33% on the official development screen, a secondary component comparison found that the separate proposer with fixed search scored 75.76% on the original selection panel, against 72.47% for the incumbent and 73.45% for the jointly fitted proposer. Nominate the separate proposer with fixed search as the sole candidate for a new prospective replication. Do not refit any model or reinterpret the original promotion decision.
+
+Use 256 new games on the established 58 selection rosters, split into two 128-game halves. Each unordered roster pair occurs in precisely one half, in both directions. Exclude all unordered pairs from both panels of the expanded-selector study and both panels of the rollout precision study. Exclude any previously recorded seed/opponent/roster-pair assignment from experiments on these rosters. Retain the original four checkpoint seeds, five weighted opponents, BC preview and eight candidates, eight possible worlds and three searched turns. Use new simulator seeds. Official and final-reserve teams remain disjoint from the selection bank.
+
+Run the incumbent, the frozen jointly fitted proposer from the expanded study, and the frozen separately fitted proposer. Search makes the final move choice for all three. Report the pre-specified separate-minus-incumbent comparison, its paired 95% interval and separate-minus-joint. For access to the frozen benchmark, require at least one weighted point over the incumbent in aggregate and no decline in either half. This prospective result has sole authority over entry for the separate proposer in this replication. Use the registered 640-game screen and, if it reaches 70%, 1,280 shifted games.
+

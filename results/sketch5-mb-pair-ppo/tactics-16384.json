@@ -1,0 +1,6009 @@
+{
+  "steps": 16384,
+  "scheduled": 80,
+  "eligible": 80,
+  "draws": 4,
+  "strict": 41,
+  "top8_hits": {
+    "parent": 31,
+    "control": 32,
+    "pair": 32
+  },
+  "greedy_hits": {
+    "parent": 22,
+    "control": 17,
+    "pair": 18
+  },
+  "alternative_winners": 19,
+  "alternative_top8": {
+    "parent": 9,
+    "control": 10,
+    "pair": 10
+  },
+  "rows": [
+    {
+      "index": 0,
+      "seed": 2,
+      "sim": 1427500000,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB449",
+      "foe": "MB423",
+      "choices": [
+        189,
+        201
+      ],
+      "orders": [
+        "/choose move suckerpunch 2, move fakeout 1",
+        "/choose move suckerpunch 2, move fakeout mega 1"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08562378585338593,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 1,
+      "seed": 3,
+      "sim": 1427500001,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB124",
+      "foe": "MB316",
+      "choices": [
+        103,
+        6
+      ],
+      "orders": [
+        "/choose move partingshot 2, move closecombat 2",
+        "/choose switch Mawile, move closecombat 2"
+      ],
+      "alt_rank": 27,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          21,
+          25
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09532700479030609,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 2,
+      "seed": 4,
+      "sim": 1427500002,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB228",
+      "foe": "MB504",
+      "choices": [
+        105,
+        93
+      ],
+      "orders": [
+        "/choose move moonblast 2, move protect",
+        "/choose move moonblast 1, move protect"
+      ],
+      "alt_rank": 5,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          21,
+          31
+        ],
+        [
+          21,
+          21
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08534702658653259,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": true
+    },
+    {
+      "index": 3,
+      "seed": 5,
+      "sim": 1427500003,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB194",
+      "foe": "MB15",
+      "choices": [
+        89,
+        76
+      ],
+      "orders": [
+        "/choose move wavecrash 2, move protect mega",
+        "/choose move wavecrash 1, move protect mega"
+      ],
+      "alt_rank": 13,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          15,
+          16
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0653589516878128,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 4,
+      "seed": 2,
+      "sim": 1427500004,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB299",
+      "foe": "MB541",
+      "choices": [
+        140,
+        138
+      ],
+      "orders": [
+        "/choose move sludgebomb mega 2, move trickroom",
+        "/choose move sludgebomb mega 2, move psychic 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07669304311275482,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 5,
+      "seed": 3,
+      "sim": 1427500005,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB550",
+      "foe": "MB183",
+      "choices": [
+        29,
+        92
+      ],
+      "orders": [
+        "/choose move lastrespects 2, move infestation 2",
+        "/choose move protect, move infestation 2"
+      ],
+      "alt_rank": 20,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          30,
+          16
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08918686211109161,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 6,
+      "seed": 4,
+      "sim": 1427500006,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB249",
+      "foe": "MB432",
+      "choices": [
+        41,
+        42
+      ],
+      "orders": [
+        "/choose move zapcannon 2, move moonblast 1",
+        "/choose move zapcannon 2, move moonblast 2"
+      ],
+      "alt_rank": 2,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          30,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06999674439430237,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 7,
+      "seed": 5,
+      "sim": 1427500007,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB39",
+      "foe": "MB385",
+      "choices": [
+        35,
+        24
+      ],
+      "orders": [
+        "/choose move weatherball 1, move closecombat 2",
+        "/choose move weatherball -2, move closecombat 2"
+      ],
+      "alt_rank": 18,
+      "kind": "target",
+      "turn": 4,
+      "prefix": [
+        [
+          20,
+          31
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.053530361503362656,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 8,
+      "seed": 2,
+      "sim": 1427500008,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB23",
+      "foe": "MB242",
+      "choices": [
+        104,
+        109
+      ],
+      "orders": [
+        "/choose move detect, move dazzlinggleam mega",
+        "/choose move detect, move protect mega"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06729231774806976,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 9,
+      "seed": 3,
+      "sim": 1427500009,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB2",
+      "foe": "MB573",
+      "choices": [
+        54,
+        61
+      ],
+      "orders": [
+        "/choose move foulplay 1, move dracometeor mega 2",
+        "/choose move foulplay 1, move protect mega"
+      ],
+      "alt_rank": 20,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06669692695140839,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 10,
+      "seed": 4,
+      "sim": 1427500010,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB264",
+      "foe": "MB439",
+      "choices": [
+        44,
+        35
+      ],
+      "orders": [
+        "/choose move icebeam 2, move rockslide",
+        "/choose move icebeam 1, move rockslide"
+      ],
+      "alt_rank": 3,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          34,
+          15
+        ],
+        [
+          9,
+          16
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06106112152338028,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 11,
+      "seed": 5,
+      "sim": 1427500011,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB369",
+      "foe": "MB168",
+      "choices": [
+        34,
+        31
+      ],
+      "orders": [
+        "/choose move icehammer 2, move protect",
+        "/choose move icehammer 2, move superfang 1"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 4,
+      "prefix": [
+        [
+          36,
+          14
+        ],
+        [
+          26,
+          21
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07305929809808731,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 12,
+      "seed": 2,
+      "sim": 1427500012,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB125",
+      "foe": "MB289",
+      "choices": [
+        140,
+        141
+      ],
+      "orders": [
+        "/choose move flareblitz mega 1, move ironhead 2",
+        "/choose move flareblitz mega 1, move protect"
+      ],
+      "alt_rank": 5,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09053677320480347,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 13,
+      "seed": 3,
+      "sim": 1427500013,
+      "seat": "p1",
+      "op": "released-bc",
+      "own": "MB220",
+      "foe": "MB464",
+      "choices": [
+        45,
+        44
+      ],
+      "orders": [
+        "/choose move bravebird 2, move rockslide",
+        "/choose move bravebird 2, move protect"
+      ],
+      "alt_rank": 11,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          24,
+          14
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08079050481319427,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 14,
+      "seed": 4,
+      "sim": 1427500014,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB52",
+      "foe": "MB204",
+      "choices": [
+        51,
+        91
+      ],
+      "orders": [
+        "/choose move hypervoice, move wavecrash 1",
+        "/choose move trickroom, move wavecrash 1"
+      ],
+      "alt_rank": 3,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          24,
+          40
+        ],
+        [
+          11,
+          24
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09632325917482376,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 15,
+      "seed": 5,
+      "sim": 1427500015,
+      "seat": "p2",
+      "op": "released-bc",
+      "own": "MB514",
+      "foe": "MB458",
+      "choices": [
+        17,
+        7
+      ],
+      "orders": [
+        "/choose move earthquake, move partingshot 1",
+        "/choose switch Armarouge, move partingshot 1"
+      ],
+      "alt_rank": 19,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          9,
+          20
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          19,
+          25
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08013615012168884,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 16,
+      "seed": 3,
+      "sim": 1427500016,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB423",
+      "foe": "MB449",
+      "choices": [
+        197,
+        201
+      ],
+      "orders": [
+        "/choose move focusblast mega 1, move liquidation 2",
+        "/choose move focusblast mega 1, move protect"
+      ],
+      "alt_rank": 3,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07854659855365753,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 17,
+      "seed": 4,
+      "sim": 1427500017,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB316",
+      "foe": "MB124",
+      "choices": [
+        27,
+        29
+      ],
+      "orders": [
+        "/choose move psychic 1, move rockslide",
+        "/choose move psychic 1, move protect"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          10,
+          19
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0406622476875782,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 18,
+      "seed": 5,
+      "sim": 1427500018,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB504",
+      "foe": "MB228",
+      "choices": [
+        100,
+        88
+      ],
+      "orders": [
+        "/choose move hypnosis 2, move poisonjab 1",
+        "/choose move hypnosis 1, move poisonjab 1"
+      ],
+      "alt_rank": 4,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          14,
+          21
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08806037157773972,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 19,
+      "seed": 2,
+      "sim": 1427500019,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB15",
+      "foe": "MB194",
+      "choices": [
+        39,
+        37
+      ],
+      "orders": [
+        "/choose move raindance, move protect",
+        "/choose move raindance, move dracometeor 1"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          19,
+          31
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0810033529996872,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 20,
+      "seed": 3,
+      "sim": 1427500020,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB541",
+      "foe": "MB299",
+      "choices": [
+        93,
+        94
+      ],
+      "orders": [
+        "/choose move makeitrain, move hyperbeam 1",
+        "/choose move makeitrain, move hyperbeam 2"
+      ],
+      "alt_rank": 3,
+      "kind": "target",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06872262060642242,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 21,
+      "seed": 4,
+      "sim": 1427500021,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB183",
+      "foe": "MB550",
+      "choices": [
+        26,
+        46
+      ],
+      "orders": [
+        "/choose move shadowball 2, move dracometeor 1",
+        "/choose move protect, move dracometeor 1"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          9,
+          15
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0675111711025238,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 22,
+      "seed": 5,
+      "sim": 1427500022,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB432",
+      "foe": "MB249",
+      "choices": [
+        11,
+        10
+      ],
+      "orders": [
+        "/choose move hypervoice, move hex 2",
+        "/choose move hypervoice, move hex 1"
+      ],
+      "alt_rank": 4,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          24,
+          9
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05722355842590332,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 23,
+      "seed": 2,
+      "sim": 1427500023,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB385",
+      "foe": "MB39",
+      "choices": [
+        7,
+        6
+      ],
+      "orders": [
+        "/choose move banefulbunker, move blizzard",
+        "/choose move banefulbunker, switch Kingambit"
+      ],
+      "alt_rank": 15,
+      "kind": "tactical",
+      "turn": 4,
+      "prefix": [
+        [
+          16,
+          29
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07902269065380096,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 24,
+      "seed": 3,
+      "sim": 1427500024,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB242",
+      "foe": "MB23",
+      "choices": [
+        142,
+        184
+      ],
+      "orders": [
+        "/choose move dualwingbeat mega 1, move flareblitz 2",
+        "/choose move tailwind mega, move flareblitz 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          true
+        ],
+        "pair": [
+          false,
+          true
+        ]
+      },
+      "pair_bonus_span": 0.056701235473155975,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 25,
+      "seed": 4,
+      "sim": 1427500025,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB573",
+      "foe": "MB2",
+      "choices": [
+        32,
+        28
+      ],
+      "orders": [
+        "/choose move playrough 1, move psychic 2",
+        "/choose move playrough 1, switch Dragonite"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          44,
+          14
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07060901820659637,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 26,
+      "seed": 5,
+      "sim": 1427500026,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB439",
+      "foe": "MB264",
+      "choices": [
+        56,
+        64
+      ],
+      "orders": [
+        "/choose move moonblast 1, move protect",
+        "/choose move moonblast 2, move protect"
+      ],
+      "alt_rank": 8,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          20,
+          14
+        ],
+        [
+          20,
+          14
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06475955247879028,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 27,
+      "seed": 2,
+      "sim": 1427500027,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB168",
+      "foe": "MB369",
+      "choices": [
+        104,
+        105
+      ],
+      "orders": [
+        "/choose move ironhead 1, move stompingtantrum 1",
+        "/choose move ironhead 1, move stompingtantrum 2"
+      ],
+      "alt_rank": 9,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          11,
+          30
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08244925737380981,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 28,
+      "seed": 3,
+      "sim": 1427500028,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB289",
+      "foe": "MB125",
+      "choices": [
+        212,
+        176
+      ],
+      "orders": [
+        "/choose move detect mega, move earthpower 2",
+        "/choose move closecombat mega 1, move earthpower 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09741242974996567,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 29,
+      "seed": 4,
+      "sim": 1427500029,
+      "seat": "p2",
+      "op": "independent-ppo",
+      "own": "MB464",
+      "foe": "MB220",
+      "choices": [
+        69,
+        3
+      ],
+      "orders": [
+        "/choose move suckerpunch 2, move heatwave",
+        "/choose switch Sneasler, move heatwave"
+      ],
+      "alt_rank": 12,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          9,
+          34
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07916062325239182,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 30,
+      "seed": 5,
+      "sim": 1427500030,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB204",
+      "foe": "MB52",
+      "choices": [
+        81,
+        72
+      ],
+      "orders": [
+        "/choose move earthpower 2, move earthquake",
+        "/choose move earthpower 1, move earthquake"
+      ],
+      "alt_rank": 5,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          6,
+          9
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05971260368824005,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 31,
+      "seed": 2,
+      "sim": 1427500031,
+      "seat": "p1",
+      "op": "independent-ppo",
+      "own": "MB458",
+      "foe": "MB514",
+      "choices": [
+        42,
+        59
+      ],
+      "orders": [
+        "/choose move highhorsepower 2, move darkpulse 2",
+        "/choose move highhorsepower 2, move protect mega"
+      ],
+      "alt_rank": 15,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          21,
+          10
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.11326057463884354,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 32,
+      "seed": 4,
+      "sim": 1427500032,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB449",
+      "foe": "MB423",
+      "choices": [
+        73,
+        85
+      ],
+      "orders": [
+        "/choose move suckerpunch 1, move poltergeist 1",
+        "/choose move suckerpunch 2, move poltergeist 1"
+      ],
+      "alt_rank": 2,
+      "kind": "target",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07745721936225891,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 33,
+      "seed": 5,
+      "sim": 1427500033,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB124",
+      "foe": "MB316",
+      "choices": [
+        72,
+        12
+      ],
+      "orders": [
+        "/choose move partingshot 2, move psychic 2",
+        "/choose switch Basculegion, move psychic 2"
+      ],
+      "alt_rank": 18,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          21,
+          19
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05426512658596039,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 34,
+      "seed": 2,
+      "sim": 1427500034,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB228",
+      "foe": "MB504",
+      "choices": [
+        10,
+        11
+      ],
+      "orders": [
+        "/choose move trickroom, move closecombat 1",
+        "/choose move trickroom, move closecombat 2"
+      ],
+      "alt_rank": 5,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          10,
+          31
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.11701370030641556,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 35,
+      "seed": 3,
+      "sim": 1427500035,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB194",
+      "foe": "MB15",
+      "choices": [
+        123,
+        45
+      ],
+      "orders": [
+        "/choose move fakeout 2, move blizzard mega",
+        "/choose move flareblitz 2, move blizzard mega"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07477301359176636,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 36,
+      "seed": 4,
+      "sim": 1427500036,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB299",
+      "foe": "MB541",
+      "choices": [
+        161,
+        167
+      ],
+      "orders": [
+        "/choose move sludgebomb mega 1, move poisonjab 1",
+        "/choose move sludgebomb mega 1, move protect"
+      ],
+      "alt_rank": 3,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07195517420768738,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 37,
+      "seed": 5,
+      "sim": 1427500037,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB550",
+      "foe": "MB183",
+      "choices": [
+        70,
+        79
+      ],
+      "orders": [
+        "/choose move tailwind, move banefulbunker",
+        "/choose move protect, move banefulbunker"
+      ],
+      "alt_rank": 10,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          9,
+          15
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.049184300005435944,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 38,
+      "seed": 2,
+      "sim": 1427500038,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB249",
+      "foe": "MB432",
+      "choices": [
+        63,
+        27
+      ],
+      "orders": [
+        "/choose move protect, move hypervoice",
+        "/choose move zapcannon 2, move hypervoice"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          45,
+          20
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.10606291890144348,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 39,
+      "seed": 3,
+      "sim": 1427500039,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB39",
+      "foe": "MB385",
+      "choices": [
+        89,
+        100
+      ],
+      "orders": [
+        "/choose move fakeout 1, move closecombat 1",
+        "/choose move fakeout 2, move closecombat 1"
+      ],
+      "alt_rank": 10,
+      "kind": "target",
+      "turn": 4,
+      "prefix": [
+        [
+          21,
+          35
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06724689155817032,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 40,
+      "seed": 4,
+      "sim": 1427500040,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB23",
+      "foe": "MB242",
+      "choices": [
+        21,
+        18
+      ],
+      "orders": [
+        "/choose move shedtail, move detect",
+        "/choose move shedtail, move aurasphere 1"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.10060682892799377,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 41,
+      "seed": 5,
+      "sim": 1427500041,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB2",
+      "foe": "MB573",
+      "choices": [
+        6,
+        8
+      ],
+      "orders": [
+        "/choose switch Corviknight, move hurricane 2",
+        "/choose switch Corviknight, move protect"
+      ],
+      "alt_rank": 11,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          10,
+          16
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.060228630900382996,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 42,
+      "seed": 2,
+      "sim": 1427500042,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB264",
+      "foe": "MB439",
+      "choices": [
+        53,
+        43
+      ],
+      "orders": [
+        "/choose move direclaw 2, move aircutter",
+        "/choose move direclaw 1, move aircutter"
+      ],
+      "alt_rank": 3,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          15,
+          34
+        ],
+        [
+          16,
+          9
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06785713881254196,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 43,
+      "seed": 3,
+      "sim": 1427500043,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB369",
+      "foe": "MB168",
+      "choices": [
+        56,
+        24
+      ],
+      "orders": [
+        "/choose move protect, move eruption",
+        "/choose move superfang -2, move eruption"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          35,
+          14
+        ],
+        [
+          25,
+          14
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07728525251150131,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 44,
+      "seed": 4,
+      "sim": 1427500044,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB125",
+      "foe": "MB289",
+      "choices": [
+        153,
+        143
+      ],
+      "orders": [
+        "/choose move flareblitz mega 2, move protect",
+        "/choose move flareblitz mega 2, switch Basculegion"
+      ],
+      "alt_rank": 3,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06263354420661926,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 45,
+      "seed": 5,
+      "sim": 1427500045,
+      "seat": "p1",
+      "op": "round2-reference",
+      "own": "MB220",
+      "foe": "MB464",
+      "choices": [
+        55,
+        50
+      ],
+      "orders": [
+        "/choose move bravebird 2, move flareblitz 1",
+        "/choose move bravebird 2, move detect"
+      ],
+      "alt_rank": 15,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          19,
+          36
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09023939818143845,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 46,
+      "seed": 2,
+      "sim": 1427500046,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB52",
+      "foe": "MB204",
+      "choices": [
+        7,
+        3
+      ],
+      "orders": [
+        "/choose move blizzard, move tailwind",
+        "/choose move blizzard, move weatherball 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          40,
+          11
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.13164246082305908,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 47,
+      "seed": 3,
+      "sim": 1427500047,
+      "seat": "p2",
+      "op": "round2-reference",
+      "own": "MB514",
+      "foe": "MB458",
+      "choices": [
+        105,
+        104
+      ],
+      "orders": [
+        "/choose move dualwingbeat mega 1, move suckerpunch 2",
+        "/choose move dualwingbeat mega 1, move suckerpunch 1"
+      ],
+      "alt_rank": 22,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          9,
+          25
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06166302412748337,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 48,
+      "seed": 5,
+      "sim": 1427500048,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB423",
+      "foe": "MB449",
+      "choices": [
+        208,
+        213
+      ],
+      "orders": [
+        "/choose move focusblast mega 2, move liquidation 1",
+        "/choose move focusblast mega 2, move protect"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09862999618053436,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 49,
+      "seed": 2,
+      "sim": 1427500049,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB316",
+      "foe": "MB124",
+      "choices": [
+        28,
+        68
+      ],
+      "orders": [
+        "/choose move flareblitz 1, move earthquake",
+        "/choose move protect, move earthquake"
+      ],
+      "alt_rank": 10,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          10,
+          10
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.10360141098499298,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 50,
+      "seed": 3,
+      "sim": 1427500050,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB504",
+      "foe": "MB228",
+      "choices": [
+        97,
+        107
+      ],
+      "orders": [
+        "/choose move fakeout 1, move recover",
+        "/choose move fakeout 2, move recover"
+      ],
+      "alt_rank": 3,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          21,
+          14
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07197171449661255,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 51,
+      "seed": 4,
+      "sim": 1427500051,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB15",
+      "foe": "MB194",
+      "choices": [
+        8,
+        44
+      ],
+      "orders": [
+        "/choose move hurricane 1, move raindance",
+        "/choose move tailwind, move raindance"
+      ],
+      "alt_rank": 12,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          24,
+          30
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07793924957513809,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 52,
+      "seed": 5,
+      "sim": 1427500052,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB541",
+      "foe": "MB299",
+      "choices": [
+        220,
+        219
+      ],
+      "orders": [
+        "/choose move tailwind mega, move protect",
+        "/choose move tailwind mega, switch Garchomp"
+      ],
+      "alt_rank": 4,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06856933236122131,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 53,
+      "seed": 2,
+      "sim": 1427500053,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB183",
+      "foe": "MB550",
+      "choices": [
+        36,
+        16
+      ],
+      "orders": [
+        "/choose move dracometeor 1, move powergem 2",
+        "/choose switch Whimsicott, move powergem 2"
+      ],
+      "alt_rank": 16,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          15,
+          9
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          false,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05647844448685646,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 54,
+      "seed": 3,
+      "sim": 1427500054,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB432",
+      "foe": "MB249",
+      "choices": [
+        131,
+        114
+      ],
+      "orders": [
+        "/choose move bodypress 2, move closecombat mega 1",
+        "/choose move bodypress 1, move closecombat mega 1"
+      ],
+      "alt_rank": 2,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          9,
+          9
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.04769149422645569,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": true
+    },
+    {
+      "index": 55,
+      "seed": 4,
+      "sim": 1427500055,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB385",
+      "foe": "MB39",
+      "choices": [
+        26,
+        22
+      ],
+      "orders": [
+        "/choose move weatherball 1, move dragonclaw 2",
+        "/choose move weatherball -2, move dragonclaw 2"
+      ],
+      "alt_rank": 21,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          9,
+          11
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          34,
+          11
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.04030679166316986,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 56,
+      "seed": 5,
+      "sim": 1427500056,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB242",
+      "foe": "MB23",
+      "choices": [
+        100,
+        86
+      ],
+      "orders": [
+        "/choose move tailwind, move flareblitz 2",
+        "/choose move wideguard, move flareblitz 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0555112324655056,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 57,
+      "seed": 2,
+      "sim": 1427500057,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB573",
+      "foe": "MB2",
+      "choices": [
+        42,
+        112
+      ],
+      "orders": [
+        "/choose move playrough 2, move psychic 2",
+        "/choose move protect, move psychic 2"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          30,
+          14
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.11308857798576355,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 58,
+      "seed": 3,
+      "sim": 1427500058,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB439",
+      "foe": "MB264",
+      "choices": [
+        50,
+        53
+      ],
+      "orders": [
+        "/choose move protect mega, move perishsong",
+        "/choose move protect mega, move roar 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          20,
+          14
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.04969601333141327,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 59,
+      "seed": 4,
+      "sim": 1427500059,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB168",
+      "foe": "MB369",
+      "choices": [
+        113,
+        185
+      ],
+      "orders": [
+        "/choose move risingvoltage mega 1, move stompingtantrum 2",
+        "/choose move fakeout mega 2, move stompingtantrum 2"
+      ],
+      "alt_rank": 11,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          11,
+          15
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06425881385803223,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 60,
+      "seed": 5,
+      "sim": 1427500060,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB289",
+      "foe": "MB125",
+      "choices": [
+        176,
+        212
+      ],
+      "orders": [
+        "/choose move closecombat mega 1, move earthpower 2",
+        "/choose move detect mega, move earthpower 2"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07547011971473694,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 61,
+      "seed": 2,
+      "sim": 1427500061,
+      "seat": "p2",
+      "op": "champion-heuristic",
+      "own": "MB464",
+      "foe": "MB220",
+      "choices": [
+        97,
+        13
+      ],
+      "orders": [
+        "/choose move psychic 2, move heatwave mega",
+        "/choose switch Kingambit, move heatwave mega"
+      ],
+      "alt_rank": 18,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          19,
+          15
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0955730602145195,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 62,
+      "seed": 3,
+      "sim": 1427500062,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB204",
+      "foe": "MB52",
+      "choices": [
+        29,
+        20
+      ],
+      "orders": [
+        "/choose move fakeout 2, move dragonclaw 1",
+        "/choose move fakeout 1, move dragonclaw 1"
+      ],
+      "alt_rank": 2,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          21,
+          9
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          false,
+          true
+        ]
+      },
+      "pair_bonus_span": 0.09561624377965927,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 63,
+      "seed": 4,
+      "sim": 1427500063,
+      "seat": "p1",
+      "op": "champion-heuristic",
+      "own": "MB458",
+      "foe": "MB514",
+      "choices": [
+        45,
+        44
+      ],
+      "orders": [
+        "/choose move ironhead 2, move vacuumwave 1",
+        "/choose move ironhead 2, move vacuumwave -1"
+      ],
+      "alt_rank": 31,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          20,
+          11
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          15,
+          16
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.1415330022573471,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 64,
+      "seed": 2,
+      "sim": 1427500064,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB449",
+      "foe": "MB423",
+      "choices": [
+        39,
+        135
+      ],
+      "orders": [
+        "/choose move kowtowcleave 1, move kingsshield",
+        "/choose move protect, move kingsshield"
+      ],
+      "alt_rank": 5,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.07057616114616394,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 65,
+      "seed": 3,
+      "sim": 1427500065,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB124",
+      "foe": "MB316",
+      "choices": [
+        76,
+        69
+      ],
+      "orders": [
+        "/choose move partingshot 2, move trickroom",
+        "/choose move partingshot 2, switch Basculegion"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          21,
+          10
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0797823816537857,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 66,
+      "seed": 4,
+      "sim": 1427500066,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB228",
+      "foe": "MB504",
+      "choices": [
+        30,
+        0
+      ],
+      "orders": [
+        "/choose move thunderbolt 1, move makeitrain",
+        "/choose move trickroom, move makeitrain"
+      ],
+      "alt_rank": 8,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          24,
+          31
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.04926377534866333,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 67,
+      "seed": 5,
+      "sim": 1427500067,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB194",
+      "foe": "MB15",
+      "choices": [
+        2,
+        0
+      ],
+      "orders": [
+        "/choose switch Incineroar, move shadowball 1",
+        "/choose switch Incineroar, move makeitrain"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 4,
+      "prefix": [
+        [
+          39,
+          16
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.08604683727025986,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 68,
+      "seed": 2,
+      "sim": 1427500068,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB299",
+      "foe": "MB541",
+      "choices": [
+        161,
+        167
+      ],
+      "orders": [
+        "/choose move sludgebomb mega 1, move poisonjab 1",
+        "/choose move sludgebomb mega 1, move protect"
+      ],
+      "alt_rank": 4,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.0870918482542038,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 69,
+      "seed": 3,
+      "sim": 1427500069,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB550",
+      "foe": "MB183",
+      "choices": [
+        60,
+        5
+      ],
+      "orders": [
+        "/choose move focusblast 1, move liquidation 2",
+        "/choose switch Sylveon, move liquidation 2"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          44,
+          11
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.053060248494148254,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 70,
+      "seed": 4,
+      "sim": 1427500070,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB249",
+      "foe": "MB432",
+      "choices": [
+        46,
+        34
+      ],
+      "orders": [
+        "/choose move zapcannon 2, switch Tsareena",
+        "/choose move zapcannon 1, switch Tsareena"
+      ],
+      "alt_rank": 2,
+      "kind": "target",
+      "turn": 3,
+      "prefix": [
+        [
+          30,
+          20
+        ],
+        [
+          10,
+          24
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06252305209636688,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 71,
+      "seed": 5,
+      "sim": 1427500071,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB39",
+      "foe": "MB385",
+      "choices": [
+        26,
+        62
+      ],
+      "orders": [
+        "/choose move tailwind, move closecombat 2",
+        "/choose move weatherball 2, move closecombat 2"
+      ],
+      "alt_rank": 9,
+      "kind": "tactical",
+      "turn": 4,
+      "prefix": [
+        [
+          21,
+          30
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.050182729959487915,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 72,
+      "seed": 2,
+      "sim": 1427500072,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB23",
+      "foe": "MB242",
+      "choices": [
+        104,
+        109
+      ],
+      "orders": [
+        "/choose move detect, move dazzlinggleam mega",
+        "/choose move detect, move protect mega"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06777477264404297,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 73,
+      "seed": 3,
+      "sim": 1427500073,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB2",
+      "foe": "MB573",
+      "choices": [
+        48,
+        44
+      ],
+      "orders": [
+        "/choose move foulplay 2, move earthquake mega",
+        "/choose move foulplay 2, move protect"
+      ],
+      "alt_rank": 26,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          11,
+          11
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06960366666316986,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 74,
+      "seed": 4,
+      "sim": 1427500074,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB264",
+      "foe": "MB439",
+      "choices": [
+        28,
+        19
+      ],
+      "orders": [
+        "/choose move aircutter, move closecombat 1",
+        "/choose move tailwind, move closecombat 1"
+      ],
+      "alt_rank": 2,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          29,
+          16
+        ],
+        [
+          20,
+          16
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.058910466730594635,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 75,
+      "seed": 5,
+      "sim": 1427500075,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB369",
+      "foe": "MB168",
+      "choices": [
+        57,
+        15
+      ],
+      "orders": [
+        "/choose move protect, move psychicterrain",
+        "/choose move feint 1, move psychicterrain"
+      ],
+      "alt_rank": 12,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          35,
+          14
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.06158342957496643,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 76,
+      "seed": 2,
+      "sim": 1427500076,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB125",
+      "foe": "MB289",
+      "choices": [
+        140,
+        141
+      ],
+      "orders": [
+        "/choose move flareblitz mega 1, move ironhead 2",
+        "/choose move flareblitz mega 1, move protect"
+      ],
+      "alt_rank": 5,
+      "kind": "tactical",
+      "turn": 1,
+      "prefix": [],
+      "terminal": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          false,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.09067580103874207,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 77,
+      "seed": 3,
+      "sim": 1427500077,
+      "seat": "p1",
+      "op": "champion-bc-reply",
+      "own": "MB220",
+      "foe": "MB464",
+      "choices": [
+        46,
+        41
+      ],
+      "orders": [
+        "/choose move rockslide, move bulkup",
+        "/choose move rockslide, switch Blaziken"
+      ],
+      "alt_rank": 17,
+      "kind": "tactical",
+      "turn": 2,
+      "prefix": [
+        [
+          24,
+          6
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05415730178356171,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 78,
+      "seed": 4,
+      "sim": 1427500078,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB52",
+      "foe": "MB204",
+      "choices": [
+        11,
+        19
+      ],
+      "orders": [
+        "/choose move wavecrash 1, move hypervoice",
+        "/choose move wavecrash 2, move hypervoice"
+      ],
+      "alt_rank": 5,
+      "kind": "target",
+      "turn": 2,
+      "prefix": [
+        [
+          24,
+          40
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "terminal": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          true
+        ],
+        "control": [
+          true,
+          true
+        ],
+        "pair": [
+          true,
+          true
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05710797384381294,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    },
+    {
+      "index": 79,
+      "seed": 5,
+      "sim": 1427500079,
+      "seat": "p2",
+      "op": "champion-bc-reply",
+      "own": "MB514",
+      "foe": "MB458",
+      "choices": [
+        17,
+        113
+      ],
+      "orders": [
+        "/choose move kowtowcleave 1, move foulplay 2",
+        "/choose move protect, move foulplay 2"
+      ],
+      "alt_rank": 17,
+      "kind": "tactical",
+      "turn": 3,
+      "prefix": [
+        [
+          26,
+          9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          21,
+          39
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "terminal": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "top8": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "greedy": {
+        "parent": [
+          true,
+          false
+        ],
+        "control": [
+          true,
+          false
+        ],
+        "pair": [
+          true,
+          false
+        ]
+      },
+      "pair_bonus_span": 0.05311558395624161,
+      "head_changed_greedy": false,
+      "head_changed_shortlist": false
+    }
+  ]
+}

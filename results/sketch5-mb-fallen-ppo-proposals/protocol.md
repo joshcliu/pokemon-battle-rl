@@ -1,0 +1,8 @@
+# Can learned PPO proposals add to the corrected search world?
+
+The native public KO counter scored 69.6029% across 640 frozen games with the 67.92% selector and its original proposer. Cross that specific correction with the new shortlist policies. This follow-up was locked before the original champion-PPO and pessimistic selection results were inspected. Use earlier panels only for selecting a proposal rule; reserve a separate full-game matrix for this factorial.
+
+Choose exactly one proposer from the coverage-return PPO, mean-return PPO, tactical-diversity, mean-bootstrap and pessimistic-bootstrap arms. Rank each by its paired weighted gain over the unmodified 67.92% selector in its pre-existing selection panel. For coverage PPO, average its paired gains across its two panels. Ties follow the listed order. This selection compares interventions; full-game comparisons on the untouched factorial panel account for selection optimism.
+
+Four policies play the separate 128 games from fixed native preview: original selector, corrected KO counter with original proposals, selected proposer with original counter, selected proposer with corrected counter. Keep all four transformer seeds, the exact five-opponent weighting, both seats, eight candidate actions, eight worlds and three turns. To advance the combined policy it must beat both the corrected reference and the proposer alone by one weighted percentage point. Keep all four cells and their paired intervals. If it advances, require a frozen 640-game score of at least 70%, followed by an independent 1,280-game score of at least 70%.
+

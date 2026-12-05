@@ -1,0 +1,6 @@
+# Can joint-action training labels be reproduced?
+
+On 192 fresh training-only fixtures drawn from the 418-tournament-team pool, use the actual first opposing command, a fresh simulator seed per draw, and the same subsequent heuristic on both sides. Give each of four plausible orders 24 paired draws. The first 2, 6, or 12 draws identify partner-dependent preferences. The second 12 independently test their directions. Select the four commands using the incumbent prior before generating outcomes. Measure exact reversal replication and correlation of the continuous interaction between splits. Skip positions without a complete legal rectangle. Keep track of missing or truncated returns. No development or final-reserve games enter the analysis.
+
+Include all five frozen opponents. Sample the two searched champions six of every nine scheduled fixtures in aggregate. Their first commands are deterministic at a fixed public position and can be reused across draws. Both teams use native BC preview. The saved results include both rosters, lineups, seed, and seat for every fixture. These rollouts evaluate candidate commands under a shared heuristic continuation and are distinct from full-game league scores.
+

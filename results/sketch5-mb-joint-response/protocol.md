@@ -1,0 +1,7 @@
+# Does the second opposing move depend on its partner?
+
+The root reply sampler fits both opposing moves on games played by the incumbent contextual policy, but its two scores share only the board and legality. Test whether sampling a genuinely coordinated opposing pair improves our own joint turn. Keep the candidate transformer, proposed commands, native lineups, eight worlds, search depth and leaf evaluator frozen.
+
+Use exactly the 640 previously collected games, the four response checkpoints, and the original roster-disjoint training and validation split. Freeze each per-slot model. Fit a small conditional logit adjustment on the second move using the first move, their targets and public move mechanics. The likelihood integrates over the same eight public worlds. Fit on a stratified bootstrap over training matchups with an L2 penalty of 0.03 times the sum of squared coefficients. No hyperparameter selection on the validation rosters or league games.
+
+Compare three predicted joint distributions: the original per-slot model; the model conditioned on the actual sampled first move; and a control that replaces the second distribution with its average over first moves before reapplying legality. The last two share every learned coefficient. Report joint log loss and exact-pair accuracy on roster-disjoint games. Play the two new challengers on the same 640-game, five-opponent league panel. Use the original independent 1,280-game promotion rule and the existing exact team matrix.

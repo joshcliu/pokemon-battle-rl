@@ -1,0 +1,1634 @@
+{
+  "effects": {
+    "afteropeningjointppo": {
+      "delta": 0.007738095238095238,
+      "interval": [
+        0.0,
+        0.019345238095238096
+      ]
+    },
+    "jointproposerwithsearch": {
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "latefitjointppo": {
+      "delta": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "physicaljointppo": {
+      "delta": 0.013541666666666667,
+      "interval": [
+        0.0,
+        0.030952380952380953
+      ]
+    }
+  },
+  "rows": [
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2000,
+      "lineUpCheck": true,
+      "lineup": "1245",
+      "op": "released-bc",
+      "opp_lineup": "2156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126000,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2001,
+      "lineUpCheck": true,
+      "lineup": "1346",
+      "op": "released-bc",
+      "opp_lineup": "6235",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126053,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2002,
+      "lineUpCheck": true,
+      "lineup": "5436",
+      "op": "independent-ppo",
+      "opp_lineup": "5312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126106,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2003,
+      "lineUpCheck": true,
+      "lineup": "2135",
+      "op": "independent-ppo",
+      "opp_lineup": "2643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126159,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2004,
+      "lineUpCheck": true,
+      "lineup": "3126",
+      "op": "round2-reference",
+      "opp_lineup": "4256",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126212,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2005,
+      "lineUpCheck": true,
+      "lineup": "6124",
+      "op": "round2-reference",
+      "opp_lineup": "4526",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126265,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2006,
+      "lineUpCheck": true,
+      "lineup": "2145",
+      "op": "champion-heuristic",
+      "opp_lineup": "4126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126318,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2007,
+      "lineUpCheck": true,
+      "lineup": "2145",
+      "op": "champion-heuristic",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126371,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2008,
+      "lineUpCheck": true,
+      "lineup": "2356",
+      "op": "champion-heuristic",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126424,
+      "turn": 8
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2009,
+      "lineUpCheck": true,
+      "lineup": "3425",
+      "op": "champion-heuristic",
+      "opp_lineup": "1354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126477,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2010,
+      "lineUpCheck": true,
+      "lineup": "5413",
+      "op": "champion-heuristic",
+      "opp_lineup": "5613",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126530,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2011,
+      "lineUpCheck": true,
+      "lineup": "3246",
+      "op": "champion-heuristic",
+      "opp_lineup": "6423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126583,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2012,
+      "lineUpCheck": true,
+      "lineup": "2315",
+      "op": "champion-heuristic",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126636,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2013,
+      "lineUpCheck": true,
+      "lineup": "2136",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3526",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126689,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2014,
+      "lineUpCheck": true,
+      "lineup": "3426",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5246",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126742,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "gain": [
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "index": 2015,
+      "lineUpCheck": true,
+      "lineup": "2346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126795,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2016,
+      "lineUpCheck": true,
+      "lineup": "2316",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126848,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2017,
+      "lineUpCheck": true,
+      "lineup": "4326",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011126901,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2018,
+      "lineUpCheck": true,
+      "lineup": "2356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2011126954,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2019,
+      "lineUpCheck": true,
+      "lineup": "3612",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2011127007,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2020,
+      "lineUpCheck": true,
+      "lineup": "3254",
+      "op": "released-bc",
+      "opp_lineup": "6413",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127060,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2021,
+      "lineUpCheck": true,
+      "lineup": "4315",
+      "op": "released-bc",
+      "opp_lineup": "6315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127113,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2022,
+      "lineUpCheck": true,
+      "lineup": "6423",
+      "op": "independent-ppo",
+      "opp_lineup": "6315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127166,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2023,
+      "lineUpCheck": true,
+      "lineup": "4325",
+      "op": "independent-ppo",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127219,
+      "turn": 6
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2024,
+      "lineUpCheck": true,
+      "lineup": "4625",
+      "op": "round2-reference",
+      "opp_lineup": "2153",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127272,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2025,
+      "lineUpCheck": true,
+      "lineup": "3426",
+      "op": "round2-reference",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127325,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2026,
+      "lineUpCheck": true,
+      "lineup": "2314",
+      "op": "champion-heuristic",
+      "opp_lineup": "1432",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127378,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2027,
+      "lineUpCheck": true,
+      "lineup": "4135",
+      "op": "champion-heuristic",
+      "opp_lineup": "6312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127431,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2028,
+      "lineUpCheck": true,
+      "lineup": "3654",
+      "op": "champion-heuristic",
+      "opp_lineup": "5314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127484,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2029,
+      "lineUpCheck": true,
+      "lineup": "6435",
+      "op": "champion-heuristic",
+      "opp_lineup": "1245",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127537,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2030,
+      "lineUpCheck": true,
+      "lineup": "3216",
+      "op": "champion-heuristic",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127590,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2031,
+      "lineUpCheck": true,
+      "lineup": "5314",
+      "op": "champion-heuristic",
+      "opp_lineup": "2643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127643,
+      "turn": 6
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2032,
+      "lineUpCheck": true,
+      "lineup": "3426",
+      "op": "champion-heuristic",
+      "opp_lineup": "3245",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127696,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2033,
+      "lineUpCheck": true,
+      "lineup": "3425",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127749,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2034,
+      "lineUpCheck": true,
+      "lineup": "4213",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127802,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2035,
+      "lineUpCheck": true,
+      "lineup": "6324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127855,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2036,
+      "lineUpCheck": true,
+      "lineup": "6314",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3624",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011127908,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2037,
+      "lineUpCheck": true,
+      "lineup": "2314",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011127961,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2038,
+      "lineUpCheck": true,
+      "lineup": "3425",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6213",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2011128014,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2039,
+      "lineUpCheck": true,
+      "lineup": "2415",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2011128067,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2040,
+      "lineUpCheck": true,
+      "lineup": "4326",
+      "op": "released-bc",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128120,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2041,
+      "lineUpCheck": true,
+      "lineup": "3614",
+      "op": "released-bc",
+      "opp_lineup": "3412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128173,
+      "turn": 7
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2042,
+      "lineUpCheck": true,
+      "lineup": "4315",
+      "op": "independent-ppo",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128226,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2043,
+      "lineUpCheck": true,
+      "lineup": "6345",
+      "op": "independent-ppo",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128279,
+      "turn": 12
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2044,
+      "lineUpCheck": true,
+      "lineup": "2456",
+      "op": "round2-reference",
+      "opp_lineup": "6412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128332,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2045,
+      "lineUpCheck": true,
+      "lineup": "4356",
+      "op": "round2-reference",
+      "opp_lineup": "5326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128385,
+      "turn": 8
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2046,
+      "lineUpCheck": true,
+      "lineup": "1235",
+      "op": "champion-heuristic",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128438,
+      "turn": 6
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "gain": [
+        0.0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.0
+      ],
+      "index": 2047,
+      "lineUpCheck": true,
+      "lineup": "6231",
+      "op": "champion-heuristic",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128491,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2048,
+      "lineUpCheck": true,
+      "lineup": "3245",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128544,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2049,
+      "lineUpCheck": true,
+      "lineup": "3645",
+      "op": "champion-heuristic",
+      "opp_lineup": "6134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128597,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2050,
+      "lineUpCheck": true,
+      "lineup": "3246",
+      "op": "champion-heuristic",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128650,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2051,
+      "lineUpCheck": true,
+      "lineup": "2315",
+      "op": "champion-heuristic",
+      "opp_lineup": "4253",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128703,
+      "turn": 7
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2052,
+      "lineUpCheck": true,
+      "lineup": "4652",
+      "op": "champion-heuristic",
+      "opp_lineup": "2615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128756,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2053,
+      "lineUpCheck": true,
+      "lineup": "1246",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128809,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2054,
+      "lineUpCheck": true,
+      "lineup": "2465",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128862,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "gain": [
+        0.0,
+        0.33333333333333337,
+        0.33333333333333337,
+        0.0
+      ],
+      "index": 2055,
+      "lineUpCheck": true,
+      "lineup": "5614",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011128915,
+      "turn": 7
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2056,
+      "lineUpCheck": true,
+      "lineup": "5324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011128968,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2057,
+      "lineUpCheck": true,
+      "lineup": "4356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011129021,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2058,
+      "lineUpCheck": true,
+      "lineup": "2134",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2011129074,
+      "turn": 8
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2059,
+      "lineUpCheck": true,
+      "lineup": "2436",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2011129127,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2060,
+      "lineUpCheck": true,
+      "lineup": "2435",
+      "op": "released-bc",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129180,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2061,
+      "lineUpCheck": true,
+      "lineup": "4126",
+      "op": "released-bc",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129233,
+      "turn": 7
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2062,
+      "lineUpCheck": true,
+      "lineup": "1624",
+      "op": "independent-ppo",
+      "opp_lineup": "3624",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129286,
+      "turn": 7
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2063,
+      "lineUpCheck": true,
+      "lineup": "1326",
+      "op": "independent-ppo",
+      "opp_lineup": "6345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129339,
+      "turn": 16
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2064,
+      "lineUpCheck": true,
+      "lineup": "4536",
+      "op": "round2-reference",
+      "opp_lineup": "3126",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129392,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2065,
+      "lineUpCheck": true,
+      "lineup": "2645",
+      "op": "round2-reference",
+      "opp_lineup": "4352",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129445,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2066,
+      "lineUpCheck": true,
+      "lineup": "2415",
+      "op": "champion-heuristic",
+      "opp_lineup": "6123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129498,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2067,
+      "lineUpCheck": true,
+      "lineup": "4126",
+      "op": "champion-heuristic",
+      "opp_lineup": "5436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129551,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2068,
+      "lineUpCheck": true,
+      "lineup": "5416",
+      "op": "champion-heuristic",
+      "opp_lineup": "2643",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129604,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2069,
+      "lineUpCheck": true,
+      "lineup": "2436",
+      "op": "champion-heuristic",
+      "opp_lineup": "1634",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129657,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2070,
+      "lineUpCheck": true,
+      "lineup": "2345",
+      "op": "champion-heuristic",
+      "opp_lineup": "4136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129710,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2071,
+      "lineUpCheck": true,
+      "lineup": "6324",
+      "op": "champion-heuristic",
+      "opp_lineup": "3546",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129763,
+      "turn": 4
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2072,
+      "lineUpCheck": true,
+      "lineup": "2156",
+      "op": "champion-heuristic",
+      "opp_lineup": "4513",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129816,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2073,
+      "lineUpCheck": true,
+      "lineup": "5234",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129869,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2074,
+      "lineUpCheck": true,
+      "lineup": "4512",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011129922,
+      "turn": 2
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2075,
+      "lineUpCheck": true,
+      "lineup": "2354",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1425",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011129975,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2076,
+      "lineUpCheck": true,
+      "lineup": "1326",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011130028,
+      "turn": 5
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2077,
+      "lineUpCheck": true,
+      "lineup": "3614",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4216",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011130081,
+      "turn": 3
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2078,
+      "lineUpCheck": true,
+      "lineup": "2146",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5143",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2011130134,
+      "turn": 1
+    },
+    {
+      "eligible": true,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "gain": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "index": 2079,
+      "lineUpCheck": true,
+      "lineup": "4215",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2011130187,
+      "turn": 6
+    }
+  ]
+}

@@ -1,0 +1,2311 @@
+{
+  "examined": 256,
+  "fixtures": [
+    {
+      "audits": [
+        {
+          "changed_fallback": 1,
+          "changed_search": 0,
+          "fallback": 2,
+          "search": 10
+        },
+        {
+          "changed_fallback": 1,
+          "changed_search": 0,
+          "fallback": 1,
+          "search": 7
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0
+        }
+      ],
+      "direction": 1,
+      "first_change": {
+        "incumbent": {
+          "board": "deb67097010e9f6a061f43a0428520230ddd5b5025b3c685ef9b80f5cc593d05",
+          "chosen": "switch Mawile, pass",
+          "foe": [
+            "sneasler",
+            null
+          ],
+          "force": [
+            true,
+            false
+          ],
+          "options": [],
+          "own": [
+            null,
+            "malamar"
+          ],
+          "turn": 4
+        },
+        "ppo": {
+          "board": "deb67097010e9f6a061f43a0428520230ddd5b5025b3c685ef9b80f5cc593d05",
+          "chosen": "switch Sinistcha, pass",
+          "foe": [
+            "sneasler",
+            null
+          ],
+          "force": [
+            true,
+            false
+          ],
+          "options": [],
+          "own": [
+            null,
+            "malamar"
+          ],
+          "turn": 4
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 116,
+      "lineup": "3146",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4236",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1941094293,
+      "source": 32848,
+      "traces": [
+        {
+          "arm": "incumbent",
+          "decisions": [
+            {
+              "board": "94aae2a88b0b47d1a1d1a1dfa4b42fa6a55bb4d87a267f09569ca43ebb02455c",
+              "chosen": "move rockslide mega, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move rockslide, move superpower mega 1",
+                  "prior": 0.0,
+                  "search": 0.6001923071924987
+                },
+                {
+                  "command": "move rockslide, move trickroom mega",
+                  "prior": -0.012140041662857865,
+                  "search": 0.5669180270986334
+                },
+                {
+                  "command": "move playrough 2, move superpower 1",
+                  "prior": -0.22306813398692182,
+                  "search": 0.7034209792769459
+                },
+                {
+                  "command": "move rockslide, move knockoff mega 1",
+                  "prior": -0.0017871889576691613,
+                  "search": 0.4246057186389376
+                },
+                {
+                  "command": "move rockslide mega, move superpower 2",
+                  "prior": -0.04814928542419564,
+                  "search": 0.7606396202388537
+                },
+                {
+                  "command": "move rockslide, move superpower mega 2",
+                  "prior": -0.040478716004334794,
+                  "search": 0.5794950556184026
+                },
+                {
+                  "command": "move rockslide mega, move superpower 1",
+                  "prior": -0.059588634967803956,
+                  "search": 0.760420154515612
+                },
+                {
+                  "command": "move suckerpunch mega 1, move superpower 2",
+                  "prior": -0.07104309279159401,
+                  "search": 0.6991443855167843
+                }
+              ],
+              "own": [
+                "mawile",
+                "malamar"
+              ],
+              "turn": 1
+            },
+            {
+              "board": "ddaa8b521a196038b4c71b1d85770b35f5c9c39e88f8d0b81ce5be5799a0d235",
+              "chosen": "switch Incineroar, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "switch Incineroar, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.8020785378775797
+                },
+                {
+                  "command": "switch Incineroar, move superpower 1",
+                  "prior": -0.07461370913966607,
+                  "search": 0.8279398433350342
+                },
+                {
+                  "command": "move playrough 1, move superpower 2",
+                  "prior": -0.15681060984427858,
+                  "search": 0.7704614338446472
+                },
+                {
+                  "command": "move protect, move superpower 2",
+                  "prior": -0.06191650670873125,
+                  "search": 0.7115312484438452
+                },
+                {
+                  "command": "move rockslide, move superpower 2",
+                  "prior": -0.06530041858305992,
+                  "search": 0.675962072401905
+                },
+                {
+                  "command": "switch Incineroar, move protect",
+                  "prior": -0.12039569966010309,
+                  "search": 0.7112619162423034
+                },
+                {
+                  "command": "switch Incineroar, move knockoff 1",
+                  "prior": -0.1286389467574592,
+                  "search": 0.7657975258874927
+                },
+                {
+                  "command": "move rockslide, move superpower 1",
+                  "prior": -0.136108062202279,
+                  "search": 0.7120281561148335
+                }
+              ],
+              "own": [
+                "mawilemega",
+                "malamar"
+              ],
+              "turn": 2
+            },
+            {
+              "board": "15961832c79ba09a8b76555a44429ad4b473d1875ccc5efb5fd66f10f7d63a55",
+              "chosen": "switch Sinistcha, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move flareblitz 1, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.5075176235120648
+                },
+                {
+                  "command": "switch Sinistcha, move superpower 2",
+                  "prior": -0.058942568835982756,
+                  "search": 0.8917892439042348
+                },
+                {
+                  "command": "move fakeout 1, move superpower 2",
+                  "prior": -0.022259724700591923,
+                  "search": 0.6919638267630882
+                },
+                {
+                  "command": "switch Mawile, move superpower 2",
+                  "prior": -0.07268522879306427,
+                  "search": 0.5878111410824609
+                },
+                {
+                  "command": "move fakeout 2, move superpower 2",
+                  "prior": -0.09675757572305572,
+                  "search": 0.5740848928210962
+                },
+                {
+                  "command": "move flareblitz 2, move superpower 2",
+                  "prior": -0.1107500899470309,
+                  "search": 0.516546760099621
+                },
+                {
+                  "command": "move fakeout 1, move superpower 1",
+                  "prior": -0.12770390879118382,
+                  "search": 0.7598715096063617
+                },
+                {
+                  "command": "move flareblitz 1, move knockoff 2",
+                  "prior": -0.13932972251284712,
+                  "search": 0.6744048910618055
+                }
+              ],
+              "own": [
+                "incineroar",
+                "malamar"
+              ],
+              "turn": 3
+            },
+            {
+              "board": "967af4caed22b61c26ee47e60b8d105411b23cf50d38298f1527ccfd8439b24b",
+              "chosen": "switch Incineroar, move knockoff 2",
+              "foe": [
+                "sneasler",
+                "gholdengo"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "switch Incineroar, move knockoff 2",
+                  "prior": 0.0,
+                  "search": 0.8319071385639507
+                },
+                {
+                  "command": "move matchagotcha, move knockoff 2",
+                  "prior": -0.07424080444896344,
+                  "search": 0.743698484147284
+                },
+                {
+                  "command": "move protect, move knockoff 2",
+                  "prior": -0.028139873075641076,
+                  "search": 0.7406485129163094
+                },
+                {
+                  "command": "move ragepowder, move knockoff 2",
+                  "prior": -0.03496861727909615,
+                  "search": 0.746593019850682
+                },
+                {
+                  "command": "switch Incineroar, move protect",
+                  "prior": -0.09491069355454432,
+                  "search": 0.7899054389695661
+                },
+                {
+                  "command": "switch Mawile, move knockoff 2",
+                  "prior": -0.10815528339870968,
+                  "search": 0.8268743519273138
+                },
+                {
+                  "command": "switch Incineroar, move knockoff 1",
+                  "prior": -0.1213950416975969,
+                  "search": 0.5677270439509797
+                },
+                {
+                  "command": "move protect, move protect",
+                  "prior": -0.12262027473908738,
+                  "search": 0.8181517734362833
+                }
+              ],
+              "own": [
+                "sinistchamasterpiece",
+                "malamar"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "deb67097010e9f6a061f43a0428520230ddd5b5025b3c685ef9b80f5cc593d05",
+              "chosen": "switch Mawile, pass",
+              "foe": [
+                "sneasler",
+                null
+              ],
+              "force": [
+                true,
+                false
+              ],
+              "options": [],
+              "own": [
+                null,
+                "malamar"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "8ccc6bf74194f2f43b09086c6471b5a468dbf6cf337330d1eadb8cc77d4101c3",
+              "chosen": "move playrough 1, move superpower 2",
+              "foe": [
+                "sneasler",
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move playrough 1, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.9371137645875081
+                },
+                {
+                  "command": "switch Sinistcha, move superpower 2",
+                  "prior": -0.0542729327747562,
+                  "search": 0.9889312672835541
+                },
+                {
+                  "command": "move suckerpunch 1, move superpower 2",
+                  "prior": -0.029975115704444957,
+                  "search": 0.9659812823505107
+                },
+                {
+                  "command": "move protect, move superpower 2",
+                  "prior": -0.10971023200315022,
+                  "search": 0.9478911794015699
+                },
+                {
+                  "command": "move rockslide, move superpower 2",
+                  "prior": -0.12232776568692466,
+                  "search": 0.9230613731076637
+                },
+                {
+                  "command": "move playrough 1, move protect",
+                  "prior": -0.16470900722384546,
+                  "search": 0.8691268426553346
+                },
+                {
+                  "command": "move playrough 2, move superpower 2",
+                  "prior": -0.1737957299532149,
+                  "search": 0.9470297295276263
+                },
+                {
+                  "command": "move suckerpunch 1, move superpower 1",
+                  "prior": -0.1846840158287631,
+                  "search": 0.7257492939700788
+                }
+              ],
+              "own": [
+                "mawilemega",
+                "malamar"
+              ],
+              "turn": 5
+            },
+            {
+              "board": "00896d1fde721fc5eacdcd7a41cfbe37fe85c3890b252d5be98fc3b99e83509e",
+              "chosen": "pass, switch Sinistcha",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                true
+              ],
+              "options": [],
+              "own": [
+                "mawilemega",
+                null
+              ],
+              "turn": 5
+            },
+            {
+              "board": "39f5e9022bcd29e934f7326b2168468602fb3fcdf4ba710fe5df126fdc941be6",
+              "chosen": "move playrough 2, move protect",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move playrough 2, move protect",
+                  "prior": 0.0,
+                  "search": 0.912276905155462
+                },
+                {
+                  "command": "move protect, move protect",
+                  "prior": -0.009680586087108034,
+                  "search": 0.8604059651430167
+                },
+                {
+                  "command": "move playrough 2, move matchagotcha",
+                  "prior": -0.04683458486991056,
+                  "search": 0.8853554388152995
+                },
+                {
+                  "command": "move rockslide, move protect",
+                  "prior": -0.019147104326902267,
+                  "search": 0.8741453644989418
+                },
+                {
+                  "command": "move playrough 2, move ragepowder",
+                  "prior": -0.023357803216448154,
+                  "search": 0.7568669897982894
+                },
+                {
+                  "command": "move protect, move ragepowder",
+                  "prior": -0.03306762240158628,
+                  "search": 0.6926709482074078
+                },
+                {
+                  "command": "move playrough 2, move lifedew",
+                  "prior": -0.03458739219704004,
+                  "search": 0.9358149455699197
+                },
+                {
+                  "command": "move rockslide, move ragepowder",
+                  "prior": -0.04253946631639119,
+                  "search": 0.7563594837991594
+                }
+              ],
+              "own": [
+                "mawilemega",
+                "sinistchamasterpiece"
+              ],
+              "turn": 6
+            },
+            {
+              "board": "cc211309e092b1e0184c5ec866851f6e9c7a8579fb53b59a683c0df43b5afbb0",
+              "chosen": "pass, move protect",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move protect",
+                  "prior": 0.0,
+                  "search": 0.3930641429743404
+                },
+                {
+                  "command": "pass, move matchagotcha",
+                  "prior": -0.01785940082673117,
+                  "search": 0.3581873186055263
+                },
+                {
+                  "command": "pass, move lifedew",
+                  "prior": -0.013506551291601748,
+                  "search": 0.40135689620531045
+                },
+                {
+                  "command": "pass, move ragepowder",
+                  "prior": -0.0470115297148032,
+                  "search": 0.3681274832831535
+                }
+              ],
+              "own": [
+                null,
+                "sinistchamasterpiece"
+              ],
+              "turn": 7
+            },
+            {
+              "board": "c0881b6d09ee70414ede8a5f7171a15235e549e3c86300344fae9fa1b51ac4c9",
+              "chosen": "pass, move protect",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move protect",
+                  "prior": 0.0,
+                  "search": 0.3471508843710925
+                },
+                {
+                  "command": "pass, move matchagotcha",
+                  "prior": -0.06218235770659574,
+                  "search": 0.0
+                },
+                {
+                  "command": "pass, move ragepowder",
+                  "prior": -0.0433503484635261,
+                  "search": 0.08596725366328689
+                },
+                {
+                  "command": "pass, move lifedew",
+                  "prior": -0.06849480567061,
+                  "search": 0.07876487323067939
+                }
+              ],
+              "own": [
+                null,
+                "sinistchamasterpiece"
+              ],
+              "turn": 8
+            },
+            {
+              "board": "341e746e21c7d0fa21b03341c9aeb331a3fc7bc4d8ecf09653ab566681943af5",
+              "chosen": "pass, move protect",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move protect",
+                  "prior": 0.0,
+                  "search": 0.0610339102803408
+                },
+                {
+                  "command": "pass, move matchagotcha",
+                  "prior": -0.04961621912125632,
+                  "search": 0.0
+                },
+                {
+                  "command": "pass, move ragepowder",
+                  "prior": -0.031346621424893834,
+                  "search": 0.0610339102803408
+                },
+                {
+                  "command": "pass, move lifedew",
+                  "prior": -0.03497859408150166,
+                  "search": 0.029536827461504774
+                }
+              ],
+              "own": [
+                null,
+                "sinistchamasterpiece"
+              ],
+              "turn": 9
+            },
+            {
+              "board": "358e17c4ce6e85ab5af80ab45ae4e696aeb9e4e4af9e28d58b577e5413e43391",
+              "chosen": "pass, move protect",
+              "foe": [
+                null,
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move protect",
+                  "prior": 0.0,
+                  "search": 0.05796492089463501
+                },
+                {
+                  "command": "pass, move matchagotcha",
+                  "prior": -0.03064501138333365,
+                  "search": 0.0
+                },
+                {
+                  "command": "pass, move lifedew",
+                  "prior": -0.0014128493238493801,
+                  "search": 0.029536827461504774
+                },
+                {
+                  "command": "pass, move ragepowder",
+                  "prior": -0.01219074955676029,
+                  "search": 0.06354995123260113
+                }
+              ],
+              "own": [
+                null,
+                "sinistchamasterpiece"
+              ],
+              "turn": 10
+            }
+          ],
+          "digest": "8850259d7b5d37f90144af5ef7e3bf22ced5f9b4464aa1c738b0630b16eed33b",
+          "score": 0.0
+        },
+        {
+          "arm": "pairedreturnppo",
+          "decisions": [
+            {
+              "board": "94aae2a88b0b47d1a1d1a1dfa4b42fa6a55bb4d87a267f09569ca43ebb02455c",
+              "chosen": "move rockslide mega, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move rockslide, move superpower mega 1",
+                  "prior": 0.0,
+                  "search": 0.6001923071924987
+                },
+                {
+                  "command": "move rockslide, move trickroom mega",
+                  "prior": -0.009708809925721025,
+                  "search": 0.5669180270986334
+                },
+                {
+                  "command": "move playrough 2, move superpower 1",
+                  "prior": -0.2256863872179704,
+                  "search": 0.7034209792769459
+                },
+                {
+                  "command": "move rockslide, move knockoff mega 1",
+                  "prior": -0.0021784696087616905,
+                  "search": 0.4246057186389376
+                },
+                {
+                  "command": "move rockslide mega, move superpower 2",
+                  "prior": -0.04887362490936409,
+                  "search": 0.7606396202388537
+                },
+                {
+                  "command": "move rockslide, move superpower mega 2",
+                  "prior": -0.04122401248260628,
+                  "search": 0.5794950556184026
+                },
+                {
+                  "command": "move rockslide mega, move superpower 1",
+                  "prior": -0.05965160727500916,
+                  "search": 0.760420154515612
+                },
+                {
+                  "command": "move suckerpunch mega 1, move superpower 2",
+                  "prior": -0.0730737634344468,
+                  "search": 0.6991443855167843
+                }
+              ],
+              "own": [
+                "mawile",
+                "malamar"
+              ],
+              "turn": 1
+            },
+            {
+              "board": "ddaa8b521a196038b4c71b1d85770b35f5c9c39e88f8d0b81ce5be5799a0d235",
+              "chosen": "switch Incineroar, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "switch Incineroar, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.8020785378775797
+                },
+                {
+                  "command": "switch Incineroar, move superpower 1",
+                  "prior": -0.0744035640238137,
+                  "search": 0.8279398433350342
+                },
+                {
+                  "command": "move playrough 1, move superpower 2",
+                  "prior": -0.1573545379906409,
+                  "search": 0.7704614338446472
+                },
+                {
+                  "command": "move protect, move superpower 2",
+                  "prior": -0.0599475507150789,
+                  "search": 0.7115312484438452
+                },
+                {
+                  "command": "move rockslide, move superpower 2",
+                  "prior": -0.0630980627213961,
+                  "search": 0.675962072401905
+                },
+                {
+                  "command": "switch Incineroar, move protect",
+                  "prior": -0.11799188009909845,
+                  "search": 0.7112619162423034
+                },
+                {
+                  "command": "switch Incineroar, move knockoff 1",
+                  "prior": -0.1287725148059364,
+                  "search": 0.7657975258874927
+                },
+                {
+                  "command": "move rockslide, move superpower 1",
+                  "prior": -0.13371114485913935,
+                  "search": 0.7120281561148335
+                }
+              ],
+              "own": [
+                "mawilemega",
+                "malamar"
+              ],
+              "turn": 2
+            },
+            {
+              "board": "15961832c79ba09a8b76555a44429ad4b473d1875ccc5efb5fd66f10f7d63a55",
+              "chosen": "switch Sinistcha, move superpower 2",
+              "foe": [
+                "sneasler",
+                "grimmsnarl"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move flareblitz 1, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.5075176235120648
+                },
+                {
+                  "command": "switch Sinistcha, move superpower 2",
+                  "prior": -0.05910904609895654,
+                  "search": 0.8917892439042348
+                },
+                {
+                  "command": "move fakeout 1, move superpower 2",
+                  "prior": -0.022076145374915958,
+                  "search": 0.6919638267630882
+                },
+                {
+                  "command": "switch Mawile, move superpower 2",
+                  "prior": -0.07326484820071809,
+                  "search": 0.5878111410824609
+                },
+                {
+                  "command": "move fakeout 2, move superpower 2",
+                  "prior": -0.09620530292642487,
+                  "search": 0.5740848928210962
+                },
+                {
+                  "command": "move flareblitz 2, move superpower 2",
+                  "prior": -0.11048640495900904,
+                  "search": 0.516546760099621
+                },
+                {
+                  "command": "move fakeout 1, move superpower 1",
+                  "prior": -0.12784662019216952,
+                  "search": 0.7598715096063617
+                },
+                {
+                  "command": "move flareblitz 1, move knockoff 2",
+                  "prior": -0.1397410243641197,
+                  "search": 0.6744048910618055
+                }
+              ],
+              "own": [
+                "incineroar",
+                "malamar"
+              ],
+              "turn": 3
+            },
+            {
+              "board": "967af4caed22b61c26ee47e60b8d105411b23cf50d38298f1527ccfd8439b24b",
+              "chosen": "switch Incineroar, move knockoff 2",
+              "foe": [
+                "sneasler",
+                "gholdengo"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "switch Incineroar, move knockoff 2",
+                  "prior": 0.0,
+                  "search": 0.8319071385639507
+                },
+                {
+                  "command": "move matchagotcha, move knockoff 2",
+                  "prior": -0.07280031217658643,
+                  "search": 0.743698484147284
+                },
+                {
+                  "command": "move protect, move knockoff 2",
+                  "prior": -0.02646580808178274,
+                  "search": 0.7406485129163094
+                },
+                {
+                  "command": "move ragepowder, move knockoff 2",
+                  "prior": -0.03293822379784157,
+                  "search": 0.746593019850682
+                },
+                {
+                  "command": "switch Incineroar, move protect",
+                  "prior": -0.09245941975560175,
+                  "search": 0.7899054389695661
+                },
+                {
+                  "command": "switch Mawile, move knockoff 2",
+                  "prior": -0.1086045087052206,
+                  "search": 0.8268743519273138
+                },
+                {
+                  "command": "move protect, move protect",
+                  "prior": -0.1182298353479512,
+                  "search": 0.8181517734362833
+                },
+                {
+                  "command": "switch Incineroar, move knockoff 1",
+                  "prior": -0.12123593007860123,
+                  "search": 0.5677270439509797
+                }
+              ],
+              "own": [
+                "sinistchamasterpiece",
+                "malamar"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "deb67097010e9f6a061f43a0428520230ddd5b5025b3c685ef9b80f5cc593d05",
+              "chosen": "switch Sinistcha, pass",
+              "foe": [
+                "sneasler",
+                null
+              ],
+              "force": [
+                true,
+                false
+              ],
+              "options": [],
+              "own": [
+                null,
+                "malamar"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "d8dafe9c6e03549d6940926fcfb96a51b618d0a1e3eb965aeebf42b4284dee87",
+              "chosen": "move ragepowder, move superpower 2",
+              "foe": [
+                "sneasler",
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move ragepowder, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.9892595079504325
+                },
+                {
+                  "command": "move matchagotcha, move superpower 2",
+                  "prior": -0.049000847989217666,
+                  "search": 0.9957466970418615
+                },
+                {
+                  "command": "move lifedew, move superpower 2",
+                  "prior": -0.0172012948941356,
+                  "search": 0.9944667535446342
+                },
+                {
+                  "command": "move protect, move superpower 2",
+                  "prior": -0.06590097840835432,
+                  "search": 0.9915115981589497
+                },
+                {
+                  "command": "move ragepowder, move superpower 1",
+                  "prior": -0.15159661440778383,
+                  "search": 0.9754430001643728
+                },
+                {
+                  "command": "move ragepowder, move protect",
+                  "prior": -0.15410996027827362,
+                  "search": 0.8504372848002741
+                },
+                {
+                  "command": "switch Mawile, move superpower 2",
+                  "prior": -0.15824191778090196,
+                  "search": 0.9888734660769314
+                },
+                {
+                  "command": "move lifedew, move superpower 1",
+                  "prior": -0.1687735548440642,
+                  "search": 0.991722974364512
+                }
+              ],
+              "own": [
+                "sinistchamasterpiece",
+                "malamar"
+              ],
+              "turn": 5
+            },
+            {
+              "board": "a043bab7d6201df9ef3b97f05898141048f45e4ae36604b78c00814604cba9d5",
+              "chosen": "move lifedew, move superpower 2",
+              "foe": [
+                "sneasler",
+                "kingambit"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move lifedew, move superpower 2",
+                  "prior": 0.0,
+                  "search": 0.9916553570923317
+                },
+                {
+                  "command": "move matchagotcha, move superpower 2",
+                  "prior": -0.040390831294404864,
+                  "search": 0.9911436166755637
+                },
+                {
+                  "command": "move ragepowder, move superpower 2",
+                  "prior": -0.019579538115711184,
+                  "search": 0.9809671266073415
+                },
+                {
+                  "command": "move protect, move superpower 2",
+                  "prior": -0.08528102871869898,
+                  "search": 0.9887589089858607
+                },
+                {
+                  "command": "move lifedew, move superpower 1",
+                  "prior": -0.1564800050728381,
+                  "search": 0.9785378329164253
+                },
+                {
+                  "command": "move lifedew, move protect",
+                  "prior": -0.16416341908812618,
+                  "search": 0.9112010790172747
+                },
+                {
+                  "command": "move lifedew, move knockoff 2",
+                  "prior": -0.16760565847025888,
+                  "search": 0.9315985472991751
+                },
+                {
+                  "command": "move ragepowder, move superpower 1",
+                  "prior": -0.1760686656794322,
+                  "search": 0.9435172605402188
+                }
+              ],
+              "own": [
+                "sinistchamasterpiece",
+                "malamar"
+              ],
+              "turn": 6
+            },
+            {
+              "board": "df80c5f86ab9b030783623c84567f83d0b42d4b647183400073cdcfa942cc249",
+              "chosen": "move matchagotcha, move superpower 1",
+              "foe": [
+                "sneasler",
+                null
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move matchagotcha, move superpower 1",
+                  "prior": 0.0,
+                  "search": 0.9993697233897234
+                },
+                {
+                  "command": "move ragepowder, move superpower 1",
+                  "prior": -0.000451324022120958,
+                  "search": 0.9993697233897234
+                },
+                {
+                  "command": "switch Mawile, move superpower 1",
+                  "prior": -0.20140540049366093,
+                  "search": 0.9991712295808541
+                },
+                {
+                  "command": "move protect, move superpower 1",
+                  "prior": -0.01909062980540124,
+                  "search": 0.9993697233897234
+                },
+                {
+                  "command": "move lifedew, move superpower 1",
+                  "prior": -0.033844183913799133,
+                  "search": 0.9997433995226805
+                },
+                {
+                  "command": "move matchagotcha, move knockoff 1",
+                  "prior": -0.07045862417967637,
+                  "search": 0.9993697233897234
+                },
+                {
+                  "command": "move ragepowder, move knockoff 1",
+                  "prior": -0.07089527353825363,
+                  "search": 0.9993697233897234
+                },
+                {
+                  "command": "move protect, move knockoff 1",
+                  "prior": -0.08954964439550087,
+                  "search": 0.9993697233897234
+                }
+              ],
+              "own": [
+                "sinistchamasterpiece",
+                "malamar"
+              ],
+              "turn": 7
+            }
+          ],
+          "digest": "0863e408889350d357ccb5fba23b1a4cee331815b6e42e7c53a2633c4a1973d0",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "audits": [
+        {
+          "changed_fallback": 0,
+          "changed_search": 1,
+          "fallback": 2,
+          "search": 9
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 1,
+          "fallback": 2,
+          "search": 8
+        },
+        {
+          "changed_fallback": 0,
+          "changed_search": 0,
+          "fallback": 0,
+          "search": 0
+        }
+      ],
+      "direction": 0,
+      "first_change": {
+        "incumbent": {
+          "board": "cc8496433b15f8d5aa2b6eb32ba5dc6aa37297e238dd0c40505e77cba3c726f5",
+          "chosen": "move protect mega, move protect",
+          "foe": [
+            "incineroar",
+            "garchomp"
+          ],
+          "force": [
+            false,
+            false
+          ],
+          "options": [
+            {
+              "command": "move protect, move protect",
+              "prior": 0.0,
+              "search": 0.8376391602483859
+            },
+            {
+              "command": "move icepunch 2, move closecombat 1",
+              "prior": -0.3535968521033103,
+              "search": 0.6059485227868446
+            },
+            {
+              "command": "move protect mega, move protect",
+              "prior": -0.0212409815476872,
+              "search": 0.8590716752080836
+            },
+            {
+              "command": "move psychicfangs mega 2, move protect",
+              "prior": -0.07912351615797694,
+              "search": 0.8136010051922751
+            },
+            {
+              "command": "switch Rotom, move protect",
+              "prior": -0.13066020008522802,
+              "search": 0.8258544827778924
+            },
+            {
+              "command": "move meteormash mega 2, move protect",
+              "prior": -0.13917762121615446,
+              "search": 0.8091647927866166
+            },
+            {
+              "command": "move protect, switch Rotom",
+              "prior": -0.14613228350234508,
+              "search": 0.8853401918225501
+            },
+            {
+              "command": "move protect, switch Garchomp",
+              "prior": -0.16175184467806558,
+              "search": 0.7177516724258349
+            }
+          ],
+          "own": [
+            "metagross",
+            "blaziken"
+          ],
+          "turn": 1
+        },
+        "ppo": {
+          "board": "cc8496433b15f8d5aa2b6eb32ba5dc6aa37297e238dd0c40505e77cba3c726f5",
+          "chosen": "move protect, move protect",
+          "foe": [
+            "incineroar",
+            "garchomp"
+          ],
+          "force": [
+            false,
+            false
+          ],
+          "options": [
+            {
+              "command": "move protect, move protect",
+              "prior": 0.0,
+              "search": 0.8376391602483859
+            },
+            {
+              "command": "move icepunch 2, move closecombat 1",
+              "prior": -0.353896706679898,
+              "search": 0.6059485227868446
+            },
+            {
+              "command": "move protect mega, move protect",
+              "prior": -0.021602303414199497,
+              "search": 0.8590716752080836
+            },
+            {
+              "command": "move psychicfangs mega 2, move protect",
+              "prior": -0.08022657908569987,
+              "search": 0.8136010051922751
+            },
+            {
+              "command": "switch Rotom, move protect",
+              "prior": -0.13049498346049124,
+              "search": 0.8258544827778924
+            },
+            {
+              "command": "move meteormash mega 2, move protect",
+              "prior": -0.1399310552185539,
+              "search": 0.8091647927866166
+            },
+            {
+              "command": "move protect, switch Rotom",
+              "prior": -0.14592497407746793,
+              "search": 0.8853401918225501
+            },
+            {
+              "command": "move protect, switch Garchomp",
+              "prior": -0.16178232202305534,
+              "search": 0.7177516724258349
+            }
+          ],
+          "own": [
+            "metagross",
+            "blaziken"
+          ],
+          "turn": 1
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 118,
+      "lineup": "4235",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1941094366,
+      "source": 32056,
+      "traces": [
+        {
+          "arm": "incumbent",
+          "decisions": [
+            {
+              "board": "cc8496433b15f8d5aa2b6eb32ba5dc6aa37297e238dd0c40505e77cba3c726f5",
+              "chosen": "move protect mega, move protect",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move protect, move protect",
+                  "prior": 0.0,
+                  "search": 0.8376391602483859
+                },
+                {
+                  "command": "move icepunch 2, move closecombat 1",
+                  "prior": -0.3535968521033103,
+                  "search": 0.6059485227868446
+                },
+                {
+                  "command": "move protect mega, move protect",
+                  "prior": -0.0212409815476872,
+                  "search": 0.8590716752080836
+                },
+                {
+                  "command": "move psychicfangs mega 2, move protect",
+                  "prior": -0.07912351615797694,
+                  "search": 0.8136010051922751
+                },
+                {
+                  "command": "switch Rotom, move protect",
+                  "prior": -0.13066020008522802,
+                  "search": 0.8258544827778924
+                },
+                {
+                  "command": "move meteormash mega 2, move protect",
+                  "prior": -0.13917762121615446,
+                  "search": 0.8091647927866166
+                },
+                {
+                  "command": "move protect, switch Rotom",
+                  "prior": -0.14613228350234508,
+                  "search": 0.8853401918225501
+                },
+                {
+                  "command": "move protect, switch Garchomp",
+                  "prior": -0.16175184467806558,
+                  "search": 0.7177516724258349
+                }
+              ],
+              "own": [
+                "metagross",
+                "blaziken"
+              ],
+              "turn": 1
+            },
+            {
+              "board": "620d56ad1b4a97ccbbac57cb22bf1fbb5d05552da6ac934feb3456de552473e0",
+              "chosen": "move icepunch 2, switch Rotom",
+              "foe": [
+                "staraptor",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move psychicfangs 1, move heatwave",
+                  "prior": 0.0,
+                  "search": 0.5553232114793922
+                },
+                {
+                  "command": "move psychicfangs 1, switch Rotom",
+                  "prior": -0.013836642227983462,
+                  "search": 0.7282330285429134
+                },
+                {
+                  "command": "move icepunch 2, move closecombat 1",
+                  "prior": -0.09105852257444046,
+                  "search": 0.6159441658653793
+                },
+                {
+                  "command": "move icepunch 2, switch Rotom",
+                  "prior": -0.010906453655791055,
+                  "search": 0.8125034726218139
+                },
+                {
+                  "command": "move icepunch 2, move heatwave",
+                  "prior": -0.020254283174303358,
+                  "search": 0.6230351723134114
+                },
+                {
+                  "command": "move icepunch 1, move heatwave",
+                  "prior": -0.04479807899273119,
+                  "search": 0.46822221307108625
+                },
+                {
+                  "command": "move icepunch 1, switch Rotom",
+                  "prior": -0.055357673702166654,
+                  "search": 0.5393115090052337
+                },
+                {
+                  "command": "move psychicfangs 2, switch Rotom",
+                  "prior": -0.07533906650001763,
+                  "search": 0.4682194786398344
+                }
+              ],
+              "own": [
+                "metagrossmega",
+                "blaziken"
+              ],
+              "turn": 2
+            },
+            {
+              "board": "4a67c2399699683350af72c2c031042385afb052c892f78590efd2f178b7b019",
+              "chosen": "switch Blaziken, pass",
+              "foe": [
+                "staraptor",
+                null
+              ],
+              "force": [
+                true,
+                false
+              ],
+              "options": [],
+              "own": [
+                null,
+                "rotomwash"
+              ],
+              "turn": 2
+            },
+            {
+              "board": "33829356402004828b77e1b0f34347471f7f36ca2f5e32f1ee70ced34fd85878",
+              "chosen": "move protect, move hydropump 2",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move protect, move lightscreen",
+                  "prior": 0.0,
+                  "search": 0.7620601538981829
+                },
+                {
+                  "command": "move closecombat 2, move thunderbolt 1",
+                  "prior": -0.1850299958666325,
+                  "search": 0.7004786025087147
+                },
+                {
+                  "command": "move protect, move hydropump 2",
+                  "prior": -0.005823821454027917,
+                  "search": 0.7893297895389878
+                },
+                {
+                  "command": "move heatwave, move lightscreen",
+                  "prior": -0.02524483124012422,
+                  "search": 0.61795356928912
+                },
+                {
+                  "command": "move heatwave, move hydropump 2",
+                  "prior": -0.03111979943983391,
+                  "search": 0.6102158838649653
+                },
+                {
+                  "command": "move closecombat 2, move lightscreen",
+                  "prior": -0.05555372487048669,
+                  "search": 0.6420123499521895
+                },
+                {
+                  "command": "move closecombat 2, move hydropump 2",
+                  "prior": -0.05682861821627845,
+                  "search": 0.637539710024136
+                },
+                {
+                  "command": "move protect, move willowisp 1",
+                  "prior": -0.057849279438088,
+                  "search": 0.7774966342437504
+                }
+              ],
+              "own": [
+                "blaziken",
+                "rotomwash"
+              ],
+              "turn": 3
+            },
+            {
+              "board": "deec1e2d7d1a77cbd429f70e6d9d90e94d00c64e234447566475b6bae62ed462",
+              "chosen": "move heatwave, move thunderbolt 1",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move heatwave, move willowisp 1",
+                  "prior": 0.0,
+                  "search": 0.22773578400151726
+                },
+                {
+                  "command": "move closecombat 2, move thunderbolt 1",
+                  "prior": -0.06833296980229833,
+                  "search": 0.2661663387259595
+                },
+                {
+                  "command": "move heatwave, move lightscreen",
+                  "prior": -0.0239813621892237,
+                  "search": 0.19315893509101972
+                },
+                {
+                  "command": "move closecombat 2, move willowisp 1",
+                  "prior": -0.027579739900826683,
+                  "search": 0.2558212272781301
+                },
+                {
+                  "command": "move heatwave, move hydropump 2",
+                  "prior": -0.03936463915720578,
+                  "search": 0.27327699823332463
+                },
+                {
+                  "command": "move heatwave, move thunderbolt 1",
+                  "prior": -0.04079337660996012,
+                  "search": 0.2777362244145959
+                },
+                {
+                  "command": "move heatwave, move hydropump 1",
+                  "prior": -0.041290494233424256,
+                  "search": 0.2131132331373931
+                },
+                {
+                  "command": "move closecombat 1, move willowisp 1",
+                  "prior": -0.04159802727221107,
+                  "search": 0.227614553136422
+                }
+              ],
+              "own": [
+                "blaziken",
+                "rotomwash"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "9b07ef34b6d67c3d1289d95fe8fc28b7b237a9469a8f64daedc50aa29ac2755b",
+              "chosen": "pass, switch Garchomp",
+              "foe": [
+                "staraptor",
+                "glimmora"
+              ],
+              "force": [
+                false,
+                true
+              ],
+              "options": [],
+              "own": [
+                "blaziken",
+                null
+              ],
+              "turn": 4
+            },
+            {
+              "board": "702d868ae5c47618379b188ffb16d042783a50a808a00f0579752acc32fbd983",
+              "chosen": "move heatwave, move stompingtantrum 2",
+              "foe": [
+                "staraptor",
+                "glimmora"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move heatwave, move stompingtantrum 2",
+                  "prior": 0.0,
+                  "search": 0.41188188008124166
+                },
+                {
+                  "command": "move protect, move stompingtantrum 2",
+                  "prior": -0.03561449318453549,
+                  "search": 0.3808353220990056
+                },
+                {
+                  "command": "move heatwave, move dragonclaw 2",
+                  "prior": -0.07290747030925451,
+                  "search": 0.13689114912981648
+                },
+                {
+                  "command": "move closecombat 1, move stompingtantrum 2",
+                  "prior": -0.10797939266085795,
+                  "search": 0.1759299283594644
+                },
+                {
+                  "command": "move closecombat 2, move stompingtantrum 2",
+                  "prior": -0.10890553787337645,
+                  "search": 0.2909839944856786
+                },
+                {
+                  "command": "move protect, move dragonclaw 2",
+                  "prior": -0.11164356786934491,
+                  "search": 0.2878956521629128
+                },
+                {
+                  "command": "move heatwave, move earthquake",
+                  "prior": -0.11819156488007661,
+                  "search": 0.19187894821021662
+                },
+                {
+                  "command": "move heatwave, move protect",
+                  "prior": -0.12986390676211598,
+                  "search": 0.17364433606590768
+                }
+              ],
+              "own": [
+                "blaziken",
+                "garchomp"
+              ],
+              "turn": 5
+            },
+            {
+              "board": "dd9d1d687b93d3984eb3bb8b7d960c45a6d5ec85a353217090799d3f9206fd94",
+              "chosen": "move protect, move protect",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move protect, move stompingtantrum 2",
+                  "prior": 0.0,
+                  "search": 0.26934360339074725
+                },
+                {
+                  "command": "move closecombat 2, move stompingtantrum 2",
+                  "prior": -0.05928578205270612,
+                  "search": 0.17249600544782537
+                },
+                {
+                  "command": "move heatwave, move stompingtantrum 2",
+                  "prior": -0.02119854451428982,
+                  "search": 0.1704221339888843
+                },
+                {
+                  "command": "move protect, move protect",
+                  "prior": -0.021360812330834446,
+                  "search": 0.35855677533876673
+                },
+                {
+                  "command": "move heatwave, move protect",
+                  "prior": -0.04244197741816809,
+                  "search": 0.2732134033593551
+                },
+                {
+                  "command": "move protect, move earthquake",
+                  "prior": -0.06226098911651182,
+                  "search": 0.2412482580714168
+                },
+                {
+                  "command": "move protect, move dragonclaw 2",
+                  "prior": -0.07057549360859475,
+                  "search": 0.26289101330799547
+                },
+                {
+                  "command": "move heatwave, move earthquake",
+                  "prior": -0.08340301650662561,
+                  "search": 0.035905683617870804
+                }
+              ],
+              "own": [
+                "blaziken",
+                "garchomp"
+              ],
+              "turn": 6
+            },
+            {
+              "board": "dd200177f7636edb84161bfd8286c527c933788c621c3caa4911233f883598a5",
+              "chosen": "move closecombat 2, move stompingtantrum 2",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move heatwave, move stompingtantrum 2",
+                  "prior": 0.0,
+                  "search": 0.28666846629740883
+                },
+                {
+                  "command": "move closecombat 2, move stompingtantrum 2",
+                  "prior": -0.11887513613851777,
+                  "search": 0.5818473197889883
+                },
+                {
+                  "command": "move heatwave, move dragonclaw 1",
+                  "prior": -0.04113098822599929,
+                  "search": 0.16598237569580243
+                },
+                {
+                  "command": "move heatwave, move stompingtantrum 1",
+                  "prior": -0.054572983770636546,
+                  "search": 0.1652639507796623
+                },
+                {
+                  "command": "move heatwave, move dragonclaw 2",
+                  "prior": -0.05936009440291008,
+                  "search": 0.20604037695604596
+                },
+                {
+                  "command": "move closecombat 1, move stompingtantrum 2",
+                  "prior": -0.0740304216938442,
+                  "search": 0.23527753602768972
+                },
+                {
+                  "command": "move heatwave, move protect",
+                  "prior": -0.10103331017937865,
+                  "search": 0.22467175074456305
+                },
+                {
+                  "command": "move closecombat 1, move dragonclaw 1",
+                  "prior": -0.11503187263546927,
+                  "search": 0.13427211645276113
+                }
+              ],
+              "own": [
+                "blaziken",
+                "garchomp"
+              ],
+              "turn": 7
+            },
+            {
+              "board": "eb3c484ae8a7f28bebf0aa77a6657054f7885a9705a02c9ca0684b19c24a97f8",
+              "chosen": "move protect, pass",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move heatwave, pass",
+                  "prior": 0.0,
+                  "search": 0.0
+                },
+                {
+                  "command": "move closecombat 2, pass",
+                  "prior": -0.01156508184710981,
+                  "search": 0.0
+                },
+                {
+                  "command": "move protect, pass",
+                  "prior": -0.01639709952839933,
+                  "search": 0.13839700780993275
+                },
+                {
+                  "command": "move closecombat 1, pass",
+                  "prior": -0.055585248215199945,
+                  "search": 0.0
+                },
+                {
+                  "command": "move closecombat -2, pass",
+                  "prior": -0.7019994816041737,
+                  "search": 0.0
+                },
+                {
+                  "command": "move coaching -2, pass",
+                  "prior": -0.8946696838594227,
+                  "search": 0.0
+                }
+              ],
+              "own": [
+                "blaziken",
+                null
+              ],
+              "turn": 8
+            },
+            {
+              "board": "6416ddc64dde6ea607fe9c1b172a02ddf8fe2a839ee30fbe5d680a93eadaf06f",
+              "chosen": "move heatwave, pass",
+              "foe": [
+                "staraptor",
+                "incineroar"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move heatwave, pass",
+                  "prior": 0.0,
+                  "search": 0.005190493833102153
+                },
+                {
+                  "command": "move closecombat 2, pass",
+                  "prior": -0.06065624400714875,
+                  "search": 0.012214809601311933
+                },
+                {
+                  "command": "move closecombat 1, pass",
+                  "prior": -0.06636003833830499,
+                  "search": 0.0
+                },
+                {
+                  "command": "move protect, pass",
+                  "prior": -0.07157530178438308,
+                  "search": 0.021017794912545382
+                },
+                {
+                  "command": "move closecombat -2, pass",
+                  "prior": -0.7167745897776632,
+                  "search": 0.0
+                },
+                {
+                  "command": "move coaching -2, pass",
+                  "prior": -0.9082361528880147,
+                  "search": 0.0
+                }
+              ],
+              "own": [
+                "blaziken",
+                null
+              ],
+              "turn": 9
+            }
+          ],
+          "digest": "3be73a87a040bc320cd1b8324c550916aff8330bcd2b18bc2aa03e7488a78aee",
+          "score": 0.0
+        },
+        {
+          "arm": "pairedreturnppo",
+          "decisions": [
+            {
+              "board": "cc8496433b15f8d5aa2b6eb32ba5dc6aa37297e238dd0c40505e77cba3c726f5",
+              "chosen": "move protect, move protect",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move protect, move protect",
+                  "prior": 0.0,
+                  "search": 0.8376391602483859
+                },
+                {
+                  "command": "move icepunch 2, move closecombat 1",
+                  "prior": -0.353896706679898,
+                  "search": 0.6059485227868446
+                },
+                {
+                  "command": "move protect mega, move protect",
+                  "prior": -0.021602303414199497,
+                  "search": 0.8590716752080836
+                },
+                {
+                  "command": "move psychicfangs mega 2, move protect",
+                  "prior": -0.08022657908569987,
+                  "search": 0.8136010051922751
+                },
+                {
+                  "command": "switch Rotom, move protect",
+                  "prior": -0.13049498346049124,
+                  "search": 0.8258544827778924
+                },
+                {
+                  "command": "move meteormash mega 2, move protect",
+                  "prior": -0.1399310552185539,
+                  "search": 0.8091647927866166
+                },
+                {
+                  "command": "move protect, switch Rotom",
+                  "prior": -0.14592497407746793,
+                  "search": 0.8853401918225501
+                },
+                {
+                  "command": "move protect, switch Garchomp",
+                  "prior": -0.16178232202305534,
+                  "search": 0.7177516724258349
+                }
+              ],
+              "own": [
+                "metagross",
+                "blaziken"
+              ],
+              "turn": 1
+            },
+            {
+              "board": "4e0c1c73235246ec00eeca496c6b87c115325d399109051a2b054a65575b81c9",
+              "chosen": "move icepunch mega 1, move heatwave",
+              "foe": [
+                "staraptor",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move psychicfangs mega 2, move heatwave",
+                  "prior": 0.0,
+                  "search": 0.3983732996380054
+                },
+                {
+                  "command": "move icepunch 2, move closecombat 1",
+                  "prior": -0.291853306739581,
+                  "search": 0.35686558243464295
+                },
+                {
+                  "command": "move psychicfangs mega 2, switch Rotom",
+                  "prior": -0.11218386547270082,
+                  "search": 0.510959670522808
+                },
+                {
+                  "command": "move psychicfangs mega 2, move closecombat 1",
+                  "prior": -0.12729041670832106,
+                  "search": 0.20653743149829484
+                },
+                {
+                  "command": "move psychicfangs mega 2, move closecombat 2",
+                  "prior": -0.1301296314797973,
+                  "search": 0.3349770871634178
+                },
+                {
+                  "command": "move icepunch mega 1, move heatwave",
+                  "prior": -0.1348548247159419,
+                  "search": 0.701674054051987
+                },
+                {
+                  "command": "move psychicfangs mega 2, move protect",
+                  "prior": -0.14316052846030508,
+                  "search": 0.15802509998559197
+                },
+                {
+                  "command": "move icepunch 2, move heatwave",
+                  "prior": -0.16874990161373588,
+                  "search": 0.4845420073145472
+                }
+              ],
+              "own": [
+                "metagross",
+                "blaziken"
+              ],
+              "turn": 2
+            },
+            {
+              "board": "92559f552b09349379f0a6d4f3292ffb3209833decf6366ed66c1ca9c3acde45",
+              "chosen": "pass, switch Rotom",
+              "foe": [
+                null,
+                "garchomp"
+              ],
+              "force": [
+                false,
+                true
+              ],
+              "options": [],
+              "own": [
+                "metagrossmega",
+                null
+              ],
+              "turn": 2
+            },
+            {
+              "board": "3b42d2fedbf969acffebc6d51d061766414b7b9f772ede861fc41571d3cd0202",
+              "chosen": "move protect, move hydropump 2",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move psychicfangs 2, move hydropump 2",
+                  "prior": 0.0,
+                  "search": 0.6708762621890906
+                },
+                {
+                  "command": "move icepunch 2, move hydropump 1",
+                  "prior": -0.20917552641241566,
+                  "search": 0.6538027511216495
+                },
+                {
+                  "command": "move protect, move hydropump 2",
+                  "prior": -0.03065424325552778,
+                  "search": 0.7586198474112278
+                },
+                {
+                  "command": "move icepunch 2, move hydropump 2",
+                  "prior": -0.06410590744532674,
+                  "search": 0.6708762621890906
+                },
+                {
+                  "command": "move psychicfangs 2, move willowisp 2",
+                  "prior": -0.07604116123089916,
+                  "search": 0.6476791463057212
+                },
+                {
+                  "command": "move psychicfangs 2, move lightscreen",
+                  "prior": -0.09350873710420489,
+                  "search": 0.6427344058728125
+                },
+                {
+                  "command": "move protect, move willowisp 2",
+                  "prior": -0.10682639835930788,
+                  "search": 0.8111436509653254
+                },
+                {
+                  "command": "move protect, move lightscreen",
+                  "prior": -0.12449564058774665,
+                  "search": 0.7561635849428366
+                }
+              ],
+              "own": [
+                "metagrossmega",
+                "rotomwash"
+              ],
+              "turn": 3
+            },
+            {
+              "board": "9b947374b49f35208209f8e29b8d3b5b6fb69180071f692dd788584d1515f70b",
+              "chosen": "move icepunch 2, move hydropump 2",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move psychicfangs 2, move hydropump 2",
+                  "prior": 0.0,
+                  "search": 0.7248796930353936
+                },
+                {
+                  "command": "move icepunch 2, move hydropump 1",
+                  "prior": -0.0700902370115416,
+                  "search": 0.7795529176148468
+                },
+                {
+                  "command": "move psychicfangs 2, move willowisp 2",
+                  "prior": -0.013886266908742251,
+                  "search": 0.6922159104238819
+                },
+                {
+                  "command": "move icepunch 2, move hydropump 2",
+                  "prior": -0.018884981786385466,
+                  "search": 0.7851258653815286
+                },
+                {
+                  "command": "move psychicfangs 2, move hydropump 1",
+                  "prior": -0.03654524970431009,
+                  "search": 0.7211279756967861
+                },
+                {
+                  "command": "move protect, move hydropump 2",
+                  "prior": -0.047298691237262463,
+                  "search": 0.7233548337954504
+                },
+                {
+                  "command": "move icepunch 2, move willowisp 2",
+                  "prior": -0.04738669676377192,
+                  "search": 0.7226192021408759
+                },
+                {
+                  "command": "move psychicfangs 2, move willowisp 1",
+                  "prior": -0.056674334368802363,
+                  "search": 0.6719545577982483
+                }
+              ],
+              "own": [
+                "metagrossmega",
+                "rotomwash"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "0ab258158679fac2db68480754339670368d9521b216a41227aabf7f2c6607a2",
+              "chosen": "switch Garchomp, pass",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                true,
+                false
+              ],
+              "options": [],
+              "own": [
+                null,
+                "rotomwash"
+              ],
+              "turn": 4
+            },
+            {
+              "board": "a4a5a9b7ca9b735aa2c51dbeb5c936d010f81e07e047a90e39c3d0c2cf6fe804",
+              "chosen": "move earthquake, move hydropump 2",
+              "foe": [
+                "incineroar",
+                "garchomp"
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move earthquake, move hydropump 2",
+                  "prior": 0.0,
+                  "search": 0.7911984151210821
+                },
+                {
+                  "command": "move dragonclaw 2, move hydropump 1",
+                  "prior": -0.13629604332163656,
+                  "search": 0.6521318443226533
+                },
+                {
+                  "command": "move dragonclaw 1, move hydropump 2",
+                  "prior": -0.03518310349759434,
+                  "search": 0.5911936561736701
+                },
+                {
+                  "command": "move dragonclaw 2, move hydropump 2",
+                  "prior": -0.038732512425102145,
+                  "search": 0.6613508931221277
+                },
+                {
+                  "command": "move earthquake, move willowisp 2",
+                  "prior": -0.08120666187507045,
+                  "search": 0.713820970146692
+                },
+                {
+                  "command": "move protect, move hydropump 2",
+                  "prior": -0.08159048576655473,
+                  "search": 0.6676340522268466
+                },
+                {
+                  "command": "move stompingtantrum 2, move hydropump 2",
+                  "prior": -0.08877656721856708,
+                  "search": 0.6127761433744325
+                },
+                {
+                  "command": "move stompingtantrum 1, move hydropump 2",
+                  "prior": -0.09402857054739766,
+                  "search": 0.6749917220797073
+                }
+              ],
+              "own": [
+                "garchomp",
+                "rotomwash"
+              ],
+              "turn": 5
+            },
+            {
+              "board": "18882fefdf1e98e4ed5306684fa29e5a1935d13008fe75491a863cc6dbed5457",
+              "chosen": "move dragonclaw 1, move willowisp 1",
+              "foe": [
+                "garchomp",
+                null
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "move dragonclaw 1, move willowisp 1",
+                  "prior": 0.0,
+                  "search": 1.0
+                },
+                {
+                  "command": "move dragonclaw 1, move hydropump -1",
+                  "prior": -0.8501213060310351,
+                  "search": 1.0
+                },
+                {
+                  "command": "move protect, move willowisp 1",
+                  "prior": -0.04398311043058111,
+                  "search": 0.9891539360214707
+                },
+                {
+                  "command": "move earthquake, move willowisp 1",
+                  "prior": -0.06140505143250222,
+                  "search": 1.0
+                },
+                {
+                  "command": "move stompingtantrum 1, move willowisp 1",
+                  "prior": -0.09771133668631778,
+                  "search": 1.0
+                },
+                {
+                  "command": "move dragonclaw 1, move hydropump 1",
+                  "prior": -0.1827264442693102,
+                  "search": 1.0
+                },
+                {
+                  "command": "move protect, move hydropump 1",
+                  "prior": -0.21636160282397815,
+                  "search": 0.9967085780840574
+                },
+                {
+                  "command": "move dragonclaw 2, move willowisp 1",
+                  "prior": -0.2292085190333677,
+                  "search": 1.0
+                }
+              ],
+              "own": [
+                "garchomp",
+                "rotomwash"
+              ],
+              "turn": 6
+            },
+            {
+              "board": "b30747126eed79a37e8a6168caab97caa1e923c7080be7738da92fd57f782d35",
+              "chosen": "pass, move hydropump 1",
+              "foe": [
+                "garchomp",
+                null
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move hydropump 1",
+                  "prior": 0.0,
+                  "search": 0.9918231759668499
+                },
+                {
+                  "command": "pass, move willowisp 1",
+                  "prior": -0.019186449951726588,
+                  "search": 0.9382015855037671
+                },
+                {
+                  "command": "pass, move lightscreen",
+                  "prior": -0.13230034948070685,
+                  "search": 0.9355376777443765
+                },
+                {
+                  "command": "pass, move thunderbolt 1",
+                  "prior": -0.139900513894159,
+                  "search": 0.9260610895284832
+                },
+                {
+                  "command": "pass, move hydropump 2",
+                  "prior": -0.2295845949717347,
+                  "search": 0.9871122186091107
+                },
+                {
+                  "command": "pass, move willowisp 2",
+                  "prior": -0.27298164010723275,
+                  "search": 0.8989427353215653
+                },
+                {
+                  "command": "pass, move thunderbolt 2",
+                  "prior": -0.3361209595270936,
+                  "search": 0.9269447604125675
+                },
+                {
+                  "command": "pass, move willowisp -1",
+                  "prior": -0.5138718330927674,
+                  "search": 0.9260610895284832
+                }
+              ],
+              "own": [
+                null,
+                "rotomwash"
+              ],
+              "turn": 7
+            },
+            {
+              "board": "d6414b1766d0c2ab7264087ebf1fe709bf0e979b092544ab28b8cc48dfadcfc4",
+              "chosen": "pass, move hydropump 1",
+              "foe": [
+                "garchomp",
+                null
+              ],
+              "force": [
+                false,
+                false
+              ],
+              "options": [
+                {
+                  "command": "pass, move hydropump 1",
+                  "prior": 0.0,
+                  "search": 0.9929140743189695
+                },
+                {
+                  "command": "pass, move willowisp 1",
+                  "prior": -0.055076316696240024,
+                  "search": 0.9105347110766645
+                },
+                {
+                  "command": "pass, move lightscreen",
+                  "prior": -0.102986005645825,
+                  "search": 0.9217359846939835
+                },
+                {
+                  "command": "pass, move thunderbolt 1",
+                  "prior": -0.17200786243064556,
+                  "search": 0.9105861758707274
+                },
+                {
+                  "command": "pass, move hydropump 2",
+                  "prior": -0.23576590190513286,
+                  "search": 0.9820602076627725
+                },
+                {
+                  "command": "pass, move willowisp 2",
+                  "prior": -0.31413008342368753,
+                  "search": 0.9096666425165312
+                },
+                {
+                  "command": "pass, move thunderbolt 2",
+                  "prior": -0.3584801591454283,
+                  "search": 0.9171515304883064
+                },
+                {
+                  "command": "pass, move willowisp -1",
+                  "prior": -0.6271259940682188,
+                  "search": 0.9105861758707274
+                }
+              ],
+              "own": [
+                null,
+                "rotomwash"
+              ],
+              "turn": 8
+            }
+          ],
+          "digest": "05290ef4a3fad6707949f1de5bbe362a3006902a22428e430b247988a329863a",
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "prior_counts": {
+    "changed_fallback": 1,
+    "changed_search": 13,
+    "fallback": 437,
+    "search": 1857
+  }
+}

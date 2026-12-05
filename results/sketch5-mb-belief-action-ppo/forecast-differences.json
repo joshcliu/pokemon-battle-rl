@@ -1,0 +1,597 @@
+{
+  "cases": [
+    {
+      "available_examples": 15,
+      "fixture": {
+        "digests": [
+          "3ec14bfbc36865f8b7fcdee7110874fb119609ba8a0ebc23641c8e35769acb4f",
+          "dc3339476a56a8763d1ccd8099f4fdea5085d9fa1a5f71b25fa27384a387329a",
+          "61211670608f6fb36925c5fbc10a7862dd6979325457671aab4b3b6eb0dddc3f",
+          "4b1b814269fcaf1ab25978bd15e2601030ade288923a9b853fe711d253a816a1",
+          "dc3339476a56a8763d1ccd8099f4fdea5085d9fa1a5f71b25fa27384a387329a",
+          "383917cbd57503301ef06d2778fffd30c5355446d55c1a7db2ecf843dd1516d3"
+        ],
+        "direction": 0,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+        "index": 0,
+        "lineup": "4125",
+        "op": "released-bc",
+        "opp_lineup": "3514",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+        "scores": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seat": "p1",
+        "seed": 2,
+        "sim": 1456600000,
+        "source": 400032
+      },
+      "kind": "gain",
+      "paired": {
+        "arm": "beliefactionppo",
+        "decisions": [
+          {
+            "command": "move trickroom, move eeriespell 1",
+            "forced": false,
+            "observation": "6f8fafe8b5ceeb44f585adc9f11f1770ed47f5f42ed02cdb801e03ce505ac0f8",
+            "opponent_public_events": [
+              "|move|p2a: Staraptor|Close Combat|p1b: Slowking",
+              "|move|p2b: Gholdengo|Nasty Plot|p2b: Gholdengo"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move psychic 1, move eeriespell 2",
+            "forced": false,
+            "observation": "91d41b2f254bb11a348d66129dfce29e13e31aa3a14aad133747ba85c8f41608",
+            "opponent_public_events": [
+              "|move|p2a: Staraptor|Protect|p2a: Staraptor",
+              "|move|p2b: Gholdengo|Make It Rain|p1a: Farigiraf|[spread] p1a,p1b"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "switch Mawile, pass",
+            "forced": true,
+            "observation": "c82adfb53da3779fe298fd75951a32cba3b5a12c7df328463880dc1d340bb670",
+            "opponent_public_events": [],
+            "turn": 2
+          },
+          {
+            "command": "move playrough mega 1, switch Dragonite",
+            "forced": false,
+            "observation": "97990542cecdb818a53aae59e285032f1cc3113ae46dab2df40cd8da7c34ec62",
+            "opponent_public_events": [
+              "|switch|p2b: Tyranitar|Tyranitar, L50, M|100/100",
+              "|switch|p2a: Milotic|Milotic, L50, F|100/100"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "move playrough 2, move blizzard",
+            "forced": false,
+            "observation": "2a5c9871b7189d4addf015bd418e65199fced6e95528dccc3610052c0393ba6e",
+            "opponent_public_events": [
+              "|move|p2a: Milotic|Protect|p2a: Milotic",
+              "|move|p2b: Tyranitar|Protect|p2b: Tyranitar"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move playrough 2, move dracometeor 2",
+            "forced": false,
+            "observation": "4ccae55330bfe4092a100695f69b72174eb749efc8916f2e9e5d1acf5cea0266",
+            "opponent_public_events": [
+              "|switch|p2a: Gholdengo|Gholdengo, L50|74/100",
+              "|faint|p2b: Tyranitar",
+              "|switch|p2b: Milotic|Milotic, L50, F|41/100"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move playrough 2, move protect",
+            "forced": false,
+            "observation": "8b433cc50e96e3d54849ebd46c3acaad721fbee37cdb564344480984a382d406",
+            "opponent_public_events": [
+              "|move|p2b: Milotic|Protect|p2b: Milotic",
+              "|move|p2a: Gholdengo|Make It Rain|p1a: Mawile|[spread] p1a"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move protect, move blizzard",
+            "forced": false,
+            "observation": "c7cddc865c54e027de2bbaaf41561e61ebf93e026d9d8feca1a4180b1ad64e2f",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Make It Rain|p1a: Mawile|[spread] p1b",
+              "|move|p2b: Milotic|Scald|p1b: Dragonite"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move playrough 2, move protect",
+            "forced": false,
+            "observation": "dc8c683eaf28be32bf57c0fd8847b962dbf045c38925b5beef7947c8aaf73ff6",
+            "opponent_public_events": [
+              "|move|p2b: Milotic|Protect|p2b: Milotic",
+              "|move|p2a: Gholdengo|Make It Rain|p1b: Dragonite|[spread] p1a"
+            ],
+            "turn": 8
+          },
+          {
+            "command": "move protect, move blizzard",
+            "forced": false,
+            "observation": "68e4e304730425933a4303ea1bed10083b95b07beb2b91b767517b8a6cb96e81",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Make It Rain|p1a: Mawile|[spread] p1b",
+              "|move|p2b: Milotic|Scald|p1b: Dragonite"
+            ],
+            "turn": 9
+          },
+          {
+            "command": "move playrough 2, move blizzard",
+            "forced": false,
+            "observation": "7e34617c7e58770ccab83277a16535a1c59c66290a359039df9b4ecf32f3f0e8",
+            "opponent_public_events": [
+              "|move|p2b: Milotic|Protect|p2b: Milotic",
+              "|move|p2a: Gholdengo|Nasty Plot|p2a: Gholdengo"
+            ],
+            "turn": 10
+          },
+          {
+            "command": "move ironhead 2, move blizzard",
+            "forced": false,
+            "observation": "71741472c5294f13b59e90ce70162614843e2e0aa2492e634a9f5db0aadea9c8",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Nasty Plot|p2a: Gholdengo",
+              "|move|p2b: Milotic|Scald|p1b: Dragonite",
+              "|faint|p2b: Milotic"
+            ],
+            "turn": 11
+          },
+          {
+            "command": "pass, switch Slowking",
+            "forced": true,
+            "observation": "274f1b2fd3260231a4dfe669231af5785b4775f86235f46576edb00c77e2b5aa",
+            "opponent_public_events": [
+              "|switch|p2b: Staraptor|Staraptor-Mega, L50, F|57/100"
+            ],
+            "turn": 11
+          },
+          {
+            "command": "move protect, move trickroom",
+            "forced": false,
+            "observation": "534444a7d9b3831d0860d859f687ef25085bd597b765e3af4a05328b813e3219",
+            "opponent_public_events": [
+              "|move|p2b: Staraptor|Close Combat|p1a: Mawile",
+              "|move|p2a: Gholdengo|Shadow Ball|p1a: Mawile"
+            ],
+            "turn": 12
+          },
+          {
+            "command": "move playrough 2, move eeriespell 1",
+            "forced": false,
+            "observation": "84e0d280f42fc498b86eea96bc73d07eb3d0aefdcff4f6a8dd0ce61aa33eb9a7",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Protect|p2a: Gholdengo",
+              "|move|p2b: Staraptor|Protect|p2b: Staraptor"
+            ],
+            "turn": 13
+          },
+          {
+            "command": "move rockslide, move eeriespell 2",
+            "forced": false,
+            "observation": "b2d0479855a42b3c586c487c5bd0e151f7c8caf222338b44fbab67cc0e819a85",
+            "opponent_public_events": [
+              "|faint|p2b: Staraptor",
+              "|faint|p2a: Gholdengo"
+            ],
+            "turn": 14
+          }
+        ],
+        "digest": "61211670608f6fb36925c5fbc10a7862dd6979325457671aab4b3b6eb0dddc3f",
+        "score": 1.0
+      },
+      "reason": "different_command",
+      "shared_actions": 3,
+      "terminal": {
+        "arm": "searchterminalppo",
+        "decisions": [
+          {
+            "command": "move trickroom, move eeriespell 1",
+            "forced": false,
+            "observation": "6f8fafe8b5ceeb44f585adc9f11f1770ed47f5f42ed02cdb801e03ce505ac0f8",
+            "opponent_public_events": [
+              "|move|p2a: Staraptor|Close Combat|p1b: Slowking",
+              "|move|p2b: Gholdengo|Nasty Plot|p2b: Gholdengo"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move psychic 1, move eeriespell 2",
+            "forced": false,
+            "observation": "91d41b2f254bb11a348d66129dfce29e13e31aa3a14aad133747ba85c8f41608",
+            "opponent_public_events": [
+              "|move|p2a: Staraptor|Protect|p2a: Staraptor",
+              "|move|p2b: Gholdengo|Make It Rain|p1a: Farigiraf|[spread] p1a,p1b"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "switch Mawile, pass",
+            "forced": true,
+            "observation": "c82adfb53da3779fe298fd75951a32cba3b5a12c7df328463880dc1d340bb670",
+            "opponent_public_events": [],
+            "turn": 2
+          },
+          {
+            "command": "move rockslide mega, switch Dragonite",
+            "forced": false,
+            "observation": "97990542cecdb818a53aae59e285032f1cc3113ae46dab2df40cd8da7c34ec62",
+            "opponent_public_events": [
+              "|switch|p2b: Tyranitar|Tyranitar, L50, M|100/100",
+              "|switch|p2a: Milotic|Milotic, L50, F|100/100"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "move playrough 2, move dracometeor 1",
+            "forced": false,
+            "observation": "2abb1ed30ef7045c6c11134942f7b27512d9af5dbb64c3e8dc3c8f8ef5be1d05",
+            "opponent_public_events": [
+              "|move|p2b: Tyranitar|Protect|p2b: Tyranitar",
+              "|move|p2a: Milotic|Ice Beam|p1b: Dragonite"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move playrough 2, switch Slowking",
+            "forced": false,
+            "observation": "798523cbd6e789bcbe9a2f86b918698cd484b82d3b09b09da98dc256dfd0fa8b",
+            "opponent_public_events": [
+              "|switch|p2a: Gholdengo|Gholdengo, L50|74/100",
+              "|faint|p2b: Tyranitar",
+              "|switch|p2b: Milotic|Milotic, L50, F|35/100"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "switch Dragonite, move trickroom",
+            "forced": false,
+            "observation": "59d04e3f85c235cc2a7cb753bbe2faf7d6f4f3eb41ee586813f93c4bfcf747ad",
+            "opponent_public_events": [
+              "|move|p2b: Milotic|Protect|p2b: Milotic",
+              "|move|p2a: Gholdengo|Shadow Ball|p1a: Dragonite"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "switch Mawile, pass",
+            "forced": true,
+            "observation": "5f2f024452d62b5ec82f14ba99466fd14b896e7e5a58ce7aaba88c4efdd54dbf",
+            "opponent_public_events": [],
+            "turn": 6
+          },
+          {
+            "command": "move rockslide, pass",
+            "forced": false,
+            "observation": "7205cf79718a335c7c2e8760946978f22e6ba7195c173368c6f9528cf7bafcfc",
+            "opponent_public_events": [
+              "|faint|p2b: Milotic",
+              "|cant|p2a: Gholdengo|flinch",
+              "|switch|p2b: Staraptor|Staraptor-Mega, L50, F|57/100"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move rockslide, pass",
+            "forced": false,
+            "observation": "06fd7dbc6ac565af2d7cbd334f7a70ee0e7c47e1cb4ef63fc840320fa4ddb1c1",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Protect|p2a: Gholdengo",
+              "|move|p2b: Staraptor|Protect|p2b: Staraptor"
+            ],
+            "turn": 8
+          },
+          {
+            "command": "move rockslide, pass",
+            "forced": false,
+            "observation": "52079517809cb9fb662e01fd0e9c697630a87c778be80c39f9ad1cec08ec0a4f",
+            "opponent_public_events": [
+              "|move|p2b: Staraptor|Protect||[still]",
+              "|cant|p2a: Gholdengo|flinch"
+            ],
+            "turn": 9
+          },
+          {
+            "command": "move playrough 1, pass",
+            "forced": false,
+            "observation": "de482dd91942b1e53b253c08617fc528d8c17b1e71b3d489c0404f52fa64b88d",
+            "opponent_public_events": [
+              "|move|p2a: Gholdengo|Protect|p2a: Gholdengo",
+              "|move|p2b: Staraptor|Protect|p2b: Staraptor"
+            ],
+            "turn": 10
+          },
+          {
+            "command": "move playrough 1, pass",
+            "forced": false,
+            "observation": "839cb741dd7056f7c7a959bc2fbc2933963373cedb33337869d3fd0e3bba45a2",
+            "opponent_public_events": [
+              "|move|p2b: Staraptor|Close Combat|p1a: Mawile",
+              "|move|p2a: Gholdengo|Shadow Ball|p1a: Mawile"
+            ],
+            "turn": 11
+          }
+        ],
+        "digest": "dc3339476a56a8763d1ccd8099f4fdea5085d9fa1a5f71b25fa27384a387329a",
+        "score": 0.0
+      }
+    },
+    {
+      "available_examples": 9,
+      "fixture": {
+        "digests": [
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "d61699a341ce10ef82dc833d5ff16df9a2294177233d217e63440b2396838869",
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "7232f2fd7acea5482af4ec5c304bb72180737ea119ba33a987ab2433450d5fff",
+          "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+          "7232f2fd7acea5482af4ec5c304bb72180737ea119ba33a987ab2433450d5fff"
+        ],
+        "direction": 0,
+        "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+        "index": 2,
+        "lineup": "4213",
+        "op": "independent-ppo",
+        "opp_lineup": "4325",
+        "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+        "scores": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seat": "p1",
+        "seed": 2,
+        "sim": 1456600086,
+        "source": 400096
+      },
+      "kind": "loss",
+      "paired": {
+        "arm": "beliefactionppo",
+        "decisions": [
+          {
+            "command": "move flipturn 2, move heatwave mega",
+            "forced": false,
+            "observation": "08fd1ca736d7948dd5f431926a332f261c8daec0d06c31b343f3c16a27189c30",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Spiky Shield|p2b: Glimmora",
+              "|move|p2a: Kingambit|Sucker Punch|p1a: Basculegion",
+              "|faint|p2a: Kingambit"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "switch Incineroar, pass",
+            "forced": true,
+            "observation": "deb35b21540496ed4f987ecd89ead5ee74c16203df3f37362035a146d3056e31",
+            "opponent_public_events": [
+              "|switch|p2a: Whimsicott|Whimsicott, L50, F|100/100"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move fakeout 2, move heatwave",
+            "forced": false,
+            "observation": "6bb784bc06462cffb7b3783072fbc4044d89af5d692aa103b302407ca962ac49",
+            "opponent_public_events": [
+              "|move|p2a: Whimsicott|Moonblast|p1a: Incineroar",
+              "|faint|p2a: Whimsicott",
+              "|cant|p2b: Glimmora|flinch",
+              "|switch|p2a: Basculegion|Basculegion, L50, M|100/100"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move throatchop 1, move protect",
+            "forced": false,
+            "observation": "721dd5bdbc8126b24e6b7a43419f9b2d8abd1624fc4f92d1c732e6b417a49514",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Power Gem|p1a: Incineroar",
+              "|move|p2a: Basculegion|Wave Crash|p1b: Charizard"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "switch Whimsicott, pass",
+            "forced": true,
+            "observation": "7a78f27899a33d35479789ff652a696b20edaf6971348a54c3bac1c913ba1fb3",
+            "opponent_public_events": [],
+            "turn": 3
+          },
+          {
+            "command": "move moonblast 1, move weatherball 2",
+            "forced": false,
+            "observation": "7ac19690602b99d0a7d2940521b81343195054bff5e2278820e98a69fd95e529",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion",
+              "|faint|p2b: Glimmora"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move moonblast 1, move solarbeam 1",
+            "forced": false,
+            "observation": "a90041a55b0fa7d716ede6b43a9517359364c9a97599f47d089a6b9ea98759f0",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move moonblast 1, move solarbeam 1",
+            "forced": false,
+            "observation": "baa187a97da6750421167ddd0a27cec699fcaea35ae1f329c914bc737a420126",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Aqua Jet|p1a: Whimsicott"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move moonblast 1, move solarbeam 1",
+            "forced": false,
+            "observation": "2151b885ccc0c82d1d5c7f9944f0bb0a30b0be9c750ba60780cff06650a2df33",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move moonblast 1, move protect",
+            "forced": false,
+            "observation": "677c7c0b13de702c72ea8bbc9d41dabc7e7e8b2ab48f5095cad829121f6c78e3",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Aqua Jet|p1a: Whimsicott"
+            ],
+            "turn": 8
+          },
+          {
+            "command": "pass, move protect",
+            "forced": false,
+            "observation": "941d80e60ae0bad387c23a8543ce5c15280d3729321dd8f9f080b2fb58e2daae",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect||[still]"
+            ],
+            "turn": 9
+          },
+          {
+            "command": "pass, move solarbeam 1",
+            "forced": false,
+            "observation": "885048473bf8a4f54ef25b4d65cd6afa096c172649c51c3f3726442240b43bd6",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Last Respects|p1b: Charizard"
+            ],
+            "turn": 10
+          }
+        ],
+        "digest": "7c20ed31fb3e72073a04b072a6f183e11be165efbae261bf22d02489a2e710b3",
+        "score": 0.0
+      },
+      "reason": "different_command",
+      "shared_actions": 6,
+      "terminal": {
+        "arm": "searchterminalppo",
+        "decisions": [
+          {
+            "command": "move flipturn 2, move heatwave mega",
+            "forced": false,
+            "observation": "08fd1ca736d7948dd5f431926a332f261c8daec0d06c31b343f3c16a27189c30",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Spiky Shield|p2b: Glimmora",
+              "|move|p2a: Kingambit|Sucker Punch|p1a: Basculegion",
+              "|faint|p2a: Kingambit"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "switch Incineroar, pass",
+            "forced": true,
+            "observation": "deb35b21540496ed4f987ecd89ead5ee74c16203df3f37362035a146d3056e31",
+            "opponent_public_events": [
+              "|switch|p2a: Whimsicott|Whimsicott, L50, F|100/100"
+            ],
+            "turn": 1
+          },
+          {
+            "command": "move fakeout 2, move heatwave",
+            "forced": false,
+            "observation": "6bb784bc06462cffb7b3783072fbc4044d89af5d692aa103b302407ca962ac49",
+            "opponent_public_events": [
+              "|move|p2a: Whimsicott|Moonblast|p1a: Incineroar",
+              "|faint|p2a: Whimsicott",
+              "|cant|p2b: Glimmora|flinch",
+              "|switch|p2a: Basculegion|Basculegion, L50, M|100/100"
+            ],
+            "turn": 2
+          },
+          {
+            "command": "move throatchop 1, move protect",
+            "forced": false,
+            "observation": "721dd5bdbc8126b24e6b7a43419f9b2d8abd1624fc4f92d1c732e6b417a49514",
+            "opponent_public_events": [
+              "|move|p2b: Glimmora|Power Gem|p1a: Incineroar",
+              "|move|p2a: Basculegion|Wave Crash|p1b: Charizard"
+            ],
+            "turn": 3
+          },
+          {
+            "command": "switch Whimsicott, pass",
+            "forced": true,
+            "observation": "7a78f27899a33d35479789ff652a696b20edaf6971348a54c3bac1c913ba1fb3",
+            "opponent_public_events": [],
+            "turn": 3
+          },
+          {
+            "command": "move moonblast 1, move weatherball 2",
+            "forced": false,
+            "observation": "7ac19690602b99d0a7d2940521b81343195054bff5e2278820e98a69fd95e529",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion",
+              "|faint|p2b: Glimmora"
+            ],
+            "turn": 4
+          },
+          {
+            "command": "move encore 1, move solarbeam 1",
+            "forced": false,
+            "observation": "a90041a55b0fa7d716ede6b43a9517359364c9a97599f47d089a6b9ea98759f0",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 5
+          },
+          {
+            "command": "move encore 1, move heatwave",
+            "forced": false,
+            "observation": "889fb49c0e83c82d10d23de91101b0abc288262e8743af2a1634c70af72e0b78",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect||[still]"
+            ],
+            "turn": 6
+          },
+          {
+            "command": "move moonblast 1, move heatwave",
+            "forced": false,
+            "observation": "f22d0c970e33d3aaa93dc444f7339e30675af1356f02564f8afa911b6a918a5c",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect|p2a: Basculegion"
+            ],
+            "turn": 7
+          },
+          {
+            "command": "move moonblast 1, move heatwave",
+            "forced": false,
+            "observation": "bcdac03be0933276e5822b97d0cd302cb0fc9f650798627820be7201ed1cf373",
+            "opponent_public_events": [
+              "|move|p2a: Basculegion|Protect||[still]",
+              "|faint|p2a: Basculegion"
+            ],
+            "turn": 8
+          }
+        ],
+        "digest": "d61699a341ce10ef82dc833d5ff16df9a2294177233d217e63440b2396838869",
+        "score": 1.0
+      }
+    }
+  ],
+  "control": "searchterminalppo",
+  "treatment": "beliefactionppo"
+}

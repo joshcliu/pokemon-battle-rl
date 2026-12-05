@@ -1,0 +1,8 @@
+# Learn a correction to the opposing-pair distribution used by search
+
+Lock this comparison before the direct belief-PPO policies play evaluation games. Reproduce the same 256 public fitting games and 64 separate prediction-validation games. Record the incumbent's legal opposing-order probabilities in each of the six learned-reply worlds at searched decisions. Aggregate variants with the same public move and target, including Mega variants and switch destinations. Compare the neural forecast to the incumbent on the same labeled positions and legal support.
+
+Train a bounded log-probability correction using the public transformer, its recent-history token, and the candidate opposing move embeddings. Start the correction at zero. Fit the likelihood of revealed commands after correcting and normalizing each world's legal probabilities. Retain an unchanged-probability penalty. Use ten fixed epochs, four checkpoints and fitting rosters only. Label probabilities average over worlds. Missing opposing commands are marginalized. Report unsupported labels and the fraction of all complete labeled pairs predicted correctly.
+
+If the correction improves opponent-weighted negative log likelihood on the separate prediction-validation fixtures, test it in the same 128 independently locked full games as the belief-PPO study. Compare the incumbent chooser with corrected opposing replies and the paired-return PPO chooser with those same replies. Reuse the verified uncorrected controls and their selected fours. Promote the strongest revised policy for at least one percentage point over the incumbent. Preserve the 640-game development and independent 1,280-game confirmation gates at 70%.
+

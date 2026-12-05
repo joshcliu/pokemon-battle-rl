@@ -1,0 +1,5373 @@
+{
+  "crossed": 64,
+  "fixtures": 40,
+  "metrics": {
+    "changed_greedy": {
+      "pairedreturnppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "terminalbudgetppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "terminalshortppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "greedy_value": {
+      "pairedreturnppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "terminalbudgetppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "terminalshortppo": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      }
+    },
+    "interaction_shift": {
+      "pairedreturnppo": {
+        "interval": [
+          0.0034086374783267328,
+          0.005743729704990903
+        ],
+        "mean": 0.004537798091769185
+      },
+      "terminalbudgetppo": {
+        "interval": [
+          0.0077541629783809286,
+          0.012342096191520623
+        ],
+        "mean": 0.00995937846601012
+      },
+      "terminalshortppo": {
+        "interval": [
+          0.004229287055010502,
+          0.006541967050482718
+        ],
+        "mean": 0.005340529854098846
+      }
+    },
+    "sampled_value": {
+      "pairedreturnppo": {
+        "interval": [
+          -0.00041224704814388924,
+          0.001250573502610066
+        ],
+        "mean": 0.0003979929684566857
+      },
+      "terminalbudgetppo": {
+        "interval": [
+          -0.00042597211369621406,
+          0.0011291617695229253
+        ],
+        "mean": 0.00029679695613894194
+      },
+      "terminalshortppo": {
+        "interval": [
+          -0.0005957605665288971,
+          0.001195165027941173
+        ],
+        "mean": 0.0002762988512457885
+      }
+    },
+    "total_variation": {
+      "pairedreturnppo": {
+        "interval": [
+          0.008597097872247671,
+          0.015616795215897629
+        ],
+        "mean": 0.011869245545926683
+      },
+      "terminalbudgetppo": {
+        "interval": [
+          0.006232841227498654,
+          0.012132936446710714
+        ],
+        "mean": 0.008956716748965626
+      },
+      "terminalshortppo": {
+        "interval": [
+          0.008240371572313608,
+          0.016704120842333692
+        ],
+        "mean": 0.012108240184189482
+      }
+    }
+  },
+  "positions": 64,
+  "rows": [
+    {
+      "actions": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.03660329182942723,
+          "probabilities": [
+            0.6972002988963688,
+            0.281010843353087,
+            0.015365012823705056,
+            0.006423844926839177
+          ],
+          "sampled_value": 0.07458227928879958
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.037006696065267075,
+          "probabilities": [
+            0.7079293346471809,
+            0.2715128627999699,
+            0.014705255839177638,
+            0.005852546713671568
+          ],
+          "sampled_value": 0.0719110776975165
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.03939080238342285,
+          "probabilities": [
+            0.6967014517534056,
+            0.28155487432872855,
+            0.015308542847278351,
+            0.00643513107058734
+          ],
+          "sampled_value": 0.07471546058956219
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.0394371350606284,
+          "probabilities": [
+            0.7116146817161191,
+            0.26820488190993347,
+            0.014496847273523598,
+            0.0056835891004238595
+          ],
+          "sampled_value": 0.07099467229933276
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 192,
+      "key": "0",
+      "measured_returns": [
+        0.0,
+        0.25,
+        0.125,
+        0.375
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          16,
+          20
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": 2.4027605056762695,
+          "probabilities": [
+            0.1951403042358086,
+            0.02650213959599208,
+            0.3111932053888452,
+            0.46716435077935414
+          ],
+          "sampled_value": 0.8490240845643605
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": 2.405556996663411,
+          "probabilities": [
+            0.18247751774199633,
+            0.027144546321232838,
+            0.29838009352554995,
+            0.491997842411221
+          ],
+          "sampled_value": 0.856975907465364
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": 2.4136145909627285,
+          "probabilities": [
+            0.19333516397495767,
+            0.027200284439317823,
+            0.3030451536820747,
+            0.47641939790364984
+          ],
+          "sampled_value": 0.8517380250888722
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": 2.4047346115112296,
+          "probabilities": [
+            0.18484968329028068,
+            0.026892165048279036,
+            0.30186699897178226,
+            0.48639115268965816
+          ],
+          "sampled_value": 0.8552146190231993
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 311,
+      "key": "1",
+      "measured_returns": [
+        0.625,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          16,
+          24
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          20,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.3322598934173585,
+          "probabilities": [
+            0.6189010863284182,
+            0.13066290345410303,
+            0.193487475322978,
+            0.056948534894500705
+          ],
+          "sampled_value": 0.0483718688307445
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.33479479948679625,
+          "probabilities": [
+            0.6200943948973692,
+            0.12969105200685108,
+            0.19361724479957987,
+            0.05659730829619989
+          ],
+          "sampled_value": 0.04840431119989497
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.33501434326171875,
+          "probabilities": [
+            0.618945682475033,
+            0.12863273280918855,
+            0.19559499673529254,
+            0.05682658798048579
+          ],
+          "sampled_value": 0.048898749183823136
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.33411288261413585,
+          "probabilities": [
+            0.6199065723018728,
+            0.13115385176991426,
+            0.19215706968083787,
+            0.05678250624737498
+          ],
+          "sampled_value": 0.04803926742020947
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 264,
+      "key": "3",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          26,
+          35
+        ],
+        [
+          26,
+          44
+        ],
+        [
+          16,
+          35
+        ],
+        [
+          16,
+          44
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.00439639886220311,
+          "probabilities": [
+            0.661046079779023,
+            0.11886793085385844,
+            0.18666713883211497,
+            0.03341885053500366
+          ],
+          "sampled_value": 0.6039930300520916
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.003898024559021218,
+          "probabilities": [
+            0.6376598783277658,
+            0.13672153373339704,
+            0.18591201558613246,
+            0.039706572352704764
+          ],
+          "sampled_value": 0.6039612251361438
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.0038103659947712476,
+          "probabilities": [
+            0.637105835118928,
+            0.14045741573641746,
+            0.1823815290527925,
+            0.04005522009186216
+          ],
+          "sampled_value": 0.604738778301005
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.0032608906428015505,
+          "probabilities": [
+            0.6303869538775118,
+            0.14353693505351764,
+            0.18425782686652303,
+            0.041818284202447556
+          ],
+          "sampled_value": 0.6042280319474564
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 256,
+      "key": "0",
+      "measured_returns": [
+        0.625,
+        0.75,
+        0.5,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          19,
+          24
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 2.711894353230794,
+          "probabilities": [
+            0.6563508367796883,
+            0.07965856882823823,
+            0.0933653982884396,
+            0.17062519610363397
+          ],
+          "sampled_value": 0.07252826233649783
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 2.7225522994995117,
+          "probabilities": [
+            0.7224161050770542,
+            0.0692598487662658,
+            0.08471573842847469,
+            0.1236083077282053
+          ],
+          "sampled_value": 0.056874520219401
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 2.722323417663574,
+          "probabilities": [
+            0.7176829956072984,
+            0.06992863614130233,
+            0.08555214018330236,
+            0.12683622806809688
+          ],
+          "sampled_value": 0.057932295570012594
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 2.7250098387400303,
+          "probabilities": [
+            0.7345035014734556,
+            0.06760994775975325,
+            0.0823037637875223,
+            0.11558278697926878
+          ],
+          "sampled_value": 0.054249427154724666
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 256,
+      "key": "4",
+      "measured_returns": [
+        0.0,
+        0.375,
+        0.0,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          25
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -2.23198660214742,
+          "probabilities": [
+            0.35640891049464013,
+            0.14777714732991465,
+            0.10194269072688378,
+            0.3938712514485615
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -2.230235973993937,
+          "probabilities": [
+            0.3518289527818073,
+            0.14489121757382736,
+            0.10418143168048984,
+            0.39909839796387553
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -2.24231219291687,
+          "probabilities": [
+            0.3579896722990746,
+            0.14310906039654653,
+            0.10472874548427576,
+            0.3941725218201032
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -2.234205722808838,
+          "probabilities": [
+            0.3535798139368907,
+            0.1434128457248158,
+            0.10505701493507533,
+            0.3979503254032182
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 48,
+      "key": "1",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.21537542343139693,
+          "probabilities": [
+            0.00044662725486536504,
+            0.010325976912318771,
+            0.03333398103098002,
+            0.9558934148018358
+          ],
+          "sampled_value": 0.0028048078555123752
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.2154261271158857,
+          "probabilities": [
+            0.0004442024997050733,
+            0.010243666175335585,
+            0.0334177430102163,
+            0.955894388314743
+          ],
+          "sampled_value": 0.002783017793686433
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.2161864439646397,
+          "probabilities": [
+            0.0004518243705028424,
+            0.010375330900325155,
+            0.03352561259671373,
+            0.9556472321324584
+          ],
+          "sampled_value": 0.00281974491033271
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.2124722003936763,
+          "probabilities": [
+            0.00044622670319479073,
+            0.010283700974347398,
+            0.03353274899778705,
+            0.9557373233246709
+          ],
+          "sampled_value": 0.0027940385951842448
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 176,
+      "key": "1",
+      "measured_returns": [
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          2,
+          14
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          20,
+          19
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.009608745574951172,
+          "probabilities": [
+            0.11866607488587143,
+            0.8812424635832473,
+            1.076279062143635e-05,
+            8.069874025979157e-05
+          ],
+          "sampled_value": 0.9999973093023447
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.011559168497720762,
+          "probabilities": [
+            0.12079892962604208,
+            0.8791032309821812,
+            1.1700452226046085e-05,
+            8.613893955053988e-05
+          ],
+          "sampled_value": 0.9999970748869434
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.012295722961427558,
+          "probabilities": [
+            0.11879582750897308,
+            0.881118438624966,
+            1.0075853854281934e-05,
+            7.565801220696679e-05
+          ],
+          "sampled_value": 0.9999974810365367
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.012154420216878847,
+          "probabilities": [
+            0.11942830767174083,
+            0.8804812245788126,
+            1.0690274726798688e-05,
+            7.977747471960409e-05
+          ],
+          "sampled_value": 0.9999973274313182
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 176,
+      "key": "5",
+      "measured_returns": [
+        1.0,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.0477266311645508,
+          "probabilities": [
+            0.450204963045888,
+            0.074022941112977,
+            0.32392120783569484,
+            0.1518508880054401
+          ],
+          "sampled_value": 0.6808899465829994
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.0533889134724932,
+          "probabilities": [
+            0.44090482293170025,
+            0.07149015099527904,
+            0.33285336748634364,
+            0.15475165858667705
+          ],
+          "sampled_value": 0.6772184038084096
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.056927839914958,
+          "probabilities": [
+            0.44406578087077664,
+            0.07264672437559926,
+            0.32860023965877017,
+            0.15468725509485384
+          ],
+          "sampled_value": 0.6778576780913146
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.0501914024353027,
+          "probabilities": [
+            0.4430088107819738,
+            0.07114799318065886,
+            0.3329901713819717,
+            0.1528530246553957
+          ],
+          "sampled_value": 0.6791277951252129
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 304,
+      "key": "2",
+      "measured_returns": [
+        1.0,
+        0.125,
+        0.625,
+        0.125
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.3745852311452227,
+          "probabilities": [
+            0.9674247348726674,
+            0.029508646314904494,
+            0.0016216596815046402,
+            0.001444959130923441
+          ],
+          "sampled_value": 0.2501806198913654
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.3753230969111123,
+          "probabilities": [
+            0.9674564941818887,
+            0.02944876329798904,
+            0.001637554529553921,
+            0.0014571879905682266
+          ],
+          "sampled_value": 0.25018214849882103
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.395738144715627,
+          "probabilities": [
+            0.967762654094968,
+            0.029246227743977227,
+            0.0015728838459182098,
+            0.0014182343151366355
+          ],
+          "sampled_value": 0.2501772792893921
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.383451700210571,
+          "probabilities": [
+            0.9680415319104781,
+            0.02886941734221289,
+            0.0016440404703109627,
+            0.0014450102769979786
+          ],
+          "sampled_value": 0.25018062628462473
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 304,
+      "key": "1",
+      "measured_returns": [
+        0.25,
+        0.25,
+        0.25,
+        0.375
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          21,
+          9
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          14
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": -4.429326693216959,
+          "probabilities": [
+            0.5150266526506955,
+            0.0014009292640627215,
+            0.3937408267262714,
+            0.08983159135897024
+          ],
+          "sampled_value": 0.8067507256907329
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": -4.42878262201945,
+          "probabilities": [
+            0.46093446779369684,
+            0.0012399045575127946,
+            0.43886250260607085,
+            0.09896312504271942
+          ],
+          "sampled_value": 0.8000027158695149
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": -4.465596993764241,
+          "probabilities": [
+            0.4841921953881746,
+            0.0012812362917477766,
+            0.41826605019183993,
+            0.09626051812823763
+          ],
+          "sampled_value": 0.8020038387214793
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": -4.439036210378011,
+          "probabilities": [
+            0.4524491109187144,
+            0.0011978177898978595,
+            0.4462875010084325,
+            0.10006557028295511
+          ],
+          "sampled_value": 0.7992021861690974
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 32,
+      "key": "6",
+      "measured_returns": [
+        0.875,
+        0.25,
+        0.875,
+        0.125
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": 1.7713688810666406,
+          "probabilities": [
+            0.40162872558307194,
+            0.06586052126977446,
+            0.5180601862956012,
+            0.014450566851552249
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": 1.7713854312896729,
+          "probabilities": [
+            0.3916514885880848,
+            0.06314019395707894,
+            0.5306565175409106,
+            0.01455179991392563
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": 1.7885661125183108,
+          "probabilities": [
+            0.40266028016933453,
+            0.06635691373750686,
+            0.5167444830266149,
+            0.014238323066543785
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": 1.7750934759775796,
+          "probabilities": [
+            0.390708922936797,
+            0.06257212022305218,
+            0.5322729234536867,
+            0.014446033386464188
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 32,
+      "key": "8",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          35,
+          15
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          40,
+          15
+        ],
+        [
+          40,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.125,
+          "log_odds": 0.007415453592936494,
+          "probabilities": [
+            0.1347974472946767,
+            0.011415235091347672,
+            0.7875840235249394,
+            0.06620329408903619
+          ],
+          "sampled_value": 0.09844800294061742
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.125,
+          "log_odds": 0.007350921630858487,
+          "probabilities": [
+            0.13415507218559397,
+            0.012232935993088062,
+            0.7827588477434,
+            0.07085314407791814
+          ],
+          "sampled_value": 0.097844855967925
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.125,
+          "log_odds": 0.007174491882325107,
+          "probabilities": [
+            0.1384115181150164,
+            0.01187785786219072,
+            0.78299762075715,
+            0.06671300326564286
+          ],
+          "sampled_value": 0.09787470259464374
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.125,
+          "log_odds": 0.006754398345947266,
+          "probabilities": [
+            0.1354422565429986,
+            0.011943488182588608,
+            0.783949817434129,
+            0.0686644378402839
+          ],
+          "sampled_value": 0.09799372717926612
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 305,
+      "key": "6",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.125,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          16,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.3438707987467451,
+          "probabilities": [
+            0.9691748590013458,
+            0.02805227691102994,
+            0.0026641066962766733,
+            0.00010875739134784529
+          ],
+          "sampled_value": 0.6112524961858458
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.3506350517272949,
+          "probabilities": [
+            0.9652052492189107,
+            0.03205314795534206,
+            0.002618143655586241,
+            0.00012345917016077626
+          ],
+          "sampled_value": 0.6092389643941967
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.3496939341227212,
+          "probabilities": [
+            0.9683657076151054,
+            0.0288557578859879,
+            0.0026658413461190427,
+            0.0001126931527874913
+          ],
+          "sampled_value": 0.610849004648877
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.34632730484008833,
+          "probabilities": [
+            0.9668515944515159,
+            0.030342478471011253,
+            0.0026867148381553236,
+            0.0001192122393173525
+          ],
+          "sampled_value": 0.610104993999605
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 305,
+      "key": "1",
+      "measured_returns": [
+        0.625,
+        0.125,
+        0.75,
+        0.125
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          21,
+          10
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.0028189023335789543,
+          "probabilities": [
+            0.9868706855080043,
+            0.011223349459451975,
+            0.0018845925255619497,
+            2.137250698169495e-05
+          ],
+          "sampled_value": 0.011469609778638066
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.004218260447184541,
+          "probabilities": [
+            0.9873467160345527,
+            0.01094669014867699,
+            0.0016879582386676987,
+            1.863557810263989e-05
+          ],
+          "sampled_value": 0.011167002717561771
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.0035622914632158498,
+          "probabilities": [
+            0.9869876545276861,
+            0.011044793933851877,
+            0.0019458540692661814,
+            2.1697469195925326e-05
+          ],
+          "sampled_value": 0.011298874427108113
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 0.004444440205891631,
+          "probabilities": [
+            0.9872789950686847,
+            0.011001515513991911,
+            0.001700622955572936,
+            1.8866461750680747e-05
+          ],
+          "sampled_value": 0.01122352661431387
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 312,
+      "key": "4",
+      "measured_returns": [
+        0.0,
+        1.0,
+        0.125,
+        0.5
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          21,
+          24
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 0.25,
+          "log_odds": -1.1888132095336914,
+          "probabilities": [
+            0.4219372948970312,
+            0.4965381719509213,
+            0.06001359494875186,
+            0.021510938203295648
+          ],
+          "sampled_value": 0.26712736355495803
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 0.25,
+          "log_odds": -1.206793705622355,
+          "probabilities": [
+            0.45424116421923244,
+            0.4624921820698208,
+            0.06382597172984276,
+            0.019440681981103942
+          ],
+          "sampled_value": 0.269074568903415
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 0.25,
+          "log_odds": -1.221412340799967,
+          "probabilities": [
+            0.41884301406735747,
+            0.49852015801885574,
+            0.06117185083959818,
+            0.021464977074188544
+          ],
+          "sampled_value": 0.2675731997963022
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 0.25,
+          "log_odds": -1.203685442606608,
+          "probabilities": [
+            0.44981661060804395,
+            0.46715187826948923,
+            0.06330304689119352,
+            0.019728464231273172
+          ],
+          "sampled_value": 0.26880652652637926
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 312,
+      "key": "0",
+      "measured_returns": [
+        0.25,
+        0.25,
+        0.625,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          9,
+          19
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          16,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": 1.0019788344701133,
+          "probabilities": [
+            0.4923857553696006,
+            0.34402300796656654,
+            0.13019347577061638,
+            0.033397760893216534
+          ],
+          "sampled_value": 0.24599137201253757
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": 1.0081690947214763,
+          "probabilities": [
+            0.49928511466606373,
+            0.3515984373377871,
+            0.11863314142649714,
+            0.030483306569651966
+          ],
+          "sampled_value": 0.24315058599832984
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": 1.0201677481333413,
+          "probabilities": [
+            0.49154863774685686,
+            0.3494980940413086,
+            0.1265203827531724,
+            0.03243288545866224
+          ],
+          "sampled_value": 0.2439382147345093
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": 1.0121092796325681,
+          "probabilities": [
+            0.4963810867514331,
+            0.35423195529493534,
+            0.11862042767344563,
+            0.03076653028018606
+          ],
+          "sampled_value": 0.2421630167643993
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 248,
+      "key": "2",
+      "measured_returns": [
+        0.375,
+        0.0,
+        0.375,
+        0.375
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.2222154140472412,
+          "probabilities": [
+            0.9239044791353163,
+            0.04746938362537271,
+            0.0274949549313398,
+            0.001131182307971478
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.22516679763793856,
+          "probabilities": [
+            0.9252812729234192,
+            0.04659300342017469,
+            0.027038687853694437,
+            0.0010870358027117583
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.22818652788798044,
+          "probabilities": [
+            0.9252356904638396,
+            0.04698305948503968,
+            0.02670197496605208,
+            0.0010792750850685002
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.22467414538065622,
+          "probabilities": [
+            0.925792293296801,
+            0.04632007963793292,
+            0.02681592568980713,
+            0.0010717013754589716
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 248,
+      "key": "5",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          16,
+          11
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          21
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -1.6865834792455037,
+          "probabilities": [
+            0.12253554489984808,
+            0.25295127701158326,
+            0.05140310502823582,
+            0.5731100730603329
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -1.6861146291097004,
+          "probabilities": [
+            0.11306964604256504,
+            0.22904266365320058,
+            0.055120014407613466,
+            0.6027676758966207
+          ],
+          "sampled_value": 0.9999999999999998
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -1.7006870110829675,
+          "probabilities": [
+            0.11608551452538711,
+            0.23527846914434145,
+            0.053597206291460114,
+            0.5950388100388114
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 1.0,
+          "log_odds": -1.6963142156600954,
+          "probabilities": [
+            0.1151738579528036,
+            0.23114946384202487,
+            0.05472120571772093,
+            0.5989554724874505
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 112,
+      "key": "2",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          15,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": -1.8779281179110208,
+          "probabilities": [
+            0.4759308534254857,
+            0.029446243210544856,
+            0.48998739759374793,
+            0.004635505770221315
+          ],
+          "sampled_value": 0.6184220284922934
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": -1.8752777775128682,
+          "probabilities": [
+            0.4802981254187165,
+            0.033666184189250103,
+            0.48086812238764975,
+            0.005167568004383686
+          ],
+          "sampled_value": 0.617561996973604
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": -1.8865505258242292,
+          "probabilities": [
+            0.47353036317247926,
+            0.032040333130981785,
+            0.48940931271200366,
+            0.0050199909845353085
+          ],
+          "sampled_value": 0.6178574639932928
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": -1.8837787608305614,
+          "probabilities": [
+            0.4780446327187942,
+            0.032643791498178254,
+            0.48428447061632934,
+            0.005027105166698158
+          ],
+          "sampled_value": 0.6177775853335414
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 112,
+      "key": "1",
+      "measured_returns": [
+        0.625,
+        0.5,
+        0.625,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          16,
+          41
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          15,
+          41
+        ],
+        [
+          15,
+          29
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 0.625,
+          "log_odds": 0.007558027903238784,
+          "probabilities": [
+            0.23565230951128635,
+            0.37335467365145264,
+            0.15059244719519704,
+            0.24040056964206402
+          ],
+          "sampled_value": 0.4006404854088059
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 0.625,
+          "log_odds": 0.006453831990559822,
+          "probabilities": [
+            0.20090688450666142,
+            0.40164334603174034,
+            0.13195124468761937,
+            0.26549852477397895
+          ],
+          "sampled_value": 0.4092357097392829
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 0.625,
+          "log_odds": 0.0058309237162272876,
+          "probabilities": [
+            0.21674166713511037,
+            0.40167545771462165,
+            0.13323038705901116,
+            0.24835248809125673
+          ],
+          "sampled_value": 0.4110672066524955
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 0.625,
+          "log_odds": 0.005920092264811272,
+          "probabilities": [
+            0.19649989308983523,
+            0.4086185512199247,
+            0.12771765801023374,
+            0.26716389768000637
+          ],
+          "sampled_value": 0.41182973609242196
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 296,
+      "key": "0",
+      "measured_returns": [
+        0.375,
+        0.625,
+        0.125,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          15,
+          11
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          16,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.7087248365084331,
+          "probabilities": [
+            0.29083756799034016,
+            0.009807725102918823,
+            0.6545179079312746,
+            0.044836798975466344
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.711824337641398,
+          "probabilities": [
+            0.29024467263655773,
+            0.009951675110635532,
+            0.6541032895046333,
+            0.045700362748173455
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.7179329991340644,
+          "probabilities": [
+            0.3022716979340539,
+            0.010944460145103224,
+            0.6393254324105218,
+            0.04745840951032103
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.7103454669316609,
+          "probabilities": [
+            0.2911177502031671,
+            0.010030887714361449,
+            0.6530659783075295,
+            0.045785383774941894
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 104,
+      "key": "5",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          40,
+          16
+        ],
+        [
+          40,
+          9
+        ],
+        [
+          30,
+          16
+        ],
+        [
+          30,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -2.1199143727620444,
+          "probabilities": [
+            0.024052382822323984,
+            0.1483208277550457,
+            0.47557994721166963,
+            0.35204684221096066
+          ],
+          "sampled_value": 0.37891910048481814
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -2.11473290125529,
+          "probabilities": [
+            0.024441649069678467,
+            0.14885153761074657,
+            0.4765258858706033,
+            0.35018092744897167
+          ],
+          "sampled_value": 0.378504525394725
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -2.1316553751627603,
+          "probabilities": [
+            0.023589516118391572,
+            0.1566867622637898,
+            0.4584487385544377,
+            0.3612749830633808
+          ],
+          "sampled_value": 0.3780389928021761
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -2.126175880432129,
+          "probabilities": [
+            0.023942117215357994,
+            0.14988437348961473,
+            0.4729625800396828,
+            0.35321092925534436
+          ],
+          "sampled_value": 0.37868750813259455
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 104,
+      "key": "0",
+      "measured_returns": [
+        0.25,
+        0.125,
+        0.375,
+        0.5
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": 2.837403456370035,
+          "probabilities": [
+            0.8444054084950915,
+            0.007164303507043488,
+            0.12965143880283167,
+            0.018778849195033448
+          ],
+          "sampled_value": 0.854647097535062
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": 2.8376072247823076,
+          "probabilities": [
+            0.8372667694744111,
+            0.0065637717542186775,
+            0.1377327275839818,
+            0.01843673118738839
+          ],
+          "sampled_value": 0.8554291513245174
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": 2.849508762359619,
+          "probabilities": [
+            0.836011448739295,
+            0.0063063147062801875,
+            0.13949939810291748,
+            0.018182838451507255
+          ],
+          "sampled_value": 0.8558448457933743
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.875,
+          "log_odds": 2.8330537478129063,
+          "probabilities": [
+            0.8398292328270667,
+            0.006635666851033879,
+            0.13535679998611178,
+            0.018178300335787406
+          ],
+          "sampled_value": 0.8555600662535046
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 298,
+      "key": "2",
+      "measured_returns": [
+        0.875,
+        0.0,
+        0.875,
+        0.125
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          35,
+          24
+        ],
+        [
+          35,
+          10
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -1.7878538668155677,
+          "probabilities": [
+            0.9738931351024781,
+            0.022593999732438,
+            0.003499281853263805,
+            1.3583311820087326e-05
+          ],
+          "sampled_value": 0.2456603349339094
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -1.7923919955889385,
+          "probabilities": [
+            0.9765243933163306,
+            0.019660629045724028,
+            0.003802227161315924,
+            1.2750476629247072e-05
+          ],
+          "sampled_value": 0.2465074903049051
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -1.8038206100463863,
+          "probabilities": [
+            0.9759443196379575,
+            0.020256076212243075,
+            0.0037866622653995566,
+            1.2941884399873299e-05
+          ],
+          "sampled_value": 0.2463527438253641
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -1.8016294240951531,
+          "probabilities": [
+            0.9761076980078711,
+            0.02022966485482659,
+            0.0036501528348436636,
+            1.2484302458681279e-05
+          ],
+          "sampled_value": 0.24630827002374506
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 298,
+      "key": "0",
+      "measured_returns": [
+        0.25,
+        0.0,
+        0.625,
+        0.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          10,
+          24
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          24,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.3903230826059976,
+          "probabilities": [
+            0.611296398948979,
+            0.2348091697740357,
+            0.09817724163828384,
+            0.055717189638701474
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.395327965418498,
+          "probabilities": [
+            0.6076168084713108,
+            0.2370573598559157,
+            0.09835032322167245,
+            0.05697550845110083
+          ],
+          "sampled_value": 0.9999999999999998
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.4025747776031492,
+          "probabilities": [
+            0.6187303598398874,
+            0.24242697472724709,
+            0.08754133075000019,
+            0.05130133468286531
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.394445538520813,
+          "probabilities": [
+            0.6094566582317039,
+            0.23681179393413476,
+            0.09751719434544938,
+            0.05621435348871183
+          ],
+          "sampled_value": 0.9999999999999999
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 184,
+      "key": "7",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.3816747665405273,
+          "probabilities": [
+            0.7680011784666936,
+            0.06255668973322741,
+            0.12794710397512676,
+            0.04149502782495222
+          ],
+          "sampled_value": 0.9416460790530894
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.3927174409230552,
+          "probabilities": [
+            0.7714280555064146,
+            0.055972052390137646,
+            0.13358134360503615,
+            0.03901854849841174
+          ],
+          "sampled_value": 0.9401523590235087
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.408125956853231,
+          "probabilities": [
+            0.7670737130602083,
+            0.061732860426268375,
+            0.128811898204644,
+            0.04238152830887927
+          ],
+          "sampled_value": 0.9411001560960386
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -1.3961694240570068,
+          "probabilities": [
+            0.7716867001299904,
+            0.055884397404862,
+            0.1334022439340466,
+            0.03902665853110103
+          ],
+          "sampled_value": 0.9402174938919572
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 306,
+      "key": "1",
+      "measured_returns": [
+        1.0,
+        1.0,
+        0.625,
+        0.75
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          24,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.019035498301188225,
+          "probabilities": [
+            0.6378825265398946,
+            0.31888712569345423,
+            0.029004137492560172,
+            0.014226210274090923
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.026142557462056515,
+          "probabilities": [
+            0.6106121683993805,
+            0.3430916709052854,
+            0.029919009379073547,
+            0.01637715131626066
+          ],
+          "sampled_value": 1.0000000000000002
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.018710573514302442,
+          "probabilities": [
+            0.6287814647299541,
+            0.3285264454708093,
+            0.02822065054692536,
+            0.014471439252311162
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.02601567904154456,
+          "probabilities": [
+            0.6134734770597364,
+            0.3408779182220411,
+            0.029615355046838536,
+            0.016033249671384062
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 306,
+      "key": "2",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          10,
+          34
+        ],
+        [
+          10,
+          29
+        ],
+        [
+          14,
+          34
+        ],
+        [
+          14,
+          29
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.6781308253606162,
+          "probabilities": [
+            0.4626524253842938,
+            0.07738522253191171,
+            0.34595531179841704,
+            0.11400704028537745
+          ],
+          "sampled_value": 0.6300435765766319
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.6808967192967732,
+          "probabilities": [
+            0.4534653972768747,
+            0.07384946901501148,
+            0.35762181116152403,
+            0.11506332254658977
+          ],
+          "sampled_value": 0.634331972327904
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.6841799020767214,
+          "probabilities": [
+            0.46193628100021805,
+            0.07791073924883381,
+            0.34486183679203186,
+            0.11529114295891629
+          ],
+          "sampled_value": 0.6290259109639974
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -0.6768188675244649,
+          "probabilities": [
+            0.4588760730259665,
+            0.07627587023881889,
+            0.3502835280303369,
+            0.11456452870487764
+          ],
+          "sampled_value": 0.6314712486238456
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 297,
+      "key": "0",
+      "measured_returns": [
+        0.625,
+        0.125,
+        0.875,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          14,
+          20
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          24,
+          20
+        ],
+        [
+          24,
+          21
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.875,
+          "log_odds": 2.959994395573934,
+          "probabilities": [
+            0.15104501886847527,
+            0.014197682669589482,
+            0.29665186698595386,
+            0.5381054314759813
+          ],
+          "sampled_value": 0.9103067730395455
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.875,
+          "log_odds": 2.957977632681529,
+          "probabilities": [
+            0.14879355628986973,
+            0.013890211664495992,
+            0.2992692505227414,
+            0.538046981522893
+          ],
+          "sampled_value": 0.9106723798572808
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.875,
+          "log_odds": 2.9769448439280195,
+          "probabilities": [
+            0.15430225956710875,
+            0.014090559375261307,
+            0.29781454787314376,
+            0.5337926331844862
+          ],
+          "sampled_value": 0.9104654985622354
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.875,
+          "log_odds": 2.967025935649872,
+          "probabilities": [
+            0.14906774072638157,
+            0.014166764652641693,
+            0.29391872560512083,
+            0.5428467690158559
+          ],
+          "sampled_value": 0.9099689951190599
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 40,
+      "key": "5",
+      "measured_returns": [
+        0.875,
+        0.75,
+        1.0,
+        0.875
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          16,
+          21
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.000591913859048887,
+          "probabilities": [
+            0.5726939098918384,
+            0.0005895015468780912,
+            0.42627754066485274,
+            0.0004390478964305715
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.0010282198588056346,
+          "probabilities": [
+            0.5733389402292465,
+            0.0006161483729117648,
+            0.42558707654706895,
+            0.000457834850772939
+          ],
+          "sampled_value": 1.0000000000000002
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.001094818115234597,
+          "probabilities": [
+            0.5728082354336798,
+            0.0006437670262890233,
+            0.42606862351098973,
+            0.0004793740290414203
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.00047198931376102315,
+          "probabilities": [
+            0.5735001608769839,
+            0.0006102446620816193,
+            0.42543668607231094,
+            0.0004529083886235389
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 40,
+      "key": "9",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": 0.006888429323832379,
+          "probabilities": [
+            0.0499486656258683,
+            0.048831833406693434,
+            0.45415258247618717,
+            0.44706691849125124
+          ],
+          "sampled_value": 0.43903796803827083
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": 0.008116722106933483,
+          "probabilities": [
+            0.050490267547735584,
+            0.04890204979921984,
+            0.45567223545158875,
+            0.4449354472014557
+          ],
+          "sampled_value": 0.4398109386247466
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": 0.008585691452026367,
+          "probabilities": [
+            0.05191844719336535,
+            0.04913198773040647,
+            0.45994074658664363,
+            0.4390088184895845
+          ],
+          "sampled_value": 0.44194719766750334
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.625,
+          "log_odds": 0.0075758298238119415,
+          "probabilities": [
+            0.048849066735120114,
+            0.048455186125522104,
+            0.4514652399002257,
+            0.45123050723913205
+          ],
+          "sampled_value": 0.43761786498825467
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 120,
+      "key": "0",
+      "measured_returns": [
+        0.625,
+        0.25,
+        0.625,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -1.3358715772628784,
+          "probabilities": [
+            0.6901698633336283,
+            0.21881797303445316,
+            0.0840090463544459,
+            0.007003117277472511
+          ],
+          "sampled_value": 0.5676693377623345
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -1.360988736152649,
+          "probabilities": [
+            0.6656206744814464,
+            0.23579109493854275,
+            0.09037907319923544,
+            0.008209157380775468
+          ],
+          "sampled_value": 0.5629737922475735
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -1.3745399713516233,
+          "probabilities": [
+            0.6856144857153778,
+            0.22188224943244558,
+            0.08550368037689504,
+            0.00699958447528165
+          ],
+          "sampled_value": 0.566904593463658
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": -1.3593162298202515,
+          "probabilities": [
+            0.6658150529318072,
+            0.23500548134559637,
+            0.09093588069347802,
+            0.008243585029118424
+          ],
+          "sampled_value": 0.5631572852776814
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 120,
+      "key": "3",
+      "measured_returns": [
+        0.625,
+        0.375,
+        0.625,
+        0.25
+      ],
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          24,
+          19
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.75,
+          "log_odds": 0.022607326507567915,
+          "probabilities": [
+            0.13906991524241363,
+            0.3382777215161717,
+            0.1498410084836986,
+            0.3728113547577161
+          ],
+          "sampled_value": 0.8024947248787608
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.75,
+          "log_odds": 0.01488383611043309,
+          "probabilities": [
+            0.1213429281961047,
+            0.33385477470749814,
+            0.1436491632450767,
+            0.4011531338513204
+          ],
+          "sampled_value": 0.8087045203900913
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.75,
+          "log_odds": 0.023907184600830522,
+          "probabilities": [
+            0.14387586051500692,
+            0.34221074065308305,
+            0.14956461656617792,
+            0.3643487822657321
+          ],
+          "sampled_value": 0.8010059090473118
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.75,
+          "log_odds": 0.01349639892578125,
+          "probabilities": [
+            0.1209877620420934,
+            0.3353572865769217,
+            0.14271063688496927,
+            0.4009443144960156
+          ],
+          "sampled_value": 0.809023099844426
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 295,
+      "key": "2",
+      "measured_returns": [
+        0.25,
+        1.0,
+        1.0,
+        0.75
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          15,
+          25
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          19,
+          15
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.009994109471639145,
+          "probabilities": [
+            0.9433803556404484,
+            0.04414349906216281,
+            0.011923747047531519,
+            0.0005523982498574211
+          ],
+          "sampled_value": 1.0000000000000002
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.01025629043579146,
+          "probabilities": [
+            0.9431957877966786,
+            0.04323113335323115,
+            0.012984031665910889,
+            0.0005890471841792458
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.012489795684814453,
+          "probabilities": [
+            0.9449944471950267,
+            0.042984840072590354,
+            0.011503929947741095,
+            0.0005167827846417872
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.010389010111490737,
+          "probabilities": [
+            0.9435474877599745,
+            0.04293838021238568,
+            0.012931725181390628,
+            0.0005824068462490747
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 295,
+      "key": "10",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          16,
+          14
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.37926431496938084,
+          "probabilities": [
+            0.762395676842578,
+            0.20772688661712227,
+            0.025181871219476678,
+            0.004695565320823096
+          ],
+          "sampled_value": 0.000586945665102887
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.37915523846944166,
+          "probabilities": [
+            0.768723963204851,
+            0.2019405637881067,
+            0.02486479841618415,
+            0.004470674590858005
+          ],
+          "sampled_value": 0.0005588343238572506
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.38222106297810843,
+          "probabilities": [
+            0.7688207590800958,
+            0.20197583104812508,
+            0.024764230951479622,
+            0.004439178920299366
+          ],
+          "sampled_value": 0.0005548973650374207
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": -0.37800542513529467,
+          "probabilities": [
+            0.7662776937859157,
+            0.20404171435057972,
+            0.025100720340846164,
+            0.0045798715226581495
+          ],
+          "sampled_value": 0.0005724839403322687
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 8,
+      "key": "4",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.125
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          21,
+          9
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.02830060323079442,
+          "probabilities": [
+            0.41756143220913233,
+            0.0809838295256302,
+            0.4219106939045543,
+            0.07954404436068314
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.03180042902628566,
+          "probabilities": [
+            0.4116911659146921,
+            0.07947337852712405,
+            0.4286738560025549,
+            0.08016159955562892
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.03094975153605173,
+          "probabilities": [
+            0.40935670021913295,
+            0.0780374995395284,
+            0.4326427167251108,
+            0.07996308351622784
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.03036673863728856,
+          "probabilities": [
+            0.4137714167088674,
+            0.07918648658972642,
+            0.4276478898721926,
+            0.07939420682921358
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 232,
+      "key": "6",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          11,
+          39
+        ],
+        [
+          11,
+          36
+        ],
+        [
+          16,
+          39
+        ],
+        [
+          16,
+          36
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 1.9476973215738935,
+          "probabilities": [
+            0.6477686270686638,
+            0.0408019813552713,
+            0.30865694493224016,
+            0.0027724466438248294
+          ],
+          "sampled_value": 0.9884132813392699
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 1.9342605272928868,
+          "probabilities": [
+            0.6478197160615116,
+            0.03179922613036223,
+            0.3181241162715179,
+            0.002256941536608377
+          ],
+          "sampled_value": 0.9909217226991052
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 1.9512751102447512,
+          "probabilities": [
+            0.6600237693168864,
+            0.03227835875820477,
+            0.30557442768003185,
+            0.002123444244877004
+          ],
+          "sampled_value": 0.9908686881880103
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 1.9358532428741462,
+          "probabilities": [
+            0.6506932673564306,
+            0.029935758483965718,
+            0.31726474612622424,
+            0.00210622803337942
+          ],
+          "sampled_value": 0.9914629463623189
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 303,
+      "key": "3",
+      "measured_returns": [
+        1.0,
+        0.75,
+        1.0,
+        0.5
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          45,
+          9
+        ],
+        [
+          45,
+          2
+        ],
+        [
+          30,
+          9
+        ],
+        [
+          30,
+          2
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.75,
+          "log_odds": -1.7525790532430012,
+          "probabilities": [
+            0.3278430517227548,
+            0.0030555047373202584,
+            0.6680223165942695,
+            0.0010791269456555297
+          ],
+          "sampled_value": 0.6649382633070795
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.75,
+          "log_odds": -1.7507338523864746,
+          "probabilities": [
+            0.3159829921960929,
+            0.002440941376531476,
+            0.6806630223403097,
+            0.0009130440870659324
+          ],
+          "sampled_value": 0.6684887628532787
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.75,
+          "log_odds": -1.768496116002401,
+          "probabilities": [
+            0.32065717844619696,
+            0.0024554092268278187,
+            0.6760043643253375,
+            0.0008830480016377018
+          ],
+          "sampled_value": 0.6673318624671015
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.75,
+          "log_odds": -1.7544457912445062,
+          "probabilities": [
+            0.3133381352505009,
+            0.0024090636330715708,
+            0.6833438758048208,
+            0.0009089253116066012
+          ],
+          "sampled_value": 0.669176974478866
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 160,
+      "key": "0",
+      "measured_returns": [
+        0.5,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.460637092590332,
+          "probabilities": [
+            0.9400033570619837,
+            0.01020306271563429,
+            0.03700555100446161,
+            0.012788029217920403
+          ],
+          "sampled_value": 0.244098923284988
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.460057934125264,
+          "probabilities": [
+            0.9399015936439179,
+            0.010314830298306054,
+            0.036898818978504944,
+            0.012884757079271307
+          ],
+          "sampled_value": 0.24409829384039866
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.4825348456700644,
+          "probabilities": [
+            0.9412441811937412,
+            0.01022976192520568,
+            0.03584754445313515,
+            0.012678512427917945
+          ],
+          "sampled_value": 0.2442403367027074
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -3.467934767405192,
+          "probabilities": [
+            0.9404175281594397,
+            0.010198212361107871,
+            0.03664110753502457,
+            0.012743151944427804
+          ],
+          "sampled_value": 0.24414508501298343
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 289,
+      "key": "4",
+      "measured_returns": [
+        0.25,
+        0.125,
+        0.125,
+        0.25
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          24,
+          24
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.024984379609425872,
+          "probabilities": [
+            0.6541159471015512,
+            0.0529769435304825,
+            0.2704492422256293,
+            0.02245786714233717
+          ],
+          "sampled_value": 0.7217282576579586
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.02275131146113063,
+          "probabilities": [
+            0.6576827840906061,
+            0.05219663690391442,
+            0.2683343024961937,
+            0.021786276509285694
+          ],
+          "sampled_value": 0.7247663597146545
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.025772432486216218,
+          "probabilities": [
+            0.6734257032163656,
+            0.05066143718568711,
+            0.25614048329422134,
+            0.019772376303725893
+          ],
+          "sampled_value": 0.737460824039921
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.021401842435201157,
+          "probabilities": [
+            0.6584017699446041,
+            0.05223775158169143,
+            0.26766451284989895,
+            0.021695965623805616
+          ],
+          "sampled_value": 0.7253178981570788
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 289,
+      "key": "5",
+      "measured_returns": [
+        1.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          19,
+          19
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.2894260485967,
+          "probabilities": [
+            0.5587445859369338,
+            0.13752610336193424,
+            0.16039446121355352,
+            0.14333484948757844
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.2890600363413494,
+          "probabilities": [
+            0.5566586310103947,
+            0.13512874400685873,
+            0.16385315803736208,
+            0.1443594669453845
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.3058270613352456,
+          "probabilities": [
+            0.5589458857248779,
+            0.13373862990888247,
+            0.16319821984315355,
+            0.14411726452308618
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.29265296459198,
+          "probabilities": [
+            0.5542729798525912,
+            0.13356714662177363,
+            0.16624195470607947,
+            0.14591791881955576
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 96,
+      "key": "9",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          36,
+          16
+        ],
+        [
+          36,
+          9
+        ],
+        [
+          35,
+          16
+        ],
+        [
+          35,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.33285778760909945,
+          "probabilities": [
+            0.003014838136005203,
+            0.015084425432644141,
+            0.21407123810956205,
+            0.7678294983217886
+          ],
+          "sampled_value": 0.026758904763695256
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.3242809772491464,
+          "probabilities": [
+            0.0023980335056418543,
+            0.015096854653140247,
+            0.17696566901321448,
+            0.8055394428280034
+          ],
+          "sampled_value": 0.02212070862665181
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.32580419381459524,
+          "probabilities": [
+            0.0023920861859172853,
+            0.014648777367874623,
+            0.18132122886873187,
+            0.8016379075774762
+          ],
+          "sampled_value": 0.022665153608591483
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.3232254187266035,
+          "probabilities": [
+            0.002229924732790306,
+            0.014814825141276336,
+            0.16922004166699742,
+            0.813735208458936
+          ],
+          "sampled_value": 0.021152505208374677
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 96,
+      "key": "0",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.125,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.03220895926157641,
+          "probabilities": [
+            0.1602465701316612,
+            0.09594362014853478,
+            0.4596175945326352,
+            0.2841922151871688
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.03445760409037257,
+          "probabilities": [
+            0.16340838113995235,
+            0.12282720015063008,
+            0.40144013120511945,
+            0.31232428750429814
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.03842775026957179,
+          "probabilities": [
+            0.1548634621922784,
+            0.11399285285946037,
+            0.41426382844168735,
+            0.316879856506574
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.035305817921956306,
+          "probabilities": [
+            0.16395912858213785,
+            0.12905712036829864,
+            0.3894333636988111,
+            0.31755038735075236
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "index": 224,
+      "key": "3",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.10455870628356911,
+          "probabilities": [
+            0.1725397186836803,
+            0.0026580618933836355,
+            0.8135138378988394,
+            0.01128838152409668
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.09205146630605054,
+          "probabilities": [
+            0.1712468537287318,
+            0.003183989273793835,
+            0.8118027043633906,
+            0.013766452634083753
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.07441039880116773,
+          "probabilities": [
+            0.16371682958290193,
+            0.003021686761801261,
+            0.8192254777965746,
+            0.014036005858722141
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": 0.08905176321665431,
+          "probabilities": [
+            0.1695047181476868,
+            0.0032695756022134647,
+            0.812881966646848,
+            0.014343739603251835
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "index": 224,
+      "key": "2",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          16,
+          20
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -2.4263722896575923,
+          "probabilities": [
+            0.816990050410824,
+            0.08866724759635954,
+            0.042338307233894666,
+            0.05200439475892184
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -2.4278907775878906,
+          "probabilities": [
+            0.8178081613565985,
+            0.08728627564466676,
+            0.042947552702229046,
+            0.05195801029650576
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -2.438355803489685,
+          "probabilities": [
+            0.8170361244690618,
+            0.08787534930978629,
+            0.04260349261020123,
+            0.05248503361095078
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -2.4277613162994385,
+          "probabilities": [
+            0.8173757177701517,
+            0.08745851214753331,
+            0.04300941509645235,
+            0.05215635498586266
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 293,
+      "key": "5",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.5534899234771724,
+          "probabilities": [
+            0.18829300947644156,
+            0.8096938857395655,
+            0.0002374124246507371,
+            0.0017756923593422386
+          ],
+          "sampled_value": 0.9764633738154448
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.5453337828318275,
+          "probabilities": [
+            0.1931389616103703,
+            0.8044842968982846,
+            0.0002903446246067786,
+            0.0020863968667383563
+          ],
+          "sampled_value": 0.9758576297987038
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.5658263365427648,
+          "probabilities": [
+            0.1879822381230643,
+            0.8095821303936834,
+            0.00028375180392815116,
+            0.0021518796793240473
+          ],
+          "sampled_value": 0.9765022202346169
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.5471105575561522,
+          "probabilities": [
+            0.1934866736656203,
+            0.8039929753705339,
+            0.00030805915475524834,
+            0.0022122918090905805
+          ],
+          "sampled_value": 0.9758141657917976
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 310,
+      "key": "1",
+      "measured_returns": [
+        0.875,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "seed": 2
+    },
+    {
+      "actions": [
+        [
+          9,
+          24
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 0.375,
+          "log_odds": -0.4877428213755288,
+          "probabilities": [
+            0.026187410862966116,
+            0.7544374167325059,
+            0.004577980373904008,
+            0.21479719203062417
+          ],
+          "sampled_value": 0.40455082781496093
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 0.375,
+          "log_odds": -0.48951808611551906,
+          "probabilities": [
+            0.029650279635840073,
+            0.7575277888290147,
+            0.004986040129668281,
+            0.20783589140547704
+          ],
+          "sampled_value": 0.4040625163639562
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 0.375,
+          "log_odds": -0.4865268866221113,
+          "probabilities": [
+            0.02800816754272302,
+            0.7576017016377765,
+            0.004764230369650493,
+            0.20962590044984994
+          ],
+          "sampled_value": 0.4041087297028653
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 0.375,
+          "log_odds": -0.48194448153177927,
+          "probabilities": [
+            0.028676218918445337,
+            0.756491030052061,
+            0.004914313527963434,
+            0.20991843750153022
+          ],
+          "sampled_value": 0.40421004286150153
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 240,
+      "key": "0",
+      "measured_returns": [
+        0.5,
+        0.375,
+        0.25,
+        0.5
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          24
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": -0.0039824644724530955,
+          "probabilities": [
+            0.9655381866441324,
+            0.005598626870344182,
+            0.028697447082225585,
+            0.00016573940329787866
+          ],
+          "sampled_value": 0.36784635565485585
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": -0.006095250447591738,
+          "probabilities": [
+            0.9686260426117077,
+            0.005554282296932429,
+            0.025673353882257954,
+            0.00014632120910210915
+          ],
+          "sampled_value": 0.36859995168057336
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": -0.0062100887298583984,
+          "probabilities": [
+            0.9692226946023359,
+            0.005473505227450077,
+            0.02516257890276092,
+            0.0001412212674530504
+          ],
+          "sampled_value": 0.3687270079327414
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.375,
+          "log_odds": -0.0060016314188651165,
+          "probabilities": [
+            0.9686671726641743,
+            0.005527987110166172,
+            0.025659284095916675,
+            0.0001455561297426826
+          ],
+          "sampled_value": 0.3686033734922386
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 240,
+      "key": "3",
+      "measured_returns": [
+        0.375,
+        0.375,
+        0.125,
+        0.5
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          9,
+          31
+        ],
+        [
+          9,
+          30
+        ],
+        [
+          16,
+          31
+        ],
+        [
+          16,
+          30
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.832796255747477,
+          "probabilities": [
+            0.6767788148125765,
+            0.32298484598691807,
+            0.00021957635788570227,
+            1.676284261969559e-05
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.826694170633952,
+          "probabilities": [
+            0.6791038825431012,
+            0.3206587202536762,
+            0.00022063044563719184,
+            1.6766757585346766e-05
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.840864022572836,
+          "probabilities": [
+            0.6768574085152402,
+            0.3229133197513258,
+            0.0002131366981577139,
+            1.613503527639054e-05
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.8388280868530267,
+          "probabilities": [
+            0.6782369125049258,
+            0.32152628312555226,
+            0.0002202057908156966,
+            1.6598578706181502e-05
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "index": 168,
+      "key": "2",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "seed": 3
+    },
+    {
+      "actions": [
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          25,
+          10
+        ],
+        [
+          25,
+          11
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 2.22852349281311,
+          "probabilities": [
+            0.5982462091402125,
+            0.015454546465626452,
+            0.3115593396925295,
+            0.07473990470163154
+          ],
+          "sampled_value": 0.9980681816917967
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 2.222789804140727,
+          "probabilities": [
+            0.587677101288242,
+            0.014422047256729784,
+            0.32439696892799874,
+            0.0735038825270294
+          ],
+          "sampled_value": 0.9981972440929088
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 2.2366323471069336,
+          "probabilities": [
+            0.596244728678509,
+            0.01467324479986269,
+            0.31622725573237714,
+            0.07285477078925112
+          ],
+          "sampled_value": 0.998165844400017
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 2.2273973623911543,
+          "probabilities": [
+            0.591747638806619,
+            0.014652045390997502,
+            0.32008560562639093,
+            0.0735147101759926
+          ],
+          "sampled_value": 0.9981684943261254
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 16,
+      "key": "5",
+      "measured_returns": [
+        1.0,
+        0.875,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.015691280364990234,
+          "probabilities": [
+            0.587765256662527,
+            0.41139485605622744,
+            0.0004972591147754716,
+            0.00034262816647013974
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.021484375000000888,
+          "probabilities": [
+            0.5888717554577269,
+            0.4101411528445899,
+            0.0005869667785190867,
+            0.00040012491916420023
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.018250624338786103,
+          "probabilities": [
+            0.5833363253305386,
+            0.415732289989183,
+            0.0005479405822724002,
+            0.0003834440980060048
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.020031770070393584,
+          "probabilities": [
+            0.5867242596225356,
+            0.4123150801634054,
+            0.0005688406536080299,
+            0.00039181956045082015
+          ],
+          "sampled_value": 0.9999999999999999
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 16,
+      "key": "7",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          21,
+          16
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.947637140750885,
+          "probabilities": [
+            0.11371834416648278,
+            0.19538024149994176,
+            0.4146982169742892,
+            0.2762031973592862
+          ],
+          "sampled_value": 0.1726269983495539
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.9596463839213054,
+          "probabilities": [
+            0.10793188261674558,
+            0.19059454521470504,
+            0.4184451213036523,
+            0.2830284508648971
+          ],
+          "sampled_value": 0.17689278179056067
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.9732901255289714,
+          "probabilities": [
+            0.10924329643769927,
+            0.1950689418595817,
+            0.4154149683816341,
+            0.28027279332108485
+          ],
+          "sampled_value": 0.17517049582567804
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.0,
+          "log_odds": -0.9590814610322316,
+          "probabilities": [
+            0.10991367721575,
+            0.19216347355434335,
+            0.41790995397705505,
+            0.2800128952528516
+          ],
+          "sampled_value": 0.17500805953303225
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 152,
+      "key": "4",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.625
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          20,
+          16
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          15
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.5840617418289187,
+          "probabilities": [
+            0.6199699174591907,
+            0.24843092501053396,
+            0.04455899454556893,
+            0.0870401629847065
+          ],
+          "sampled_value": 0.031053865626316745
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.6001397371292114,
+          "probabilities": [
+            0.6159862234120985,
+            0.248459121245667,
+            0.04521361859504356,
+            0.09034103674719096
+          ],
+          "sampled_value": 0.031057390155708374
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.6192541122436523,
+          "probabilities": [
+            0.6216282875243127,
+            0.24670464174462317,
+            0.04383179736999286,
+            0.0878352733610714
+          ],
+          "sampled_value": 0.030838080218077896
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.0,
+          "log_odds": 1.601619760195414,
+          "probabilities": [
+            0.6195807322388172,
+            0.24657285904829113,
+            0.04500036953365119,
+            0.08884603917924054
+          ],
+          "sampled_value": 0.03082160738103639
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 152,
+      "key": "3",
+      "measured_returns": [
+        0.0,
+        0.125,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          21,
+          30
+        ],
+        [
+          21,
+          31
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          20,
+          31
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.01186307271321585,
+          "probabilities": [
+            0.6196804423129291,
+            0.020270938849173543,
+            0.3487740945430215,
+            0.011274524294875734
+          ],
+          "sampled_value": 0.48885721611650124
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.013291358947753906,
+          "probabilities": [
+            0.6161368288537868,
+            0.019854714084343906,
+            0.35279006907515675,
+            0.011218387986712486
+          ],
+          "sampled_value": 0.48741728783959515
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.01372941335042377,
+          "probabilities": [
+            0.6138254003070801,
+            0.019587648308460805,
+            0.35540048680283426,
+            0.011186464581624847
+          ],
+          "sampled_value": 0.48647974526497334
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.625,
+          "log_odds": 0.011718273162841797,
+          "probabilities": [
+            0.6215715029217727,
+            0.020551487050884498,
+            0.3465521820754885,
+            0.011324827951854254
+          ],
+          "sampled_value": 0.4896427888523676
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 309,
+      "key": "0",
+      "measured_returns": [
+        0.625,
+        0.5,
+        0.25,
+        0.375
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          11,
+          24
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          19,
+          19
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": -0.008113622665405162,
+          "probabilities": [
+            0.40849984868008027,
+            0.037125334790505025,
+            0.5078448016285806,
+            0.04653001490083414
+          ],
+          "sampled_value": 0.9523560732917261
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": -0.009631236394246567,
+          "probabilities": [
+            0.3978095933522221,
+            0.035494464388262995,
+            0.519862442711068,
+            0.04683349954844694
+          ],
+          "sampled_value": 0.9529818305880892
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": -0.008415500322977998,
+          "probabilities": [
+            0.41835430368816584,
+            0.03872265453142972,
+            0.49657215484567485,
+            0.04635088693472962
+          ],
+          "sampled_value": 0.9516693684000791
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 1.0,
+          "log_odds": -0.009240547815958955,
+          "probabilities": [
+            0.39390691228406605,
+            0.036003767847113434,
+            0.521940213759429,
+            0.048149106109391604
+          ],
+          "sampled_value": 0.9519049247580736
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 309,
+      "key": "2",
+      "measured_returns": [
+        1.0,
+        0.5,
+        1.0,
+        0.375
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          15,
+          40
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          16,
+          40
+        ],
+        [
+          16,
+          21
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -0.5685998996098833,
+          "probabilities": [
+            0.271526780866663,
+            0.01680551281536978,
+            0.6415526626026201,
+            0.07011504371534709
+          ],
+          "sampled_value": 0.49435130375383535
+        },
+        "pairedreturnppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -0.5734144846598306,
+          "probabilities": [
+            0.2749993946690726,
+            0.017041407751427255,
+            0.6378284652685052,
+            0.07013073231099498
+          ],
+          "sampled_value": 0.49565745607865097
+        },
+        "terminalbudgetppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -0.5770734548568721,
+          "probabilities": [
+            0.26942356708724424,
+            0.019390513266938286,
+            0.6303910839112663,
+            0.08079483573455118
+          ],
+          "sampled_value": 0.4962325465913544
+        },
+        "terminalshortppo": {
+          "greedy": 2,
+          "greedy_value": 0.375,
+          "log_odds": -0.5751537879308066,
+          "probabilities": [
+            0.27894881338657995,
+            0.016583231164914093,
+            0.6371441785489862,
+            0.06732377689951975
+          ],
+          "sampled_value": 0.49643674924484743
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 24,
+      "key": "1",
+      "measured_returns": [
+        0.75,
+        0.375,
+        0.375,
+        0.625
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          15,
+          21
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          16,
+          20
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.25,
+          "log_odds": -2.189314047495524,
+          "probabilities": [
+            0.19206075990577978,
+            0.03349309911703973,
+            0.3028580524495385,
+            0.47158808852764195
+          ],
+          "sampled_value": 0.27400759498822247
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.25,
+          "log_odds": -2.20979114373525,
+          "probabilities": [
+            0.19589234783255105,
+            0.034944979687917724,
+            0.29292495305750943,
+            0.47623771942202187
+          ],
+          "sampled_value": 0.27448654347906887
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.25,
+          "log_odds": -2.2388473351796465,
+          "probabilities": [
+            0.197983292348763,
+            0.03426842921548876,
+            0.2925875490810759,
+            0.4751607293546723
+          ],
+          "sampled_value": 0.27474791154359535
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.25,
+          "log_odds": -2.2128959496815996,
+          "probabilities": [
+            0.19709399714700523,
+            0.03564996313069887,
+            0.28913624502504376,
+            0.4781197946972521
+          ],
+          "sampled_value": 0.2746367496433756
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 24,
+      "key": "2",
+      "measured_returns": [
+        0.375,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          9,
+          21
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          21,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -2.153422991434734,
+          "probabilities": [
+            0.9634531916961823,
+            0.011626525474495185,
+            0.022573671070437954,
+            0.0023466117588845903
+          ],
+          "sampled_value": 0.2448583126872926
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -2.151689410209656,
+          "probabilities": [
+            0.9658730789841751,
+            0.0118001192118789,
+            0.02020417213213337,
+            0.002122629671812577
+          ],
+          "sampled_value": 0.24505510609846673
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -2.1629208723704014,
+          "probabilities": [
+            0.9644593678111912,
+            0.011524849268968731,
+            0.0217550181919736,
+            0.002260764727866475
+          ],
+          "sampled_value": 0.24496460159072775
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 0.25,
+          "log_odds": -2.155999422073364,
+          "probabilities": [
+            0.9648513476748932,
+            0.0118034322763706,
+            0.021114396457115395,
+            0.0022308235916207965
+          ],
+          "sampled_value": 0.24496754827167314
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 301,
+      "key": "0",
+      "measured_returns": [
+        0.25,
+        0.0,
+        0.125,
+        0.5
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          25,
+          10
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.47029368082682277,
+          "probabilities": [
+            0.18946144715758223,
+            0.6363926481762588,
+            0.05619896555237503,
+            0.11794693911378396
+          ],
+          "sampled_value": 0.06843997387153619
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.4800895055135088,
+          "probabilities": [
+            0.20081848773757882,
+            0.6223844928586314,
+            0.06059702097005688,
+            0.11619999843373296
+          ],
+          "sampled_value": 0.07292850479816604
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.48043258984883597,
+          "probabilities": [
+            0.17899028282605223,
+            0.6297444926330839,
+            0.06021950094580128,
+            0.13104572359506259
+          ],
+          "sampled_value": 0.06732988356118853
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.4795249303181972,
+          "probabilities": [
+            0.20148719918411365,
+            0.6292194359389972,
+            0.057714269061035606,
+            0.11157909581585358
+          ],
+          "sampled_value": 0.07201465069391677
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 302,
+      "key": "1",
+      "measured_returns": [
+        0.25,
+        0.0,
+        0.375,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          10,
+          21
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          14,
+          20
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.002294143040974639,
+          "probabilities": [
+            0.2523572591552744,
+            0.7041944861080096,
+            0.011481878016975389,
+            0.03196637671974063
+          ],
+          "sampled_value": 1.0
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.003390471140543916,
+          "probabilities": [
+            0.24463707120231928,
+            0.706715470692676,
+            0.012541061152246803,
+            0.036106396952757656
+          ],
+          "sampled_value": 0.9999999999999998
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.0038488308588666698,
+          "probabilities": [
+            0.24341880148114228,
+            0.7151368939089585,
+            0.01055475284716963,
+            0.030889551762729617
+          ],
+          "sampled_value": 1.0
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 1.0,
+          "log_odds": 0.004140138626098633,
+          "probabilities": [
+            0.2437156001560402,
+            0.7086504970239493,
+            0.012227362024234634,
+            0.03540654079577596
+          ],
+          "sampled_value": 1.0000000000000002
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 88,
+      "key": "0",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          9,
+          21
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.0012864271799721827,
+          "probabilities": [
+            0.7110324403696027,
+            0.151011949883595,
+            0.11376305033679177,
+            0.024192559410010434
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "pairedreturnppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.00019037723541270868,
+          "probabilities": [
+            0.7221752970990598,
+            0.154482841781608,
+            0.1016102278892464,
+            0.021731633230085787
+          ],
+          "sampled_value": 0.9999999999999999
+        },
+        "terminalbudgetppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": -0.0015203158060709265,
+          "probabilities": [
+            0.7086428713965162,
+            0.1512505071616196,
+            0.11543174705910932,
+            0.02467487438275473
+          ],
+          "sampled_value": 0.9999999999999998
+        },
+        "terminalshortppo": {
+          "greedy": 0,
+          "greedy_value": 1.0,
+          "log_odds": 0.0009408394495642458,
+          "probabilities": [
+            0.721303984058888,
+            0.15395597522899912,
+            0.10281559552366315,
+            0.0219244451884497
+          ],
+          "sampled_value": 1.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 88,
+      "key": "6",
+      "measured_returns": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "seed": 5
+    },
+    {
+      "actions": [
+        [
+          25,
+          14
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.021089712778727066,
+          "probabilities": [
+            0.005939603759671973,
+            0.4006635024140488,
+            0.008850259412560567,
+            0.5845466344137187
+          ],
+          "sampled_value": 0.0
+        },
+        "pairedreturnppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.02538569768269827,
+          "probabilities": [
+            0.005621518453896593,
+            0.39540388135200844,
+            0.008609115606746634,
+            0.5903654845873484
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalbudgetppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.023891290028889678,
+          "probabilities": [
+            0.005885004570371536,
+            0.4050888829872243,
+            0.008635602387731285,
+            0.5803905100546728
+          ],
+          "sampled_value": 0.0
+        },
+        "terminalshortppo": {
+          "greedy": 3,
+          "greedy_value": 0.0,
+          "log_odds": -0.02502600351969453,
+          "probabilities": [
+            0.00559505305498324,
+            0.39735448602853213,
+            0.008497290142464725,
+            0.5885531707740199
+          ],
+          "sampled_value": 0.0
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 80,
+      "key": "6",
+      "measured_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "seed": 4
+    },
+    {
+      "actions": [
+        [
+          15,
+          2
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "arms": {
+        "initial": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.0031230449676518113,
+          "probabilities": [
+            0.022145961533712726,
+            0.9447488327168203,
+            0.0007605658456908338,
+            0.03234463990377625
+          ],
+          "sampled_value": 0.0027682451917140907
+        },
+        "pairedreturnppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.00936786333719919,
+          "probabilities": [
+            0.019075089486597235,
+            0.9490149009765472,
+            0.0006345497350209102,
+            0.03127545980183473
+          ],
+          "sampled_value": 0.0023843861858246543
+        },
+        "terminalbudgetppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.007854779561360825,
+          "probabilities": [
+            0.021590691325339327,
+            0.9465014019008509,
+            0.0007171055849114279,
+            0.031190801188898224
+          ],
+          "sampled_value": 0.002698836415667416
+        },
+        "terminalshortppo": {
+          "greedy": 1,
+          "greedy_value": 0.0,
+          "log_odds": 0.008603572845459428,
+          "probabilities": [
+            0.020673922199517997,
+            0.9469324475386066,
+            0.0006979753628032704,
+            0.0316956548990722
+          ],
+          "sampled_value": 0.0025842402749397496
+        }
+      },
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 80,
+      "key": "3",
+      "measured_returns": [
+        0.125,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "seed": 4
+    }
+  ],
+  "update": 3
+}

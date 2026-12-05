@@ -1,0 +1,546 @@
+{
+  "fit_observations": 3680,
+  "fits": {
+    "decisionweightedreply": {
+      "epochs": 14,
+      "last_loss": 2.4855492973327635,
+      "weight_sum": 3585.0
+    },
+    "permuteddecisionreply": {
+      "epochs": 14,
+      "last_loss": 2.2360408957799276,
+      "weight_sum": 3585.000244140625
+    },
+    "trainedrosterreplies": {
+      "epochs": 14,
+      "last_loss": 2.1889205233256024,
+      "weight_sum": 3585.00048828125
+    }
+  },
+  "metrics": {
+    "all": {
+      "decisionweightedreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.36212624584717606,
+            "coverage": 0.9966777408637874,
+            "n": 301,
+            "supported": 300,
+            "supported_nll": 2.220381447154408
+          },
+          "champion-heuristic": {
+            "all_top1": 0.4368231046931408,
+            "coverage": 1.0,
+            "n": 277,
+            "supported": 277,
+            "supported_nll": 1.95674658399277
+          },
+          "independent-ppo": {
+            "all_top1": 0.2711864406779661,
+            "coverage": 0.9830508474576272,
+            "n": 118,
+            "supported": 116,
+            "supported_nll": 2.498641351270008
+          },
+          "released-bc": {
+            "all_top1": 0.2421875,
+            "coverage": 0.96875,
+            "n": 128,
+            "supported": 124,
+            "supported_nll": 2.7446136617754453
+          },
+          "round2-reference": {
+            "all_top1": 0.37209302325581395,
+            "coverage": 0.9593023255813954,
+            "n": 172,
+            "supported": 165,
+            "supported_nll": 2.0296288635666397
+          }
+        },
+        "n": 996,
+        "supported": 982,
+        "weighted_nll": 2.20606972906091,
+        "weighted_top1": 0.3629630180512106
+      },
+      "permuteddecisionreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.3588039867109635,
+            "coverage": 0.9966777408637874,
+            "n": 301,
+            "supported": 300,
+            "supported_nll": 2.1899555355496703
+          },
+          "champion-heuristic": {
+            "all_top1": 0.44404332129963897,
+            "coverage": 1.0,
+            "n": 277,
+            "supported": 277,
+            "supported_nll": 1.9137237308284651
+          },
+          "independent-ppo": {
+            "all_top1": 0.2796610169491525,
+            "coverage": 0.9830508474576272,
+            "n": 118,
+            "supported": 116,
+            "supported_nll": 2.516408824578634
+          },
+          "released-bc": {
+            "all_top1": 0.2421875,
+            "coverage": 0.96875,
+            "n": 128,
+            "supported": 124,
+            "supported_nll": 2.7809309050978976
+          },
+          "round2-reference": {
+            "all_top1": 0.4127906976744186,
+            "coverage": 0.9593023255813954,
+            "n": 172,
+            "supported": 165,
+            "supported_nll": 2.042803006094288
+          }
+        },
+        "n": 996,
+        "supported": 982,
+        "weighted_nll": 2.1900457474128228,
+        "weighted_top1": 0.3699666168095291
+      },
+      "publicrosterensemble": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.3654485049833887,
+            "coverage": 0.9966777408637874,
+            "n": 301,
+            "supported": 300,
+            "supported_nll": 2.140623000630488
+          },
+          "champion-heuristic": {
+            "all_top1": 0.4620938628158845,
+            "coverage": 1.0,
+            "n": 277,
+            "supported": 277,
+            "supported_nll": 1.8685272757085007
+          },
+          "independent-ppo": {
+            "all_top1": 0.2796610169491525,
+            "coverage": 0.9830508474576272,
+            "n": 118,
+            "supported": 116,
+            "supported_nll": 2.538970993671181
+          },
+          "released-bc": {
+            "all_top1": 0.2421875,
+            "coverage": 0.96875,
+            "n": 128,
+            "supported": 124,
+            "supported_nll": 2.842132848844138
+          },
+          "round2-reference": {
+            "all_top1": 0.38953488372093026,
+            "coverage": 0.9593023255813954,
+            "n": 172,
+            "supported": 165,
+            "supported_nll": 2.0265450182060403
+          }
+        },
+        "n": 996,
+        "supported": 982,
+        "weighted_nll": 2.167199540227663,
+        "weighted_top1": 0.3752793329462734
+      },
+      "trainedrosterreplies": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.3687707641196013,
+            "coverage": 0.9966777408637874,
+            "n": 301,
+            "supported": 300,
+            "supported_nll": 2.171454497487284
+          },
+          "champion-heuristic": {
+            "all_top1": 0.47653429602888087,
+            "coverage": 1.0,
+            "n": 277,
+            "supported": 277,
+            "supported_nll": 1.8909824771692283
+          },
+          "independent-ppo": {
+            "all_top1": 0.2796610169491525,
+            "coverage": 0.9830508474576272,
+            "n": 118,
+            "supported": 116,
+            "supported_nll": 2.520461990128689
+          },
+          "released-bc": {
+            "all_top1": 0.2421875,
+            "coverage": 0.96875,
+            "n": 128,
+            "supported": 124,
+            "supported_nll": 2.776503241772286
+          },
+          "round2-reference": {
+            "all_top1": 0.4069767441860465,
+            "coverage": 0.9593023255813954,
+            "n": 172,
+            "supported": 165,
+            "supported_nll": 2.0489322200389295
+          }
+        },
+        "n": 996,
+        "supported": 982,
+        "weighted_nll": 2.177313386156355,
+        "weighted_top1": 0.3830870916806966
+      }
+    },
+    "other": {
+      "decisionweightedreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.41935483870967744,
+            "coverage": 0.9959677419354839,
+            "n": 248,
+            "supported": 247,
+            "supported_nll": 2.0490008764881416
+          },
+          "champion-heuristic": {
+            "all_top1": 0.5294117647058824,
+            "coverage": 1.0,
+            "n": 221,
+            "supported": 221,
+            "supported_nll": 1.7111728344685757
+          },
+          "independent-ppo": {
+            "all_top1": 0.3404255319148936,
+            "coverage": 0.9787234042553191,
+            "n": 94,
+            "supported": 92,
+            "supported_nll": 2.243210126645863
+          },
+          "released-bc": {
+            "all_top1": 0.30392156862745096,
+            "coverage": 0.9607843137254902,
+            "n": 102,
+            "supported": 98,
+            "supported_nll": 2.4915174366135626
+          },
+          "round2-reference": {
+            "all_top1": 0.43356643356643354,
+            "coverage": 0.951048951048951,
+            "n": 143,
+            "supported": 136,
+            "supported_nll": 1.8618338459739736
+          }
+        },
+        "n": 808,
+        "supported": 794,
+        "weighted_nll": 1.991655287138163,
+        "weighted_top1": 0.43410572508941436
+      },
+      "permuteddecisionreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.41935483870967744,
+            "coverage": 0.9959677419354839,
+            "n": 248,
+            "supported": 247,
+            "supported_nll": 2.014376184017009
+          },
+          "champion-heuristic": {
+            "all_top1": 0.5339366515837104,
+            "coverage": 1.0,
+            "n": 221,
+            "supported": 221,
+            "supported_nll": 1.666090279092751
+          },
+          "independent-ppo": {
+            "all_top1": 0.35106382978723405,
+            "coverage": 0.9787234042553191,
+            "n": 94,
+            "supported": 92,
+            "supported_nll": 2.263652345236472
+          },
+          "released-bc": {
+            "all_top1": 0.30392156862745096,
+            "coverage": 0.9607843137254902,
+            "n": 102,
+            "supported": 98,
+            "supported_nll": 2.5241473128673757
+          },
+          "round2-reference": {
+            "all_top1": 0.4825174825174825,
+            "coverage": 0.951048951048951,
+            "n": 143,
+            "supported": 136,
+            "supported_nll": 1.8668920923613341
+          }
+        },
+        "n": 808,
+        "supported": 794,
+        "weighted_nll": 1.97253230473161,
+        "weighted_top1": 0.44252840378743724
+      },
+      "publicrosterensemble": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.42338709677419356,
+            "coverage": 0.9959677419354839,
+            "n": 248,
+            "supported": 247,
+            "supported_nll": 1.964758272316714
+          },
+          "champion-heuristic": {
+            "all_top1": 0.5610859728506787,
+            "coverage": 1.0,
+            "n": 221,
+            "supported": 221,
+            "supported_nll": 1.6299839588008584
+          },
+          "independent-ppo": {
+            "all_top1": 0.35106382978723405,
+            "coverage": 0.9787234042553191,
+            "n": 94,
+            "supported": 92,
+            "supported_nll": 2.2836825577542186
+          },
+          "released-bc": {
+            "all_top1": 0.30392156862745096,
+            "coverage": 0.9607843137254902,
+            "n": 102,
+            "supported": 98,
+            "supported_nll": 2.587031671899574
+          },
+          "round2-reference": {
+            "all_top1": 0.46153846153846156,
+            "coverage": 0.951048951048951,
+            "n": 143,
+            "supported": 136,
+            "supported_nll": 1.8520570157150573
+          }
+        },
+        "n": 808,
+        "supported": 794,
+        "weighted_nll": 1.9526145370729102,
+        "weighted_top1": 0.4502148646226173
+      },
+      "trainedrosterreplies": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.4314516129032258,
+            "coverage": 0.9959677419354839,
+            "n": 248,
+            "supported": 247,
+            "supported_nll": 1.9954273072222195
+          },
+          "champion-heuristic": {
+            "all_top1": 0.5746606334841629,
+            "coverage": 1.0,
+            "n": 221,
+            "supported": 221,
+            "supported_nll": 1.641670076463085
+          },
+          "independent-ppo": {
+            "all_top1": 0.35106382978723405,
+            "coverage": 0.9787234042553191,
+            "n": 94,
+            "supported": 92,
+            "supported_nll": 2.262471810934822
+          },
+          "released-bc": {
+            "all_top1": 0.30392156862745096,
+            "coverage": 0.9607843137254902,
+            "n": 102,
+            "supported": 98,
+            "supported_nll": 2.525955099157727
+          },
+          "round2-reference": {
+            "all_top1": 0.46853146853146854,
+            "coverage": 0.951048951048951,
+            "n": 143,
+            "supported": 136,
+            "supported_nll": 1.873540483028217
+          }
+        },
+        "n": 808,
+        "supported": 794,
+        "weighted_nll": 1.9592861788951466,
+        "weighted_top1": 0.4580634478862859
+      }
+    },
+    "sensitive": {
+      "decisionweightedreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.09433962264150944,
+            "coverage": 1.0,
+            "n": 53,
+            "supported": 53,
+            "supported_nll": 3.0190795783726676
+          },
+          "champion-heuristic": {
+            "all_top1": 0.07142857142857142,
+            "coverage": 1.0,
+            "n": 56,
+            "supported": 56,
+            "supported_nll": 2.9258858455078944
+          },
+          "independent-ppo": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 24,
+            "supported": 24,
+            "supported_nll": 3.4777943789958954
+          },
+          "released-bc": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 26,
+            "supported": 26,
+            "supported_nll": 3.6985917412317715
+          },
+          "round2-reference": {
+            "all_top1": 0.06896551724137931,
+            "coverage": 1.0,
+            "n": 29,
+            "supported": 29,
+            "supported_nll": 2.81652963572535
+          }
+        },
+        "n": 188,
+        "supported": 188,
+        "weighted_nll": 3.0979539342890345,
+        "weighted_top1": 0.061920640084270534
+      },
+      "permuteddecisionreply": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.07547169811320754,
+            "coverage": 1.0,
+            "n": 53,
+            "supported": 53,
+            "supported_nll": 3.0082215700509414
+          },
+          "champion-heuristic": {
+            "all_top1": 0.08928571428571429,
+            "coverage": 1.0,
+            "n": 56,
+            "supported": 56,
+            "supported_nll": 2.8909914599997655
+          },
+          "independent-ppo": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 24,
+            "supported": 24,
+            "supported_nll": 3.485308662056923
+          },
+          "released-bc": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 26,
+            "supported": 26,
+            "supported_nll": 3.7488075219667873
+          },
+          "round2-reference": {
+            "all_top1": 0.06896551724137931,
+            "coverage": 1.0,
+            "n": 29,
+            "supported": 29,
+            "supported_nll": 2.8677645325660706
+          }
+        },
+        "n": 188,
+        "supported": 188,
+        "weighted_nll": 3.0957969850352876,
+        "weighted_top1": 0.06159213604114385
+      },
+      "publicrosterensemble": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.09433962264150944,
+            "coverage": 1.0,
+            "n": 53,
+            "supported": 53,
+            "supported_nll": 2.960218998621095
+          },
+          "champion-heuristic": {
+            "all_top1": 0.07142857142857142,
+            "coverage": 1.0,
+            "n": 56,
+            "supported": 56,
+            "supported_nll": 2.80992143707616
+          },
+          "independent-ppo": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 24,
+            "supported": 24,
+            "supported_nll": 3.517576664686203
+          },
+          "released-bc": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 26,
+            "supported": 26,
+            "supported_nll": 3.8036680542505703
+          },
+          "round2-reference": {
+            "all_top1": 0.034482758620689655,
+            "coverage": 1.0,
+            "n": 29,
+            "supported": 29,
+            "supported_nll": 2.844833581612028
+          }
+        },
+        "n": 188,
+        "supported": 188,
+        "weighted_nll": 3.061338109998968,
+        "weighted_top1": 0.05789765157852341
+      },
+      "trainedrosterreplies": {
+        "by_opponent": {
+          "champion-bc-reply": {
+            "all_top1": 0.07547169811320754,
+            "coverage": 1.0,
+            "n": 53,
+            "supported": 53,
+            "supported_nll": 2.991807629477303
+          },
+          "champion-heuristic": {
+            "all_top1": 0.08928571428571429,
+            "coverage": 1.0,
+            "n": 56,
+            "supported": 56,
+            "supported_nll": 2.8748760585274016
+          },
+          "independent-ppo": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 24,
+            "supported": 24,
+            "supported_nll": 3.5094243437051773
+          },
+          "released-bc": {
+            "all_top1": 0.0,
+            "coverage": 1.0,
+            "n": 26,
+            "supported": 26,
+            "supported_nll": 3.7208770100887003
+          },
+          "round2-reference": {
+            "all_top1": 0.10344827586206896,
+            "coverage": 1.0,
+            "n": 29,
+            "supported": 29,
+            "supported_nll": 2.871458986709858
+          }
+        },
+        "n": 188,
+        "supported": 188,
+        "weighted_nll": 3.085210904993631,
+        "weighted_top1": 0.06561512454689097
+      }
+    }
+  },
+  "seed": 3,
+  "uniform_weights_reproduced": true
+}

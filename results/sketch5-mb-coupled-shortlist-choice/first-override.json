@@ -1,0 +1,2198 @@
+{
+  "cases": [
+    {
+      "after": {
+        "action": [
+          10,
+          19
+        ],
+        "active": [
+          "Eelektross",
+          "Maushold",
+          "Sneasler",
+          "Sinistcha"
+        ],
+        "digest": "8d12066ff8fe8bbc432d77eb0928619a54e353307b1c6ac61645dd02dfe15acd",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move thunderbolt 1, move protect",
+        "step": 2,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          15,
+          10
+        ],
+        "active": [
+          "Eelektross",
+          "Maushold",
+          "Sneasler",
+          "Sinistcha"
+        ],
+        "digest": "8d12066ff8fe8bbc432d77eb0928619a54e353307b1c6ac61645dd02dfe15acd",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move flamethrower 1, move populationbomb 1",
+        "step": 2,
+        "turn": 3
+      },
+      "direction": 0,
+      "foe": "MB10",
+      "index": 2,
+      "lineup": "2346",
+      "op": "independent-ppo",
+      "opp_lineup": "3624",
+      "own": "MB226",
+      "result": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seed": 2,
+      "sim": 1880970074
+    },
+    {
+      "after": {
+        "action": [
+          20,
+          24
+        ],
+        "active": [
+          "Blastoise",
+          "Whimsicott",
+          "Meowscarada",
+          "Mudsdale"
+        ],
+        "digest": "a65a6246a019775179c651ec849b84e1ac1f30c48ae30d5c44d8f282e1026808",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move aurasphere 1, move protect",
+        "step": 1,
+        "turn": 2
+      },
+      "before": {
+        "action": [
+          1,
+          10
+        ],
+        "active": [
+          "Blastoise",
+          "Whimsicott",
+          "Meowscarada",
+          "Mudsdale"
+        ],
+        "digest": "a65a6246a019775179c651ec849b84e1ac1f30c48ae30d5c44d8f282e1026808",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Maushold, move moonblast 1",
+        "step": 1,
+        "turn": 2
+      },
+      "direction": 0,
+      "foe": "MB482",
+      "index": 3,
+      "lineup": "2415",
+      "op": "independent-ppo",
+      "opp_lineup": "2614",
+      "own": "MB471",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970111
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          19
+        ],
+        "active": [
+          "Meowscarada",
+          "Mudsdale",
+          "Whimsicott",
+          "Blastoise"
+        ],
+        "digest": "c09b63348ce0c468265e9b304a3054b8d2bc0381ceac992133fc9e56a82da160",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          24,
+          15
+        ],
+        "active": [
+          "Meowscarada",
+          "Mudsdale",
+          "Whimsicott",
+          "Blastoise"
+        ],
+        "digest": "c09b63348ce0c468265e9b304a3054b8d2bc0381ceac992133fc9e56a82da160",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move heavyslam 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB471",
+      "index": 3,
+      "lineup": "2614",
+      "op": "independent-ppo",
+      "opp_lineup": "4216",
+      "own": "MB482",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970112
+    },
+    {
+      "after": {
+        "action": [
+          44,
+          24
+        ],
+        "active": [
+          "Venusaur",
+          "Houndstone",
+          "Metagross",
+          "Blastoise"
+        ],
+        "digest": "0e6202c7e0c5a879f0d507fde0b0eee9de250003e2372f6f096df22f8e6d5708",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect mega, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          31,
+          24
+        ],
+        "active": [
+          "Venusaur",
+          "Houndstone",
+          "Metagross",
+          "Blastoise"
+        ],
+        "digest": "0e6202c7e0c5a879f0d507fde0b0eee9de250003e2372f6f096df22f8e6d5708",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move sludgebomb mega 2, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB343",
+      "index": 7,
+      "lineup": "6235",
+      "op": "champion-heuristic",
+      "opp_lineup": "2315",
+      "own": "MB313",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970259
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          24
+        ],
+        "active": [
+          "Metagross",
+          "Blastoise",
+          "Rotom",
+          "Venusaur"
+        ],
+        "digest": "446a65d04d8e747152ee2e7b7e3bf0077fa9cfa7a3045c38bb8b0363e6eb2ecd",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          16,
+          44
+        ],
+        "active": [
+          "Metagross",
+          "Blastoise",
+          "Rotom",
+          "Venusaur"
+        ],
+        "digest": "446a65d04d8e747152ee2e7b7e3bf0077fa9cfa7a3045c38bb8b0363e6eb2ecd",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move psychicfangs 2, move protect mega",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB313",
+      "index": 7,
+      "lineup": "2354",
+      "op": "champion-heuristic",
+      "opp_lineup": "4623",
+      "own": "MB343",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970260
+    },
+    {
+      "after": {
+        "action": [
+          3,
+          11
+        ],
+        "active": [
+          "Mamoswine",
+          "Glimmora",
+          "Whimsicott",
+          "Ceruledge"
+        ],
+        "digest": "4a4ce6d55f34d892b9d0af03c8b98d7168e76a657f7aeb5040056fb6b36acf95",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Kingambit, move powergem 2",
+        "step": 1,
+        "turn": 2
+      },
+      "before": {
+        "action": [
+          24,
+          11
+        ],
+        "active": [
+          "Mamoswine",
+          "Glimmora",
+          "Whimsicott",
+          "Ceruledge"
+        ],
+        "digest": "4a4ce6d55f34d892b9d0af03c8b98d7168e76a657f7aeb5040056fb6b36acf95",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move powergem 2",
+        "step": 1,
+        "turn": 2
+      },
+      "direction": 0,
+      "foe": "MB539",
+      "index": 8,
+      "lineup": "4236",
+      "op": "champion-heuristic",
+      "opp_lineup": "4625",
+      "own": "MB361",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970296
+    },
+    {
+      "after": {
+        "action": [
+          10,
+          9
+        ],
+        "active": [
+          "Whimsicott",
+          "Ceruledge",
+          "Mamoswine",
+          "Glimmora"
+        ],
+        "digest": "91cfe21b198818b935fe19abe5198c39a084497ccbe3985c67414db98c12a38b",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move moonblast 1, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          14,
+          25
+        ],
+        "active": [
+          "Whimsicott",
+          "Ceruledge",
+          "Mamoswine",
+          "Glimmora"
+        ],
+        "digest": "91cfe21b198818b935fe19abe5198c39a084497ccbe3985c67414db98c12a38b",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move tailwind, move bitterblade 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB361",
+      "index": 8,
+      "lineup": "4625",
+      "op": "champion-heuristic",
+      "opp_lineup": "4235",
+      "own": "MB539",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970297
+    },
+    {
+      "after": {
+        "action": [
+          19,
+          24
+        ],
+        "active": [
+          "Pelipper",
+          "Venusaur",
+          "Garchomp",
+          "Kingambit"
+        ],
+        "digest": "683a82c07777a8791cd893caa49002319c895447553924e4efce2a31ecd763e8",
+        "fallen": [
+          0,
+          2
+        ],
+        "order": "move protect, move protect",
+        "step": 2,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          19,
+          21
+        ],
+        "active": [
+          "Pelipper",
+          "Venusaur",
+          "Garchomp",
+          "Kingambit"
+        ],
+        "digest": "683a82c07777a8791cd893caa49002319c895447553924e4efce2a31ecd763e8",
+        "fallen": [
+          0,
+          2
+        ],
+        "order": "move protect, move earthpower 2",
+        "step": 2,
+        "turn": 3
+      },
+      "direction": 0,
+      "foe": "MB108",
+      "index": 10,
+      "lineup": "4356",
+      "op": "champion-heuristic",
+      "opp_lineup": "1536",
+      "own": "MB444",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "sim": 1880970370
+    },
+    {
+      "after": {
+        "action": [
+          10,
+          1
+        ],
+        "active": [
+          "Grimmsnarl",
+          "Venusaur",
+          "Incineroar",
+          "Gengar"
+        ],
+        "digest": "0ff07f8149f817cf39bf9a462dcbebbf854e133646ab1641eed0e025cbdf2295",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move partingshot 1, switch Staraptor",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          11,
+          21
+        ],
+        "active": [
+          "Grimmsnarl",
+          "Venusaur",
+          "Incineroar",
+          "Gengar"
+        ],
+        "digest": "0ff07f8149f817cf39bf9a462dcbebbf854e133646ab1641eed0e025cbdf2295",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move partingshot 2, move earthpower 2",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB457",
+      "index": 16,
+      "lineup": "2314",
+      "op": "released-bc",
+      "opp_lineup": "2145",
+      "own": "MB241",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 3,
+      "sim": 1880970592
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          4
+        ],
+        "active": [
+          "Incineroar",
+          "Gengar",
+          "Staraptor",
+          "Grimmsnarl"
+        ],
+        "digest": "37332417fa43c2e5306f942c7349e56947d42f0c3f6ae6530c32caa93e3b1be6",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move protect, switch Politoed",
+        "step": 3,
+        "turn": 4
+      },
+      "before": {
+        "action": [
+          16,
+          11
+        ],
+        "active": [
+          "Incineroar",
+          "Gengar",
+          "Staraptor",
+          "Grimmsnarl"
+        ],
+        "digest": "37332417fa43c2e5306f942c7349e56947d42f0c3f6ae6530c32caa93e3b1be6",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move partingshot 2, move sludgebomb 2",
+        "step": 3,
+        "turn": 4
+      },
+      "direction": 1,
+      "foe": "MB241",
+      "index": 16,
+      "lineup": "2145",
+      "op": "released-bc",
+      "opp_lineup": "3214",
+      "own": "MB457",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 3,
+      "sim": 1880970593
+    },
+    {
+      "after": {
+        "action": [
+          19,
+          1
+        ],
+        "active": [
+          "Pelipper",
+          "Sneasler",
+          "Incineroar",
+          "Politoed"
+        ],
+        "digest": "9cc08f33ab09cc217d35b14c65a7482cbd36f490c0c68c939986942f45f7e90b",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move tailwind, switch Archaludon",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          1,
+          10
+        ],
+        "active": [
+          "Pelipper",
+          "Sneasler",
+          "Incineroar",
+          "Politoed"
+        ],
+        "digest": "9cc08f33ab09cc217d35b14c65a7482cbd36f490c0c68c939986942f45f7e90b",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Archaludon, move fakeout 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB457",
+      "index": 25,
+      "lineup": "5214",
+      "op": "champion-heuristic",
+      "opp_lineup": "2413",
+      "own": "MB560",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 3,
+      "sim": 1880970925
+    },
+    {
+      "after": {
+        "action": [
+          4,
+          15
+        ],
+        "active": [
+          "Incineroar",
+          "Garchomp",
+          "Delphox",
+          "Sneasler"
+        ],
+        "digest": "f04cf4e15e72b1a8e96ff5341c75675ddbe3e03b5e8b465a2cfef90f9fc0488d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Farigiraf, move stompingtantrum 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          20,
+          19
+        ],
+        "active": [
+          "Incineroar",
+          "Garchomp",
+          "Delphox",
+          "Sneasler"
+        ],
+        "digest": "f04cf4e15e72b1a8e96ff5341c75675ddbe3e03b5e8b465a2cfef90f9fc0488d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move fakeout 1, move rockslide",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB362",
+      "index": 26,
+      "lineup": "2534",
+      "op": "champion-heuristic",
+      "opp_lineup": "2435",
+      "own": "MB187",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "sim": 1880970962
+    },
+    {
+      "after": {
+        "action": [
+          5,
+          20
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Farigiraf",
+          "Garchomp"
+        ],
+        "digest": "061408c9e50364ffe5977710e33b5bc2f182a9fa4a39b28def96464624e4c751",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Sinistcha, move throatchop 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          15,
+          15
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Farigiraf",
+          "Garchomp"
+        ],
+        "digest": "061408c9e50364ffe5977710e33b5bc2f182a9fa4a39b28def96464624e4c751",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move closecombat 1, move flareblitz 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB187",
+      "index": 26,
+      "lineup": "4315",
+      "op": "champion-heuristic",
+      "opp_lineup": "4536",
+      "own": "MB362",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 3,
+      "sim": 1880970963
+    },
+    {
+      "after": {
+        "action": [
+          14,
+          10
+        ],
+        "active": [
+          "Archaludon",
+          "Sableye",
+          "Sneasler",
+          "Dragonite"
+        ],
+        "digest": "defe9964204f1061fbe93000df9cb5fc094df40135e1345953d3f9facef11608",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move swagger 1",
+        "step": 2,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          26,
+          11
+        ],
+        "active": [
+          "Archaludon",
+          "Sableye",
+          "Sneasler",
+          "Dragonite"
+        ],
+        "digest": "defe9964204f1061fbe93000df9cb5fc094df40135e1345953d3f9facef11608",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move dragonpulse 2, move swagger 2",
+        "step": 2,
+        "turn": 3
+      },
+      "direction": 0,
+      "foe": "MB352",
+      "index": 33,
+      "lineup": "4326",
+      "op": "released-bc",
+      "opp_lineup": "2634",
+      "own": "MB172",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971221
+    },
+    {
+      "after": {
+        "action": [
+          19,
+          21
+        ],
+        "active": [
+          "Toxapex",
+          "Dragonite",
+          "Sableye",
+          "Pelipper"
+        ],
+        "digest": "cfba05763453c2a00d4b745e1bf91cc60fa6cf7bb73ec532516800070030b8ec",
+        "fallen": [
+          1,
+          0
+        ],
+        "order": "move protect, move thunderbolt 2",
+        "step": 3,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          10,
+          41
+        ],
+        "active": [
+          "Toxapex",
+          "Dragonite",
+          "Sableye",
+          "Pelipper"
+        ],
+        "digest": "cfba05763453c2a00d4b745e1bf91cc60fa6cf7bb73ec532516800070030b8ec",
+        "fallen": [
+          1,
+          0
+        ],
+        "order": "move toxic 1, move thunderbolt mega 2",
+        "step": 3,
+        "turn": 3
+      },
+      "direction": 1,
+      "foe": "MB172",
+      "index": 33,
+      "lineup": "2456",
+      "op": "released-bc",
+      "opp_lineup": "4325",
+      "own": "MB352",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971222
+    },
+    {
+      "after": {
+        "action": [
+          19,
+          6
+        ],
+        "active": [
+          "Sinistcha",
+          "Kommo-o",
+          "Pelipper",
+          "Basculegion"
+        ],
+        "digest": "f3225615b5d4d7ce1805ab0c5615fa3eb9d8504a723f9da047c5b29fde084c2f",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move protect, switch Incineroar",
+        "step": 2,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          14,
+          14
+        ],
+        "active": [
+          "Sinistcha",
+          "Kommo-o",
+          "Pelipper",
+          "Basculegion"
+        ],
+        "digest": "f3225615b5d4d7ce1805ab0c5615fa3eb9d8504a723f9da047c5b29fde084c2f",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move ragepowder, move clangingscales",
+        "step": 2,
+        "turn": 3
+      },
+      "direction": 0,
+      "foe": "MB73",
+      "index": 34,
+      "lineup": "1546",
+      "op": "independent-ppo",
+      "opp_lineup": "2143",
+      "own": "MB318",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971258
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          25
+        ],
+        "active": [
+          "Pelipper",
+          "Basculegion",
+          "Kommo-o",
+          "Raichu"
+        ],
+        "digest": "8dd2b2511a83315a3518f175f5b3490d61b78ca0044fbf0322ecbdc94abe55d7",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move flipturn 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          10,
+          11
+        ],
+        "active": [
+          "Pelipper",
+          "Basculegion",
+          "Kommo-o",
+          "Raichu"
+        ],
+        "digest": "8dd2b2511a83315a3518f175f5b3490d61b78ca0044fbf0322ecbdc94abe55d7",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hurricane 1, move wavecrash 2",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB318",
+      "index": 34,
+      "lineup": "2314",
+      "op": "independent-ppo",
+      "opp_lineup": "5126",
+      "own": "MB73",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971259
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          11
+        ],
+        "active": [
+          "Excadrill",
+          "Maushold",
+          "Incineroar",
+          "Blastoise"
+        ],
+        "digest": "18dbedfac572d0ad22b4b6587b0a5f3b93ab4787d62204e97da610ce734c199a",
+        "fallen": [
+          1,
+          0
+        ],
+        "order": "move protect, move superfang 2",
+        "step": 2,
+        "turn": 2
+      },
+      "before": {
+        "action": [
+          14,
+          11
+        ],
+        "active": [
+          "Excadrill",
+          "Maushold",
+          "Incineroar",
+          "Blastoise"
+        ],
+        "digest": "18dbedfac572d0ad22b4b6587b0a5f3b93ab4787d62204e97da610ce734c199a",
+        "fallen": [
+          1,
+          0
+        ],
+        "order": "move earthquake, move superfang 2",
+        "step": 2,
+        "turn": 2
+      },
+      "direction": 1,
+      "foe": "MB314",
+      "index": 35,
+      "lineup": "6324",
+      "op": "independent-ppo",
+      "opp_lineup": "2435",
+      "own": "MB79",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971296
+    },
+    {
+      "after": {
+        "action": [
+          9,
+          10
+        ],
+        "active": [
+          "Torkoal",
+          "Kangaskhan",
+          "Sneasler",
+          "Incineroar"
+        ],
+        "digest": "2c615705f6550c400e96f12aab478c5c15dff214871acdeee7c6bea16af728c0",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move eruption, move doubleedge 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          9,
+          35
+        ],
+        "active": [
+          "Torkoal",
+          "Kangaskhan",
+          "Sneasler",
+          "Incineroar"
+        ],
+        "digest": "2c615705f6550c400e96f12aab478c5c15dff214871acdeee7c6bea16af728c0",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move eruption, move fakeout mega 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB10",
+      "index": 37,
+      "lineup": "4235",
+      "op": "round2-reference",
+      "opp_lineup": "2314",
+      "own": "MB128",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971369
+    },
+    {
+      "after": {
+        "action": [
+          20,
+          24
+        ],
+        "active": [
+          "Basculegion",
+          "Staraptor",
+          "Farigiraf",
+          "Vileplume"
+        ],
+        "digest": "e4d1a82ed4ad0a40fb12c207a3c592e096c41098b5f6c5cbce27a0cadb9d4a84",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move aquajet 1, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          11,
+          36
+        ],
+        "active": [
+          "Basculegion",
+          "Staraptor",
+          "Farigiraf",
+          "Vileplume"
+        ],
+        "digest": "e4d1a82ed4ad0a40fb12c207a3c592e096c41098b5f6c5cbce27a0cadb9d4a84",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move wavecrash 2, move closecombat mega 2",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB128",
+      "index": 38,
+      "lineup": "5146",
+      "op": "champion-heuristic",
+      "opp_lineup": "3125",
+      "own": "MB4",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971407
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          19
+        ],
+        "active": [
+          "Venusaur",
+          "Charizard",
+          "Basculegion",
+          "Pelipper"
+        ],
+        "digest": "2b4ebc8ca8c0ed96884baf2eab78bd1eebade1c44032d99ae22768720c69e48f",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          16,
+          39
+        ],
+        "active": [
+          "Venusaur",
+          "Charizard",
+          "Basculegion",
+          "Pelipper"
+        ],
+        "digest": "2b4ebc8ca8c0ed96884baf2eab78bd1eebade1c44032d99ae22768720c69e48f",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move solarbeam 2, move protect mega",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB73",
+      "index": 39,
+      "lineup": "2436",
+      "op": "champion-heuristic",
+      "opp_lineup": "3214",
+      "own": "MB486",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971444
+    },
+    {
+      "after": {
+        "action": [
+          2,
+          11
+        ],
+        "active": [
+          "Blaziken",
+          "Basculegion",
+          "Gengar",
+          "Incineroar"
+        ],
+        "digest": "cc6237b608902bed75d52875362686fbc1e78ae680ec13abb51a18125e421b29",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Kingambit, move wavecrash 2",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          36,
+          26
+        ],
+        "active": [
+          "Blaziken",
+          "Basculegion",
+          "Gengar",
+          "Incineroar"
+        ],
+        "digest": "cc6237b608902bed75d52875362686fbc1e78ae680ec13abb51a18125e421b29",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move closecombat mega 2, move flipturn 2",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB306",
+      "index": 40,
+      "lineup": "4526",
+      "op": "champion-heuristic",
+      "opp_lineup": "1426",
+      "own": "MB244",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971481
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          14
+        ],
+        "active": [
+          "Excadrill",
+          "Maushold",
+          "Incineroar",
+          "Swampert"
+        ],
+        "digest": "71d0a886c9b1351ded1c40e4a9860b3766e801e8f19e3bf38441262c65c8d7ab",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move followme",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          14,
+          1
+        ],
+        "active": [
+          "Excadrill",
+          "Maushold",
+          "Incineroar",
+          "Swampert"
+        ],
+        "digest": "71d0a886c9b1351ded1c40e4a9860b3766e801e8f19e3bf38441262c65c8d7ab",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move earthquake, switch Staraptor",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB245",
+      "index": 41,
+      "lineup": "4315",
+      "op": "champion-heuristic",
+      "opp_lineup": "4235",
+      "own": "MB79",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971518
+    },
+    {
+      "after": {
+        "action": [
+          9,
+          3
+        ],
+        "active": [
+          "Sylveon",
+          "Aerodactyl",
+          "Gengar",
+          "Snorlax"
+        ],
+        "digest": "9d883ca950044765fb87edc7c0d13b97a17394188c449972b7def3bd2007dc17",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hypervoice, switch Torkoal",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          9,
+          29
+        ],
+        "active": [
+          "Sylveon",
+          "Aerodactyl",
+          "Gengar",
+          "Snorlax"
+        ],
+        "digest": "9d883ca950044765fb87edc7c0d13b97a17394188c449972b7def3bd2007dc17",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hypervoice, move rockslide mega",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB306",
+      "index": 43,
+      "lineup": "6213",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1324",
+      "own": "MB427",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971592
+    },
+    {
+      "after": {
+        "action": [
+          6,
+          10
+        ],
+        "active": [
+          "Farigiraf",
+          "Ninetales",
+          "Mawile",
+          "Vivillon"
+        ],
+        "digest": "d38b4c8be7bda9608d20dff209bfaea5353ad401c3972e1200a180ad5f327a90",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Floette, move overheat 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          10,
+          14
+        ],
+        "active": [
+          "Farigiraf",
+          "Ninetales",
+          "Mawile",
+          "Vivillon"
+        ],
+        "digest": "d38b4c8be7bda9608d20dff209bfaea5353ad401c3972e1200a180ad5f327a90",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move thunderbolt 1, move heatwave",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB428",
+      "index": 44,
+      "lineup": "4356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3624",
+      "own": "MB129",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971629
+    },
+    {
+      "after": {
+        "action": [
+          26,
+          24
+        ],
+        "active": [
+          "Incineroar",
+          "Dragalge",
+          "Milotic",
+          "Dragonite"
+        ],
+        "digest": "13cf0a08a7494c3433721f0b3c1bd875cde13ae1177ca9e95a81ce6e002d9939",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "move fakeout 2, move protect",
+        "step": 5,
+        "turn": 4
+      },
+      "before": {
+        "action": [
+          25,
+          4
+        ],
+        "active": [
+          "Incineroar",
+          "Dragalge",
+          "Milotic",
+          "Dragonite"
+        ],
+        "digest": "13cf0a08a7494c3433721f0b3c1bd875cde13ae1177ca9e95a81ce6e002d9939",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "move fakeout 1, switch Sinistcha",
+        "step": 5,
+        "turn": 4
+      },
+      "direction": 1,
+      "foe": "MB29",
+      "index": 45,
+      "lineup": "3142",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5314",
+      "own": "MB36",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971666
+    },
+    {
+      "after": {
+        "action": [
+          11,
+          24
+        ],
+        "active": [
+          "Basculegion",
+          "Pelipper",
+          "Farigiraf",
+          "Pyroar"
+        ],
+        "digest": "495b4f06904912b47d65a59e882d9c87041a54fa5e046c9a50ad540aaf2d5946",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move wavecrash 2, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          10,
+          21
+        ],
+        "active": [
+          "Basculegion",
+          "Pelipper",
+          "Farigiraf",
+          "Pyroar"
+        ],
+        "digest": "495b4f06904912b47d65a59e882d9c87041a54fa5e046c9a50ad540aaf2d5946",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move wavecrash 1, move weatherball 2",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB129",
+      "index": 47,
+      "lineup": "3214",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4136",
+      "own": "MB73",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "sim": 1880971739
+    },
+    {
+      "after": {
+        "action": [
+          10,
+          24
+        ],
+        "active": [
+          "Farigiraf",
+          "Basculegion",
+          "Swampert",
+          "Archaludon"
+        ],
+        "digest": "247ccb9c7eb0c409e1bb661193f69cf3c2ceb92c51131790a0fce711abaf9415",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move thunderbolt 1, move protect",
+        "step": 1,
+        "turn": 2
+      },
+      "before": {
+        "action": [
+          15,
+          10
+        ],
+        "active": [
+          "Farigiraf",
+          "Basculegion",
+          "Swampert",
+          "Archaludon"
+        ],
+        "digest": "247ccb9c7eb0c409e1bb661193f69cf3c2ceb92c51131790a0fce711abaf9415",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move twinbeam 1, move wavecrash 1",
+        "step": 1,
+        "turn": 2
+      },
+      "direction": 1,
+      "foe": "MB73",
+      "index": 47,
+      "lineup": "4356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2314",
+      "own": "MB129",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 4,
+      "sim": 1880971740
+    },
+    {
+      "after": {
+        "action": [
+          2,
+          24
+        ],
+        "active": [
+          "Farigiraf",
+          "Basculegion",
+          "Rotom",
+          "Incineroar"
+        ],
+        "digest": "155b0af88a927243c1528152edd9026eaae45aa978305d89553ea6289fccc5bb",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "switch Incineroar, move protect",
+        "step": 4,
+        "turn": 4
+      },
+      "before": {
+        "action": [
+          24,
+          2
+        ],
+        "active": [
+          "Farigiraf",
+          "Basculegion",
+          "Rotom",
+          "Incineroar"
+        ],
+        "digest": "155b0af88a927243c1528152edd9026eaae45aa978305d89553ea6289fccc5bb",
+        "fallen": [
+          1,
+          1
+        ],
+        "order": "move trickroom, switch Incineroar",
+        "step": 4,
+        "turn": 4
+      },
+      "direction": 1,
+      "foe": "MB10",
+      "index": 49,
+      "lineup": "2346",
+      "op": "released-bc",
+      "opp_lineup": "2135",
+      "own": "MB187",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880971814
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          14
+        ],
+        "active": [
+          "Raichu",
+          "Sinistcha",
+          "Gholdengo",
+          "Blaziken"
+        ],
+        "digest": "65d61b4331eb01fa328656f68a4c6e933aebd16306fdd8f006b6a139d214eb23",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          30,
+          14
+        ],
+        "active": [
+          "Raichu",
+          "Sinistcha",
+          "Gholdengo",
+          "Blaziken"
+        ],
+        "digest": "65d61b4331eb01fa328656f68a4c6e933aebd16306fdd8f006b6a139d214eb23",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move fakeout mega 1, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB190",
+      "index": 51,
+      "lineup": "2615",
+      "op": "independent-ppo",
+      "opp_lineup": "4156",
+      "own": "MB556",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880971887
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          11
+        ],
+        "active": [
+          "Overqwil",
+          "Malamar",
+          "Glimmora",
+          "Delphox"
+        ],
+        "digest": "f26b22dfacd2444b97cb6209614f768b437a9c980e0bcd9d367ce5bedf9f7500",
+        "fallen": [
+          2,
+          2
+        ],
+        "order": "move swordsdance, move superpower 2",
+        "step": 8,
+        "turn": 7
+      },
+      "before": {
+        "action": [
+          21,
+          10
+        ],
+        "active": [
+          "Overqwil",
+          "Malamar",
+          "Glimmora",
+          "Delphox"
+        ],
+        "digest": "f26b22dfacd2444b97cb6209614f768b437a9c980e0bcd9d367ce5bedf9f7500",
+        "fallen": [
+          2,
+          2
+        ],
+        "order": "move throatchop 2, move superpower 1",
+        "step": 8,
+        "turn": 7
+      },
+      "direction": 0,
+      "foe": "MB215",
+      "index": 55,
+      "lineup": "3126",
+      "op": "champion-heuristic",
+      "opp_lineup": "6312",
+      "own": "MB463",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972035
+    },
+    {
+      "after": {
+        "action": [
+          4,
+          34
+        ],
+        "active": [
+          "Sneasler",
+          "Floette",
+          "Incineroar",
+          "Garchomp"
+        ],
+        "digest": "1d68bae0a6b8d2ef6bb06c34e3e443f3b1db1ac3b7d89f5b73a5af6aff64846d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Sinistcha, move calmmind mega",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          20,
+          39
+        ],
+        "active": [
+          "Sneasler",
+          "Floette",
+          "Incineroar",
+          "Garchomp"
+        ],
+        "digest": "1d68bae0a6b8d2ef6bb06c34e3e443f3b1db1ac3b7d89f5b73a5af6aff64846d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move fakeout 1, move dazzlinggleam mega",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB108",
+      "index": 57,
+      "lineup": "2134",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": "MB10",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972109
+    },
+    {
+      "after": {
+        "action": [
+          14,
+          19
+        ],
+        "active": [
+          "Whimsicott",
+          "Ceruledge",
+          "Whimsicott",
+          "Glimmora"
+        ],
+        "digest": "bd2a3c76f4052fa251a00314c5f60a0b5613a3c73ccce5f76050ea07756f297a",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move tailwind, move bulkup",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          11,
+          25
+        ],
+        "active": [
+          "Whimsicott",
+          "Ceruledge",
+          "Whimsicott",
+          "Glimmora"
+        ],
+        "digest": "bd2a3c76f4052fa251a00314c5f60a0b5613a3c73ccce5f76050ea07756f297a",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move moonblast 2, move bitterblade 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB215",
+      "index": 59,
+      "lineup": "4613",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4236",
+      "own": "MB539",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972184
+    },
+    {
+      "after": {
+        "action": [
+          15,
+          9
+        ],
+        "active": [
+          "Incineroar",
+          "Gengar",
+          "Excadrill",
+          "Tyranitar"
+        ],
+        "digest": "095168b165f4fff9740d193a8e45adda66291d632ec1da008c6dcef9c70172cc",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move fakeout 1, move protect",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          16,
+          29
+        ],
+        "active": [
+          "Incineroar",
+          "Gengar",
+          "Excadrill",
+          "Tyranitar"
+        ],
+        "digest": "095168b165f4fff9740d193a8e45adda66291d632ec1da008c6dcef9c70172cc",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move fakeout 2, move protect mega",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB79",
+      "index": 60,
+      "lineup": "4126",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4523",
+      "own": "MB306",
+      "result": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seed": 5,
+      "sim": 1880972220
+    },
+    {
+      "after": {
+        "action": [
+          6,
+          2
+        ],
+        "active": [
+          "Excadrill",
+          "Tyranitar",
+          "Scrafty",
+          "Dragonite"
+        ],
+        "digest": "ab3ef7c479d3c94083ff87ab55b70b9058e4dce1b59b3f426800549fddbcc821",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Sinistcha, switch Delphox",
+        "step": 2,
+        "turn": 3
+      },
+      "before": {
+        "action": [
+          10,
+          6
+        ],
+        "active": [
+          "Excadrill",
+          "Tyranitar",
+          "Scrafty",
+          "Dragonite"
+        ],
+        "digest": "ab3ef7c479d3c94083ff87ab55b70b9058e4dce1b59b3f426800549fddbcc821",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move highhorsepower 1, switch Sinistcha",
+        "step": 2,
+        "turn": 3
+      },
+      "direction": 1,
+      "foe": "MB306",
+      "index": 60,
+      "lineup": "4526",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1426",
+      "own": "MB79",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972221
+    },
+    {
+      "after": {
+        "action": [
+          21,
+          25
+        ],
+        "active": [
+          "Sylveon",
+          "Venusaur",
+          "Excadrill",
+          "Maushold"
+        ],
+        "digest": "8077ae87f2119ef38716c57d8b3cb419b1de82fb27b0514efe3179cec98b66a4",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hyperbeam 2, move sleeppowder 1",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          9,
+          20
+        ],
+        "active": [
+          "Sylveon",
+          "Venusaur",
+          "Excadrill",
+          "Maushold"
+        ],
+        "digest": "8077ae87f2119ef38716c57d8b3cb419b1de82fb27b0514efe3179cec98b66a4",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move hypervoice, move earthpower 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB79",
+      "index": 61,
+      "lineup": "6412",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": "MB427",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "sim": 1880972258
+    },
+    {
+      "after": {
+        "action": [
+          6,
+          21
+        ],
+        "active": [
+          "Mawile",
+          "Basculegion",
+          "Sinistcha",
+          "Sneasler"
+        ],
+        "digest": "5aeda3f4c24d6ea5fdb14e679a5af974ef6f48989b96dbdfdde096f610293004",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Farigiraf, move shadowball 2",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          36,
+          20
+        ],
+        "active": [
+          "Mawile",
+          "Basculegion",
+          "Sinistcha",
+          "Sneasler"
+        ],
+        "digest": "5aeda3f4c24d6ea5fdb14e679a5af974ef6f48989b96dbdfdde096f610293004",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move playrough mega 2, move shadowball 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB10",
+      "index": 62,
+      "lineup": "2356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4215",
+      "own": "MB438",
+      "result": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972294
+    },
+    {
+      "after": {
+        "action": [
+          24,
+          3
+        ],
+        "active": [
+          "Maushold",
+          "Incineroar",
+          "Grimmsnarl",
+          "Maushold"
+        ],
+        "digest": "7768ead7adfe7f9b07f6093d2af0ab47f53babc1230a9701831624a43b92de3c",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, switch Mawile",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          10,
+          25
+        ],
+        "active": [
+          "Maushold",
+          "Incineroar",
+          "Grimmsnarl",
+          "Maushold"
+        ],
+        "digest": "7768ead7adfe7f9b07f6093d2af0ab47f53babc1230a9701831624a43b92de3c",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move populationbomb 1, move fakeout 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 0,
+      "foe": "MB226",
+      "index": 63,
+      "lineup": "2643",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3415",
+      "own": "MB440",
+      "result": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seed": 5,
+      "sim": 1880972331
+    },
+    {
+      "after": {
+        "action": [
+          5,
+          1
+        ],
+        "active": [
+          "Grimmsnarl",
+          "Maushold",
+          "Incineroar",
+          "Mawile"
+        ],
+        "digest": "90026482e96767694bc3da106cd17d01f793e0eb9eed77838057e67c42e315e3",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Annihilape, switch Metagross",
+        "step": 0,
+        "turn": 1
+      },
+      "before": {
+        "action": [
+          19,
+          10
+        ],
+        "active": [
+          "Grimmsnarl",
+          "Maushold",
+          "Incineroar",
+          "Mawile"
+        ],
+        "digest": "90026482e96767694bc3da106cd17d01f793e0eb9eed77838057e67c42e315e3",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move reflect, move populationbomb 1",
+        "step": 0,
+        "turn": 1
+      },
+      "direction": 1,
+      "foe": "MB440",
+      "index": 63,
+      "lineup": "3415",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6324",
+      "own": "MB226",
+      "result": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seed": 5,
+      "sim": 1880972332
+    }
+  ],
+  "groups": {
+    "improved": {
+      "first_reproduced": 6,
+      "games": 8
+    },
+    "worsened": {
+      "first_reproduced": 16,
+      "games": 31
+    }
+  }
+}

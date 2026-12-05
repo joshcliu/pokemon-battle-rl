@@ -1,0 +1,386 @@
+{
+  "split": "validation rosters, only from boards selected by an archived reversal",
+  "counts": {
+    "refined_validation_boards": 34,
+    "replicated_slot_reversals": 12,
+    "also_repeated_in_both_fresh_halves": 3,
+    "parent_correct": 0,
+    "tacticalterminal_correct": 1,
+    "tacticaleffects_correct": 0
+  },
+  "selection": "both fresh halves repeat the reversal, then largest minimum effect across archived draws and both fresh halves",
+  "strongest": [
+    {
+      "own": "MB444",
+      "foe": "MB226",
+      "seat": "p2",
+      "sim": 1595024056,
+      "seed": 5,
+      "op": "round2-reference",
+      "source": "context",
+      "index": 56,
+      "request": 7,
+      "turn": 7,
+      "slot": "right",
+      "initial_orders": [
+        "move protect, move flareblitz 2",
+        "move sludgebomb 1, move flareblitz 2",
+        "move protect, move throatchop 2",
+        "move sludgebomb 1, move throatchop 2"
+      ],
+      "columns": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "valid_draws": [
+        12,
+        24,
+        12,
+        12
+      ],
+      "archived_win_score": [
+        0.25,
+        0.0,
+        0.1666666716337204,
+        0.0833333358168602
+      ],
+      "independent_win_score": [
+        0.25,
+        0.0,
+        0.1666666716337204,
+        0.125
+      ],
+      "heldout_by_half": [
+        [
+          0.25,
+          0.0,
+          0.1666666716337204,
+          0.0833333358168602
+        ],
+        [
+          0.25,
+          0.0,
+          0.1666666716337204,
+          0.1666666716337204
+        ]
+      ],
+      "conditional_gain": [
+        [
+          -0.0833333283662796,
+          0.0833333358168602
+        ],
+        [
+          -0.0833333283662796,
+          0.125
+        ],
+        [
+          -0.0833333283662796,
+          0.0833333358168602
+        ],
+        [
+          -0.0833333283662796,
+          0.1666666716337204
+        ]
+      ],
+      "correct_rankings": {
+        "parent": false,
+        "tacticalterminal": false,
+        "tacticaleffects": false
+      },
+      "both_halves": true,
+      "support": 0.0833333283662796,
+      "full_policy_terminal": null,
+      "board": {
+        "own": [
+          {
+            "name": "Venusaur",
+            "hp": 0.17834394904458598
+          },
+          {
+            "name": "Incineroar",
+            "hp": 0.6567164179104478
+          }
+        ],
+        "opponent": [
+          {
+            "name": "Grimmsnarl",
+            "hp": 0.92
+          },
+          {
+            "name": "Maushold",
+            "hp": 1.0
+          }
+        ],
+        "lineup": "5326",
+        "opposing_lineup": "2346"
+      }
+    },
+    {
+      "own": "MB190",
+      "foe": "MB29",
+      "seat": "p2",
+      "sim": 1595024696,
+      "seed": 5,
+      "op": "champion-heuristic",
+      "source": "context",
+      "index": 696,
+      "request": 4,
+      "turn": 4,
+      "slot": "left",
+      "initial_orders": [
+        "move lastrespects 1, move suckerpunch 1",
+        "move wavecrash 2, move suckerpunch 1",
+        "move lastrespects 1, move suckerpunch 2",
+        "move wavecrash 2, move suckerpunch 2"
+      ],
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "valid_draws": [
+        12,
+        24,
+        12,
+        12
+      ],
+      "archived_win_score": [
+        0.5833333134651184,
+        0.1666666716337204,
+        0.0833333358168602,
+        0.1666666716337204
+      ],
+      "independent_win_score": [
+        0.3333333432674408,
+        0.0416666679084301,
+        0.0833333358168602,
+        0.2083333283662796
+      ],
+      "heldout_by_half": [
+        [
+          0.3333333432674408,
+          0.0833333358168602,
+          0.1666666716337204,
+          0.25
+        ],
+        [
+          0.3333333432674408,
+          0.0,
+          0.0,
+          0.1666666716337204
+        ]
+      ],
+      "conditional_gain": [
+        [
+          -0.4166666269302368,
+          0.0833333358168602
+        ],
+        [
+          -0.2916666865348816,
+          0.1249999925494194
+        ],
+        [
+          -0.25,
+          0.0833333283662796
+        ],
+        [
+          -0.3333333432674408,
+          0.1666666716337204
+        ]
+      ],
+      "correct_rankings": {
+        "parent": false,
+        "tacticalterminal": false,
+        "tacticaleffects": false
+      },
+      "both_halves": true,
+      "support": 0.0833333283662796,
+      "full_policy_terminal": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "board": {
+        "own": [
+          {
+            "name": "Basculegion",
+            "hp": 1.0
+          },
+          {
+            "name": "Kingambit",
+            "hp": 1.0
+          }
+        ],
+        "opponent": [
+          {
+            "name": "Politoed",
+            "hp": 0.01
+          },
+          {
+            "name": "Gyarados",
+            "hp": 0.7
+          }
+        ],
+        "lineup": "2536",
+        "opposing_lineup": "6214"
+      }
+    },
+    {
+      "own": "MB314",
+      "foe": "MB361",
+      "seat": "p2",
+      "sim": 1595024160,
+      "seed": 2,
+      "op": "champion-bc-reply",
+      "source": "context",
+      "index": 160,
+      "request": 1,
+      "turn": 2,
+      "slot": "right",
+      "initial_orders": [
+        "move waterpulse 2, move flareblitz 1",
+        "move aurasphere 1, move flareblitz 1",
+        "move waterpulse 2, switch Sylveon",
+        "move aurasphere 1, switch Sylveon"
+      ],
+      "columns": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "valid_draws": [
+        12,
+        24,
+        12,
+        12
+      ],
+      "archived_win_score": [
+        0.5833333134651184,
+        0.25,
+        0.4166666567325592,
+        0.3333333432674408
+      ],
+      "independent_win_score": [
+        0.75,
+        0.2916666567325592,
+        0.5,
+        0.4166666567325592
+      ],
+      "heldout_by_half": [
+        [
+          0.6666666865348816,
+          0.25,
+          0.3333333432674408,
+          0.4166666567325592
+        ],
+        [
+          0.8333333134651184,
+          0.3333333432674408,
+          0.6666666865348816,
+          0.4166666567325592
+        ]
+      ],
+      "conditional_gain": [
+        [
+          -0.1666666567325592,
+          0.0833333432674408
+        ],
+        [
+          -0.25,
+          0.125
+        ],
+        [
+          -0.3333333432674408,
+          0.1666666567325592
+        ],
+        [
+          -0.16666662693023682,
+          0.08333331346511841
+        ]
+      ],
+      "correct_rankings": {
+        "parent": false,
+        "tacticalterminal": true,
+        "tacticaleffects": false
+      },
+      "both_halves": true,
+      "support": 0.08333331346511841,
+      "full_policy_terminal": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "board": {
+        "own": [
+          {
+            "name": "Blastoise",
+            "hp": 1.0
+          },
+          {
+            "name": "Incineroar",
+            "hp": 1.0
+          }
+        ],
+        "opponent": [
+          {
+            "name": "Kingambit",
+            "hp": 1.0
+          },
+          {
+            "name": "Mamoswine",
+            "hp": 1.0
+          }
+        ],
+        "lineup": "4253",
+        "opposing_lineup": "3426"
+      }
+    }
+  ],
+  "learned": []
+}

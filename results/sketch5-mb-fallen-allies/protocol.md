@@ -1,0 +1,8 @@
+# Carry public knockout counts into PPO-guided search
+
+Native Showdown increments a side's totalFainted counter on each knockout. Last Respects reads this counter when resolving damage. The deployed search reconstructs the surviving four but leaves totalFainted at the new-battle default. Its damage heuristic also rates Last Respects at 50 base power. Regulation M-B tournament rosters in the study contain no Revival Blessing, so prior knockouts equal four minus the number of surviving selected Pokémon. This statistic is visible to both players.
+
+Cross two interventions with the 67.92% PPO selector and all learned weights frozen. For the first, initialize the native knockout counter in each reconstructed side of every simulated world. For the second, use the public knockout count to compute Last Respects power while ranking root joint orders and heuristic continuations. Ranking alone uses the living count and is independent of whether native state restoration is enabled. Both changes apply symmetrically to the two sides of the candidate's hypothetical world. The actual league opponents retain their original executables.
+
+Validate both helpers directly against the installed Showdown callback at zero, one and two prior knockouts; verify a no-knockout forecast is byte-identical across all arms. Lock 128 new full games from native preview on unused reciprocal team pairings. Test the four versions on the same four model seeds, candidates budget, eight worlds and three-turn depth. Report paired changes, the interaction and the incidence of the move in the actually fielded teams. The best alternative must gain one percentage point over the original for a 640-game screen, and 70% must hold there and on 1,280 independent games.
+

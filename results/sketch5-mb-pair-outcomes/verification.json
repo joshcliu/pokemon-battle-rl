@@ -1,0 +1,54 @@
+{
+  "stages": {
+    "branches": 0,
+    "training": 0,
+    "eval": 0,
+    "diagnostics": 0,
+    "interactions": 0,
+    "interaction_scores": 0,
+    "learning": 0
+  },
+  "checkpoints": {
+    "rate-2": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/rate-2/update-8.pt",
+      "sha256": "a943ec47f496821f6e589956e5c080af1a989ad592b4c1937a9b09bb45bfc4f9"
+    },
+    "rate-3": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/rate-3/update-8.pt",
+      "sha256": "83458d53c75209ace4778b21a715dd70baa743dba9a6c675f11ef5f68da4cd12"
+    },
+    "rate-4": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/rate-4/update-8.pt",
+      "sha256": "59165beef9c5e349ef5b710ad4f9651369edb0323f6f96a5b5e0b45e6fbea445"
+    },
+    "rate-5": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/rate-5/update-8.pt",
+      "sha256": "004ecdccb905aedd41faa94234a497f722e4b1b9a026fcdfae70088cc39cd63e"
+    },
+    "paired-2": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/paired-2/update-8.pt",
+      "sha256": "cbeb519eb039e6be66bd4db5cd154ded8a897bf147ffd5aefe3896790706076a"
+    },
+    "paired-3": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/paired-3/update-8.pt",
+      "sha256": "da5f349071ef6c17be0ccf226d5c3a64ec6883825d89f96de4aa4d50d90d6e6d"
+    },
+    "paired-4": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/paired-4/update-8.pt",
+      "sha256": "bcf356356f29311c2cb07d35c85dcb044019ac2b7ae59b6f5f2dc833d91c5193"
+    },
+    "paired-5": {
+      "path": "runs/sketch5-mb-pair-outcomes/models/paired-5/update-8.pt",
+      "sha256": "2728a3e043193b9a28e747e02ff42839887c8de1b12fd2ee1469553e3a6b9036"
+    }
+  },
+  "new_league_games": 2560,
+  "scripts": {
+    "mb_pair_outcome_data.py": "990959aa31a053b55707763eeb84d70d62c6d8ec7272f0c848906945778a6f2e",
+    "train_mb_pair_outcomes.py": "d8fd0b94eb383077227d8d821f8faf1fa36294f11b3e76b7a480c236b0fe1686",
+    "eval_mb_pair_outcomes.py": "b66fd85d1089604f9df76f7ace69476b50bdf5b47854df91cff52341db03d940",
+    "report_mb_pair_outcomes.py": "699ba41de5f8ab0605660c6a3d226bac6d8e459e6513bd17009480ecd253f2c6",
+    "probe_mb_pair_interactions.py": "99d1c9f3d59635c78b3999fe076bcbad0d1d93e193aaf3c0b45c418ae9e33d8d",
+    "learning_mb_pair_outcomes.py": "058acb0a6b7fc4cccfdc9876a8c18e4e35a35409a930c027864ad08b94aeacef"
+  }
+}

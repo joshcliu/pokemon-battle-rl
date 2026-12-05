@@ -1,0 +1,37 @@
+{
+  "fixtures": [
+    {
+      "own": "MB51",
+      "foe": "MB427",
+      "sim": 1761000000,
+      "side": "p1",
+      "op": "released-bc",
+      "searches": 3
+    },
+    {
+      "own": "MB441",
+      "foe": "MB548",
+      "sim": 1761000032,
+      "side": "p2",
+      "op": "independent-ppo",
+      "searches": 3
+    },
+    {
+      "own": "MB362",
+      "foe": "MB97",
+      "sim": 1761000096,
+      "side": "p2",
+      "op": "champion-heuristic",
+      "searches": 3
+    },
+    {
+      "own": "MB334",
+      "foe": "MB56",
+      "sim": 1761000128,
+      "side": "p1",
+      "op": "champion-bc-reply",
+      "searches": 3
+    }
+  ],
+  "zero_update": "matches archived searched policy"
+}

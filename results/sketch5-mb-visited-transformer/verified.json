@@ -1,0 +1,303 @@
+{
+  "status": {
+    "smoke": 0,
+    "roots": 0,
+    "terminal": 0,
+    "fit": 0,
+    "score": 0
+  },
+  "checkpoint_seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "weights": {
+    "champion-bc-reply": 0.325,
+    "champion-heuristic": 0.325,
+    "independent-ppo": 0.11666666666666665,
+    "released-bc": 0.11666666666666665,
+    "round2-reference": 0.11666666666666665
+  },
+  "league": {
+    "sampledtransformer": {
+      "actor": {
+        "win_score": 0.41256510416666664,
+        "win_equivalents": {
+          "champion-bc-reply": 42.0,
+          "champion-heuristic": 39.0,
+          "independent-ppo": 75.0,
+          "released-bc": 92.0,
+          "round2-reference": 60.0
+        },
+        "paired_change": -0.027539062500000003,
+        "paired_95": [
+          -0.0658203125,
+          0.006774088541666383
+        ],
+        "seconds_per_decision": 0.021590581513009965,
+        "champion_wins": 81,
+        "champion_draws": 0
+      },
+      "heuristic": {
+        "win_score": 0.5544921875,
+        "win_equivalents": {
+          "champion-bc-reply": 62.0,
+          "champion-heuristic": 53.0,
+          "independent-ppo": 94.0,
+          "released-bc": 110.0,
+          "round2-reference": 84.0
+        },
+        "paired_change": -0.034309895833333326,
+        "paired_95": [
+          -0.0792333984375,
+          0.013216145833333335
+        ],
+        "seconds_per_decision": 0.7253806560183875,
+        "champion_wins": 115,
+        "champion_draws": 0
+      }
+    },
+    "visitedtransformer": {
+      "actor": {
+        "win_score": 0.4154296875,
+        "win_equivalents": {
+          "champion-bc-reply": 43.0,
+          "champion-heuristic": 42.0,
+          "independent-ppo": 73.0,
+          "released-bc": 87.0,
+          "round2-reference": 59.0
+        },
+        "paired_change": -0.024674479166666666,
+        "paired_95": [
+          -0.0564453125,
+          0.008528645833333334
+        ],
+        "seconds_per_decision": 0.02138181694317609,
+        "champion_wins": 85,
+        "champion_draws": 0
+      },
+      "heuristic": {
+        "win_score": 0.533984375,
+        "win_equivalents": {
+          "champion-bc-reply": 55.0,
+          "champion-heuristic": 53.0,
+          "independent-ppo": 98.0,
+          "released-bc": 105.0,
+          "round2-reference": 82.0
+        },
+        "paired_change": -0.054817708333333326,
+        "paired_95": [
+          -0.10963541666666667,
+          0.0006526692708331915
+        ],
+        "seconds_per_decision": 0.7023754315450788,
+        "champion_wins": 108,
+        "champion_draws": 0
+      }
+    }
+  },
+  "paired_arms": {
+    "actor": {
+      "baseline": "mb70-sampledtransformer-actor",
+      "challenger": "mb70-visitedtransformer-actor",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "weighted_delta": 0.0028645833333333336,
+      "paired_95_ci": [
+        -0.028515625000000003,
+        0.03333333333333333
+      ],
+      "per_seed": {
+        "2": -0.013802083333333338,
+        "3": 0.039843750000000004,
+        "4": -0.07552083333333334,
+        "5": 0.0609375
+      },
+      "per_opponent": {
+        "released-bc": {
+          "score_delta": -0.0390625,
+          "improved": 10,
+          "regressed": 15,
+          "tied": 103
+        },
+        "independent-ppo": {
+          "score_delta": -0.015625,
+          "improved": 6,
+          "regressed": 8,
+          "tied": 114
+        },
+        "round2-reference": {
+          "score_delta": -0.0078125,
+          "improved": 4,
+          "regressed": 5,
+          "tied": 119
+        },
+        "champion-heuristic": {
+          "score_delta": 0.0234375,
+          "improved": 7,
+          "regressed": 4,
+          "tied": 117
+        },
+        "champion-bc-reply": {
+          "score_delta": 0.0078125,
+          "improved": 8,
+          "regressed": 7,
+          "tied": 113
+        }
+      },
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+    },
+    "heuristic": {
+      "baseline": "mb70-sampledtransformer-heuristic",
+      "challenger": "mb70-visitedtransformer-heuristic",
+      "panel": "screen",
+      "seeds": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "games": 640,
+      "weighted_delta": -0.0205078125,
+      "paired_95_ci": [
+        -0.059246419270833336,
+        0.018554687499999997
+      ],
+      "per_seed": {
+        "2": 0.0007812499999999972,
+        "3": -0.042187499999999996,
+        "4": -0.03411458333333334,
+        "5": -0.0065104166666666696
+      },
+      "per_opponent": {
+        "released-bc": {
+          "score_delta": -0.0390625,
+          "improved": 8,
+          "regressed": 13,
+          "tied": 107
+        },
+        "independent-ppo": {
+          "score_delta": 0.03125,
+          "improved": 14,
+          "regressed": 10,
+          "tied": 104
+        },
+        "round2-reference": {
+          "score_delta": -0.015625,
+          "improved": 11,
+          "regressed": 13,
+          "tied": 104
+        },
+        "champion-heuristic": {
+          "score_delta": 0.0,
+          "improved": 16,
+          "regressed": 16,
+          "tied": 96
+        },
+        "champion-bc-reply": {
+          "score_delta": -0.0546875,
+          "improved": 13,
+          "regressed": 20,
+          "tied": 95
+        }
+      },
+      "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+    }
+  },
+  "branch_comparison": {
+    "sampled": {
+      "sampledtransformer": {
+        "estimate": -0.0246875,
+        "paired_95": [
+          -0.05948046875,
+          0.007604166666666664
+        ]
+      },
+      "visitedtransformer": {
+        "estimate": -0.026041666666666678,
+        "paired_95": [
+          -0.06291927083333335,
+          0.011145833333333327
+        ]
+      },
+      "difference": {
+        "estimate": -0.001354166666666668,
+        "paired_95": [
+          -0.029531249999999995,
+          0.02578125
+        ]
+      },
+      "sampled_changed": {
+        "estimate": 0.390625,
+        "paired_95": [
+          0.29000000000000004,
+          0.49458854166666627
+        ]
+      },
+      "visited_changed": {
+        "estimate": 0.4475,
+        "paired_95": [
+          0.33687500000000004,
+          0.5585468749999994
+        ]
+      }
+    },
+    "searched": {
+      "sampledtransformer": {
+        "estimate": -0.0002083333333333375,
+        "paired_95": [
+          -0.0553125,
+          0.05249999999999999
+        ]
+      },
+      "visitedtransformer": {
+        "estimate": 0.011197916666666662,
+        "paired_95": [
+          -0.04770963541666667,
+          0.06791666666666667
+        ]
+      },
+      "difference": {
+        "estimate": 0.01140625,
+        "paired_95": [
+          -0.032031250000000004,
+          0.05474088541666655
+        ]
+      },
+      "sampled_changed": {
+        "estimate": 0.40875,
+        "paired_95": [
+          0.3243697916666667,
+          0.49541666666666667
+        ]
+      },
+      "visited_changed": {
+        "estimate": 0.48625,
+        "paired_95": [
+          0.3743697916666666,
+          0.5985416666666666
+        ]
+      }
+    }
+  },
+  "training_data": {
+    "positions": 232,
+    "fit": 192,
+    "validation": 40,
+    "width_counts": {
+      "8": 232
+    },
+    "at_original_request": 185,
+    "total": 14848,
+    "new_terminal_games": 10800,
+    "archived": 2352,
+    "shared_across_paths": 1696
+  }
+}

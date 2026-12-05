@@ -1,0 +1,51 @@
+{
+  "updates": [
+    {
+      "update": 1,
+      "episodes": 40,
+      "decisions": 369,
+      "wins": 18,
+      "draws": 0,
+      "clip_fraction": 0.06775067750677506,
+      "per_opponent_wins": {
+        "released-bc": 4,
+        "independent-ppo": 5,
+        "round2-reference": 6,
+        "champion-heuristic": 2,
+        "champion-bc-reply": 1
+      }
+    },
+    {
+      "update": 2,
+      "episodes": 40,
+      "decisions": 369,
+      "wins": 17,
+      "draws": 0,
+      "clip_fraction": 0.037940379403794036,
+      "per_opponent_wins": {
+        "released-bc": 5,
+        "independent-ppo": 4,
+        "round2-reference": 5,
+        "champion-heuristic": 3,
+        "champion-bc-reply": 0
+      }
+    },
+    {
+      "update": 3,
+      "episodes": 40,
+      "decisions": 365,
+      "wins": 25,
+      "draws": 0,
+      "clip_fraction": 0.03972602739726028,
+      "per_opponent_wins": {
+        "released-bc": 6,
+        "independent-ppo": 4,
+        "round2-reference": 6,
+        "champion-heuristic": 4,
+        "champion-bc-reply": 5
+      }
+    }
+  ],
+  "trainable_parameters": 165679,
+  "final_checkpoint_sha256": "cca4377030e5f6d2cb331fece747cbbbaae5e7c28d0d4c9e4e7714c2e674345e"
+}

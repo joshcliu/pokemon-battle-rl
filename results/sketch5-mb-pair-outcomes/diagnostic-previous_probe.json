@@ -1,0 +1,7490 @@
+{
+  "attempts": 80,
+  "eligible": 80,
+  "strict": 41,
+  "alternative_better": 19,
+  "summary": {
+    "parent": {
+      "correct": 22,
+      "alternative_correct": 0,
+      "median_abs_margin_change": 0.0,
+      "top8": 31,
+      "greedy": 22,
+      "head_greedy": 0,
+      "head_shortlist": 0,
+      "head_preference": 0
+    },
+    "old": {
+      "correct": 22,
+      "alternative_correct": 0,
+      "median_abs_margin_change": 0.009126365184783936,
+      "top8": 32,
+      "greedy": 18,
+      "head_greedy": 0,
+      "head_shortlist": 2,
+      "head_preference": 0
+    },
+    "rate": {
+      "correct": 23,
+      "alternative_correct": 1,
+      "median_abs_margin_change": 0.12879782915115356,
+      "top8": 32,
+      "greedy": 20,
+      "head_greedy": 3,
+      "head_shortlist": 6,
+      "head_preference": 1
+    },
+    "paired": {
+      "correct": 23,
+      "alternative_correct": 1,
+      "median_abs_margin_change": 0.19882214069366455,
+      "top8": 31,
+      "greedy": 20,
+      "head_greedy": 7,
+      "head_shortlist": 24,
+      "head_preference": 1
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "own": "MB449",
+      "foe": "MB423",
+      "sim": 1427500000,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        189,
+        201
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.120848582841294,
+          "advantage": 1.120848582841294
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.443337367631333,
+          "advantage": 1.4219176040662695
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 1.3604487644208838,
+          "advantage": 1.154793666459458
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.558907435990708,
+          "advantage": 1.4334899650587012
+        }
+      }
+    },
+    {
+      "index": 1,
+      "own": "MB124",
+      "foe": "MB316",
+      "sim": 1427500001,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        103,
+        6
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.152221019828762,
+          "advantage": 8.152221019828762
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.074105556571926,
+          "advantage": 8.082838948333706
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.019898708427394,
+          "advantage": 8.060463364685024
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 7.91908579644009,
+          "advantage": 8.032340701187099
+        }
+      }
+    },
+    {
+      "index": 2,
+      "own": "MB228",
+      "foe": "MB504",
+      "sim": 1427500002,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        105,
+        93
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.2290520809506502,
+          "advantage": 1.2290520809506502
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 1.7432503841733065,
+          "advantage": 1.7099301956509676
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.7122845791195955,
+          "advantage": 1.56091357692233
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 1.100615038714322,
+          "advantage": 0.8131984613751497
+        }
+      }
+    },
+    {
+      "index": 3,
+      "own": "MB194",
+      "foe": "MB15",
+      "sim": 1427500003,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        89,
+        76
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.720644162586083,
+          "advantage": 4.720644162586083
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.09550444929873,
+          "advantage": 5.09591584055697
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.8725234731939935,
+          "advantage": 4.916732595851769
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.559861348560204,
+          "advantage": 4.627007888248315
+        }
+      }
+    },
+    {
+      "index": 4,
+      "own": "MB299",
+      "foe": "MB541",
+      "sim": 1427500004,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        140,
+        138
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.6564042704756747,
+          "advantage": 0.6564042704756747
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.7528741496260654,
+          "advantage": 0.748886390274335
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.32205559188680755,
+          "advantage": 0.3751688736136447
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.49155117446737395,
+          "advantage": 0.5984384554083835
+        }
+      }
+    },
+    {
+      "index": 5,
+      "own": "MB550",
+      "foe": "MB183",
+      "sim": 1427500005,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        29,
+        92
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.03181061041269,
+          "advantage": 6.03181061041269
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.460437147735688,
+          "advantage": 5.493221609710786
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.91429933798227,
+          "advantage": 6.22759291422281
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.499564020752046,
+          "advantage": 5.792557804702851
+        }
+      }
+    },
+    {
+      "index": 6,
+      "own": "MB249",
+      "foe": "MB432",
+      "sim": 1427500006,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        41,
+        42
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.3455066803580245,
+          "advantage": 2.3455066803580245
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.0419530991202315,
+          "advantage": 2.0469255570059737
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.553504479277702,
+          "advantage": 2.5983006331807097
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.0761942986136397,
+          "advantage": 1.6953543547278365
+        }
+      }
+    },
+    {
+      "index": 7,
+      "own": "MB39",
+      "foe": "MB385",
+      "sim": 1427500007,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        35,
+        24
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.130196938100251,
+          "advantage": 8.130196938100251
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.441987404408845,
+          "advantage": 8.451006123605165
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.268403420033845,
+          "advantage": 8.397394904675874
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 8.692649254384431,
+          "advantage": 8.214812287869844
+        }
+      }
+    },
+    {
+      "index": 8,
+      "own": "MB23",
+      "foe": "MB242",
+      "sim": 1427500008,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        104,
+        109
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.1830261691660728,
+          "advantage": 1.1830261691660728
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.9543570026011314,
+          "advantage": 1.9769635542483177
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.172627304419979,
+          "advantage": 1.4317247017474022
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.0185335620493736,
+          "advantage": 1.3527211888880577
+        }
+      }
+    },
+    {
+      "index": 9,
+      "own": "MB2",
+      "foe": "MB573",
+      "sim": 1427500009,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        54,
+        61
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.425904016915257,
+          "advantage": 6.425904016915257
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.83033535999387,
+          "advantage": 5.808736067238743
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 6.204535227242405,
+          "advantage": 6.039879064980442
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 6.49092410129636,
+          "advantage": 6.778725843850071
+        }
+      }
+    },
+    {
+      "index": 10,
+      "own": "MB264",
+      "foe": "MB439",
+      "sim": 1427500010,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        44,
+        35
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.2132884167785427,
+          "advantage": 1.2132884167785427
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.6061717175597927,
+          "advantage": 1.6019505166167995
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.905967821990945,
+          "advantage": 1.9028412007446072
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.1963854931945583,
+          "advantage": 1.2181219958419582
+        }
+      }
+    },
+    {
+      "index": 11,
+      "own": "MB369",
+      "foe": "MB168",
+      "sim": 1427500011,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        34,
+        31
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.060911838742045,
+          "advantage": 6.060911838742045
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.088087742062357,
+          "advantage": 6.085885410042551
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.806062404843119,
+          "advantage": 5.779516284199503
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 5.997190181942728,
+          "advantage": 5.658200089665201
+        }
+      }
+    },
+    {
+      "index": 12,
+      "own": "MB125",
+      "foe": "MB289",
+      "sim": 1427500012,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        140,
+        141
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8799223383350867,
+          "advantage": 3.8799223383350867
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8828634699268836,
+          "advantage": 3.880681463090946
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.485410161821415,
+          "advantage": 3.3263974865360755
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 4.132124372331669,
+          "advantage": 4.020347662775089
+        }
+      }
+    },
+    {
+      "index": 13,
+      "own": "MB220",
+      "foe": "MB464",
+      "sim": 1427500013,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        45,
+        44
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.235191086342217,
+          "advantage": 5.235191086342217
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.235052803566338,
+          "advantage": 5.2245878968738335
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.927099922706963,
+          "advantage": 5.0806577001117486
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.63781807761419,
+          "advantage": 4.681352058460595
+        }
+      }
+    },
+    {
+      "index": 14,
+      "own": "MB52",
+      "foe": "MB204",
+      "sim": 1427500014,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        51,
+        91
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.161827083836715,
+          "advantage": 2.161827083836715
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.251057621251266,
+          "advantage": 2.240924950848739
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.307456966649215,
+          "advantage": 2.2109292709933923
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.7611999476062463,
+          "advantage": 1.8787249291049646
+        }
+      }
+    },
+    {
+      "index": 15,
+      "own": "MB514",
+      "foe": "MB458",
+      "sim": 1427500015,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        17,
+        7
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.51198333430499,
+          "advantage": 7.51198333430499
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.330666958572568,
+          "advantage": 7.321318268062772
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.446171223404111,
+          "advantage": 7.580263196708859
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.297258316757382,
+          "advantage": 7.209996818782987
+        }
+      }
+    },
+    {
+      "index": 16,
+      "own": "MB423",
+      "foe": "MB449",
+      "sim": 1427500016,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        197,
+        201
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.1243487111224857,
+          "advantage": 2.1243487111224857
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.3889303914203373,
+          "advantage": 1.4087231866016117
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.1715889683856693,
+          "advantage": 2.1909018269672123
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.8547168484821048,
+          "advantage": 2.093658875574085
+        }
+      }
+    },
+    {
+      "index": 17,
+      "own": "MB316",
+      "foe": "MB124",
+      "sim": 1427500017,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        27,
+        29
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6560676174962463,
+          "advantage": 3.6560676174962463
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.788818605502838,
+          "advantage": 3.7889511662328186
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.847775705417389,
+          "advantage": 4.058275349696869
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8485515194737854,
+          "advantage": 3.922032363971466
+        }
+      }
+    },
+    {
+      "index": 18,
+      "own": "MB504",
+      "foe": "MB228",
+      "sim": 1427500018,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        100,
+        88
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.4098854064941406,
+          "advantage": 1.4098854064941406
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.6406755447387695,
+          "advantage": 1.6368684768676758
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.9709014892578125,
+          "advantage": 0.9813359975814819
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.0907182693481445,
+          "advantage": 1.0452135801315308
+        }
+      }
+    },
+    {
+      "index": 19,
+      "own": "MB15",
+      "foe": "MB194",
+      "sim": 1427500019,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        39,
+        37
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.675569836625176,
+          "advantage": 3.675569836625176
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8334282083597953,
+          "advantage": 3.790329281815606
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8122490091410453,
+          "advantage": 3.350780074128228
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.023153607377129,
+          "advantage": 3.410277668961602
+        }
+      }
+    },
+    {
+      "index": 20,
+      "own": "MB541",
+      "foe": "MB299",
+      "sim": 1427500020,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        93,
+        94
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.137741809545708,
+          "advantage": 3.137741809545708
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.0926005894529345,
+          "advantage": 3.0984690243589403
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.034847980200005,
+          "advantage": 3.096090560613823
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.341583018957329,
+          "advantage": 3.5255553776609423
+        }
+      }
+    },
+    {
+      "index": 21,
+      "own": "MB183",
+      "foe": "MB550",
+      "sim": 1427500021,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        26,
+        46
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.939541520850303,
+          "advantage": 7.939541520850303
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.947439374701621,
+          "advantage": 7.950329365508201
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.490966501013877,
+          "advantage": 7.521595778243186
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.742543401496055,
+          "advantage": 7.754862489478232
+        }
+      }
+    },
+    {
+      "index": 22,
+      "own": "MB432",
+      "foe": "MB249",
+      "sim": 1427500022,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        11,
+        10
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.176319756833132,
+          "advantage": 4.176319756833132
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.3455654767427996,
+          "advantage": 3.3381081906233385
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.317727723446901,
+          "advantage": 3.0940335777674273
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.460385003415163,
+          "advantage": 3.2968014565382555
+        }
+      }
+    },
+    {
+      "index": 23,
+      "own": "MB385",
+      "foe": "MB39",
+      "sim": 1427500023,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        7,
+        6
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.785096318669863,
+          "advantage": 7.785096318669863
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.997240693517276,
+          "advantage": 7.9921990942435945
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.754792840428898,
+          "advantage": 9.055935532994816
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.156760842748232,
+          "advantage": 8.757338197179385
+        }
+      }
+    },
+    {
+      "index": 24,
+      "own": "MB242",
+      "foe": "MB23",
+      "sim": 1427500024,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        142,
+        184
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.3132825624827724,
+          "advantage": 0.3132825624827724
+        },
+        "old": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": -1.3699783551808018,
+          "advantage": -1.35194425464827
+        },
+        "rate": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": -0.7994460332508702,
+          "advantage": -0.6450047958012242
+        },
+        "paired": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": -0.7036208379383702,
+          "advantage": -0.43476943851667826
+        }
+      }
+    },
+    {
+      "index": 25,
+      "own": "MB573",
+      "foe": "MB2",
+      "sim": 1427500025,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        32,
+        28
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.851524682901485,
+          "advantage": 4.851524682901485
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.80796274747668,
+          "advantage": 4.813987584970577
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.033673139474971,
+          "advantage": 5.188505323789699
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.910028310678585,
+          "advantage": 5.015029223821743
+        }
+      }
+    },
+    {
+      "index": 26,
+      "own": "MB439",
+      "foe": "MB264",
+      "sim": 1427500026,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        56,
+        64
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.586039085280961,
+          "advantage": 3.586039085280961
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.796716232192582,
+          "advantage": 2.78728022087819
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.5362520407558145,
+          "advantage": 3.6062970351100625
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.691841144454545,
+          "advantage": 3.710024614226884
+        }
+      }
+    },
+    {
+      "index": 27,
+      "own": "MB168",
+      "foe": "MB369",
+      "sim": 1427500027,
+      "seed": 2,
+      "kind": "target",
+      "choices": [
+        104,
+        105
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.56357862894365,
+          "advantage": 5.56357862894365
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.921254658148972,
+          "advantage": 4.9199810260994115
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.0904617542488255,
+          "advantage": 4.930416368888108
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.808570408271042,
+          "advantage": 4.675118469641892
+        }
+      }
+    },
+    {
+      "index": 28,
+      "own": "MB289",
+      "foe": "MB125",
+      "sim": 1427500028,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        212,
+        176
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.14507953149829378,
+          "advantage": 0.14507953149829378
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.1873039386943387,
+          "advantage": 1.230839521415572
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.7576669834331082,
+          "advantage": 1.0148386291936444
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.4905079982951688,
+          "advantage": 0.8745491288379239
+        }
+      }
+    },
+    {
+      "index": 29,
+      "own": "MB464",
+      "foe": "MB220",
+      "sim": 1427500029,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        69,
+        3
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.554387637296644,
+          "advantage": 3.554387637296644
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.3939500533733042,
+          "advantage": 3.3933754645976695
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.424614497343031,
+          "advantage": 3.2481280051860484
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.175952979246107,
+          "advantage": 3.5199602328929576
+        }
+      }
+    },
+    {
+      "index": 30,
+      "own": "MB204",
+      "foe": "MB52",
+      "sim": 1427500030,
+      "seed": 5,
+      "kind": "target",
+      "choices": [
+        81,
+        72
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.0383154045796403,
+          "advantage": 2.0383154045796403
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.7356420647358903,
+          "advantage": 2.7325339805340776
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.6358266960835466,
+          "advantage": 1.5677380453801164
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 2.0128923546528825,
+          "advantage": 1.8466987501835832
+        }
+      }
+    },
+    {
+      "index": 31,
+      "own": "MB458",
+      "foe": "MB514",
+      "sim": 1427500031,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        42,
+        59
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.87221418223393,
+          "advantage": 5.87221418223393
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.979559286451459,
+          "advantage": 5.970433934545636
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.596852167463422,
+          "advantage": 5.37262020907414
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.758833273267865,
+          "advantage": 5.569482668256879
+        }
+      }
+    },
+    {
+      "index": 32,
+      "own": "MB449",
+      "foe": "MB423",
+      "sim": 1427500032,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        73,
+        85
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.1924682544285634,
+          "advantage": 0.1924682544285634
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.48524483905380755,
+          "advantage": 0.46832021937912494
+        },
+        "rate": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": true,
+          "base_margin": 0.09981021152084857,
+          "advantage": -0.24647203220778913
+        },
+        "paired": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": true,
+          "base_margin": 0.2861567424351552,
+          "advantage": -0.10723033680373639
+        }
+      }
+    },
+    {
+      "index": 33,
+      "own": "MB124",
+      "foe": "MB316",
+      "sim": 1427500033,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        72,
+        12
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.865497416797071,
+          "advantage": 8.865497416797071
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 9.208009070697218,
+          "advantage": 9.21166533881703
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.660693473163038,
+          "advantage": 8.447170264068037
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 7.82994634563008,
+          "advantage": 8.291670924964338
+        }
+      }
+    },
+    {
+      "index": 34,
+      "own": "MB228",
+      "foe": "MB504",
+      "sim": 1427500034,
+      "seed": 2,
+      "kind": "target",
+      "choices": [
+        10,
+        11
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.897193775373677,
+          "advantage": 2.897193775373677
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.475759849745015,
+          "advantage": 2.474613115984181
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.138104782301167,
+          "advantage": 3.1748431183874404
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.121630058485249,
+          "advantage": 3.1448907115042006
+        }
+      }
+    },
+    {
+      "index": 35,
+      "own": "MB194",
+      "foe": "MB15",
+      "sim": 1427500035,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        123,
+        45
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.3326378800147527,
+          "advantage": 2.3326378800147527
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.4040585495704168,
+          "advantage": 2.414736483263349
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.0712405182593816,
+          "advantage": 2.2111501433127874
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 2.0341778733008855,
+          "advantage": 2.1301641203635686
+        }
+      }
+    },
+    {
+      "index": 36,
+      "own": "MB299",
+      "foe": "MB541",
+      "sim": 1427500036,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        161,
+        167
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.9774782514359757,
+          "advantage": 1.9774782514359757
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.606871352174501,
+          "advantage": 2.617749915101747
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.326017603852968,
+          "advantage": 2.4376141285683914
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.1638114309098526,
+          "advantage": 2.1303145146157547
+        }
+      }
+    },
+    {
+      "index": 37,
+      "own": "MB550",
+      "foe": "MB183",
+      "sim": 1427500037,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        70,
+        79
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.552828687821984,
+          "advantage": 7.552828687821984
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.670063394700646,
+          "advantage": 7.643467757498383
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.6402014676681755,
+          "advantage": 7.231051075851083
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.948429483567834,
+          "advantage": 7.378514933978677
+        }
+      }
+    },
+    {
+      "index": 38,
+      "own": "MB249",
+      "foe": "MB432",
+      "sim": 1427500038,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        63,
+        27
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.230871420795253,
+          "advantage": 3.230871420795253
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.1346342381780654,
+          "advantage": 3.131876703793338
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.360097151691249,
+          "advantage": 3.444235962325862
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.2400848683660537,
+          "advantage": 3.5067119416540176
+        }
+      }
+    },
+    {
+      "index": 39,
+      "own": "MB39",
+      "foe": "MB385",
+      "sim": 1427500039,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        89,
+        100
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.643092119591879,
+          "advantage": 5.643092119591879
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.914580786126303,
+          "advantage": 5.916935884850668
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.161405527489828,
+          "advantage": 6.232641184228109
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 6.095045530694174,
+          "advantage": 6.340627515214132
+        }
+      }
+    },
+    {
+      "index": 40,
+      "own": "MB23",
+      "foe": "MB242",
+      "sim": 1427500040,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        21,
+        18
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.9299748441871802,
+          "advantage": 3.9299748441871802
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.4522035619911353,
+          "advantage": 3.477351089447419
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.7340662977394263,
+          "advantage": 3.7215718677934806
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.597555925577561,
+          "advantage": 4.090355863302628
+        }
+      }
+    },
+    {
+      "index": 41,
+      "own": "MB2",
+      "foe": "MB573",
+      "sim": 1427500041,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        6,
+        8
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6549910447006755,
+          "advantage": 3.6549910447006755
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8679846665268474,
+          "advantage": 3.848209156692558
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 4.014229192436271,
+          "advantage": 3.8690991541748576
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.284263028801017,
+          "advantage": 4.36502705425077
+        }
+      }
+    },
+    {
+      "index": 42,
+      "own": "MB264",
+      "foe": "MB439",
+      "sim": 1427500042,
+      "seed": 2,
+      "kind": "target",
+      "choices": [
+        53,
+        43
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.687403585449281,
+          "advantage": 4.687403585449281
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.7644433040772105,
+          "advantage": 5.758458163276734
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.160801794067445,
+          "advantage": 5.110420580640855
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 5.271819021240296,
+          "advantage": 5.369762237802568
+        }
+      }
+    },
+    {
+      "index": 43,
+      "own": "MB369",
+      "foe": "MB168",
+      "sim": 1427500043,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        56,
+        24
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.85464915750878,
+          "advantage": 7.85464915750878
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.983570666297842,
+          "advantage": 7.955874950870443
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.88174590586083,
+          "advantage": 7.693194301113058
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.714712710365225,
+          "advantage": 8.32351312158959
+        }
+      }
+    },
+    {
+      "index": 44,
+      "own": "MB125",
+      "foe": "MB289",
+      "sim": 1427500044,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        153,
+        143
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.368971825291017,
+          "advantage": 1.368971825291017
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.3919949538005385,
+          "advantage": 1.4132077700389418
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.7229752547038588,
+          "advantage": 1.8618557459605727
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.8657822615397963,
+          "advantage": 2.0180249220622573
+        }
+      }
+    },
+    {
+      "index": 45,
+      "own": "MB220",
+      "foe": "MB464",
+      "sim": 1427500045,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        55,
+        50
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.0228355080764375,
+          "advantage": 5.0228355080764375
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.619534745899924,
+          "advantage": 5.6036142260711275
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.541622892109641,
+          "advantage": 5.7645340115707
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.6271021516006074,
+          "advantage": 5.120800748554953
+        }
+      }
+    },
+    {
+      "index": 46,
+      "own": "MB52",
+      "foe": "MB204",
+      "sim": 1427500046,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        7,
+        3
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.552814555417398,
+          "advantage": 2.552814555417398
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.7996750595677886,
+          "advantage": 2.838481319199899
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.882463526975015,
+          "advantage": 3.0826767655719314
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.548187327634195,
+          "advantage": 2.5141801955808196
+        }
+      }
+    },
+    {
+      "index": 47,
+      "own": "MB514",
+      "foe": "MB458",
+      "sim": 1427500047,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        105,
+        104
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.304308867142087,
+          "advantage": 7.304308867142087
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.980775808975583,
+          "advantage": 6.978716826126462
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.354378676102048,
+          "advantage": 7.266870474502927
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.137025808975583,
+          "advantage": 6.981783127472287
+        }
+      }
+    },
+    {
+      "index": 48,
+      "own": "MB423",
+      "foe": "MB449",
+      "sim": 1427500048,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        208,
+        213
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.9574775110609464,
+          "advantage": 2.9574775110609464
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.195772112501376,
+          "advantage": 3.1823885302669934
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.4168915163404874,
+          "advantage": 3.13085359443497
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.0991525064833096,
+          "advantage": 3.161272884500735
+        }
+      }
+    },
+    {
+      "index": 49,
+      "own": "MB316",
+      "foe": "MB124",
+      "sim": 1427500049,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        28,
+        68
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.490834667297781,
+          "advantage": 4.490834667297781
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.780798389526785,
+          "advantage": 4.78269715509075
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.2278985520328884,
+          "advantage": 4.213204815002859
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.241011097046316,
+          "advantage": 4.423642112823904
+        }
+      }
+    },
+    {
+      "index": 50,
+      "own": "MB504",
+      "foe": "MB228",
+      "sim": 1427500050,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        97,
+        107
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.078208596805287,
+          "advantage": 1.078208596805287
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.524436624149037,
+          "advantage": 1.5399096919095046
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.4308172775303847,
+          "advantage": 1.5522653771435744
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.0612188888585097,
+          "advantage": 2.3810262394940382
+        }
+      }
+    },
+    {
+      "index": 51,
+      "own": "MB15",
+      "foe": "MB194",
+      "sim": 1427500051,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        8,
+        44
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.2077128199471843,
+          "advantage": 2.2077128199471843
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.4892865923776042,
+          "advantage": 1.5019970444573771
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.3217012194527995,
+          "advantage": 1.2451329735650432
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 1.4003488329781901,
+          "advantage": 1.608642509354533
+        }
+      }
+    },
+    {
+      "index": 52,
+      "own": "MB541",
+      "foe": "MB299",
+      "sim": 1427500052,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        220,
+        219
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.4915630380869649,
+          "advantage": 1.4915630380869649
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.1194912950754903,
+          "advantage": 1.149453000283315
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.5618364374399922,
+          "advantage": 1.809386328911855
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.9024245302439473,
+          "advantage": 1.3217241327524922
+        }
+      }
+    },
+    {
+      "index": 53,
+      "own": "MB183",
+      "foe": "MB550",
+      "sim": 1427500053,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        36,
+        16
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 10.265049463187635,
+          "advantage": 10.265049463187635
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 9.818938260947645,
+          "advantage": 9.826561814223707
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 9.577947145377577,
+          "advantage": 9.611314659987867
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 9.274979597007215,
+          "advantage": 9.541839486037672
+        }
+      }
+    },
+    {
+      "index": 54,
+      "own": "MB432",
+      "foe": "MB249",
+      "sim": 1427500054,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        131,
+        114
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.4888686405782052,
+          "advantage": 0.4888686405782052
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 0.6932758556966134,
+          "advantage": 0.6860663907889673
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.47622482649129116,
+          "advantage": 0.5479253994588205
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 0.5021371113423654,
+          "advantage": 0.1671790348653146
+        }
+      }
+    },
+    {
+      "index": 55,
+      "own": "MB385",
+      "foe": "MB39",
+      "sim": 1427500055,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        26,
+        22
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 17.23350617583599,
+          "advantage": 17.23350617583599
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 17.33493611510601,
+          "advantage": 17.318675491174126
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 16.79865452941265,
+          "advantage": 16.74920243318882
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 17.726484271844292,
+          "advantage": 17.64156736727562
+        }
+      }
+    },
+    {
+      "index": 56,
+      "own": "MB242",
+      "foe": "MB23",
+      "sim": 1427500056,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        100,
+        86
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.1095211591245997,
+          "advantage": 1.1095211591245997
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.7230303372862208,
+          "advantage": 0.7236104692938197
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.8330061521055567,
+          "advantage": 0.9667086090566981
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.926000842046963,
+          "advantage": 0.9900521125318873
+        }
+      }
+    },
+    {
+      "index": 57,
+      "own": "MB573",
+      "foe": "MB2",
+      "sim": 1427500057,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        42,
+        112
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.950405383281013,
+          "advantage": 6.950405383281013
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.438561225108406,
+          "advantage": 7.42774631994178
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.253480696849128,
+          "advantage": 7.238387608699104
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.09116914289405,
+          "advantage": 6.7053549529831615
+        }
+      }
+    },
+    {
+      "index": 58,
+      "own": "MB439",
+      "foe": "MB264",
+      "sim": 1427500058,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        50,
+        53
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.009274959564209,
+          "advantage": 3.009274959564209
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.8089466094970703,
+          "advantage": 2.8174573481082916
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.350797176361084,
+          "advantage": 3.3919773772358894
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.259471893310547,
+          "advantage": 3.4730510227382183
+        }
+      }
+    },
+    {
+      "index": 59,
+      "own": "MB168",
+      "foe": "MB369",
+      "sim": 1427500059,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        113,
+        185
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.906806211257575,
+          "advantage": 8.906806211257575
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.904719571853278,
+          "advantage": 8.900809924388525
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 9.571108083510993,
+          "advantage": 9.63863339581549
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.837257604385017,
+          "advantage": 7.724821011806129
+        }
+      }
+    },
+    {
+      "index": 60,
+      "own": "MB289",
+      "foe": "MB125",
+      "sim": 1427500060,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        176,
+        212
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.9431996443553063,
+          "advantage": 0.9431996443553063
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.29799605396224,
+          "advantage": 1.2629065611643884
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.9700818159861657,
+          "advantage": 0.7037547924800012
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.0901694395823571,
+          "advantage": 0.8301016190333459
+        }
+      }
+    },
+    {
+      "index": 61,
+      "own": "MB464",
+      "foe": "MB220",
+      "sim": 1427500061,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        97,
+        13
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 11.214132850757665,
+          "advantage": 11.214132850757665
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 11.525956695667332,
+          "advantage": 11.552327995887822
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 11.323649948230809,
+          "advantage": 11.527878528228825
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 11.425652092090672,
+          "advantage": 11.898926680675572
+        }
+      }
+    },
+    {
+      "index": 62,
+      "own": "MB204",
+      "foe": "MB52",
+      "sim": 1427500062,
+      "seed": 3,
+      "kind": "target",
+      "choices": [
+        29,
+        20
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.0057802979843773,
+          "advantage": 1.0057802979843773
+        },
+        "old": {
+          "preferred": 1,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            true
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": -0.31106178117822036,
+          "advantage": -0.3026900107962929
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.36252315687109604,
+          "advantage": 0.43208702253271714
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 0.2958164994614281,
+          "advantage": 0.1436276619331993
+        }
+      }
+    },
+    {
+      "index": 63,
+      "own": "MB458",
+      "foe": "MB514",
+      "sim": 1427500063,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        45,
+        44
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 23.435516588889712,
+          "advantage": 23.435516588889712
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 23.788224451743716,
+          "advantage": 23.782105438911074
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 23.551453821860903,
+          "advantage": 23.60734390517389
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 23.276295893394106,
+          "advantage": 23.41114055415308
+        }
+      }
+    },
+    {
+      "index": 64,
+      "own": "MB449",
+      "foe": "MB423",
+      "sim": 1427500064,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        39,
+        135
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.882314251392488,
+          "advantage": 2.882314251392488
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.908577965229158,
+          "advantage": 2.921748267143373
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.5023408398324296,
+          "advantage": 2.489875243633394
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.0826464161568925,
+          "advantage": 2.8987784847909257
+        }
+      }
+    },
+    {
+      "index": 65,
+      "own": "MB124",
+      "foe": "MB316",
+      "sim": 1427500065,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        76,
+        69
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.573610458083334,
+          "advantage": 7.573610458083334
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.34952226609725,
+          "advantage": 8.358649644560995
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.296351108260335,
+          "advantage": 8.536568570442382
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.97297779054183,
+          "advantage": 7.63320068971056
+        }
+      }
+    },
+    {
+      "index": 66,
+      "own": "MB228",
+      "foe": "MB504",
+      "sim": 1427500066,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        30,
+        0
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.379406560299337,
+          "advantage": 6.379406560299337
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.865432370541036,
+          "advantage": 5.855418790218771
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 6.5685669072842,
+          "advantage": 6.644901622173727
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.965438474056661,
+          "advantage": 7.317110646603048
+        }
+      }
+    },
+    {
+      "index": 67,
+      "own": "MB194",
+      "foe": "MB15",
+      "sim": 1427500067,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        2,
+        0
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.230615970972574,
+          "advantage": 2.230615970972574
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.092774746302164,
+          "advantage": 2.0626094316277865
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.6292775844369296,
+          "advantage": 2.5632723544869784
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.4204848979745273,
+          "advantage": 1.0688158248696689
+        }
+      }
+    },
+    {
+      "index": 68,
+      "own": "MB299",
+      "foe": "MB541",
+      "sim": 1427500068,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        161,
+        167
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.8390299871333533,
+          "advantage": 1.8390299871333533
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.7708518102534705,
+          "advantage": 1.7649706199534827
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.9948494031794959,
+          "advantage": 1.9726713493235999
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.977809150493949,
+          "advantage": 1.8277089193232947
+        }
+      }
+    },
+    {
+      "index": 69,
+      "own": "MB550",
+      "foe": "MB183",
+      "sim": 1427500069,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        60,
+        5
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.2060796450693285,
+          "advantage": 6.2060796450693285
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.057473821552483,
+          "advantage": 6.0917734037954485
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.954729242237297,
+          "advantage": 6.153357757242409
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.960499448688713,
+          "advantage": 6.357005162151543
+        }
+      }
+    },
+    {
+      "index": 70,
+      "own": "MB249",
+      "foe": "MB432",
+      "sim": 1427500070,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        46,
+        34
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.462999556054977,
+          "advantage": 2.462999556054977
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.00971719979277,
+          "advantage": 3.0038155576490437
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.378014776697067,
+          "advantage": 2.260773781528381
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.5782577729128873,
+          "advantage": 2.489128429284004
+        }
+      }
+    },
+    {
+      "index": 71,
+      "own": "MB39",
+      "foe": "MB385",
+      "sim": 1427500071,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        26,
+        62
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.2957743887561195,
+          "advantage": 6.2957743887561195
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 5.463598657097183,
+          "advantage": 5.465963948215805
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 6.306620526756608,
+          "advantage": 6.381225872482621
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 6.303294587578141,
+          "advantage": 5.95196174427446
+        }
+      }
+    },
+    {
+      "index": 72,
+      "own": "MB23",
+      "foe": "MB242",
+      "sim": 1427500072,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        104,
+        109
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.8612917407603111,
+          "advantage": 1.8612917407603111
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 2.4516361697764246,
+          "advantage": 2.4732485457510798
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.5588940127940025,
+          "advantage": 1.8192810758204307
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 1.5483740314097252,
+          "advantage": 1.883428667411312
+        }
+      }
+    },
+    {
+      "index": 73,
+      "own": "MB2",
+      "foe": "MB573",
+      "sim": 1427500073,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        48,
+        44
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.211810889099871,
+          "advantage": 8.211810889099871
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.15944844708327,
+          "advantage": 8.192405285691057
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.770249667023455,
+          "advantage": 8.941342296456133
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.990727248047625,
+          "advantage": 8.497961106156145
+        }
+      }
+    },
+    {
+      "index": 74,
+      "own": "MB264",
+      "foe": "MB439",
+      "sim": 1427500074,
+      "seed": 4,
+      "kind": "tactical",
+      "choices": [
+        28,
+        19
+      ],
+      "outcomes": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.638784513413717,
+          "advantage": 4.638784513413717
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.902342901170065,
+          "advantage": 4.898204371869375
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 4.84107028001528,
+          "advantage": 4.674127981602957
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 4.7117858981488245,
+          "advantage": 4.959483191907217
+        }
+      }
+    },
+    {
+      "index": 75,
+      "own": "MB369",
+      "foe": "MB168",
+      "sim": 1427500075,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        57,
+        15
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6139220099758185,
+          "advantage": 3.6139220099758185
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6913312774013556,
+          "advantage": 3.7093347411464728
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.705461392910389,
+          "advantage": 3.833304296047596
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.716054330379871,
+          "advantage": 3.5580623250316656
+        }
+      }
+    },
+    {
+      "index": 76,
+      "own": "MB125",
+      "foe": "MB289",
+      "sim": 1427500076,
+      "seed": 2,
+      "kind": "tactical",
+      "choices": [
+        140,
+        141
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": 1,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.8248047312183875,
+          "advantage": 3.8248047312183875
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.9252914865894812,
+          "advantage": 3.923006482927372
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.514183946458866,
+          "advantage": 3.352876551954319
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": true,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 4.176879354326298,
+          "advantage": 4.062312908975651
+        }
+      }
+    },
+    {
+      "index": 77,
+      "own": "MB220",
+      "foe": "MB464",
+      "sim": 1427500077,
+      "seed": 3,
+      "kind": "tactical",
+      "choices": [
+        46,
+        41
+      ],
+      "outcomes": [
+        [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": 0,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.487906752106252,
+          "advantage": 8.487906752106252
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.346448240753713,
+          "advantage": 8.354219732758107
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 8.406103430267873,
+          "advantage": 8.557188807007375
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 7.439165411469045,
+          "advantage": 7.543129621025624
+        }
+      }
+    },
+    {
+      "index": 78,
+      "own": "MB52",
+      "foe": "MB204",
+      "sim": 1427500078,
+      "seed": 4,
+      "kind": "target",
+      "choices": [
+        11,
+        19
+      ],
+      "outcomes": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.207689781838698,
+          "advantage": 4.207689781838698
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6332068640530535,
+          "advantage": 3.624102120453162
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.438890953713698,
+          "advantage": 3.4990585941613146
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            true
+          ],
+          "greedy": [
+            false,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": true,
+          "head_preference": false,
+          "base_margin": 3.3504872519314715,
+          "advantage": 3.5907075006306597
+        }
+      }
+    },
+    {
+      "index": 79,
+      "own": "MB514",
+      "foe": "MB458",
+      "sim": 1427500079,
+      "seed": 5,
+      "kind": "tactical",
+      "choices": [
+        17,
+        113
+      ],
+      "outcomes": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "winner": null,
+      "arms": {
+        "parent": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.7765196216630255,
+          "advantage": 3.7765196216630255
+        },
+        "old": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.273203696064881,
+          "advantage": 4.296071494870118
+        },
+        "rate": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 3.6162298572587286,
+          "advantage": 3.4876256835984503
+        },
+        "paired": {
+          "preferred": 0,
+          "top8": [
+            true,
+            false
+          ],
+          "greedy": [
+            true,
+            false
+          ],
+          "head_greedy": false,
+          "head_shortlist": false,
+          "head_preference": false,
+          "base_margin": 4.339999045185975,
+          "advantage": 4.849778736882142
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3623 @@
+{
+  "by_opponent": {
+    "champion-bc-reply": [
+      0.575,
+      0.6,
+      0.55,
+      0.575,
+      0.575
+    ],
+    "champion-heuristic": [
+      0.625,
+      0.5,
+      0.55,
+      0.5,
+      0.55
+    ],
+    "independent-ppo": [
+      0.6875,
+      0.5625,
+      0.5,
+      0.5625,
+      0.5625
+    ],
+    "released-bc": [
+      0.8125,
+      0.75,
+      0.9375,
+      0.8125,
+      0.8125
+    ],
+    "round2-reference": [
+      0.75,
+      0.6875,
+      0.625,
+      0.625,
+      0.6875
+    ]
+  },
+  "by_seed": {
+    "2": [
+      0.6166666666666667,
+      0.5875,
+      0.6816666666666668,
+      0.5583333333333333,
+      0.6458333333333334
+    ],
+    "3": [
+      0.5650000000000001,
+      0.5033333333333334,
+      0.5616666666666668,
+      0.43500000000000005,
+      0.5
+    ],
+    "4": [
+      0.75,
+      0.6233333333333334,
+      0.6233333333333334,
+      0.75,
+      0.6883333333333334
+    ],
+    "5": [
+      0.6783333333333335,
+      0.6491666666666667,
+      0.5258333333333333,
+      0.5874999999999999,
+      0.5908333333333333
+    ]
+  },
+  "fixtures": [
+    {
+      "digests": [
+        "48665ab237e879d2297d024d33bff5d1c510fa168b80669e23428f1b582a2b38",
+        "ca81e51c4bc7243223cd2eacd0aa7e45c66db1af9ab5426ab1b735add1a14527",
+        "ca81e51c4bc7243223cd2eacd0aa7e45c66db1af9ab5426ab1b735add1a14527",
+        "ca81e51c4bc7243223cd2eacd0aa7e45c66db1af9ab5426ab1b735add1a14527",
+        "48665ab237e879d2297d024d33bff5d1c510fa168b80669e23428f1b582a2b38"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 0,
+      "lineup": "6213",
+      "op": "released-bc",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500000,
+      "source": 810432
+    },
+    {
+      "digests": [
+        "059c632102718e73b320bb967d589eff0d4b6453e5428d48738d985a8443bb80",
+        "45a91e28453b4362bb7e2eeb90376c1c7f63b683d2f875cb0778a129a0322521",
+        "d167f748c928515112b03b1172b1e359522b297b63e587ba1995225b1ea5601a",
+        "d8b734a1dce423f04c28654b61458cba5a8238610a9485c66d7d31650a84236d",
+        "3c2eaf09bbb8f34892ac84b2c2af57ce50149f6cd4aa7f18aa678d9940d1dc9b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 0,
+      "lineup": "1326",
+      "op": "released-bc",
+      "opp_lineup": "6213",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500001,
+      "source": 810432
+    },
+    {
+      "digests": [
+        "e8b4055976e598b33da0ce5ac7221f571a25af0503dc435d5e93ec6e3026167a",
+        "e8b4055976e598b33da0ce5ac7221f571a25af0503dc435d5e93ec6e3026167a",
+        "e8b4055976e598b33da0ce5ac7221f571a25af0503dc435d5e93ec6e3026167a",
+        "e8b4055976e598b33da0ce5ac7221f571a25af0503dc435d5e93ec6e3026167a",
+        "e8b4055976e598b33da0ce5ac7221f571a25af0503dc435d5e93ec6e3026167a"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 1,
+      "lineup": "6312",
+      "op": "released-bc",
+      "opp_lineup": "2645",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB319.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500041,
+      "source": 810720
+    },
+    {
+      "digests": [
+        "64f04faf3764e16d9b6b4352c2a2579fcc538980926ee213a437ebac1ef8d812",
+        "64f04faf3764e16d9b6b4352c2a2579fcc538980926ee213a437ebac1ef8d812",
+        "64f04faf3764e16d9b6b4352c2a2579fcc538980926ee213a437ebac1ef8d812",
+        "64f04faf3764e16d9b6b4352c2a2579fcc538980926ee213a437ebac1ef8d812",
+        "64f04faf3764e16d9b6b4352c2a2579fcc538980926ee213a437ebac1ef8d812"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB319.txt",
+      "index": 1,
+      "lineup": "2456",
+      "op": "released-bc",
+      "opp_lineup": "6312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500042,
+      "source": 810720
+    },
+    {
+      "digests": [
+        "4c35b22f5eaf191e220b19a16f7c62cb0463a17833641737cbd577fae7f855c5",
+        "4c35b22f5eaf191e220b19a16f7c62cb0463a17833641737cbd577fae7f855c5",
+        "4c35b22f5eaf191e220b19a16f7c62cb0463a17833641737cbd577fae7f855c5",
+        "4c35b22f5eaf191e220b19a16f7c62cb0463a17833641737cbd577fae7f855c5",
+        "4c35b22f5eaf191e220b19a16f7c62cb0463a17833641737cbd577fae7f855c5"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 2,
+      "lineup": "5634",
+      "op": "independent-ppo",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500082,
+      "source": 810208
+    },
+    {
+      "digests": [
+        "436c6ec42b2c8ab021356481af7998b87c021880a4b6cf3d50e2371914c136f1",
+        "436c6ec42b2c8ab021356481af7998b87c021880a4b6cf3d50e2371914c136f1",
+        "f8c97577d22d43fe95032fea4d602e8164eebc0dac7e39f430658f2102ab3416",
+        "f8c97577d22d43fe95032fea4d602e8164eebc0dac7e39f430658f2102ab3416",
+        "928daade181238aed31145a358d0cadb0d442e225b0753bfb8b220f6caa30c9a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 2,
+      "lineup": "5426",
+      "op": "independent-ppo",
+      "opp_lineup": "5634",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500083,
+      "source": 810208
+    },
+    {
+      "digests": [
+        "56be65b424fb364e6fb241b2ae6f0947bed6e33f2aff4560abdf829063c408f1",
+        "792037009f8b42f8eec6f171136b1e1690437a2ccf12739c5ca54c6667bd1b92",
+        "924d27e0e71767c0561ee18f88f4a2817f695671cf149291841ab93f60dc973e",
+        "ef082ec81f07a38bdf7100f0ecac89ed839864687b8a0f6193b240e5d469e4c6",
+        "792037009f8b42f8eec6f171136b1e1690437a2ccf12739c5ca54c6667bd1b92"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 3,
+      "lineup": "1325",
+      "op": "independent-ppo",
+      "opp_lineup": "4623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500123,
+      "source": 810496
+    },
+    {
+      "digests": [
+        "320c99d55962694bd74538deb00615b006c7032f0a2138b1c4d4f4de3160aafd",
+        "1889e4cdf51bda8c0bff339556bccd9f438d5d01c4eeb6b4753e41b293b67429",
+        "f36b76247194b6251539b10eab74972d8aac077b2f1bcee54869df073320e9dc",
+        "4a5eef6f24eb73422e669d91c8a685b61245743bfb28ff2e2ac24cbe4fe647c5",
+        "4a5eef6f24eb73422e669d91c8a685b61245743bfb28ff2e2ac24cbe4fe647c5"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 3,
+      "lineup": "4623",
+      "op": "independent-ppo",
+      "opp_lineup": "6145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500124,
+      "source": 810496
+    },
+    {
+      "digests": [
+        "4a9820ffe982f27739dc1f0113faf302d52a69ce8169c3f8ced9edc1cd218b32",
+        "f6d07316524e8f0e98a0eccbd15ad87f586a037c80203498430b0a7e13d2fa05",
+        "f6d07316524e8f0e98a0eccbd15ad87f586a037c80203498430b0a7e13d2fa05",
+        "4a9820ffe982f27739dc1f0113faf302d52a69ce8169c3f8ced9edc1cd218b32",
+        "f6d07316524e8f0e98a0eccbd15ad87f586a037c80203498430b0a7e13d2fa05"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 4,
+      "lineup": "6215",
+      "op": "round2-reference",
+      "opp_lineup": "6215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500164,
+      "source": 810272
+    },
+    {
+      "digests": [
+        "5d207df0acbbc99f551a075770a01796ab3479c95bc6b5f16c262d4e17b086be",
+        "bc9ff19f0c1c4c1d236b2d0984102672655c9078971b170efcb36ff4608d2e51",
+        "bc9ff19f0c1c4c1d236b2d0984102672655c9078971b170efcb36ff4608d2e51",
+        "bc9ff19f0c1c4c1d236b2d0984102672655c9078971b170efcb36ff4608d2e51",
+        "bc9ff19f0c1c4c1d236b2d0984102672655c9078971b170efcb36ff4608d2e51"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 4,
+      "lineup": "6214",
+      "op": "round2-reference",
+      "opp_lineup": "6435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500165,
+      "source": 810272
+    },
+    {
+      "digests": [
+        "f2287e77edb4c27657be1c5692bc1fd4442be63b71d39308f1c3cdc4b4844ef3",
+        "1a926c56bd65ff6284f253b81a03705d1068df83d86da325e4ae835838873d9a",
+        "3b0de94ec86cd7e8cee493a464b68550cd42d1a359837ab4af1ff9356cdbfc2f",
+        "1a926c56bd65ff6284f253b81a03705d1068df83d86da325e4ae835838873d9a",
+        "538515e3a3a79ee5776fb5a5e30ae5a8b0fb3b3dac67068479025ce947d4f886"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 5,
+      "lineup": "6413",
+      "op": "round2-reference",
+      "opp_lineup": "4316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500205,
+      "source": 810560
+    },
+    {
+      "digests": [
+        "5b71b3b0adca28d3072cf477efe89bc5f67b0be1bf2ef4161dc9c25a6792140c",
+        "5b71b3b0adca28d3072cf477efe89bc5f67b0be1bf2ef4161dc9c25a6792140c",
+        "5b71b3b0adca28d3072cf477efe89bc5f67b0be1bf2ef4161dc9c25a6792140c",
+        "0365156cfa3f087da3c22cce27f50c52688ecb8ff7bc5df6930376379e41f6ef",
+        "5b71b3b0adca28d3072cf477efe89bc5f67b0be1bf2ef4161dc9c25a6792140c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 5,
+      "lineup": "4623",
+      "op": "round2-reference",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500206,
+      "source": 810560
+    },
+    {
+      "digests": [
+        "e4be962812080572534bf22bf30227ea4ae4c19ad392cb6381cf704b04216aa0",
+        "1f4f0180b70a4b758929d926f2afac61d6f3b702391b266e44e50caa846d504c",
+        "1f4f0180b70a4b758929d926f2afac61d6f3b702391b266e44e50caa846d504c",
+        "ecbcb2237b719b9bbf9e8186e0ebf652d28a7507d3f1adab17dbb2de9ebeb032",
+        "1f4f0180b70a4b758929d926f2afac61d6f3b702391b266e44e50caa846d504c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 6,
+      "lineup": "6125",
+      "op": "champion-heuristic",
+      "opp_lineup": "2354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500246,
+      "source": 810048
+    },
+    {
+      "digests": [
+        "b7c9ba8ded1235fed48525511331b6ed4f580ac53df3060e0869ade738c4b574",
+        "7ea010f43e7afa488c5468c7fef9d54e0577410ff1713065e22b7105f8752de6",
+        "93a47586a349674e76d33504fba378901173526e2bdfb8e894a3d801da58f2a7",
+        "aac66dc49049e2646cb2140c554f0aa2da1762791289aacc4ba7f0b801bbbbc0",
+        "e9fe6478a8e1ff10692358918e925b312e6b1001a6005411c7486e53f91f7a0c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 6,
+      "lineup": "3624",
+      "op": "champion-heuristic",
+      "opp_lineup": "6125",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500247,
+      "source": 810048
+    },
+    {
+      "digests": [
+        "83e444a91746bb24cf543db49463a28e5e3da660ab67e59638759acce7d46f9d",
+        "83e444a91746bb24cf543db49463a28e5e3da660ab67e59638759acce7d46f9d",
+        "83e444a91746bb24cf543db49463a28e5e3da660ab67e59638759acce7d46f9d",
+        "83e444a91746bb24cf543db49463a28e5e3da660ab67e59638759acce7d46f9d",
+        "83e444a91746bb24cf543db49463a28e5e3da660ab67e59638759acce7d46f9d"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 7,
+      "lineup": "3256",
+      "op": "champion-heuristic",
+      "opp_lineup": "6123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500287,
+      "source": 810112
+    },
+    {
+      "digests": [
+        "d632b620e053a9bc9f5e47c6c1deab653cf83f63e019a6e1bc9086944b404bd0",
+        "d632b620e053a9bc9f5e47c6c1deab653cf83f63e019a6e1bc9086944b404bd0",
+        "d632b620e053a9bc9f5e47c6c1deab653cf83f63e019a6e1bc9086944b404bd0",
+        "d632b620e053a9bc9f5e47c6c1deab653cf83f63e019a6e1bc9086944b404bd0",
+        "ac453ddfd7b8255a6d890d3d1a8134e4eb5b0be687d271f5900a2c63cc76cf0b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "index": 7,
+      "lineup": "6123",
+      "op": "champion-heuristic",
+      "opp_lineup": "3245",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500288,
+      "source": 810112
+    },
+    {
+      "digests": [
+        "6766526bdd74477bd7784277d4f63be6344418cb7d44d526491670a8a7545df1",
+        "6766526bdd74477bd7784277d4f63be6344418cb7d44d526491670a8a7545df1",
+        "5509a6ecb7960cd3f938e374b1ba2af9fd95f2f193ed316d2395789dda6f23b6",
+        "6766526bdd74477bd7784277d4f63be6344418cb7d44d526491670a8a7545df1",
+        "6766526bdd74477bd7784277d4f63be6344418cb7d44d526491670a8a7545df1"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 8,
+      "lineup": "2145",
+      "op": "champion-heuristic",
+      "opp_lineup": "2136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500328,
+      "source": 810176
+    },
+    {
+      "digests": [
+        "0c67a012f3b22172898a194d52856ce92dffcb5f2957537c5d68327a6b743c0e",
+        "638d3ddca3d94984029b72148cf040a9a725fa9b55c0a0a226765354ea42f425",
+        "638d3ddca3d94984029b72148cf040a9a725fa9b55c0a0a226765354ea42f425",
+        "11220f771c46a4a0faa448fee9354aba0660596dc5e49d5203dea07f57c939f3",
+        "638d3ddca3d94984029b72148cf040a9a725fa9b55c0a0a226765354ea42f425"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 8,
+      "lineup": "2136",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500329,
+      "source": 810176
+    },
+    {
+      "digests": [
+        "05e3f6a019901f4348e5410a5530afae364e7e525bbddef3c7e7d9b8a77b6d37",
+        "24a3086ba6de0dabdaa1d86bb5ab31091daa7150affe26a7646d4530e47b3da0",
+        "24a3086ba6de0dabdaa1d86bb5ab31091daa7150affe26a7646d4530e47b3da0",
+        "24a3086ba6de0dabdaa1d86bb5ab31091daa7150affe26a7646d4530e47b3da0",
+        "478e0a93884039a63229ad891a5bd0fad9cf25b302615d2c62e17eded0ced107"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 9,
+      "lineup": "5314",
+      "op": "champion-heuristic",
+      "opp_lineup": "6345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500369,
+      "source": 810336
+    },
+    {
+      "digests": [
+        "676ebea6932f2ce17d8b084544962dd0b0832f5dc8c868e63fcd5bcd013e77d6",
+        "c7608d13da9f5974e23021f86d745f4046c6f69b930d209886189e25d4777ef1",
+        "676ebea6932f2ce17d8b084544962dd0b0832f5dc8c868e63fcd5bcd013e77d6",
+        "c7608d13da9f5974e23021f86d745f4046c6f69b930d209886189e25d4777ef1",
+        "676ebea6932f2ce17d8b084544962dd0b0832f5dc8c868e63fcd5bcd013e77d6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 9,
+      "lineup": "3214",
+      "op": "champion-heuristic",
+      "opp_lineup": "6124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500370,
+      "source": 810336
+    },
+    {
+      "digests": [
+        "e607d071f095be3ca3761f1d6eb77a3698aca06eb2740b18147dc4011201131f",
+        "fd99db792afee9a5351953fd1a5253061bf75a75c8bd2e4c51bb56a87a98708c",
+        "f020ef030d33f368cec33afcd4efaffc761ab1b8a4ba9c27767fca5da4ac1917",
+        "dc9398af2a6a0fd365678856d768003eb319c69de38e05e4a1d69e0e6671037b",
+        "fd99db792afee9a5351953fd1a5253061bf75a75c8bd2e4c51bb56a87a98708c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 10,
+      "lineup": "3126",
+      "op": "champion-heuristic",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500410,
+      "source": 810464
+    },
+    {
+      "digests": [
+        "e4a5aae5aac148bd92d629490595a704d32b26bc541f8a215c021b8e7de5ca45",
+        "2a1bcaca1858a8f3a9d6be004e774178cd28a4e2bf04ba13db7d98737acc7aa1",
+        "e4a5aae5aac148bd92d629490595a704d32b26bc541f8a215c021b8e7de5ca45",
+        "3197df6efd0b917c7bb8516daef9db1806d68ee8033b122a8a753ece94d2bd69",
+        "5637785a3f6e001b40f549dd4b87940312c401ecf8bf8883bb1150ef37c8eff7"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 10,
+      "lineup": "2436",
+      "op": "champion-heuristic",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500411,
+      "source": 810464
+    },
+    {
+      "digests": [
+        "828346068daa709b6039c42d6069872311c5945f51c300ec788267e476bad600",
+        "828346068daa709b6039c42d6069872311c5945f51c300ec788267e476bad600",
+        "23ffc28807f872f1e1fd9555534ef5f686f4e4111f1582e938ed31948e3c338c",
+        "828346068daa709b6039c42d6069872311c5945f51c300ec788267e476bad600",
+        "828346068daa709b6039c42d6069872311c5945f51c300ec788267e476bad600"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 11,
+      "lineup": "1325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500451,
+      "source": 810016
+    },
+    {
+      "digests": [
+        "06f264e4f06094cd14223326264c9726071f3f0bd0489a896b1dcb09eddac8ad",
+        "06f264e4f06094cd14223326264c9726071f3f0bd0489a896b1dcb09eddac8ad",
+        "06f264e4f06094cd14223326264c9726071f3f0bd0489a896b1dcb09eddac8ad",
+        "06f264e4f06094cd14223326264c9726071f3f0bd0489a896b1dcb09eddac8ad",
+        "06f264e4f06094cd14223326264c9726071f3f0bd0489a896b1dcb09eddac8ad"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB40.txt",
+      "index": 11,
+      "lineup": "4325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500452,
+      "source": 810016
+    },
+    {
+      "digests": [
+        "098d05f17b86fefa9b2b524494cdeb1a1f2e980c92654aa9fdecc6bfba0b9c1a",
+        "b6154c5ae3c0dd87eb14a5c55ba8bdf8339e569611a9746d4b59c4939ac35b1f",
+        "c5bd6a6955d41d7bfe4558c2b181414d3e9d0ef49150541df73a0eea966126bf",
+        "b6154c5ae3c0dd87eb14a5c55ba8bdf8339e569611a9746d4b59c4939ac35b1f",
+        "006373805de45cc60150bf875e08ca0b47c4b4b71a5c616e599e4e6dae66dc59"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 12,
+      "lineup": "6234",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500492,
+      "source": 810080
+    },
+    {
+      "digests": [
+        "78d17f52043c1737c351d445cfb9c62f24efbb95fe46f3a35cde1b7aaa97b0e2",
+        "0bc1cfe1f16931f9475c32a867b65865726d46b1b387f000eec1e8115e73fdeb",
+        "0bc1cfe1f16931f9475c32a867b65865726d46b1b387f000eec1e8115e73fdeb",
+        "78d17f52043c1737c351d445cfb9c62f24efbb95fe46f3a35cde1b7aaa97b0e2",
+        "0bc1cfe1f16931f9475c32a867b65865726d46b1b387f000eec1e8115e73fdeb"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 12,
+      "lineup": "2435",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500493,
+      "source": 810080
+    },
+    {
+      "digests": [
+        "0c0a6df78781bb1d957029fbd7a3c206e0bb74f90f5042f0344415825c2c073d",
+        "f83075bbc2da9aba2f863a918b6967097fa22e298aebdc28cbe47e50c9bd3cce",
+        "f83075bbc2da9aba2f863a918b6967097fa22e298aebdc28cbe47e50c9bd3cce",
+        "f83075bbc2da9aba2f863a918b6967097fa22e298aebdc28cbe47e50c9bd3cce",
+        "f83075bbc2da9aba2f863a918b6967097fa22e298aebdc28cbe47e50c9bd3cce"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 13,
+      "lineup": "4623",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500533,
+      "source": 810240
+    },
+    {
+      "digests": [
+        "66f6262f08d02861773a21db64f71c707558fdea4d1e5f45045f0852742a088f",
+        "ba361778b30dd14fcada24c81033b5ca649ea1bed2cc85d04cc0ba2d954dcc27",
+        "8e401dfa83d5cda9fed0f1c7a097b993300fb7e392c2c98c741d758761ea28a8",
+        "98cbd8233741985f6868043ed81a15b9bd3a2c49823cfbb75a64f502adcb37cd",
+        "219289d98788687bb36bcf110005c3343fac4515e5ff310da9d079cb624e3ec0"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 13,
+      "lineup": "5123",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500534,
+      "source": 810240
+    },
+    {
+      "digests": [
+        "101e37d4f2cc141d10194b56d74575a56ee476bec2b968392803e811c11af848",
+        "aa3652c0f3d6ff93bb4b945abbfdbf22502ae2e005562162e8882add75dc6991",
+        "7508b81a63d62ed070832193900a4de294e7cd34a2a877b17a3a88806d6ac0fe",
+        "101e37d4f2cc141d10194b56d74575a56ee476bec2b968392803e811c11af848",
+        "101e37d4f2cc141d10194b56d74575a56ee476bec2b968392803e811c11af848"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 14,
+      "lineup": "3614",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2143",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500574,
+      "source": 810368
+    },
+    {
+      "digests": [
+        "d53d462948de1921f1fad9092a9181df88c1dc613f2b4641e980b881f30dcb91",
+        "88a93665c25052e02c55ffa394aa6be4459369b4373256b1e2421b6b71281108",
+        "d53d462948de1921f1fad9092a9181df88c1dc613f2b4641e980b881f30dcb91",
+        "7e1cbcf1254ba4d2d76a0f00a30d775427cb9de0e3c6c3625a508a9039778d4a",
+        "7c9b01edc6740fc4e286a714d5fcffb196c9af0d65763c7529877cf6cfa47435"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 14,
+      "lineup": "1356",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3214",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500575,
+      "source": 810368
+    },
+    {
+      "digests": [
+        "0fefa22afa7a26d297961e9fa722d9a1e0eaa615422f07e86196c06ef684338f",
+        "0fefa22afa7a26d297961e9fa722d9a1e0eaa615422f07e86196c06ef684338f",
+        "7222f118236b387a34466718aeed10cca69790aa9e925ed9247496c951500785",
+        "455d79f793b7cb7c67d1db466c13bb43e383201099be276679e3e880f4ff5c6a",
+        "261b45608f8ef8d0bccf2bd57e32eed7ddc49afbd57ef40d6f3c493c0bc69870"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 15,
+      "lineup": "2145",
+      "op": "champion-bc-reply",
+      "opp_lineup": "5426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 1567500615,
+      "source": 810528
+    },
+    {
+      "digests": [
+        "afff792300f0a826fe677ff11f6546ead177b82c9e414a9c0c92f6d95aa3df82",
+        "9640b8d5dccc179c47d6603909a650e67c2780c78d79e5d87c06a4f7f12c31dd",
+        "33d7bcfce73018001bfd65236d11737c52e56f44e4b158c2cbcb4f6e198f1ac6",
+        "33d7bcfce73018001bfd65236d11737c52e56f44e4b158c2cbcb4f6e198f1ac6",
+        "33d7bcfce73018001bfd65236d11737c52e56f44e4b158c2cbcb4f6e198f1ac6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 15,
+      "lineup": "1324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1234",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 1567500616,
+      "source": 810528
+    },
+    {
+      "digests": [
+        "3b1196033fe31ba171c3b6e89cd74ac4a373564c32d83d3a00203be80b5c41c3",
+        "89ca738ff8353fb620fe480667af7187ad0532bd972d1e0edc8ba8792704afb1",
+        "2ae1a004f4483eb49e53cb50489dcbf603fd84a64bfd5e51fe618f5c8373b0e6",
+        "eef16a5c03b6e41547dc4c934e6f5dae469398d44b86ff5632135ff88d4e766d",
+        "959475ccc64802cd4d1e1eee33b5c66c1ba38cd943700568dc3c1f120d6b1466"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 16,
+      "lineup": "2146",
+      "op": "released-bc",
+      "opp_lineup": "3416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500656,
+      "source": 810216
+    },
+    {
+      "digests": [
+        "339ad9fe46a3af9c7404aaca3bcb60d5ca6cc81749732c7330f4aad9d624e1af",
+        "566868dff819346d440a453ed2ba3cd1ad48ee8d06fe75c8e75479ab5be567c4",
+        "5acfb1f54aa0ad15e5be5d19d2fc0640d41b73f8b2f0c146cb8efa72644280dd",
+        "a677cd2b40ab12d5f1b3061894c802e02906a8b36a27f204c4b0dab54e98ca23",
+        "660a9fd8ed948f26deff31b1ffe9f896f9f832a2b24e08aeaa23f78e90339425"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 16,
+      "lineup": "2436",
+      "op": "released-bc",
+      "opp_lineup": "1326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500657,
+      "source": 810216
+    },
+    {
+      "digests": [
+        "90500966ac0ad57a4df67f280940eef75b3c9ef0e156085eefd1ab94141f8fbb",
+        "46c82f8e6f9129a259282be72327c621b51d93eabe1db9eddaa78d2d339b9292",
+        "51bcf82684422ffe7479801ee28fc727c8eef39d0d93630fab33ffffda65218a",
+        "7f23b51df6c83257e2e929a93f280e66614256b65c5b448e7b19afc995d46db2",
+        "46c82f8e6f9129a259282be72327c621b51d93eabe1db9eddaa78d2d339b9292"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 17,
+      "lineup": "6425",
+      "op": "released-bc",
+      "opp_lineup": "4312",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500697,
+      "source": 810504
+    },
+    {
+      "digests": [
+        "f60fed22d1a02e597454ae85d261b0f8b699c1443a3853464c780956e5bd19f9",
+        "f60fed22d1a02e597454ae85d261b0f8b699c1443a3853464c780956e5bd19f9",
+        "5b3b664ab9afe4abc66d38ece5bea4ce834d61c3c63571a4cbfd080f2ba12e01",
+        "2740d3690fb695791bbf4003e81b70150ffa72a8845ec9611fa5833b33ac4e73",
+        "14dacc92365c0967f97cbedd31488bf5676bddee271db4e8558ab213401b3648"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 17,
+      "lineup": "4312",
+      "op": "released-bc",
+      "opp_lineup": "6452",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500698,
+      "source": 810504
+    },
+    {
+      "digests": [
+        "a9188047a93a1f2452a3864f8d13b7728e34316f2f6d5668d779c9a9a5ed3adc",
+        "a9188047a93a1f2452a3864f8d13b7728e34316f2f6d5668d779c9a9a5ed3adc",
+        "40f87524182821b3a0033a8a58050a5191f2e30026e4b7be22faa4cc2e0fb0ab",
+        "a9188047a93a1f2452a3864f8d13b7728e34316f2f6d5668d779c9a9a5ed3adc",
+        "a9188047a93a1f2452a3864f8d13b7728e34316f2f6d5668d779c9a9a5ed3adc"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 18,
+      "lineup": "6345",
+      "op": "independent-ppo",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500738,
+      "source": 810280
+    },
+    {
+      "digests": [
+        "f1b8825777a6e16bab820c9b1726810190bdb919d68fc7b2fad5d64b10dccb1e",
+        "54c1ae35cc00e6f53cb8250c11da4c64e772018c32c67522b5b0817d31b261a5",
+        "8832ae57a42d078619ff6a66d64b635fa8f9c5ac104d84aec2325f2157c0e580",
+        "4893c17d80bd01a977a84b1b4b21a77c837e6f2eda9e2be6375c11bfed89f826",
+        "475c0ab6163f7153902516e7f9cdff7e1e114d8ae07f07db4451d4fa6ad95588"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 18,
+      "lineup": "4123",
+      "op": "independent-ppo",
+      "opp_lineup": "1325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500739,
+      "source": 810280
+    },
+    {
+      "digests": [
+        "e4fc6b12bc27f0d42a40323e0223124cde53c824aaeae1f402940651e3470e5c",
+        "d51a65af864015f2615bbdf8c8689690eda6e9979e0308bbc32b89772c8ef29b",
+        "d51a65af864015f2615bbdf8c8689690eda6e9979e0308bbc32b89772c8ef29b",
+        "d51a65af864015f2615bbdf8c8689690eda6e9979e0308bbc32b89772c8ef29b",
+        "d51a65af864015f2615bbdf8c8689690eda6e9979e0308bbc32b89772c8ef29b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 19,
+      "lineup": "2156",
+      "op": "independent-ppo",
+      "opp_lineup": "5316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500779,
+      "source": 810568
+    },
+    {
+      "digests": [
+        "fcc30f1e36ba8de7986aa1d21dfb2ab5f00eb0bafc6d19d9d62835b4d63bbff2",
+        "a028a7d9f6effd4a78bb4cf705b3ef523a7fbdc7a37350a7c9e20a69b504162f",
+        "fcc30f1e36ba8de7986aa1d21dfb2ab5f00eb0bafc6d19d9d62835b4d63bbff2",
+        "4d03f0ab0decc315618059a3e7ef2bb93a3c4418159ca056a5100c663e7defc8",
+        "8be92f95e81c5bfff10d84adff451c3dd5c54f92aa3b5dd6d4cde3759cb342e4"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 19,
+      "lineup": "5316",
+      "op": "independent-ppo",
+      "opp_lineup": "2156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500780,
+      "source": 810568
+    },
+    {
+      "digests": [
+        "0b34ddfbbd714130e3b458e0a215c05f3fffc3b5052750b13c9654841c401b13",
+        "b7a0f74cf7b29b5fa3a57fcc149502906d7bf6fb61d3f1e8479e5732601ee4cf",
+        "eb9f7ce467e76a52e1fad6cea846f297cbbcc4598698aaa4fcc42f7015b09b9e",
+        "153b566214b37599a248753d987f6965789b6e9f95c7fc8f5eb87dcef19dcd9b",
+        "eb9f7ce467e76a52e1fad6cea846f297cbbcc4598698aaa4fcc42f7015b09b9e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 20,
+      "lineup": "4325",
+      "op": "round2-reference",
+      "opp_lineup": "3426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500820,
+      "source": 810056
+    },
+    {
+      "digests": [
+        "ce4df2e3316ed27a7b02f68ece45ce789973f92dba4154cb09c6fee3f1d0d815",
+        "0971a588240d12c972f613a8c29550c81a33d548a315f69c08608071daab87c3",
+        "0971a588240d12c972f613a8c29550c81a33d548a315f69c08608071daab87c3",
+        "0971a588240d12c972f613a8c29550c81a33d548a315f69c08608071daab87c3",
+        "0971a588240d12c972f613a8c29550c81a33d548a315f69c08608071daab87c3"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 20,
+      "lineup": "3246",
+      "op": "round2-reference",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500821,
+      "source": 810056
+    },
+    {
+      "digests": [
+        "6a9d80faeee3d82c151b4ef7b5a0bdf9a115959ad5ed0ff3bd85c4549afc4163",
+        "086044080bc05e33a094f95b0cdffdc9931c2f426f0b0ae2ed95dcfc74a7cff4",
+        "086044080bc05e33a094f95b0cdffdc9931c2f426f0b0ae2ed95dcfc74a7cff4",
+        "6a9d80faeee3d82c151b4ef7b5a0bdf9a115959ad5ed0ff3bd85c4549afc4163",
+        "6a9d80faeee3d82c151b4ef7b5a0bdf9a115959ad5ed0ff3bd85c4549afc4163"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 21,
+      "lineup": "3645",
+      "op": "round2-reference",
+      "opp_lineup": "3516",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500861,
+      "source": 810344
+    },
+    {
+      "digests": [
+        "88d3c5b00916e7a4d98ec8bcb628e5448e0d395942d018e113894d71d23e0643",
+        "5317fd3c3c88d358646ac2d9a738ac0bcf33c53f80ef307d6cbcb45cacfea105",
+        "5317fd3c3c88d358646ac2d9a738ac0bcf33c53f80ef307d6cbcb45cacfea105",
+        "5317fd3c3c88d358646ac2d9a738ac0bcf33c53f80ef307d6cbcb45cacfea105",
+        "5317fd3c3c88d358646ac2d9a738ac0bcf33c53f80ef307d6cbcb45cacfea105"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 21,
+      "lineup": "5316",
+      "op": "round2-reference",
+      "opp_lineup": "3645",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500862,
+      "source": 810344
+    },
+    {
+      "digests": [
+        "9927603c465f45acbbe7f449cc31bc788ec2ca3a5ff69b73a3bc252a182dc05a",
+        "29d60d0445fe1ee8b20ba6dcb22432180750fd62c2446ddd0679adefa36490fd",
+        "c1e3d357d8cfffd1f3baf31654e165fbd93d196869aea296556ade6e4cd8b555",
+        "db5c19edc3c2a033229cafa7591d462fe14471f81b060bb767d16ebfa56e3618",
+        "c1e3d357d8cfffd1f3baf31654e165fbd93d196869aea296556ade6e4cd8b555"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 22,
+      "lineup": "4325",
+      "op": "champion-heuristic",
+      "opp_lineup": "3124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500902,
+      "source": 810248
+    },
+    {
+      "digests": [
+        "0d5ca4eea8e3a0e6c73d1a3432e5b7350762b613802f1b9f8f4c9a111d77d698",
+        "0d5ca4eea8e3a0e6c73d1a3432e5b7350762b613802f1b9f8f4c9a111d77d698",
+        "bc735131285641ad4c3a2bb8e258f49d109ad24e8801facc293a08cf1c10fd04",
+        "0d5ca4eea8e3a0e6c73d1a3432e5b7350762b613802f1b9f8f4c9a111d77d698",
+        "bc735131285641ad4c3a2bb8e258f49d109ad24e8801facc293a08cf1c10fd04"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 22,
+      "lineup": "1423",
+      "op": "champion-heuristic",
+      "opp_lineup": "3215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500903,
+      "source": 810248
+    },
+    {
+      "digests": [
+        "103dcc3fd30e7cb5dbb92aae8ee820019e7fd98d0dedeae22374b5aa20274382",
+        "d7cfe18bf04bceeefbe8628397934f207167892724623325ac9780ece2853d3a",
+        "d7cfe18bf04bceeefbe8628397934f207167892724623325ac9780ece2853d3a",
+        "4c8d0341e74a6222b7f53767da741dc35a8589f8f0c68f65672bead9c5753cb6",
+        "4c8d0341e74a6222b7f53767da741dc35a8589f8f0c68f65672bead9c5753cb6"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 23,
+      "lineup": "1326",
+      "op": "champion-heuristic",
+      "opp_lineup": "4236",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500943,
+      "source": 810472
+    },
+    {
+      "digests": [
+        "32a73e67c8b5b5ad80a2995c23df9ae2541016cce0211114c0f4f937393c1f33",
+        "b098d7c36dfeb80ed798dc3b545a1ed240c35f44b0b13a82572ec1b52e11075c",
+        "e503819e9cbfca10a33410fe82fe5fc4f204aae6709b6d6f33bd18daad880d4c",
+        "9b81edd0df09d05807a1f2ea2d7f08f311b83c10310f4dfe914aa7b13187ba1b",
+        "e503819e9cbfca10a33410fe82fe5fc4f204aae6709b6d6f33bd18daad880d4c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 23,
+      "lineup": "4326",
+      "op": "champion-heuristic",
+      "opp_lineup": "6143",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500944,
+      "source": 810472
+    },
+    {
+      "digests": [
+        "968ba0bb653e1d1a765b798cbe5ffc4fc75a66929c0234b2cb6dd9d532e9f2ad",
+        "699394e54ee8426239f25f73e13adee453ff2b06a020b3fef3a3800abd592b84",
+        "699394e54ee8426239f25f73e13adee453ff2b06a020b3fef3a3800abd592b84",
+        "699394e54ee8426239f25f73e13adee453ff2b06a020b3fef3a3800abd592b84",
+        "699394e54ee8426239f25f73e13adee453ff2b06a020b3fef3a3800abd592b84"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 24,
+      "lineup": "5326",
+      "op": "champion-heuristic",
+      "opp_lineup": "3164",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567500984,
+      "source": 810536
+    },
+    {
+      "digests": [
+        "2286695d649c236eb755c6bad5212e553ea9802bf8f6ce0db8678e9905ddcaab",
+        "575b9e74b37e8a54b378eecd74a5e00f22103b76353a943317e42019e23c02b8",
+        "575b9e74b37e8a54b378eecd74a5e00f22103b76353a943317e42019e23c02b8",
+        "575b9e74b37e8a54b378eecd74a5e00f22103b76353a943317e42019e23c02b8",
+        "575b9e74b37e8a54b378eecd74a5e00f22103b76353a943317e42019e23c02b8"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 24,
+      "lineup": "2316",
+      "op": "champion-heuristic",
+      "opp_lineup": "5342",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567500985,
+      "source": 810536
+    },
+    {
+      "digests": [
+        "e16972387c88f9bbae2eb4893b4180f0702cef27089b64609d3ad2310565c37d",
+        "c74f6a11d88b2d5262bb41ee4b685c3eb2dbe204d840e3c10be812dbfb5c93ca",
+        "d26b7bb46b235d21fdf81b6c3e2b0b98b81d8c929ac199f2604ee2b175e232a1",
+        "dc4693c38ccee861a89bcdcafdf4259c10b96f133ea6c3df444a9818caa037d6",
+        "c74f6a11d88b2d5262bb41ee4b685c3eb2dbe204d840e3c10be812dbfb5c93ca"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "index": 25,
+      "lineup": "3241",
+      "op": "champion-heuristic",
+      "opp_lineup": "5246",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501025,
+      "source": 810696
+    },
+    {
+      "digests": [
+        "7959c70c94101bc7f68f967045e3324ddd47f74449310b9f751577ccf6369bd3",
+        "64525a4e4d671303ee3a09f772c474969309c3901b939e1bb827495580588e8f",
+        "64525a4e4d671303ee3a09f772c474969309c3901b939e1bb827495580588e8f",
+        "119f41cd1bab9b2d8ab42c317a3743cbc3ae0180a662f7cb81c9346aac5759c0",
+        "b4af290e0d6cbcaf2cf5a9e726ea36098c32d70fe089d8ad10b3855a8b228291"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 25,
+      "lineup": "1246",
+      "op": "champion-heuristic",
+      "opp_lineup": "3215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501026,
+      "source": 810696
+    },
+    {
+      "digests": [
+        "acc484aff8e66fd6c81716f0c0ee6a1378ac86e1c2887c5336c11123eb700fcc",
+        "83a067b214d62053eae0d5dd902ddb43fc04870973d870ae12a74885ca1b4720",
+        "8385b1bb3c8c6b82181f58c1492b674d39365fd1c635628febb2136fefc5c3cf",
+        "83a067b214d62053eae0d5dd902ddb43fc04870973d870ae12a74885ca1b4720",
+        "65c3836273cdf34fa926b405441648e6fc4a2a3dda581c855f71e2718152fb75"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 26,
+      "lineup": "4356",
+      "op": "champion-heuristic",
+      "opp_lineup": "2145",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501066,
+      "source": 810760
+    },
+    {
+      "digests": [
+        "86400b7bf8fdb0c6ccb8c6f55c67638e8f952f4f48d1b325cacd1883e4d24862",
+        "28a5f7ff5674c6c8bada533926dc8c2eca65af76dc7d3d88d8a4bdd0af9f6f0a",
+        "f168753ab27b021312b10b8884cfbdb3a10e677838e910c09f2ec97be01113f1",
+        "f168753ab27b021312b10b8884cfbdb3a10e677838e910c09f2ec97be01113f1",
+        "f168753ab27b021312b10b8884cfbdb3a10e677838e910c09f2ec97be01113f1"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 26,
+      "lineup": "6214",
+      "op": "champion-heuristic",
+      "opp_lineup": "4352",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501067,
+      "source": 810760
+    },
+    {
+      "digests": [
+        "bc10dfc181ff815410383334441896a2fbb647fa45e8d53efd07a5223d47ab25",
+        "ab54fad937b0bace5abba74009d2afce5c242245416d8c89917fc786beafc9e2",
+        "b0f1b632d348efe56712a01455a4e80d47715d47718c21a1be60b053ec2ae82a",
+        "b0f1b632d348efe56712a01455a4e80d47715d47718c21a1be60b053ec2ae82a",
+        "bc10dfc181ff815410383334441896a2fbb647fa45e8d53efd07a5223d47ab25"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 27,
+      "lineup": "6145",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501107,
+      "source": 810024
+    },
+    {
+      "digests": [
+        "a4c6cbf74f2542cb83659ebac363f6353242f8b98f7e53da8c01bdfe5a3e62de",
+        "a4c6cbf74f2542cb83659ebac363f6353242f8b98f7e53da8c01bdfe5a3e62de",
+        "2206f3d007edb0d324cc5db04f23729917e32e609099d870453a735036327194",
+        "02e4b7a8b8f42d0cf8c1bfd722b7a440d7e21f2924ae56ff9c3ecc00117129dc",
+        "303e4189478afcf993d4cb235298a38f251692fc2fa3a06dc64bce2ef4f788fd"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 27,
+      "lineup": "6324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501108,
+      "source": 810024
+    },
+    {
+      "digests": [
+        "944de009ff034c562fe713f1d7456d5442bf41c6c58e03b6f30274c42c08205f",
+        "944de009ff034c562fe713f1d7456d5442bf41c6c58e03b6f30274c42c08205f",
+        "944de009ff034c562fe713f1d7456d5442bf41c6c58e03b6f30274c42c08205f",
+        "944de009ff034c562fe713f1d7456d5442bf41c6c58e03b6f30274c42c08205f",
+        "6136dda02351f88ddeb679b07edb4788dbb983944b363b3eeb1a17b480256947"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "index": 28,
+      "lineup": "4615",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4612",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501148,
+      "source": 810088
+    },
+    {
+      "digests": [
+        "b933fe4b828a7db926f98e9a293ac81193f7da7292c8fbce2a6ebfbc63e1819e",
+        "529d71b95a58766391fd994de270943eb0317d8858d943c3f9bbec415578e752",
+        "ed436ab29fa094eadbcbe3cae5bd79f86cd30db1f1b009779789a744291f2756",
+        "ed436ab29fa094eadbcbe3cae5bd79f86cd30db1f1b009779789a744291f2756",
+        "ed436ab29fa094eadbcbe3cae5bd79f86cd30db1f1b009779789a744291f2756"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 28,
+      "lineup": "1426",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4635",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB501.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501149,
+      "source": 810088
+    },
+    {
+      "digests": [
+        "f0fa5d715088ae35b888b43434e9d6de9cbd33ae3c1d4ab3e590c9f8be054b6a",
+        "884fbb55f3596f52a5dc3cbb658db13684564752d27353327abae3745e491011",
+        "4395b816687e426a8bba7fb5b60b032313a0ed2bab9f1c9593ac16a918744d81",
+        "884fbb55f3596f52a5dc3cbb658db13684564752d27353327abae3745e491011",
+        "9b37ada03d58357bd8157e0b655dfa3d4a5f7bb299d8c2d9d6ede5e961ccddf7"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 29,
+      "lineup": "5346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1623",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501189,
+      "source": 810152
+    },
+    {
+      "digests": [
+        "b50dd2b65b871cb2bb3c7f212900d82fa1b0598e07e3089cb78ebd9d273d3ea0",
+        "14f75fa0ff4b92b7b3fbc63ce6adfe393dc2584a4370e3877373cc5ea02bff90",
+        "d54bb7109bac78beda76f010be291bd598159e1faad39adcdfb9f828e72acbf1",
+        "d54bb7109bac78beda76f010be291bd598159e1faad39adcdfb9f828e72acbf1",
+        "274381463b47182f1f0ef4bcd1d6b67c092a8b1f37666b341a7432dd371a44ec"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "index": 29,
+      "lineup": "4312",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501190,
+      "source": 810152
+    },
+    {
+      "digests": [
+        "f8a0ee924166fecc163f723ccd9ee1f6012d642efe84d4c6a16d91d7d55e378a",
+        "f8a0ee924166fecc163f723ccd9ee1f6012d642efe84d4c6a16d91d7d55e378a",
+        "f8a0ee924166fecc163f723ccd9ee1f6012d642efe84d4c6a16d91d7d55e378a",
+        "f8a0ee924166fecc163f723ccd9ee1f6012d642efe84d4c6a16d91d7d55e378a",
+        "f8a0ee924166fecc163f723ccd9ee1f6012d642efe84d4c6a16d91d7d55e378a"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 30,
+      "lineup": "6453",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501230,
+      "source": 810312
+    },
+    {
+      "digests": [
+        "df41c11c8d59cd9fed491d7cecbe289378e4b21816d4b588ca7e41306d1f8eab",
+        "df41c11c8d59cd9fed491d7cecbe289378e4b21816d4b588ca7e41306d1f8eab",
+        "99f3c1b506fbfc62455efd485421963222fbe03ed56ca63cbd2709f6cc24dc2c",
+        "df41c11c8d59cd9fed491d7cecbe289378e4b21816d4b588ca7e41306d1f8eab",
+        "df41c11c8d59cd9fed491d7cecbe289378e4b21816d4b588ca7e41306d1f8eab"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 30,
+      "lineup": "4632",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501231,
+      "source": 810312
+    },
+    {
+      "digests": [
+        "a97b9e1f512e83316dd0e43c43d72c96563e08fd8960dded4c87cb4adaac1305",
+        "a97b9e1f512e83316dd0e43c43d72c96563e08fd8960dded4c87cb4adaac1305",
+        "a97b9e1f512e83316dd0e43c43d72c96563e08fd8960dded4c87cb4adaac1305",
+        "a97b9e1f512e83316dd0e43c43d72c96563e08fd8960dded4c87cb4adaac1305",
+        "a97b9e1f512e83316dd0e43c43d72c96563e08fd8960dded4c87cb4adaac1305"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "index": 31,
+      "lineup": "2416",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 1567501271,
+      "source": 810376
+    },
+    {
+      "digests": [
+        "242eeba4c3d358a03bd7b889e6b25152a7fe1713e5d49477285d2691ab70d44a",
+        "5eef316dbb2bcefada6c62f5f7f6dcfe9b8c936812de12a99d8db37ecda89cf2",
+        "242eeba4c3d358a03bd7b889e6b25152a7fe1713e5d49477285d2691ab70d44a",
+        "242eeba4c3d358a03bd7b889e6b25152a7fe1713e5d49477285d2691ab70d44a",
+        "242eeba4c3d358a03bd7b889e6b25152a7fe1713e5d49477285d2691ab70d44a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 31,
+      "lineup": "1325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3246",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB255.txt",
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 1567501272,
+      "source": 810376
+    },
+    {
+      "digests": [
+        "999a64d47b2f77a5cfbc3c35e815aefc87b4b1ec5f773e73635370aef9f39d95",
+        "cf3340ced42fb956c19b7311cc22f72ba7505d4a7df8bc76da9a8aa7d7130b44",
+        "f5502ead54aeb1775bdb5a58baf314d55742ed1e28c2130b640e8bdaeb43f207",
+        "cf3340ced42fb956c19b7311cc22f72ba7505d4a7df8bc76da9a8aa7d7130b44",
+        "cf3340ced42fb956c19b7311cc22f72ba7505d4a7df8bc76da9a8aa7d7130b44"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 32,
+      "lineup": "6234",
+      "op": "released-bc",
+      "opp_lineup": "6254",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501312,
+      "source": 810000
+    },
+    {
+      "digests": [
+        "1bfb11fe363a84248ab061970ddcc28abcfb767df1d68551caf1b7fbfddaaf65",
+        "cbaedcdc9f53f99a1e946e4cbbcbd727ea1d98a3dc81493693b4d446f37518ea",
+        "a5bc98742812bbe86b9a503b4f18cd19c98a4b56b36093e2da63843d4ebf9bbb",
+        "88d667c99f140f8035d53c890846fc5eeb8df3359e486ca504aa6f511db8a55c",
+        "3cc3a6bcfe0d36b8b7ba722a035b4765f1c52af8439534dfde6f434b53415db1"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 32,
+      "lineup": "1346",
+      "op": "released-bc",
+      "opp_lineup": "6123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501313,
+      "source": 810000
+    },
+    {
+      "digests": [
+        "0d4074d43468d32452da445e6eae67261c8fb549ffc02bba8f9f626eeabd81af",
+        "0d4074d43468d32452da445e6eae67261c8fb549ffc02bba8f9f626eeabd81af",
+        "a954fc27cd11abc37a11d913d54ab39bcb8a2c14063e11c9995d4310455bfb41",
+        "6f00c933598b9b285e6b39aa6c707628fd9eeda001c2765534d0c75bb5c5cee9",
+        "97e79750ce8bb9ad2d338ba89cd71e67408b8640a338f51609a2a507e127ce71"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 33,
+      "lineup": "5136",
+      "op": "released-bc",
+      "opp_lineup": "6314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501353,
+      "source": 810288
+    },
+    {
+      "digests": [
+        "a4222de51e0c8946ccb2eeaa5f6d82d9e37cef6d4a02d6f237209ad69a6a0bf3",
+        "a4222de51e0c8946ccb2eeaa5f6d82d9e37cef6d4a02d6f237209ad69a6a0bf3",
+        "a4222de51e0c8946ccb2eeaa5f6d82d9e37cef6d4a02d6f237209ad69a6a0bf3",
+        "a4222de51e0c8946ccb2eeaa5f6d82d9e37cef6d4a02d6f237209ad69a6a0bf3",
+        "a4222de51e0c8946ccb2eeaa5f6d82d9e37cef6d4a02d6f237209ad69a6a0bf3"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 33,
+      "lineup": "4312",
+      "op": "released-bc",
+      "opp_lineup": "3146",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501354,
+      "source": 810288
+    },
+    {
+      "digests": [
+        "6c56cdc2ae2530f51a61df6a2930b8048535b195c7414208fa846aee704581e5",
+        "9029e1848b49f1cd43638245267fac53bc8007ba980439ba2cc8801027c1adcf",
+        "c7ef535e9cb85435f5f66bfe0772d196a95f769ace03d1afa4fd6f4418aedcbc",
+        "509bae1cec68cee62b3a4412109c0dc2a518ba98a4412453eb3c8f5a049abc5b",
+        "c7ef535e9cb85435f5f66bfe0772d196a95f769ace03d1afa4fd6f4418aedcbc"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 34,
+      "lineup": "1456",
+      "op": "independent-ppo",
+      "opp_lineup": "5346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501394,
+      "source": 810064
+    },
+    {
+      "digests": [
+        "7b8ab617d2c447f255be4796dc1006becf874ae2f709b50130d886bf30ba6e9c",
+        "e05ececac61278052ff4d103f972ff79b671ff3a45c9b91aa1e8a4e8437be53a",
+        "a289da865a219cca94d94fa0e3e5264a4681f6a9a1491cafdcbae3cbf89770db",
+        "e763609d26ff8bc7661101300273e1d6969377e1c7d6f2b2a37bd664753f28aa",
+        "2c3396e11571c26c3e74acb47b1eba7735ca18dc3bbb969873fe946aafbedefb"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 34,
+      "lineup": "6315",
+      "op": "independent-ppo",
+      "opp_lineup": "1346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501395,
+      "source": 810064
+    },
+    {
+      "digests": [
+        "cb1143f6cf980a8d4a0226cdd5d5734a7f9b28c2a7ba4db3b0c5ce0509f70c6f",
+        "97d2518cc169853250c5e6a0670dee4f9eb0e86a092b6860a3260206c6a79640",
+        "2ad710e00fbc1d4b6caa6fb7c4518831845e90d1369639d09d99e4509796c2c0",
+        "2ad710e00fbc1d4b6caa6fb7c4518831845e90d1369639d09d99e4509796c2c0",
+        "9c7531339f1097b47c798512a9d586ea8d214b651d275a03c693cf0273a1e778"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 35,
+      "lineup": "2645",
+      "op": "independent-ppo",
+      "opp_lineup": "3124",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501435,
+      "source": 810352
+    },
+    {
+      "digests": [
+        "23bac92e26c6fd05564ce7af1825db08021bb52508b8080fe9e9c9171a443bef",
+        "95eb36aaa55960c0328a0f48735905a069f3d4f3f3c61d2b73bc9f3bc60723bf",
+        "09779cc390ff5474297a447d8cdd46351404f09ee6afbb152942366146affcfe",
+        "09779cc390ff5474297a447d8cdd46351404f09ee6afbb152942366146affcfe",
+        "3bba7572807111867ab2da63de1024b51884cb94e0d646c42e416d122bd8745c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 35,
+      "lineup": "3124",
+      "op": "independent-ppo",
+      "opp_lineup": "2416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501436,
+      "source": 810352
+    },
+    {
+      "digests": [
+        "027477969bee11e3dc8b6fd20ed9f89b24fc95017567769d2b088eff0eb3eded",
+        "027477969bee11e3dc8b6fd20ed9f89b24fc95017567769d2b088eff0eb3eded",
+        "4027f05ea55d03110fb3426d77b3c03ea6b6a2bc6f137b53d61304bbaa064201",
+        "4221f30ca02f736d35a1facb2a270f5bb63d4d0983bffb8ec165fe71ace88254",
+        "027477969bee11e3dc8b6fd20ed9f89b24fc95017567769d2b088eff0eb3eded"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 36,
+      "lineup": "2345",
+      "op": "round2-reference",
+      "opp_lineup": "2136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501476,
+      "source": 810416
+    },
+    {
+      "digests": [
+        "70fdec8cdd88995c42f1f807325b2aebb121db55f1b59208386de85ef8294af6",
+        "a552e3efeaf45d8ecbf537e6d0a86c69ad046525d276954e7698291b84430e11",
+        "0fc9ea758f556094ddf8039a4514ca33dd04b640a012d903e95c0a59c4dd4ede",
+        "a552e3efeaf45d8ecbf537e6d0a86c69ad046525d276954e7698291b84430e11",
+        "70fdec8cdd88995c42f1f807325b2aebb121db55f1b59208386de85ef8294af6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 36,
+      "lineup": "6135",
+      "op": "round2-reference",
+      "opp_lineup": "2354",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501477,
+      "source": 810416
+    },
+    {
+      "digests": [
+        "5b4f51ce4eb22a9cbb78acd6699ffe14b59cbbf1ba2129e891a8359b9e03e09b",
+        "72a8fed83edb9437e9be2311047b9f7823f34d544192cdcfb1b516bb97df6dbf",
+        "72a8fed83edb9437e9be2311047b9f7823f34d544192cdcfb1b516bb97df6dbf",
+        "72a8fed83edb9437e9be2311047b9f7823f34d544192cdcfb1b516bb97df6dbf",
+        "6dd34abc9ed1a5bdd159688c120caf770d39684cc895095aedfc30143a4db236"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 37,
+      "lineup": "2135",
+      "op": "round2-reference",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501517,
+      "source": 810704
+    },
+    {
+      "digests": [
+        "74f66acd1bca9ddbb5f2b0447e406d18b791e30f0a4c5b08d2668857ecf2f578",
+        "0ecbd1a35b0c4fb8f8f9d7651e1902ab44e144e12e35035aaed018e1aa071aad",
+        "0ecbd1a35b0c4fb8f8f9d7651e1902ab44e144e12e35035aaed018e1aa071aad",
+        "0ecbd1a35b0c4fb8f8f9d7651e1902ab44e144e12e35035aaed018e1aa071aad",
+        "0ecbd1a35b0c4fb8f8f9d7651e1902ab44e144e12e35035aaed018e1aa071aad"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 37,
+      "lineup": "2315",
+      "op": "round2-reference",
+      "opp_lineup": "2143",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501518,
+      "source": 810704
+    },
+    {
+      "digests": [
+        "f67136c581a7460bc626b9dc84df45d417554ec2035106af4aee2df2db2ee5d2",
+        "835e5c34d1a8563c562c52340b958f227ba7b0608340ddadb5cb1d9b75d35798",
+        "d547c7230f43286551be6724b58de09e21bcc1f66b16c563180dddd181a6bc6b",
+        "d547c7230f43286551be6724b58de09e21bcc1f66b16c563180dddd181a6bc6b",
+        "6f8e9f29a7e345be702616864b6bbb4cd0391befd2f25bbebd96c4ef522595b0"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 38,
+      "lineup": "2614",
+      "op": "champion-heuristic",
+      "opp_lineup": "2356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501558,
+      "source": 810192
+    },
+    {
+      "digests": [
+        "5bee3692c4b5aee2fe7567e5a8e4a440922e98f1957430d2bd229d411f080e29",
+        "8e45dca1aa65e6f6a484f421af6251b37f8aa432706df5d5c40aec5b767afdf6",
+        "5bee3692c4b5aee2fe7567e5a8e4a440922e98f1957430d2bd229d411f080e29",
+        "5bee3692c4b5aee2fe7567e5a8e4a440922e98f1957430d2bd229d411f080e29",
+        "5bee3692c4b5aee2fe7567e5a8e4a440922e98f1957430d2bd229d411f080e29"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 38,
+      "lineup": "4325",
+      "op": "champion-heuristic",
+      "opp_lineup": "2316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501559,
+      "source": 810192
+    },
+    {
+      "digests": [
+        "98265c6c4fd75c40696355bf5b1993d5f16178c0d9e8aa9a862b0c538b15a9f1",
+        "98265c6c4fd75c40696355bf5b1993d5f16178c0d9e8aa9a862b0c538b15a9f1",
+        "239735f28b1356ccd68f88a5fe922cf17e9d07ae87171c201a5f8c77e74d1c3f",
+        "d6d52d699a38b65f931cf7548b536b77ae1d04d74f61feb514561ac6b41432f9",
+        "ac8f471cb71eeb20eb82f3aef3f1f91ab53db3964378fa540404516906e74556"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 39,
+      "lineup": "3156",
+      "op": "champion-heuristic",
+      "opp_lineup": "1256",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501599,
+      "source": 810256
+    },
+    {
+      "digests": [
+        "4b070826c41c7c5e3248992c3b3cf42937f2f3cbbd040a98561859e0b9c11adf",
+        "8e921621bc11aa2502801c03c6072a6caa512734e5340de468892c8c4d8acab1",
+        "59c6cf16ca14c5e93ef8d2d77ab75057744a1a32823cfab01ae4f9141eac6952",
+        "8e921621bc11aa2502801c03c6072a6caa512734e5340de468892c8c4d8acab1",
+        "56d2d1957efe94bb6636cd426af018d00f1b5fd8ae9a8555adb6f0976c568314"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 39,
+      "lineup": "1356",
+      "op": "champion-heuristic",
+      "opp_lineup": "2156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501600,
+      "source": 810256
+    },
+    {
+      "digests": [
+        "2de94f4583017fd732703fe5fe8cce1f9fe025d6eaba4113a52d7f498fd7dd00",
+        "6227cad335c4a30227049fe34f55364c171150cfac93033e9d39e3eadf2cacd3",
+        "02be4e7d60f1f0c24ad414ab6813501e0dc9febf2a7abec93cc56b40a44c7f9b",
+        "6227cad335c4a30227049fe34f55364c171150cfac93033e9d39e3eadf2cacd3",
+        "6227cad335c4a30227049fe34f55364c171150cfac93033e9d39e3eadf2cacd3"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 40,
+      "lineup": "3145",
+      "op": "champion-heuristic",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501640,
+      "source": 810320
+    },
+    {
+      "digests": [
+        "34c149ed3304c2e0e430c0ffd1c5ad0afa4e9a921006cb336d6d73f49faba73b",
+        "d80d8a571c25cb52f9b9316777cc246594d08f3316059b65efa5212a2cd49511",
+        "d80d8a571c25cb52f9b9316777cc246594d08f3316059b65efa5212a2cd49511",
+        "28628aa77e84c0363b433aa3c05062b7eb0721691d5e2a83af146f839413abc3",
+        "d80d8a571c25cb52f9b9316777cc246594d08f3316059b65efa5212a2cd49511"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 40,
+      "lineup": "4326",
+      "op": "champion-heuristic",
+      "opp_lineup": "4352",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501641,
+      "source": 810320
+    },
+    {
+      "digests": [
+        "8c173426940c378caa2e35133f2c4d50976205878f57f29fc46aeb6e6c3894b4",
+        "8c173426940c378caa2e35133f2c4d50976205878f57f29fc46aeb6e6c3894b4",
+        "e37e8dddb729533516ab7d63e4bb4ef839bd608569274bcff7f8ba9477bb8a97",
+        "e37e8dddb729533516ab7d63e4bb4ef839bd608569274bcff7f8ba9477bb8a97",
+        "8c173426940c378caa2e35133f2c4d50976205878f57f29fc46aeb6e6c3894b4"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 41,
+      "lineup": "4356",
+      "op": "champion-heuristic",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501681,
+      "source": 810608
+    },
+    {
+      "digests": [
+        "01d6f6f127fcf180d4343b34e6b3b7e268219ff5fe96eb68ecd7ed5a66ea5a50",
+        "5a88842c12713c9080ba5c272c9a72287dce0b455b696201fe10df941410f35c",
+        "0be46b029e7e84751d2f943abd1a116c2ab1544cc89092abb9b1d3b1ef6c9776",
+        "bc162d15f49ae9fde3d837cfb358d9947b2757b8554f5b3d60a63a22ff1a8ffb",
+        "0b49e0f373f1686509bf384b33780c502fa5ff2a6c79936cd7f5741b6b93675f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "index": 41,
+      "lineup": "2436",
+      "op": "champion-heuristic",
+      "opp_lineup": "5324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501682,
+      "source": 810608
+    },
+    {
+      "digests": [
+        "116b7a6bf6d9861bd581b502ce0f39fd1bd25c7c2b2fd11d9d490f74f75fcc34",
+        "116b7a6bf6d9861bd581b502ce0f39fd1bd25c7c2b2fd11d9d490f74f75fcc34",
+        "3543a76da89dfdc2224b95d2d2e79ce02b4a618b6e543bfbae1d80c20c5449ce",
+        "116b7a6bf6d9861bd581b502ce0f39fd1bd25c7c2b2fd11d9d490f74f75fcc34",
+        "99ac18d7655ec0997deeed5231bb1e6f70d890699204553ae1a71e3bf9e48bd1"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 42,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "1345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501722,
+      "source": 810768
+    },
+    {
+      "digests": [
+        "caa09b3c3042a25680279f10e0ec6eb2f1a47d6a3391268f7c5bdbb10bf47e16",
+        "8f04022a926bbf87e3f8d6673bf3132bc014c6d2f7273069f5683dfe4b96f23f",
+        "66638ed191fdab5acc2e67e84ad780290609722782ce6f327321e52d3d4a51bc",
+        "ac18957c1a92d1737cf2c5d19625100488280a75880e22e3d29966128a5a3f92",
+        "8f04022a926bbf87e3f8d6673bf3132bc014c6d2f7273069f5683dfe4b96f23f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 42,
+      "lineup": "1245",
+      "op": "champion-heuristic",
+      "opp_lineup": "5324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501723,
+      "source": 810768
+    },
+    {
+      "digests": [
+        "9bd6b3709d46859286b7eebc6237e11c49acb170c2c1d076b872f4df9e0a6428",
+        "9bd6b3709d46859286b7eebc6237e11c49acb170c2c1d076b872f4df9e0a6428",
+        "0f0d187822b37023b0515623c55cc2dbfb8e97eb7ca990216b569c3d8ff3cc05",
+        "9bd6b3709d46859286b7eebc6237e11c49acb170c2c1d076b872f4df9e0a6428",
+        "35805088dac1127b08021b8e01710a15b78a7c47e08cf346067b27685bcbcbfc"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 43,
+      "lineup": "4516",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3625",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501763,
+      "source": 810096
+    },
+    {
+      "digests": [
+        "efcac5e53248d77d21e9911ccc0f85b5c5627cc82b8f7f7dbaf59f6ac8103615",
+        "392acc2f6682738c12ac8e4e3576bf1529c1660c8e472a460a57ba7f9f5c5a9b",
+        "2566f7b855c9cab8c74383710e2c3e1859cb97cd0224955da8a93cf7d6fcec13",
+        "2566f7b855c9cab8c74383710e2c3e1859cb97cd0224955da8a93cf7d6fcec13",
+        "392acc2f6682738c12ac8e4e3576bf1529c1660c8e472a460a57ba7f9f5c5a9b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 43,
+      "lineup": "4635",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501764,
+      "source": 810096
+    },
+    {
+      "digests": [
+        "e61426e7db2dd6521392dc16aaa4cd8fcb9c4d1eb01504fa9d91eee00435b715",
+        "e61426e7db2dd6521392dc16aaa4cd8fcb9c4d1eb01504fa9d91eee00435b715",
+        "e61426e7db2dd6521392dc16aaa4cd8fcb9c4d1eb01504fa9d91eee00435b715",
+        "e61426e7db2dd6521392dc16aaa4cd8fcb9c4d1eb01504fa9d91eee00435b715",
+        "e61426e7db2dd6521392dc16aaa4cd8fcb9c4d1eb01504fa9d91eee00435b715"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 44,
+      "lineup": "3245",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4156",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501804,
+      "source": 810160
+    },
+    {
+      "digests": [
+        "33396aa7671a742dda6daa7c441bcd652099d422b45f7117283cb1ea04d9c988",
+        "8ccba386c39f0e242e205715aec9c31a2f0d3af8f772f09295ccc2759f2a13b0",
+        "de039d423806cfe3e28503b05a415070958a466411553233e42bfc58b9d2d140",
+        "8ccba386c39f0e242e205715aec9c31a2f0d3af8f772f09295ccc2759f2a13b0",
+        "de039d423806cfe3e28503b05a415070958a466411553233e42bfc58b9d2d140"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 44,
+      "lineup": "6314",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501805,
+      "source": 810160
+    },
+    {
+      "digests": [
+        "708b79939f5a4d2c5ee448b8ba08c7e926f15a0fdd0f79aef09abef2178957e5",
+        "ed0d76afd6e26da66686fee6077240b56cc50f46de3dc649baca7bec49b8a70b",
+        "ed0d76afd6e26da66686fee6077240b56cc50f46de3dc649baca7bec49b8a70b",
+        "708b79939f5a4d2c5ee448b8ba08c7e926f15a0fdd0f79aef09abef2178957e5",
+        "372bbf7361e6ce123db45d3170a91b791ea9e119a424e600ce48f2d5f9a534af"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "index": 45,
+      "lineup": "2315",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4316",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501845,
+      "source": 810224
+    },
+    {
+      "digests": [
+        "ce46ad21a6068e89536ec304af63e713342e1c0fb4085bbb8c89b8b83a3fc818",
+        "ce46ad21a6068e89536ec304af63e713342e1c0fb4085bbb8c89b8b83a3fc818",
+        "ce46ad21a6068e89536ec304af63e713342e1c0fb4085bbb8c89b8b83a3fc818",
+        "ce46ad21a6068e89536ec304af63e713342e1c0fb4085bbb8c89b8b83a3fc818",
+        "ce46ad21a6068e89536ec304af63e713342e1c0fb4085bbb8c89b8b83a3fc818"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 45,
+      "lineup": "3416",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3512",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501846,
+      "source": 810224
+    },
+    {
+      "digests": [
+        "9869d3e5aab9555c4fbf255a98980316660f4a626a8772c51a18ae427cf854f4",
+        "9dad57213eca7c905ab841ca9e80a9f632da9b33d43217f0e3d59699ef55d8fc",
+        "e6e7e3cc8741a49275c3c346d16edf2968041bbb0d839219abe575d4cd19f491",
+        "cbfedde3685c109ff6348f71b9f47924ea5c7ba0c04a0647be28efba72e34f6c",
+        "e198199a6f397e6ed61e0b33d3042443c7baf340acef06214ce8449650fb3b9c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 46,
+      "lineup": "6435",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501886,
+      "source": 810384
+    },
+    {
+      "digests": [
+        "d9fa989cc6f2772e4deb81ca82e8ca87aa523f688a7cbf4c68e51889d2c2e248",
+        "040eb5fa8ecd2783b5495bfe559cd02976a357f16ef8b5a5033495b7bcb8a67e",
+        "98814ebaf9434dfb1c0dfc34ba2b100b05381d7341defae05063e5b1ba211ff5",
+        "aefe3a7c9949889dbd0ba9469ff724e61915608f8982aed43a46576083906419",
+        "e767a3c53e8ac94525d261421e4ddf0213608de2484667b2d9da422caa06d643"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 46,
+      "lineup": "2134",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3425",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501887,
+      "source": 810384
+    },
+    {
+      "digests": [
+        "15ca80d9a97dbd664fe92a2cccd33dabec8cfbea07966d17b128d9dcaaf98c58",
+        "dadd748c2c8c61c0b403411b8803f2ef36374e4a48c3f91baf21cf917f91fa2e",
+        "dadd748c2c8c61c0b403411b8803f2ef36374e4a48c3f91baf21cf917f91fa2e",
+        "dadd748c2c8c61c0b403411b8803f2ef36374e4a48c3f91baf21cf917f91fa2e",
+        "4f18c03d25e058112d92881b1e62b0313c6f334a30343d59e6a542eab788f3eb"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 47,
+      "lineup": "5234",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2436",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 1567501927,
+      "source": 810448
+    },
+    {
+      "digests": [
+        "a3adacb52b56a3e7f1c5b3ca098588484b2f4278bb5aa3b0afcb2433ea2b3e4c",
+        "071de2b17e5644a4efab94dec6750a3f87f629061f43b7305b474d7c80c01314",
+        "0800872b78e5770a8ec3409beacfdc53122041ae7c0dd53a7da2fff191670c53",
+        "0800872b78e5770a8ec3409beacfdc53122041ae7c0dd53a7da2fff191670c53",
+        "f44efa9f005f8a5acfe37c9359602c2fdca6b769d574a4991cba5ed03018476b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 47,
+      "lineup": "2436",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 1567501928,
+      "source": 810448
+    },
+    {
+      "digests": [
+        "50c8135c258ca9a4c2fe0547ae7ad1e540873b18f1eefd815f807b670e0eeb5f",
+        "d7714daa6eb06ab6df6ea9b0320b7d75677a8e9ea5d102fd90c935c4f4e69d5b",
+        "50c8135c258ca9a4c2fe0547ae7ad1e540873b18f1eefd815f807b670e0eeb5f",
+        "83f20158d467c3cf108bb75059ee495bb84eed03fdd97ce8a10bd7e4678b11cf",
+        "d7714daa6eb06ab6df6ea9b0320b7d75677a8e9ea5d102fd90c935c4f4e69d5b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 48,
+      "lineup": "2456",
+      "op": "released-bc",
+      "opp_lineup": "4215",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567501968,
+      "source": 810072
+    },
+    {
+      "digests": [
+        "019ac3d3cb80366fed5f129f33fc5332308cd540f35d50651415730b54ee5a7c",
+        "5e1da1d7aadded405c201bc4b761636e49ae8a3eb933b589eb88d5b03f0c06e4",
+        "019ac3d3cb80366fed5f129f33fc5332308cd540f35d50651415730b54ee5a7c",
+        "019ac3d3cb80366fed5f129f33fc5332308cd540f35d50651415730b54ee5a7c",
+        "b594104f0de4196b5b40a907daea848478af20c452897a7255d8dbcd10491db8"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 48,
+      "lineup": "2614",
+      "op": "released-bc",
+      "opp_lineup": "2456",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567501969,
+      "source": 810072
+    },
+    {
+      "digests": [
+        "bb72472736e46a11e07f87f659668f8f1e66453f5f23dce1254ecd0627e95b5a",
+        "cd53b334751aa467c39a7f4a3f5322376f245f7902212a13448957a666569318",
+        "f43d65bb66c02e663fa114489b9edd1c865bc4f0b63c83d38b9fc8e8489e480b",
+        "548a02eb5931ddd5d511f248efcae186145cbf7586d711bce89477878726afeb",
+        "9d113f75a7730ad0c21af0cd50aefc7fbac1c7d7bb28a34645e4288964a8a475"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 49,
+      "lineup": "4235",
+      "op": "released-bc",
+      "opp_lineup": "4123",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502009,
+      "source": 810360
+    },
+    {
+      "digests": [
+        "321080f7af71e45f36e717c13144ea967c3f88037116a55d03d9da1bfa90991a",
+        "d40223205e7e820d3f791c2d8c9e537d346dd9e0e19936d034a9e5a8d193fea9",
+        "8e31cd857d932439ebc37472177f63852e2086e07d775fcbd229daf4379b6389",
+        "d40223205e7e820d3f791c2d8c9e537d346dd9e0e19936d034a9e5a8d193fea9",
+        "8e31cd857d932439ebc37472177f63852e2086e07d775fcbd229daf4379b6389"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 49,
+      "lineup": "4123",
+      "op": "released-bc",
+      "opp_lineup": "4236",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502010,
+      "source": 810360
+    },
+    {
+      "digests": [
+        "804ec48f17081ae0f076de6280f4170941e4dca4b595ebe44e3aa3af2ef97a9e",
+        "8b8912e252b9d50e6b234502170930b109a1b0ac60ea50d66b1a391597cc1e5e",
+        "f45a966e8144f3dd2ac25bbdc1cf6d97a884677106a5f29c0551f78c72913447",
+        "45cc284f97867dee92dc62a010be95720a5c1b63c7257c232dc7d12deefd1a0b",
+        "f45a966e8144f3dd2ac25bbdc1cf6d97a884677106a5f29c0551f78c72913447"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 50,
+      "lineup": "1345",
+      "op": "independent-ppo",
+      "opp_lineup": "2134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502050,
+      "source": 810136
+    },
+    {
+      "digests": [
+        "def5f24e10d7f7811276cfa124d1fe295f52580f551d76def0927c0cde63c355",
+        "e9a43b38151f0b02205c16159c9521abd53da9048d4f7725deed725cb434f49c",
+        "def5f24e10d7f7811276cfa124d1fe295f52580f551d76def0927c0cde63c355",
+        "664f8e5ee50d22550b06a06fdc491b85384df37a9174736bb5a782e53d542eff",
+        "e9a43b38151f0b02205c16159c9521abd53da9048d4f7725deed725cb434f49c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 50,
+      "lineup": "3126",
+      "op": "independent-ppo",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502051,
+      "source": 810136
+    },
+    {
+      "digests": [
+        "db2159209fe7e64b5eef54ad278cf0673f03a766be41b0fc0adc9f10443170fe",
+        "62619ec628790f4dee942f0418d5a88bcc517fe01a6581e3c8c9bc490452b040",
+        "7ca2106fa9b4df070b6743d17ab6d72a7cb68aa00f833ceb92607c43368b9d1a",
+        "b2a71ca3ed3320cbdb22f6db588f71e3e6a7aed7b988dfd8f45f976cccd861d4",
+        "8e11be7b840e738b90896683da51f2d31f9b44656f470138a8788b933ed2709c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "index": 51,
+      "lineup": "4156",
+      "op": "independent-ppo",
+      "opp_lineup": "2456",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502091,
+      "source": 810424
+    },
+    {
+      "digests": [
+        "fe285a646b57b01b0573e828d2cf6a9ac730b9a06c4da38fb9752c6b2a66437a",
+        "b2f5c8012e306a4d114ec194a884800f927e0f5ed6e025fc24e088ebc4b83957",
+        "b2f5c8012e306a4d114ec194a884800f927e0f5ed6e025fc24e088ebc4b83957",
+        "fe285a646b57b01b0573e828d2cf6a9ac730b9a06c4da38fb9752c6b2a66437a",
+        "fe285a646b57b01b0573e828d2cf6a9ac730b9a06c4da38fb9752c6b2a66437a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 51,
+      "lineup": "1645",
+      "op": "independent-ppo",
+      "opp_lineup": "1426",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502092,
+      "source": 810424
+    },
+    {
+      "digests": [
+        "5983f453e4fbe7253f617e87e4e652448ef871800c66f95fbf2cd88fb992f926",
+        "1abf0160bea1a406df2e128e985ed25af7381a66dabe5b54854d4b5b4389964d",
+        "e37f5db8506ba0278e76173c8f974e4bf4bfb58efc0386ff2da71463fabccd1d",
+        "a1b4657ccdcf37acc8ed7108acb888a8162d8eda8a438fe04d8311f865d68b6c",
+        "a1b4657ccdcf37acc8ed7108acb888a8162d8eda8a438fe04d8311f865d68b6c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 52,
+      "lineup": "2146",
+      "op": "round2-reference",
+      "opp_lineup": "5423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502132,
+      "source": 810200
+    },
+    {
+      "digests": [
+        "4e04367710c87dd48faf69f021b9bd2fb3eb7c650174b51b13602df1852adefe",
+        "1354de07b64b99ea4e609473eb89fbe53f7de897abc82442043464e573febc69",
+        "924a586579839669e73a3e0cd32df87f03e85841bf59f67f26dc5ff8e844e524",
+        "4e04367710c87dd48faf69f021b9bd2fb3eb7c650174b51b13602df1852adefe",
+        "1354de07b64b99ea4e609473eb89fbe53f7de897abc82442043464e573febc69"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 52,
+      "lineup": "5436",
+      "op": "round2-reference",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502133,
+      "source": 810200
+    },
+    {
+      "digests": [
+        "d865f0ad45e8d5d3dd869b18ee02af668881fe6414b3db1af18ac207a22218c8",
+        "fffd6cab277471598c7fa41ef0ab64b0984c499c7181472ce361b4bda3814c4e",
+        "005fa2ad4ffd3787b70821839b506299cf0750fb216e29a5eee0ce1847bc9dae",
+        "ab3b3cdd8fdf4c98a70fd4365fb00f94a5b68924fa7585a1828aa526f31d1340",
+        "006097333712653e40c8225aa056c97ca39c6e9f60659a62f999f47b8f7dcf22"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 53,
+      "lineup": "4312",
+      "op": "round2-reference",
+      "opp_lineup": "2456",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502173,
+      "source": 810488
+    },
+    {
+      "digests": [
+        "25de625e510f0e727457497e61e14b8cf99e69bba314e3627909da8d1931c311",
+        "25de625e510f0e727457497e61e14b8cf99e69bba314e3627909da8d1931c311",
+        "25de625e510f0e727457497e61e14b8cf99e69bba314e3627909da8d1931c311",
+        "a4b766c6127a5a08b3f6bee95eb23c3b3ac116a64aab41b536c8499f7213f6f8",
+        "25de625e510f0e727457497e61e14b8cf99e69bba314e3627909da8d1931c311"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 53,
+      "lineup": "4326",
+      "op": "round2-reference",
+      "opp_lineup": "4652",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502174,
+      "source": 810488
+    },
+    {
+      "digests": [
+        "d2edf7c1875320f6c9b9520e790c246affbef82bd0e10642cb516bc33490a038",
+        "d2edf7c1875320f6c9b9520e790c246affbef82bd0e10642cb516bc33490a038",
+        "200ae9de8ac6426f108973553fe5520ed530944cb568186be4e711929541e16d",
+        "d2edf7c1875320f6c9b9520e790c246affbef82bd0e10642cb516bc33490a038",
+        "c007129151ad91b91b6f2c84f54a02bc692a0e8918413ec8aa1b717e6a59c250"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 54,
+      "lineup": "2315",
+      "op": "champion-heuristic",
+      "opp_lineup": "4315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502214,
+      "source": 810104
+    },
+    {
+      "digests": [
+        "4a7173225cf6014c3828075571644eaa7b973c28c89036e86472d506d1a0a4db",
+        "e4d1e1377811b8ffe660e9e88a4980acd7e1b94a30ae2c105ef996cc106de553",
+        "82063ed63a02b0ba0bd79121d6562a1d621b2c67ff0e87b2956b6eccecf4b6da",
+        "a81ee6ff489541b1c3dd294d1c80738acedf757b846a73a8792a9e5fbe7d2ce8",
+        "82063ed63a02b0ba0bd79121d6562a1d621b2c67ff0e87b2956b6eccecf4b6da"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 54,
+      "lineup": "4315",
+      "op": "champion-heuristic",
+      "opp_lineup": "2315",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502215,
+      "source": 810104
+    },
+    {
+      "digests": [
+        "83d0cc637bea4cb45c494e17ab382dd2c001b13616e59431fe25129c6c68ef38",
+        "4a2e75d3e4b5d4f4764511c745ecacd6bc7eaf43a7e5d5388fc50b1f8d5259c7",
+        "9cd9338b713336fb7418607ad0f788a996ade51ba917ff024cbac95b8af06a85",
+        "4a2e75d3e4b5d4f4764511c745ecacd6bc7eaf43a7e5d5388fc50b1f8d5259c7",
+        "9cd9338b713336fb7418607ad0f788a996ade51ba917ff024cbac95b8af06a85"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB319.txt",
+      "index": 55,
+      "lineup": "4312",
+      "op": "champion-heuristic",
+      "opp_lineup": "3416",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502255,
+      "source": 810264
+    },
+    {
+      "digests": [
+        "ce00dd89212afcffe024b115d7461b27fb2cbe319f6509a6997411c193d1a9c1",
+        "ce00dd89212afcffe024b115d7461b27fb2cbe319f6509a6997411c193d1a9c1",
+        "16772f79f8b8d65549f4934454cd6ebf38c39d4c96c390abfc691c67ad0bf9e8",
+        "ce00dd89212afcffe024b115d7461b27fb2cbe319f6509a6997411c193d1a9c1",
+        "ce00dd89212afcffe024b115d7461b27fb2cbe319f6509a6997411c193d1a9c1"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 55,
+      "lineup": "2435",
+      "op": "champion-heuristic",
+      "opp_lineup": "6423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB319.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502256,
+      "source": 810264
+    },
+    {
+      "digests": [
+        "2c1251dd4bd7570f71e98477a46ae7d4ccb5642bf1df1197065909c491958319",
+        "2c1251dd4bd7570f71e98477a46ae7d4ccb5642bf1df1197065909c491958319",
+        "2c1251dd4bd7570f71e98477a46ae7d4ccb5642bf1df1197065909c491958319",
+        "2c1251dd4bd7570f71e98477a46ae7d4ccb5642bf1df1197065909c491958319",
+        "2c1251dd4bd7570f71e98477a46ae7d4ccb5642bf1df1197065909c491958319"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 56,
+      "lineup": "4326",
+      "op": "champion-heuristic",
+      "opp_lineup": "6412",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502296,
+      "source": 810328
+    },
+    {
+      "digests": [
+        "f61fe95c3b84df6a376476e948dfe06e504e82b0c87c8075e93a60c0ee46803b",
+        "263c536c61575a9e55a8c385b93a1a0e0c76aa13260da3f68f3c36b904c4e235",
+        "2406bef938c589b2c136ac380fa6eea3c1224f84d3d39809ca80f31f77641cf6",
+        "f61fe95c3b84df6a376476e948dfe06e504e82b0c87c8075e93a60c0ee46803b",
+        "2406bef938c589b2c136ac380fa6eea3c1224f84d3d39809ca80f31f77641cf6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 56,
+      "lineup": "6214",
+      "op": "champion-heuristic",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502297,
+      "source": 810328
+    },
+    {
+      "digests": [
+        "946bb222e86d39e7b4982507cd8e8b361d166e2cd715989a4df5c314699f2325",
+        "946bb222e86d39e7b4982507cd8e8b361d166e2cd715989a4df5c314699f2325",
+        "946bb222e86d39e7b4982507cd8e8b361d166e2cd715989a4df5c314699f2325",
+        "946bb222e86d39e7b4982507cd8e8b361d166e2cd715989a4df5c314699f2325",
+        "946bb222e86d39e7b4982507cd8e8b361d166e2cd715989a4df5c314699f2325"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 57,
+      "lineup": "2145",
+      "op": "champion-heuristic",
+      "opp_lineup": "3524",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502337,
+      "source": 810552
+    },
+    {
+      "digests": [
+        "4968e7e40f9aa5a0aab48083d2cc06ed056a77e8aa49abe9e863aef512ff0d6d",
+        "2ad572cb446a1f1d9ec516287206e35e6a1d1e613083241a054adb44e7188ba2",
+        "4968e7e40f9aa5a0aab48083d2cc06ed056a77e8aa49abe9e863aef512ff0d6d",
+        "4968e7e40f9aa5a0aab48083d2cc06ed056a77e8aa49abe9e863aef512ff0d6d",
+        "4968e7e40f9aa5a0aab48083d2cc06ed056a77e8aa49abe9e863aef512ff0d6d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 57,
+      "lineup": "2346",
+      "op": "champion-heuristic",
+      "opp_lineup": "2435",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502338,
+      "source": 810552
+    },
+    {
+      "digests": [
+        "329a582b897e8f35d8f60a2df01397d9de504300b25c66b06c01228f50ec542e",
+        "587d2368ed22f377185ac60a0dc31d304841c5615ebe8a3a72f2cea759e4c391",
+        "7cf098f359ddaa0a07c95eb501f6b407ca30b1a7a234f58a35d840b52fdd2c69",
+        "587d2368ed22f377185ac60a0dc31d304841c5615ebe8a3a72f2cea759e4c391",
+        "f7d8ff16a4f9f45367d55044fc95a10e7199426bb1b6de5f127c3275d584340f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 58,
+      "lineup": "1356",
+      "op": "champion-heuristic",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502378,
+      "source": 810680
+    },
+    {
+      "digests": [
+        "edf59f1845f7a65dab7cd2fb96e73fa9c3bad28833b6ed8d6f464f6db6096d2b",
+        "bcbb054c3fc1aa71f5d1f4df5bea09e6609da4b9182dac0c39b3879434be0253",
+        "69e8af54f062f727f76f7d0af656f3c5bc80e4b2e386c73a00f1a96bfeab0c60",
+        "1f5e08ef4ffbb77e86abe1a740e4e90745f789408670c1b9d93e22b69bb7eb83",
+        "13cca3ab12b0d55b3d7dfe9e5c393fcb05e0e8d0f4083d374cb6a4c913cd6244"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 58,
+      "lineup": "2314",
+      "op": "champion-heuristic",
+      "opp_lineup": "1356",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502379,
+      "source": 810680
+    },
+    {
+      "digests": [
+        "f077f427dc0cd74018362b7a18154ebd6c59be43bd6bcb23c35198809807a5a8",
+        "f077f427dc0cd74018362b7a18154ebd6c59be43bd6bcb23c35198809807a5a8",
+        "f077f427dc0cd74018362b7a18154ebd6c59be43bd6bcb23c35198809807a5a8",
+        "f077f427dc0cd74018362b7a18154ebd6c59be43bd6bcb23c35198809807a5a8",
+        "f077f427dc0cd74018362b7a18154ebd6c59be43bd6bcb23c35198809807a5a8"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 59,
+      "lineup": "6312",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502419,
+      "source": 810008
+    },
+    {
+      "digests": [
+        "468d293fcf5fcc34e127401fcdd4d5e25fe38b0ec2dfa044a5073d0239bec2ce",
+        "468d293fcf5fcc34e127401fcdd4d5e25fe38b0ec2dfa044a5073d0239bec2ce",
+        "468d293fcf5fcc34e127401fcdd4d5e25fe38b0ec2dfa044a5073d0239bec2ce",
+        "f886a53327f2a16739759ae163112758fb835700c23a0432b0be4278ca8ac1a7",
+        "468d293fcf5fcc34e127401fcdd4d5e25fe38b0ec2dfa044a5073d0239bec2ce"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 59,
+      "lineup": "4325",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6134",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502420,
+      "source": 810008
+    },
+    {
+      "digests": [
+        "c5763df061391e4188eaa976966f2b47849fcc2eefdf64a313b8bb9e0ad3a8cb",
+        "9dc499dc546d206068093dfb01e6991051128e0a86b1f2e12deb8a297e214980",
+        "28f9ad795a48ba25e3f595b052f7ced57c79998a8e650e59c57d9c802dd44c4b",
+        "812d9a9b9353cf66fa8de9a0a8eebee0b689b073d2a672588bbe507f470d3e22",
+        "fd659279072b874005e1b5604244a5611767ae41c02f237d9d6ae18afdf43114"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 60,
+      "lineup": "4326",
+      "op": "champion-bc-reply",
+      "opp_lineup": "3456",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502460,
+      "source": 810168
+    },
+    {
+      "digests": [
+        "5b8c8aab88935351266522e46ecd77b6ac4a68ab661da1df9a02685e96e6e449",
+        "6fd3ec630b5adb2fa8b56314cb800dc07dae68f34945b803b9ee705447a45f03",
+        "bcf42a7e181c978864f2a6c71f25c4f0479c00bceaef42e435912a02f81ef36d",
+        "f2133c719885179573faedaae7993c7bfaaf6fe4aee3443bb73aa3394faca781",
+        "0c546a0df042ce24e501dbf68e87785a21f2004ac5c0c023842e30b9653216d3"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 60,
+      "lineup": "5324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4325",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502461,
+      "source": 810168
+    },
+    {
+      "digests": [
+        "c9cbc1cd1e645e558ac11e7a567c7cd8cb137009e226f863ac38612a9bc626c5",
+        "593708d0f69e157ff585564d241058aa5122109417e181ce33234212d954fd28",
+        "88fe9bcf8dcbcbdba8730fb489b27f253a697c06c9cfed0cf9c351826d107799",
+        "998085827d7f80466f461726a8c1957c637d9a24c297495cd6ce76991fd56d1f",
+        "f3235127edf5e4b67bf23dc2b01d468403559d3c0ca0a0416cfee0e09e522c6b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "index": 61,
+      "lineup": "1324",
+      "op": "champion-bc-reply",
+      "opp_lineup": "6423",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502501,
+      "source": 810232
+    },
+    {
+      "digests": [
+        "0e8194be2a106e7331bde48316fed9eb690f3a5f1c0f945ac6ff73ea10912c13",
+        "7ee607338b3a66edefcacbb5d7949db2b981fe59cbdd505f8a3f0236a4e5a946",
+        "7ee607338b3a66edefcacbb5d7949db2b981fe59cbdd505f8a3f0236a4e5a946",
+        "a3e8661c8f1ad7c98997530930e599a22591094298ac5539d34203825c449e6e",
+        "5f328942ab710c7bd69f0a8f3f833f2a55f967710fb5444810a5cb4ea34f86d5"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 61,
+      "lineup": "6423",
+      "op": "champion-bc-reply",
+      "opp_lineup": "1324",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB147.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502502,
+      "source": 810232
+    },
+    {
+      "digests": [
+        "fe27658c7d0ccf816f59d0586ea20934a9ce0fbc395d7d63166baf1fa9d08bcb",
+        "fe27658c7d0ccf816f59d0586ea20934a9ce0fbc395d7d63166baf1fa9d08bcb",
+        "ccd61999f486a8ca551a358691243e83a67b0e2e6d9c313c378ecb267cff8670",
+        "fe27658c7d0ccf816f59d0586ea20934a9ce0fbc395d7d63166baf1fa9d08bcb",
+        "3296c4bde2d5b150b2df9e57beab31fb4d2dc2d8e987d980c20f7adc4556bdee"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 62,
+      "lineup": "2316",
+      "op": "champion-bc-reply",
+      "opp_lineup": "4236",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502542,
+      "source": 810296
+    },
+    {
+      "digests": [
+        "c29e34cee9e4fd8f8293dcc4121e61bf0fe07a4a7ae0171d2545487f09f0a454",
+        "0e1c8e794a16b33677d0503347dad550ed4f2a1d017e34c92a8806a20262be65",
+        "3ec0fdd5960ed80efd98485ca67870d7e6946e6a63b37c0d7eb2f513b07612df",
+        "28605723179189f754ce8a64a4a040d3fadbdef19c9f3363df40f059c8d63a2d",
+        "28605723179189f754ce8a64a4a040d3fadbdef19c9f3363df40f059c8d63a2d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 62,
+      "lineup": "2346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2614",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502543,
+      "source": 810296
+    },
+    {
+      "digests": [
+        "c99743f67cfd285e5a6f504323e0d370c63f5d1ce8dae0e5b98957814d8941d5",
+        "1bbf4183466580e61897e13bb7befd91c61faec78e28b1281ee9f18b03b0d163",
+        "c99743f67cfd285e5a6f504323e0d370c63f5d1ce8dae0e5b98957814d8941d5",
+        "1bbf4183466580e61897e13bb7befd91c61faec78e28b1281ee9f18b03b0d163",
+        "f90e5ac736bdcb56f17a0d2f8c5d9ccdcae45a8f16b6bd8cb76293c01d740f49"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 63,
+      "lineup": "2613",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2345",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 1567502583,
+      "source": 810456
+    },
+    {
+      "digests": [
+        "77ee5d7ed4926823086fffc719907f8b6fd2ea7d17221328d01f964538857040",
+        "e2c847eb2d4571a16bab79def042e09e66be3367f3adad31f8d44756477c6798",
+        "e2c847eb2d4571a16bab79def042e09e66be3367f3adad31f8d44756477c6798",
+        "77ee5d7ed4926823086fffc719907f8b6fd2ea7d17221328d01f964538857040",
+        "92c97b274589f4c3777d0023f066ec521c82c6849139c53c3b6825ae56c2b032"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 63,
+      "lineup": "2346",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2615",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 1567502584,
+      "source": 810456
+    }
+  ],
+  "order": [
+    "incumbent",
+    "searchterminalppo",
+    "auxiliarylossonlyppo",
+    "forecastinputonlyppo",
+    "beliefactionppo"
+  ],
+  "paired": {
+    "auxiliarylossonlyppo": {
+      "delta": -0.05437499999999995,
+      "improved": 11,
+      "interval": [
+        -0.11939583333333342,
+        0.014583333333333174
+      ],
+      "worsened": 18
+    },
+    "beliefactionppo": {
+      "delta": -0.04625000000000001,
+      "improved": 9,
+      "interval": [
+        -0.11687500000000006,
+        0.025208333333333277
+      ],
+      "worsened": 15
+    },
+    "forecastinputonlyppo": {
+      "delta": -0.0697916666666667,
+      "improved": 4,
+      "interval": [
+        -0.13145833333333334,
+        -0.012916666666666576
+      ],
+      "worsened": 13
+    },
+    "input_with_loss_off": {
+      "delta": -0.008125000000000049,
+      "improved": 12,
+      "interval": [
+        -0.07458333333333333,
+        0.05687500000000001
+      ],
+      "worsened": 13
+    },
+    "input_with_loss_on": {
+      "delta": 0.008124999999999938,
+      "improved": 10,
+      "interval": [
+        -0.0641666666666666,
+        0.07791666666666675
+      ],
+      "worsened": 9
+    },
+    "interaction": {
+      "delta": 0.016249999999999987,
+      "interval": [
+        -0.08687500000000004,
+        0.11854166666666688
+      ]
+    },
+    "loss_with_input_off": {
+      "delta": 0.007291666666666696,
+      "improved": 11,
+      "interval": [
+        -0.05687500000000001,
+        0.07145833333333318
+      ],
+      "worsened": 10
+    },
+    "loss_with_input_on": {
+      "delta": 0.023541666666666683,
+      "improved": 17,
+      "interval": [
+        -0.05833333333333335,
+        0.10562499999999997
+      ],
+      "worsened": 14
+    },
+    "searchterminalppo": {
+      "delta": -0.06166666666666665,
+      "improved": 8,
+      "interval": [
+        -0.11937500000000023,
+        -0.0047916666666665275
+      ],
+      "worsened": 16
+    }
+  },
+  "scores": {
+    "auxiliarylossonlyppo": 0.598125,
+    "beliefactionppo": 0.60625,
+    "forecastinputonlyppo": 0.5827083333333333,
+    "incumbent": 0.6525,
+    "searchterminalppo": 0.5908333333333333
+  },
+  "selected": null
+}

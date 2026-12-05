@@ -1,0 +1,529 @@
+{
+  "changed": 8,
+  "improved": 3,
+  "paired": {
+    "first/separate": {
+      "delta": 0.011770833333333508,
+      "improved": 3,
+      "interval": [
+        0.0,
+        0.02718749999999992
+      ],
+      "worsened": 0
+    },
+    "joint/first": {
+      "delta": 0.0,
+      "improved": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "worsened": 0
+    },
+    "joint/separate": {
+      "delta": 0.011770833333333508,
+      "improved": 3,
+      "interval": [
+        0.0,
+        0.02718749999999992
+      ],
+      "worsened": 0
+    }
+  },
+  "scores": {
+    "first": 0.6703125000000001,
+    "joint": 0.6703125000000001,
+    "separate": 0.6585416666666666
+  },
+  "traces": [
+    {
+      "coupled": {
+        "action": [
+          9,
+          15
+        ],
+        "active": [
+          "Sinistcha",
+          "Incineroar",
+          "Swampert",
+          "Archaludon"
+        ],
+        "digest": "e0fff347f5a4df686bdccae87983e7df047626d32fcf016909ae12f17b6c9e26",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move matchagotcha, move throatchop 1",
+        "step": 1,
+        "turn": 2
+      },
+      "digests": [
+        "9809c0150694bd787b8fdac059304d1a46c6fd9d7271e4e31e389320e703b6bd",
+        "11035fcbb174ae6b18d7bb986202f25f69a6a378957dc19894d8d44c754356d1"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "independent": {
+        "action": [
+          9,
+          11
+        ],
+        "active": [
+          "Sinistcha",
+          "Incineroar",
+          "Swampert",
+          "Archaludon"
+        ],
+        "digest": "e0fff347f5a4df686bdccae87983e7df047626d32fcf016909ae12f17b6c9e26",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move matchagotcha, move flareblitz 2",
+        "step": 1,
+        "turn": 2
+      },
+      "index": 0,
+      "lineup": "4312",
+      "op": "released-bc",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010000
+    },
+    {
+      "coupled": {
+        "action": [
+          24,
+          34
+        ],
+        "active": [
+          "Metagross",
+          "Blastoise",
+          "Dragonite",
+          "Tyranitar"
+        ],
+        "digest": "3123e8c2aa0f9c74add2b809def179827dbc1a32c858a855447dc391cae08224",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move protect, move shellsmash mega",
+        "step": 0,
+        "turn": 1
+      },
+      "digests": [
+        "28b426529b4ccaf92aa205ac69168ccf021016fb9239f64b15593c8e39054bb2",
+        "f71c6b4a199257d6fec38352b04ff87c334c15ed932dfc1b2e211d74ac5f082c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "independent": {
+        "action": [
+          5,
+          29
+        ],
+        "active": [
+          "Metagross",
+          "Blastoise",
+          "Dragonite",
+          "Tyranitar"
+        ],
+        "digest": "3123e8c2aa0f9c74add2b809def179827dbc1a32c858a855447dc391cae08224",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Pelipper, move waterspout mega",
+        "step": 0,
+        "turn": 1
+      },
+      "index": 5,
+      "lineup": "2315",
+      "op": "round2-reference",
+      "opp_lineup": "6453",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010236
+    },
+    {
+      "coupled": {
+        "action": [
+          20,
+          9
+        ],
+        "active": [
+          "Blaziken",
+          "Aerodactyl",
+          "Raichu",
+          null
+        ],
+        "digest": "432975b28988e7532b8b715d4c99383233a514caae2c30903fa2c173923123b8",
+        "fallen": [
+          0,
+          3
+        ],
+        "order": "move closecombat 1, move rockslide",
+        "step": 5,
+        "turn": 6
+      },
+      "digests": [
+        "0a75d7eb55eca12a9dfafa28d3037eb186734353b25ad59980b04ca5ee1e2d00",
+        "3df7a3a0bb03ab3265cff04e8cde65c9f3365d363c9147ac9d32da317fad9989"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "independent": {
+        "action": [
+          21,
+          15
+        ],
+        "active": [
+          "Blaziken",
+          "Aerodactyl",
+          "Raichu",
+          null
+        ],
+        "digest": "432975b28988e7532b8b715d4c99383233a514caae2c30903fa2c173923123b8",
+        "fallen": [
+          0,
+          3
+        ],
+        "order": "move closecombat 2, move dualwingbeat 1",
+        "step": 5,
+        "turn": 6
+      },
+      "index": 8,
+      "lineup": "2613",
+      "op": "champion-heuristic",
+      "opp_lineup": "4326",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010377
+    },
+    {
+      "coupled": {
+        "action": [
+          15,
+          35
+        ],
+        "active": [
+          "Incineroar",
+          "Charizard",
+          "Excadrill",
+          "Sinistcha"
+        ],
+        "digest": "d2109f48c5b3b2a0885337ac62ed5ee9e395525cb75cea1e5a569f5e23578b38",
+        "fallen": [
+          1,
+          2
+        ],
+        "order": "move flareblitz 1, move weatherball mega 1",
+        "step": 4,
+        "turn": 4
+      },
+      "digests": [
+        "8e0d9857fc54a432c77a720fc1fd3b74c7e007851a134eaba1b7f24de3227528",
+        "d01dd82591e4b7f4d147ebbaecb58acfe8c5e847f41e25ef40a96d68d3088003"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "independent": {
+        "action": [
+          15,
+          9
+        ],
+        "active": [
+          "Incineroar",
+          "Charizard",
+          "Excadrill",
+          "Sinistcha"
+        ],
+        "digest": "d2109f48c5b3b2a0885337ac62ed5ee9e395525cb75cea1e5a569f5e23578b38",
+        "fallen": [
+          1,
+          2
+        ],
+        "order": "move flareblitz 1, move heatwave",
+        "step": 4,
+        "turn": 4
+      },
+      "index": 18,
+      "lineup": "3642",
+      "op": "independent-ppo",
+      "opp_lineup": "2346",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010846
+    },
+    {
+      "coupled": {
+        "action": [
+          15,
+          26
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Farigiraf",
+          "Staraptor"
+        ],
+        "digest": "20775d5cbc7d2789069fa0dbf26accc2924d092e33606d8a0318c7bc67681f36",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move closecombat 1, move partingshot 2",
+        "step": 0,
+        "turn": 1
+      },
+      "digests": [
+        "289fac60f9e0ea72df7d018d0b3e159a15fa0897f0fe93f05fea39ae2c087ee8",
+        "2627bce55aad0bb8c2a306f2ce8dd5590d34c27fb3a6b9839c72b877a9c6f255"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "independent": {
+        "action": [
+          15,
+          25
+        ],
+        "active": [
+          "Sneasler",
+          "Incineroar",
+          "Farigiraf",
+          "Staraptor"
+        ],
+        "digest": "20775d5cbc7d2789069fa0dbf26accc2924d092e33606d8a0318c7bc67681f36",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move closecombat 1, move partingshot 1",
+        "step": 0,
+        "turn": 1
+      },
+      "index": 23,
+      "lineup": "4326",
+      "op": "champion-heuristic",
+      "opp_lineup": "1256",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011082
+    },
+    {
+      "coupled": {
+        "action": [
+          24,
+          14
+        ],
+        "active": [
+          "Milotic",
+          "Glimmora",
+          "Floette",
+          "Whimsicott"
+        ],
+        "digest": "5df1ca021d87be0644331e2425946c595e600228eb456850ec0872be731ade0d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move recover, move sludgewave",
+        "step": 0,
+        "turn": 1
+      },
+      "digests": [
+        "fc9e497dbaf5e2ccf4905a80236dde23cb0f2a85655720e65122104982beaeef",
+        "aa71a9e9fe445b3318438daca43ec5bf8c863b8b2aaac89cac09652dcfaa3c5f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "independent": {
+        "action": [
+          5,
+          14
+        ],
+        "active": [
+          "Milotic",
+          "Glimmora",
+          "Floette",
+          "Whimsicott"
+        ],
+        "digest": "5df1ca021d87be0644331e2425946c595e600228eb456850ec0872be731ade0d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "switch Tinkaton, move sludgewave",
+        "step": 0,
+        "turn": 1
+      },
+      "index": 38,
+      "lineup": "6215",
+      "op": "champion-heuristic",
+      "opp_lineup": "6245",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011786
+    },
+    {
+      "coupled": {
+        "action": [
+          5,
+          9
+        ],
+        "active": [
+          "Hydreigon",
+          "Sinistcha",
+          "Aerodactyl",
+          "Basculegion"
+        ],
+        "digest": "4503e80a18b1ee54c54f15606b0f7d4f200f2af8241f30e038fd680cd4d4c881",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "switch Eelektross, move matchagotcha",
+        "step": 2,
+        "turn": 3
+      },
+      "digests": [
+        "5c1d878a19051b087f8ead09c7f314a532153643021473059437c35e59686adf",
+        "0bd7b70b2d9952cb0ebc8c915732a0ec7c0e241d3def9de23168b248baed7918"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "independent": {
+        "action": [
+          14,
+          3
+        ],
+        "active": [
+          "Hydreigon",
+          "Sinistcha",
+          "Aerodactyl",
+          "Basculegion"
+        ],
+        "digest": "4503e80a18b1ee54c54f15606b0f7d4f200f2af8241f30e038fd680cd4d4c881",
+        "fallen": [
+          0,
+          1
+        ],
+        "order": "move snarl, switch Incineroar",
+        "step": 2,
+        "turn": 3
+      },
+      "index": 72,
+      "lineup": "4356",
+      "op": "champion-heuristic",
+      "opp_lineup": "2314",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013384
+    },
+    {
+      "coupled": {
+        "action": [
+          21,
+          25
+        ],
+        "active": [
+          "Pelipper",
+          "Basculegion",
+          "Staraptor",
+          "Farigiraf"
+        ],
+        "digest": "80112a9efbceff84a96a2abdbfaed32a02883a34caa8cf95de4dfefadafad43d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move weatherball 2, move flipturn 1",
+        "step": 0,
+        "turn": 1
+      },
+      "digests": [
+        "bc0a000175839a31d896536ef1bcea80094308192d0719858cff0d94cf554fb2",
+        "2ff19e55f29146aeba1fef7cb5fbdcedcdbdf5479e05008c9a119d20d235b82f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "independent": {
+        "action": [
+          21,
+          26
+        ],
+        "active": [
+          "Pelipper",
+          "Basculegion",
+          "Staraptor",
+          "Farigiraf"
+        ],
+        "digest": "80112a9efbceff84a96a2abdbfaed32a02883a34caa8cf95de4dfefadafad43d",
+        "fallen": [
+          0,
+          0
+        ],
+        "order": "move weatherball 2, move flipturn 2",
+        "step": 0,
+        "turn": 1
+      },
+      "index": 75,
+      "lineup": "2315",
+      "op": "champion-bc-reply",
+      "opp_lineup": "2136",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "scores": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013526
+    }
+  ],
+  "worsened": 0
+}

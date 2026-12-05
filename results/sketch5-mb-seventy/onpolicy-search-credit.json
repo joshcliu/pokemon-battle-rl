@@ -1,0 +1,123 @@
+{
+  "sketch5-mb-coupled-executed-moves": {
+    "count": 128,
+    "official": {},
+    "raw": {
+      "coupledexecutedchooser": {
+        "0.0": 45,
+        "1.0": 83
+      },
+      "coupledexecutedheads": {
+        "0.0": 46,
+        "1.0": 82
+      },
+      "coupledexecutedproposer": {
+        "0.0": 46,
+        "1.0": 82
+      },
+      "jointproposerwithsearch": {
+        "0.0": 45,
+        "1.0": 83
+      },
+      "separateexecutedheads": {
+        "0.0": 46,
+        "1.0": 82
+      }
+    },
+    "scores": {
+      "coupledexecutedchooser": 0.6427083333333333,
+      "coupledexecutedheads": 0.6354166666666666,
+      "coupledexecutedproposer": 0.6354166666666666,
+      "jointproposerwithsearch": 0.6427083333333333,
+      "separateexecutedheads": 0.6354166666666666
+    },
+    "selected": null
+  },
+  "sketch5-mb-executed-offer-distillation": {
+    "count": 128,
+    "official": {},
+    "raw": {
+      "deepexecutedofferawr": {
+        "0.0": 45,
+        "1.0": 83
+      },
+      "jointproposerwithsearch": {
+        "0.0": 45,
+        "1.0": 83
+      },
+      "onpolicyofferbranchppo": {
+        "0.0": 46,
+        "1.0": 82
+      },
+      "publicexecutedofferawr": {
+        "0.0": 46,
+        "1.0": 82
+      }
+    },
+    "scores": {
+      "deepexecutedofferawr": 0.6435416666666666,
+      "jointproposerwithsearch": 0.6427083333333333,
+      "onpolicyofferbranchppo": 0.63375,
+      "publicexecutedofferawr": 0.6354166666666666
+    },
+    "selected": null
+  },
+  "sketch5-mb-onpolicy-search-credit": {
+    "count": 256,
+    "official": {},
+    "raw": {
+      "jointproposerwithsearch": {
+        "0.0": 66,
+        "1.0": 190
+      },
+      "onpolicyofferbranchppo": {
+        "0.0": 72,
+        "1.0": 184
+      },
+      "onpolicyoffermassppo": {
+        "0.0": 74,
+        "1.0": 182
+      },
+      "replicatedseparateproposer": {
+        "0.0": 64,
+        "1.0": 192
+      }
+    },
+    "scores": {
+      "jointproposerwithsearch": 0.7372916666666667,
+      "onpolicyofferbranchppo": 0.7145833333333333,
+      "onpolicyoffermassppo": 0.7060416666666667,
+      "replicatedseparateproposer": 0.7458333333333333
+    },
+    "selected": null
+  },
+  "sketch5-mb-public-move-locks": {
+    "count": 128,
+    "official": {},
+    "raw": {
+      "jointproposerwithsearch": {
+        "0.0": 42,
+        "1.0": 86
+      },
+      "publicbothmovelocks": {
+        "0.0": 42,
+        "1.0": 86
+      },
+      "publicchoicelock": {
+        "0.0": 42,
+        "1.0": 86
+      },
+      "publicencoreremaining": {
+        "0.0": 42,
+        "1.0": 86
+      }
+    },
+    "scores": {
+      "jointproposerwithsearch": 0.6662500000000001,
+      "publicbothmovelocks": 0.6662500000000001,
+      "publicchoicelock": 0.6662500000000001,
+      "publicencoreremaining": 0.6662500000000001
+    },
+    "selected": null
+  }
+}

@@ -1,0 +1,6 @@
+# Compare saved training positions with the positions reached in actual play
+
+Use the exact 472 fixtures with deployed-continuation labels. Those labels start at a position reached by sampling Carol’s round-2 prior at temperature 1.5, even though the remainder of the branch uses Carol’s deployed search and the archived opponent. Replay from the same native preview on the same simulator seed and seat, now using the deployed search for every earlier command. Keep the opposing checkpoint and simulator unchanged.
+
+Compare at the same decision request, recording the turn on both paths. Count games that have already ended, exact public observations, the same four active species in the same slots, and whether an experimental command still makes sense. For this last metric require the same active Pokémon and opponents in the same slots, and compare the two commands as Showdown orders against the current set of legal orders. Count a move pair with a changed board as uncovered under this conservative rule even if the text of the order happens to match. Use all 384 fitting fixtures and both separate holdout panels of 48 and 40. These figures describe how the starting-position distribution differs. They do not estimate what causes a difference in win rate.
+

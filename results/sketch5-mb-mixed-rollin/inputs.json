@@ -1,0 +1,979 @@
+{
+  "files": {
+    "results/sketch5-mb-crossed-policy-iteration/actor-2.json": "e4794599d6668524967a0d9e537be1d42eca5a9a07ad06dc34f55366069b5288",
+    "results/sketch5-mb-crossed-policy-iteration/actor-3.json": "27a69da647934d44817aaaf71ff1970ce6d4d322410a2c7fb184c18b2db18fb1",
+    "results/sketch5-mb-crossed-policy-iteration/actor-4.json": "54e3bab7a3751dd4d832b266214ecef172b25877f87b67d866f5910ca235b07e",
+    "results/sketch5-mb-crossed-policy-iteration/actor-5.json": "a3a8940459f207dbe35e345dab30a19351a385cf2a661d92a81dfe388a4dfe3c",
+    "results/sketch5-mb-mixed-rollin/protocol.md": "b971c900d8d66d032a235f1e57297228b704991aa4dcc5497e6471bfb4d62758",
+    "results/sketch5-mb-reply-selection/versions/modalreply-2.json": "1dda2b7e552b85f2309ebe696e3f300160d3968a1bd0a693020c0c0725906b16",
+    "results/sketch5-mb-reply-selection/versions/modalreply-3.json": "6a55fba41755b511cf8a18e5d1d1f3ceab41a9eeff36b1d0609920fcc8713297",
+    "results/sketch5-mb-reply-selection/versions/modalreply-4.json": "cc5f7929460002ae3da1a05ee07f33feab77549feb16ebcbf179f1832fa58f03",
+    "results/sketch5-mb-reply-selection/versions/modalreply-5.json": "a752f50241b48356c583d902565992bcb7b19d06c785f714511cd0c83156c442",
+    "scripts/mb_crossed_allies.py": "31a7f083c391279143bcd4734855cc41d71be721eda4f2b159991a38058e61da",
+    "scripts/mb_crossed_policy_iteration.py": "91d6f46da2a491f6388490dd3e2d35bf77c686be41fac4821cea80f609613424",
+    "scripts/mb_joint_search_value.py": "b612439b4ce063f1242a107368ede536c2c79214a9f394d7a514c004e9bf76d5",
+    "scripts/mb_mixed_rollin.py": "24a1c5a1f6ce03de3388983fe8ddc8d7028b9ee849b7e6b774478e05ac7acd1f"
+  },
+  "fixtures": [
+    {
+      "archive_index": 171,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB166.txt",
+      "index": 171,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB521.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 45,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB82.txt",
+      "index": 45,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB100.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 306,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB495.txt",
+      "index": 294,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB45.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 99,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB305.txt",
+      "index": 99,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB248.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 153,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB510.txt",
+      "index": 153,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB65.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 297,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB252.txt",
+      "index": 290,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB328.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 189,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB65.txt",
+      "index": 189,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB492.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 261,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB327.txt",
+      "index": 261,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB466.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 27,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB82.txt",
+      "index": 27,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB231.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 108,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB174.txt",
+      "index": 108,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB263.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 270,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB396.txt",
+      "index": 270,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB101.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 117,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB436.txt",
+      "index": 117,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB311.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 82,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB254.txt",
+      "index": 82,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB20.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 163,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB454.txt",
+      "index": 163,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB26.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 154,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "index": 154,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB116.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 91,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB378.txt",
+      "index": 91,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB529.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 226,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB340.txt",
+      "index": 226,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB315.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 127,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB521.txt",
+      "index": 127,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB12.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 145,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB274.txt",
+      "index": 145,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB65.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 244,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB262.txt",
+      "index": 244,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB396.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 253,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB84.txt",
+      "index": 253,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB81.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 235,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB429.txt",
+      "index": 235,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB503.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 38,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB83.txt",
+      "index": 38,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB499.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 101,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB441.txt",
+      "index": 101,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB466.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 290,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB520.txt",
+      "index": 288,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB472.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 83,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB3.txt",
+      "index": 83,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB487.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 263,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB86.txt",
+      "index": 263,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB12.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 227,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB425.txt",
+      "index": 227,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB171.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 164,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB82.txt",
+      "index": 164,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB138.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 281,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB237.txt",
+      "index": 281,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB561.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 29,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB144.txt",
+      "index": 29,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB164.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 137,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB66.txt",
+      "index": 137,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB277.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 219,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB396.txt",
+      "index": 219,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB64.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 94,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB488.txt",
+      "index": 94,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB164.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 158,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB13.txt",
+      "index": 158,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB88.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 95,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB132.txt",
+      "index": 95,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB171.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 201,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB31.txt",
+      "index": 201,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB87.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 230,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB160.txt",
+      "index": 230,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB309.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 77,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB332.txt",
+      "index": 77,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB225.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 84,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB375.txt",
+      "index": 84,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB20.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 193,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB511.txt",
+      "index": 193,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB3.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 265,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB227.txt",
+      "index": 265,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB225.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 3,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB304.txt",
+      "index": 3,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB363.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 85,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB561.txt",
+      "index": 85,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB179.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 76,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB467.txt",
+      "index": 76,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB551.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 30,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB1.txt",
+      "index": 30,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB85.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 86,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB95.txt",
+      "index": 86,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB307.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 148,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB353.txt",
+      "index": 148,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB301.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 50,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB141.txt",
+      "index": 50,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB177.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 59,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB205.txt",
+      "index": 59,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB58.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 21,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB156.txt",
+      "index": 21,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB529.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 31,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB69.txt",
+      "index": 31,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB484.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 183,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB54.txt",
+      "index": 183,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 58,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB64.txt",
+      "index": 58,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB435.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 194,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB476.txt",
+      "index": 194,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB94.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 5,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB210.txt",
+      "index": 5,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB24.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 229,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB104.txt",
+      "index": 229,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB67.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 228,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB152.txt",
+      "index": 228,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB127.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 149,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB348.txt",
+      "index": 149,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB374.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 49,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB392.txt",
+      "index": 49,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB559.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 113,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB335.txt",
+      "index": 113,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB453.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 139,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB17.txt",
+      "index": 139,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB511.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 14,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB570.txt",
+      "index": 14,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB325.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 68,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB396.txt",
+      "index": 68,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB307.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 98,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB341.txt",
+      "index": 98,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB222.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 159,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB263.txt",
+      "index": 159,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB107.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 132,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB175.txt",
+      "index": 132,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB227.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 7,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB499.txt",
+      "index": 7,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB120.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 259,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB394.txt",
+      "index": 259,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB49.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 188,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB26.txt",
+      "index": 188,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB100.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 6,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB273.txt",
+      "index": 6,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB66.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 215,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB274.txt",
+      "index": 215,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB377.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 141,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB24.txt",
+      "index": 141,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB162.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 214,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB311.txt",
+      "index": 214,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB25.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 178,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB180.txt",
+      "index": 178,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB488.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 35,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB544.txt",
+      "index": 35,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB86.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 70,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB103.txt",
+      "index": 70,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB251.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 79,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB7.txt",
+      "index": 79,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB126.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 43,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB413.txt",
+      "index": 43,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB62.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 195,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB402.txt",
+      "index": 195,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB383.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 34,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB348.txt",
+      "index": 34,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB153.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 196,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB28.txt",
+      "index": 196,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB229.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 205,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB294.txt",
+      "index": 205,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB1.txt",
+      "seat": "p2",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 169,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB258.txt",
+      "index": 169,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB461.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 107,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB163.txt",
+      "index": 107,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB25.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 161,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB31.txt",
+      "index": 161,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB278.txt",
+      "seat": "p1",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 276,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB67.txt",
+      "index": 276,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB568.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 177,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB111.txt",
+      "index": 177,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB150.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 277,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB37.txt",
+      "index": 277,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB285.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 78,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB248.txt",
+      "index": 78,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB130.txt",
+      "seat": "p1",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 143,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB528.txt",
+      "index": 143,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB547.txt",
+      "seat": "p2",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 170,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB281.txt",
+      "index": 170,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB476.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    },
+    {
+      "archive_index": 251,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB88.txt",
+      "index": 251,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB470.txt",
+      "seat": "p1",
+      "seed": 4,
+      "validation": false
+    },
+    {
+      "archive_index": 87,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB490.txt",
+      "index": 87,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB41.txt",
+      "seat": "p2",
+      "seed": 3,
+      "validation": false
+    },
+    {
+      "archive_index": 150,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB365.txt",
+      "index": 150,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB268.txt",
+      "seat": "p1",
+      "seed": 2,
+      "validation": false
+    },
+    {
+      "archive_index": 71,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB175.txt",
+      "index": 71,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB354.txt",
+      "seat": "p2",
+      "seed": 5,
+      "validation": false
+    }
+  ]
+}

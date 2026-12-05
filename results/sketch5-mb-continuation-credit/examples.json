@@ -1,0 +1,89 @@
+{
+  "selection": "First case by fixture index per category with cheap gain >= 0.20 against the original and the same strict sign in both halves of the six deployed draws. Illustrations selected after observing outcomes.",
+  "examples": {
+    "both_halves_favor_same_change": {
+      "index": 22,
+      "own": "MB149",
+      "foe": "MB99",
+      "opponent": "champion-heuristic",
+      "turn": 3,
+      "seat": "p1",
+      "sim": 1595024022,
+      "seed": 2,
+      "rows": [
+        {
+          "commands": [
+            {
+              "actor": "floetteeternal",
+              "choice": "dazzlinggleam",
+              "target": null,
+              "mega": true
+            },
+            {
+              "actor": "basculegion",
+              "choice": "protect",
+              "target": null,
+              "mega": false
+            }
+          ],
+          "cheap_wins": 0.0,
+          "deployed_wins": 0.0
+        },
+        {
+          "commands": [
+            {
+              "actor": "floetteeternal",
+              "choice": "dazzlinggleam",
+              "target": null,
+              "mega": false
+            },
+            {
+              "actor": "basculegion",
+              "choice": "protect",
+              "target": null,
+              "mega": false
+            }
+          ],
+          "cheap_wins": 0.0,
+          "deployed_wins": 0.0
+        },
+        {
+          "commands": [
+            {
+              "actor": "floetteeternal",
+              "choice": "dazzlinggleam",
+              "target": null,
+              "mega": true
+            },
+            {
+              "actor": "basculegion",
+              "choice": "lastrespects",
+              "target": "corviknight",
+              "mega": false
+            }
+          ],
+          "cheap_wins": 11.0,
+          "deployed_wins": 6.0
+        },
+        {
+          "commands": [
+            {
+              "actor": "floetteeternal",
+              "choice": "dazzlinggleam",
+              "target": null,
+              "mega": false
+            },
+            {
+              "actor": "basculegion",
+              "choice": "lastrespects",
+              "target": "corviknight",
+              "mega": false
+            }
+          ],
+          "cheap_wins": 8.0,
+          "deployed_wins": 6.0
+        }
+      ]
+    }
+  }
+}

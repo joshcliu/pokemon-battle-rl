@@ -1,0 +1,8 @@
+# Training a joint command scorer from played-out alternatives
+
+Start with the four round-2 checkpoints. Train a scorer for both commands using 1,024 tournament matchups from the 418-team training pool. Reserve 64 of these teams for model selection and draw both teams in each fixture from the same split. Keep league and final-reserve rosters outside both splits. Use three frozen roll-in opponents (released BC, independent PPO, round-2 actor), native preview on both sides, and at most three public positions per game. Save every ordered matchup, seed and lineup.
+
+At a position, fork up to 16 orders with three matched draws each. The first opposing order comes from the corresponding opponent. Continue with the same fast heuristic on both sides until terminal. Each draw resets the simulator RNG to the same key across alternatives. Hidden simulator state is available only to construct training targets. The actor observes its normal public battle view. Discard unavailable orders and unfinished returns from targets. Report the coverage and the limitation that the continuations use a heuristic.
+
+Learn centered terminal score differences for joint orders from both commands’ move, target and active Pokémon plus public mechanics. Use held-out training rosters to select an epoch. Then fine-tune the transformer’s final blocks and the initialized joint scorer together using clipped PPO on complete-game outcomes. Report the branch-trained policy and the subsequent PPO policy separately. All development matches retain the frozen opponents, BC preview and three-turn search budget. 70% on the 640-game screen qualifies a policy for fresh pairings.
+

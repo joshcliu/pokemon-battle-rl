@@ -1,0 +1,6559 @@
+{
+  "seed": 4,
+  "arm": "sampledtransformer",
+  "curves": [
+    0.1274913027882576,
+    0.12400414422154427,
+    0.11891759000718594,
+    0.11261751316487789,
+    0.10721469049652417,
+    0.10094876990964015,
+    0.09532607160508633,
+    0.08668151870369911,
+    0.07857816604276498,
+    0.06900886942942937,
+    0.05900512635707855,
+    0.05063136604924997,
+    0.04295421407247583,
+    0.0377542651258409,
+    0.033323343532780804,
+    0.029559555773933727
+  ],
+  "block_l2_change": 1.0373045206069946,
+  "validation": {
+    "sampled": [
+      {
+        "index": 936,
+        "sim": 1595024936,
+        "op": "released-bc",
+        "own": "MB128",
+        "foe": "MB129",
+        "seat": "p2",
+        "lineup": "2435",
+        "opp_lineup": "4156",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999981336270417
+        },
+        "searched": {
+          "keep": 4,
+          "pick": 0,
+          "delta": -0.25,
+          "changed": true,
+          "kl": 0.049999889325671676
+        }
+      },
+      {
+        "index": 864,
+        "sim": 1595024864,
+        "op": "released-bc",
+        "own": "MB314",
+        "foe": "MB109",
+        "seat": "p2",
+        "lineup": "1325",
+        "opp_lineup": "6315",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.014334038735412714
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999985348638837
+        }
+      },
+      {
+        "index": 720,
+        "sim": 1595024720,
+        "op": "released-bc",
+        "own": "MB165",
+        "foe": "MB216",
+        "seat": "p1",
+        "lineup": "2145",
+        "opp_lineup": "5423",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999997875800922
+        },
+        "searched": {
+          "keep": 5,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999973300955305
+        }
+      },
+      {
+        "index": 1008,
+        "sim": 1595025008,
+        "op": "released-bc",
+        "own": "MB339",
+        "foe": "MB539",
+        "seat": "p2",
+        "lineup": "2436",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.03456665833658396
+        },
+        "searched": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999996640186875
+        }
+      },
+      {
+        "index": 640,
+        "sim": 1595024640,
+        "op": "independent-ppo",
+        "own": "MB255",
+        "foe": "MB351",
+        "seat": "p1",
+        "lineup": "1325",
+        "opp_lineup": "2436",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999013985679
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999996906831372
+        }
+      },
+      {
+        "index": 1000,
+        "sim": 1595025000,
+        "op": "independent-ppo",
+        "own": "MB427",
+        "foe": "MB241",
+        "seat": "p2",
+        "lineup": "6314",
+        "opp_lineup": "5236",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.007891858793413397
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999996851548537
+        }
+      },
+      {
+        "index": 856,
+        "sim": 1595024856,
+        "op": "independent-ppo",
+        "own": "MB381",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2436",
+        "opp_lineup": "1234",
+        "actor": {
+          "keep": 6,
+          "pick": 6,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499998335627663
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 7,
+          "delta": 0.25,
+          "changed": true,
+          "kl": 0.04999998066132577
+        }
+      },
+      {
+        "index": 712,
+        "sim": 1595024712,
+        "op": "independent-ppo",
+        "own": "MB147",
+        "foe": "MB501",
+        "seat": "p1",
+        "lineup": "4312",
+        "opp_lineup": "4612",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999912083426926
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999981692980572
+        }
+      },
+      {
+        "index": 416,
+        "sim": 1595024416,
+        "op": "round2-reference",
+        "own": "MB244",
+        "foe": "MB339",
+        "seat": "p2",
+        "lineup": "4623",
+        "opp_lineup": "4623",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.030824496952310022
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499999140598223
+        }
+      },
+      {
+        "index": 560,
+        "sim": 1595024560,
+        "op": "round2-reference",
+        "own": "MB440",
+        "foe": "MB444",
+        "seat": "p2",
+        "lineup": "5132",
+        "opp_lineup": "5216",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999789665146385
+        },
+        "searched": {
+          "keep": 1,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999996758128301
+        }
+      },
+      {
+        "index": 848,
+        "sim": 1595024848,
+        "op": "round2-reference",
+        "own": "MB352",
+        "foe": "MB556",
+        "seat": "p1",
+        "lineup": "2513",
+        "opp_lineup": "3416",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.03624692766102292
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999932894141
+        }
+      },
+      {
+        "index": 704,
+        "sim": 1595024704,
+        "op": "round2-reference",
+        "own": "MB361",
+        "foe": "MB352",
+        "seat": "p1",
+        "lineup": "4235",
+        "opp_lineup": "2415",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.01382370101234742
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999997474195241
+        }
+      },
+      {
+        "index": 840,
+        "sim": 1595024840,
+        "op": "champion-heuristic",
+        "own": "MB128",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2345",
+        "opp_lineup": "2315",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991628244678
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999929235745116
+        }
+      },
+      {
+        "index": 912,
+        "sim": 1595024912,
+        "op": "champion-heuristic",
+        "own": "MB198",
+        "foe": "MB128",
+        "seat": "p1",
+        "lineup": "3645",
+        "opp_lineup": "4325",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.024261015870085466
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999951662598456
+        }
+      },
+      {
+        "index": 768,
+        "sim": 1595024768,
+        "op": "champion-heuristic",
+        "own": "MB215",
+        "foe": "MB457",
+        "seat": "p1",
+        "lineup": "6214",
+        "opp_lineup": "4213",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.03468244860427152
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499999322019245
+        }
+      },
+      {
+        "index": 968,
+        "sim": 1595024968,
+        "op": "champion-heuristic",
+        "own": "MB36",
+        "foe": "MB40",
+        "seat": "p1",
+        "lineup": "2356",
+        "opp_lineup": "3412",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999990194356806
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.0499998001004985
+        }
+      },
+      {
+        "index": 904,
+        "sim": 1595024904,
+        "op": "champion-heuristic",
+        "own": "MB108",
+        "foe": "MB27",
+        "seat": "p1",
+        "lineup": "1326",
+        "opp_lineup": "3426",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999997457732631
+        },
+        "searched": {
+          "keep": 7,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991204587424
+        }
+      },
+      {
+        "index": 696,
+        "sim": 1595024696,
+        "op": "champion-heuristic",
+        "own": "MB190",
+        "foe": "MB29",
+        "seat": "p2",
+        "lineup": "2536",
+        "opp_lineup": "6214",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999992023773862
+        },
+        "searched": {
+          "keep": 4,
+          "pick": 7,
+          "delta": -0.25,
+          "changed": true,
+          "kl": 0.04999983610874349
+        }
+      },
+      {
+        "index": 616,
+        "sim": 1595024616,
+        "op": "champion-heuristic",
+        "own": "MB319",
+        "foe": "MB109",
+        "seat": "p2",
+        "lineup": "3624",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.004649358076691904
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999992251748463
+        }
+      },
+      {
+        "index": 680,
+        "sim": 1595024680,
+        "op": "champion-heuristic",
+        "own": "MB438",
+        "foe": "MB165",
+        "seat": "p2",
+        "lineup": "2134",
+        "opp_lineup": "2156",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.02939031362170904
+        },
+        "searched": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499999038453873
+        }
+      },
+      {
+        "index": 760,
+        "sim": 1595024760,
+        "op": "champion-heuristic",
+        "own": "MB339",
+        "foe": "MB463",
+        "seat": "p2",
+        "lineup": "4326",
+        "opp_lineup": "3154",
+        "actor": {
+          "keep": 6,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999783991432165
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999978448125745
+        }
+      },
+      {
+        "index": 688,
+        "sim": 1595024688,
+        "op": "champion-heuristic",
+        "own": "MB556",
+        "foe": "MB463",
+        "seat": "p2",
+        "lineup": "3145",
+        "opp_lineup": "1356",
+        "actor": {
+          "keep": 0,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.0499998434153682
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999997830070374
+        }
+      },
+      {
+        "index": 552,
+        "sim": 1595024552,
+        "op": "champion-heuristic",
+        "own": "MB463",
+        "foe": "MB19",
+        "seat": "p2",
+        "lineup": "1246",
+        "opp_lineup": "2315",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999900098658435
+        },
+        "searched": {
+          "keep": 5,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999999792779679
+        }
+      },
+      {
+        "index": 984,
+        "sim": 1595024984,
+        "op": "champion-heuristic",
+        "own": "MB215",
+        "foe": "MB10",
+        "seat": "p1",
+        "lineup": "2615",
+        "opp_lineup": "2413",
+        "actor": {
+          "keep": 4,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999988416991664
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999984381282604
+        }
+      },
+      {
+        "index": 824,
+        "sim": 1595024824,
+        "op": "champion-heuristic",
+        "own": "MB318",
+        "foe": "MB4",
+        "seat": "p2",
+        "lineup": "1326",
+        "opp_lineup": "2415",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999990073513207
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999947792977
+        }
+      },
+      {
+        "index": 832,
+        "sim": 1595024832,
+        "op": "champion-heuristic",
+        "own": "MB172",
+        "foe": "MB445",
+        "seat": "p1",
+        "lineup": "6314",
+        "opp_lineup": "2416",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.013230715933392636
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 1,
+          "delta": -0.25,
+          "changed": true,
+          "kl": 0.04235784607812849
+        }
+      },
+      {
+        "index": 976,
+        "sim": 1595024976,
+        "op": "champion-heuristic",
+        "own": "MB352",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2154",
+        "opp_lineup": "4623",
+        "actor": {
+          "keep": 0,
+          "pick": 3,
+          "delta": 0.5,
+          "changed": true,
+          "kl": 0.04999997673494134
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999940927753145
+        }
+      },
+      {
+        "index": 600,
+        "sim": 1595024600,
+        "op": "champion-bc-reply",
+        "own": "MB10",
+        "foe": "MB556",
+        "seat": "p1",
+        "lineup": "2315",
+        "opp_lineup": "1245",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999995788701567
+        },
+        "searched": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999983572273025
+        }
+      },
+      {
+        "index": 744,
+        "sim": 1595024744,
+        "op": "champion-bc-reply",
+        "own": "MB339",
+        "foe": "MB245",
+        "seat": "p2",
+        "lineup": "4623",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.018310259072215444
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999993680203957
+        }
+      },
+      {
+        "index": 944,
+        "sim": 1595024944,
+        "op": "champion-bc-reply",
+        "own": "MB556",
+        "foe": "MB245",
+        "seat": "p2",
+        "lineup": "1436",
+        "opp_lineup": "4123",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.02785019393636908
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999980209014236
+        }
+      },
+      {
+        "index": 656,
+        "sim": 1595024656,
+        "op": "champion-bc-reply",
+        "own": "MB444",
+        "foe": "MB245",
+        "seat": "p1",
+        "lineup": "5314",
+        "opp_lineup": "2316",
+        "actor": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999988192240342
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999264963825
+        }
+      },
+      {
+        "index": 952,
+        "sim": 1595024952,
+        "op": "champion-bc-reply",
+        "own": "MB198",
+        "foe": "MB319",
+        "seat": "p2",
+        "lineup": "3425",
+        "opp_lineup": "6325",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.019450741223627128
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999983300255529
+        }
+      },
+      {
+        "index": 888,
+        "sim": 1595024888,
+        "op": "champion-bc-reply",
+        "own": "MB462",
+        "foe": "MB165",
+        "seat": "p2",
+        "lineup": "6245",
+        "opp_lineup": "2356",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999858657914883
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 2,
+          "delta": -0.25,
+          "changed": true,
+          "kl": 0.049999968713787465
+        }
+      },
+      {
+        "index": 816,
+        "sim": 1595024816,
+        "op": "champion-bc-reply",
+        "own": "MB314",
+        "foe": "MB10",
+        "seat": "p2",
+        "lineup": "1253",
+        "opp_lineup": "2134",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.016410592979462936
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999997655444058
+        }
+      },
+      {
+        "index": 736,
+        "sim": 1595024736,
+        "op": "champion-bc-reply",
+        "own": "MB314",
+        "foe": "MB351",
+        "seat": "p2",
+        "lineup": "1453",
+        "opp_lineup": "5326",
+        "actor": {
+          "keep": 5,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0025582013355653476
+        },
+        "searched": {
+          "keep": 6,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999890650635384
+        }
+      },
+      {
+        "index": 800,
+        "sim": 1595024800,
+        "op": "champion-bc-reply",
+        "own": "MB438",
+        "foe": "MB471",
+        "seat": "p2",
+        "lineup": "4523",
+        "opp_lineup": "2356",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.00037495183635849537
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999801586917844
+        }
+      },
+      {
+        "index": 1016,
+        "sim": 1595025016,
+        "op": "champion-bc-reply",
+        "own": "MB73",
+        "foe": "MB444",
+        "seat": "p2",
+        "lineup": "3124",
+        "opp_lineup": "2345",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.019504713218352083
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999984572278956
+        }
+      },
+      {
+        "index": 728,
+        "sim": 1595024728,
+        "op": "champion-bc-reply",
+        "own": "MB108",
+        "foe": "MB4",
+        "seat": "p1",
+        "lineup": "1326",
+        "opp_lineup": "3215",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999908174701395
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 2,
+          "delta": -0.5,
+          "changed": true,
+          "kl": 0.04999998104605337
+        }
+      },
+      {
+        "index": 664,
+        "sim": 1595024664,
+        "op": "champion-bc-reply",
+        "own": "MB79",
+        "foe": "MB318",
+        "seat": "p1",
+        "lineup": "1435",
+        "opp_lineup": "1245",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999899390668005
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999988055790028
+        }
+      },
+      {
+        "index": 872,
+        "sim": 1595024872,
+        "op": "champion-bc-reply",
+        "own": "MB165",
+        "foe": "MB198",
+        "seat": "p2",
+        "lineup": "1245",
+        "opp_lineup": "4326",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991069832902
+        },
+        "searched": {
+          "keep": 7,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999992000039443
+        }
+      }
+    ],
+    "searched": [
+      {
+        "index": 936,
+        "sim": 1595024936,
+        "op": "released-bc",
+        "own": "MB128",
+        "foe": "MB129",
+        "seat": "p2",
+        "lineup": "2435",
+        "opp_lineup": "4156",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.032245821126438215
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999885325105936
+        }
+      },
+      {
+        "index": 864,
+        "sim": 1595024864,
+        "op": "released-bc",
+        "own": "MB314",
+        "foe": "MB109",
+        "seat": "p2",
+        "lineup": "1325",
+        "opp_lineup": "6315",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.014334038735412714
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999985348638837
+        }
+      },
+      {
+        "index": 720,
+        "sim": 1595024720,
+        "op": "released-bc",
+        "own": "MB165",
+        "foe": "MB216",
+        "seat": "p1",
+        "lineup": "2145",
+        "opp_lineup": "5423",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999983125478161
+        },
+        "searched": {
+          "keep": 7,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999971965761544
+        }
+      },
+      {
+        "index": 1008,
+        "sim": 1595025008,
+        "op": "released-bc",
+        "own": "MB339",
+        "foe": "MB539",
+        "seat": "p2",
+        "lineup": "2436",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.015052312311827257
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999991352140345
+        }
+      },
+      {
+        "index": 640,
+        "sim": 1595024640,
+        "op": "independent-ppo",
+        "own": "MB255",
+        "foe": "MB351",
+        "seat": "p1",
+        "lineup": "1325",
+        "opp_lineup": "2436",
+        "actor": {
+          "keep": 5,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999987269383742
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999995910655587
+        }
+      },
+      {
+        "index": 1000,
+        "sim": 1595025000,
+        "op": "independent-ppo",
+        "own": "MB427",
+        "foe": "MB241",
+        "seat": "p2",
+        "lineup": "6314",
+        "opp_lineup": "5236",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.007891858793413397
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999996851548537
+        }
+      },
+      {
+        "index": 856,
+        "sim": 1595024856,
+        "op": "independent-ppo",
+        "own": "MB381",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2436",
+        "opp_lineup": "1234",
+        "actor": {
+          "keep": 6,
+          "pick": 6,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499998335627663
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 7,
+          "delta": 0.25,
+          "changed": true,
+          "kl": 0.04999998066132577
+        }
+      },
+      {
+        "index": 712,
+        "sim": 1595024712,
+        "op": "independent-ppo",
+        "own": "MB147",
+        "foe": "MB501",
+        "seat": "p1",
+        "lineup": "4312",
+        "opp_lineup": "4612",
+        "actor": {
+          "keep": 4,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999984573741454
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999995972256331
+        }
+      },
+      {
+        "index": 416,
+        "sim": 1595024416,
+        "op": "round2-reference",
+        "own": "MB244",
+        "foe": "MB339",
+        "seat": "p2",
+        "lineup": "4623",
+        "opp_lineup": "4623",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.030824496952310022
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0499999140598223
+        }
+      },
+      {
+        "index": 560,
+        "sim": 1595024560,
+        "op": "round2-reference",
+        "own": "MB440",
+        "foe": "MB444",
+        "seat": "p2",
+        "lineup": "5132",
+        "opp_lineup": "5216",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999801632436
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999985564618101
+        }
+      },
+      {
+        "index": 848,
+        "sim": 1595024848,
+        "op": "round2-reference",
+        "own": "MB352",
+        "foe": "MB556",
+        "seat": "p1",
+        "lineup": "2513",
+        "opp_lineup": "3416",
+        "actor": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04915894637669253
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999897885757066
+        }
+      },
+      {
+        "index": 704,
+        "sim": 1595024704,
+        "op": "round2-reference",
+        "own": "MB361",
+        "foe": "MB352",
+        "seat": "p1",
+        "lineup": "4235",
+        "opp_lineup": "2415",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04296654988936695
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999997865610492
+        }
+      },
+      {
+        "index": 840,
+        "sim": 1595024840,
+        "op": "champion-heuristic",
+        "own": "MB128",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2345",
+        "opp_lineup": "2315",
+        "actor": {
+          "keep": 7,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999964317786916
+        },
+        "searched": {
+          "keep": 6,
+          "pick": 0,
+          "delta": -0.75,
+          "changed": true,
+          "kl": 0.04999989249916762
+        }
+      },
+      {
+        "index": 912,
+        "sim": 1595024912,
+        "op": "champion-heuristic",
+        "own": "MB198",
+        "foe": "MB128",
+        "seat": "p1",
+        "lineup": "3645",
+        "opp_lineup": "4325",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999989321889871
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999981855718304
+        }
+      },
+      {
+        "index": 768,
+        "sim": 1595024768,
+        "op": "champion-heuristic",
+        "own": "MB215",
+        "foe": "MB457",
+        "seat": "p1",
+        "lineup": "6214",
+        "opp_lineup": "4213",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991626303185
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 4,
+          "delta": 0.5,
+          "changed": true,
+          "kl": 0.049999780036976235
+        }
+      },
+      {
+        "index": 968,
+        "sim": 1595024968,
+        "op": "champion-heuristic",
+        "own": "MB36",
+        "foe": "MB40",
+        "seat": "p1",
+        "lineup": "2356",
+        "opp_lineup": "3412",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999990194356806
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 7,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.0499998001004985
+        }
+      },
+      {
+        "index": 904,
+        "sim": 1595024904,
+        "op": "champion-heuristic",
+        "own": "MB108",
+        "foe": "MB27",
+        "seat": "p1",
+        "lineup": "1326",
+        "opp_lineup": "3426",
+        "actor": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999942157500456
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 5,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999865081453855
+        }
+      },
+      {
+        "index": 696,
+        "sim": 1595024696,
+        "op": "champion-heuristic",
+        "own": "MB190",
+        "foe": "MB29",
+        "seat": "p2",
+        "lineup": "2536",
+        "opp_lineup": "6214",
+        "actor": {
+          "keep": 3,
+          "pick": 0,
+          "delta": 0.5,
+          "changed": true,
+          "kl": 0.04379115527657362
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999993175122345
+        }
+      },
+      {
+        "index": 616,
+        "sim": 1595024616,
+        "op": "champion-heuristic",
+        "own": "MB319",
+        "foe": "MB109",
+        "seat": "p2",
+        "lineup": "3624",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.004649358076691904
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999992251748463
+        }
+      },
+      {
+        "index": 680,
+        "sim": 1595024680,
+        "op": "champion-heuristic",
+        "own": "MB438",
+        "foe": "MB165",
+        "seat": "p2",
+        "lineup": "2134",
+        "opp_lineup": "2156",
+        "actor": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.03302737560802176
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991892021094
+        }
+      },
+      {
+        "index": 760,
+        "sim": 1595024760,
+        "op": "champion-heuristic",
+        "own": "MB339",
+        "foe": "MB463",
+        "seat": "p2",
+        "lineup": "4326",
+        "opp_lineup": "3154",
+        "actor": {
+          "keep": 6,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999783991432165
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999978448125745
+        }
+      },
+      {
+        "index": 688,
+        "sim": 1595024688,
+        "op": "champion-heuristic",
+        "own": "MB556",
+        "foe": "MB463",
+        "seat": "p2",
+        "lineup": "3145",
+        "opp_lineup": "1356",
+        "actor": {
+          "keep": 0,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.0499998434153682
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999997830070374
+        }
+      },
+      {
+        "index": 552,
+        "sim": 1595024552,
+        "op": "champion-heuristic",
+        "own": "MB463",
+        "foe": "MB19",
+        "seat": "p2",
+        "lineup": "1246",
+        "opp_lineup": "2315",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999994293561668
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999992006268532
+        }
+      },
+      {
+        "index": 984,
+        "sim": 1595024984,
+        "op": "champion-heuristic",
+        "own": "MB215",
+        "foe": "MB10",
+        "seat": "p1",
+        "lineup": "2615",
+        "opp_lineup": "2413",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999996176949998
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999994583290555
+        }
+      },
+      {
+        "index": 824,
+        "sim": 1595024824,
+        "op": "champion-heuristic",
+        "own": "MB318",
+        "foe": "MB4",
+        "seat": "p2",
+        "lineup": "1326",
+        "opp_lineup": "2415",
+        "actor": {
+          "keep": 3,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04534588913098786
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.049999984628985805
+        }
+      },
+      {
+        "index": 832,
+        "sim": 1595024832,
+        "op": "champion-heuristic",
+        "own": "MB172",
+        "foe": "MB445",
+        "seat": "p1",
+        "lineup": "6314",
+        "opp_lineup": "2416",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.02226959832342145
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999999860706741
+        }
+      },
+      {
+        "index": 976,
+        "sim": 1595024976,
+        "op": "champion-heuristic",
+        "own": "MB352",
+        "foe": "MB73",
+        "seat": "p1",
+        "lineup": "2154",
+        "opp_lineup": "4623",
+        "actor": {
+          "keep": 0,
+          "pick": 3,
+          "delta": 0.5,
+          "changed": true,
+          "kl": 0.04999997673494134
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999940927753145
+        }
+      },
+      {
+        "index": 600,
+        "sim": 1595024600,
+        "op": "champion-bc-reply",
+        "own": "MB10",
+        "foe": "MB556",
+        "seat": "p1",
+        "lineup": "2315",
+        "opp_lineup": "1245",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049051545927737146
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999994958866016
+        }
+      },
+      {
+        "index": 744,
+        "sim": 1595024744,
+        "op": "champion-bc-reply",
+        "own": "MB339",
+        "foe": "MB245",
+        "seat": "p2",
+        "lineup": "4623",
+        "opp_lineup": "4635",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.027604075312865246
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999990655705783
+        }
+      },
+      {
+        "index": 944,
+        "sim": 1595024944,
+        "op": "champion-bc-reply",
+        "own": "MB556",
+        "foe": "MB245",
+        "seat": "p2",
+        "lineup": "1436",
+        "opp_lineup": "4123",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.0311666941284945
+        },
+        "searched": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991518316576
+        }
+      },
+      {
+        "index": 656,
+        "sim": 1595024656,
+        "op": "champion-bc-reply",
+        "own": "MB444",
+        "foe": "MB245",
+        "seat": "p1",
+        "lineup": "5314",
+        "opp_lineup": "2316",
+        "actor": {
+          "keep": 0,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999988192240342
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999264963825
+        }
+      },
+      {
+        "index": 952,
+        "sim": 1595024952,
+        "op": "champion-bc-reply",
+        "own": "MB198",
+        "foe": "MB319",
+        "seat": "p2",
+        "lineup": "3425",
+        "opp_lineup": "6325",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.03141237554583144
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999991730741555
+        }
+      },
+      {
+        "index": 888,
+        "sim": 1595024888,
+        "op": "champion-bc-reply",
+        "own": "MB462",
+        "foe": "MB165",
+        "seat": "p2",
+        "lineup": "6245",
+        "opp_lineup": "2356",
+        "actor": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.020408768348592867
+        },
+        "searched": {
+          "keep": 2,
+          "pick": 2,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999862994260715
+        }
+      },
+      {
+        "index": 816,
+        "sim": 1595024816,
+        "op": "champion-bc-reply",
+        "own": "MB314",
+        "foe": "MB10",
+        "seat": "p2",
+        "lineup": "1253",
+        "opp_lineup": "2134",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999987234450908
+        },
+        "searched": {
+          "keep": 6,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": true,
+          "kl": 0.04999998236718083
+        }
+      },
+      {
+        "index": 736,
+        "sim": 1595024736,
+        "op": "champion-bc-reply",
+        "own": "MB314",
+        "foe": "MB351",
+        "seat": "p2",
+        "lineup": "1453",
+        "opp_lineup": "5326",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.02409385962933891
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999993610380096
+        }
+      },
+      {
+        "index": 800,
+        "sim": 1595024800,
+        "op": "champion-bc-reply",
+        "own": "MB438",
+        "foe": "MB471",
+        "seat": "p2",
+        "lineup": "4523",
+        "opp_lineup": "2356",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.00037495183635849537
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999801586917844
+        }
+      },
+      {
+        "index": 1016,
+        "sim": 1595025016,
+        "op": "champion-bc-reply",
+        "own": "MB73",
+        "foe": "MB444",
+        "seat": "p2",
+        "lineup": "3124",
+        "opp_lineup": "2345",
+        "actor": {
+          "keep": 4,
+          "pick": 4,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.019504713218352083
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999984572278956
+        }
+      },
+      {
+        "index": 728,
+        "sim": 1595024728,
+        "op": "champion-bc-reply",
+        "own": "MB108",
+        "foe": "MB4",
+        "seat": "p1",
+        "lineup": "1326",
+        "opp_lineup": "3215",
+        "actor": {
+          "keep": 1,
+          "pick": 1,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.049999908174701395
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 2,
+          "delta": -0.5,
+          "changed": true,
+          "kl": 0.04999998104605337
+        }
+      },
+      {
+        "index": 664,
+        "sim": 1595024664,
+        "op": "champion-bc-reply",
+        "own": "MB79",
+        "foe": "MB318",
+        "seat": "p1",
+        "lineup": "1435",
+        "opp_lineup": "1245",
+        "actor": {
+          "keep": 0,
+          "pick": 0,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.002576210551717087
+        },
+        "searched": {
+          "keep": 0,
+          "pick": 3,
+          "delta": -0.75,
+          "changed": true,
+          "kl": 0.04999997477340417
+        }
+      },
+      {
+        "index": 872,
+        "sim": 1595024872,
+        "op": "champion-bc-reply",
+        "own": "MB165",
+        "foe": "MB198",
+        "seat": "p2",
+        "lineup": "1245",
+        "opp_lineup": "4326",
+        "actor": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.015705380939054152
+        },
+        "searched": {
+          "keep": 3,
+          "pick": 3,
+          "delta": 0.0,
+          "changed": false,
+          "kl": 0.04999999894278229
+        }
+      }
+    ]
+  },
+  "training": [
+    {
+      "index": 405,
+      "sim": 1595024405,
+      "op": "released-bc",
+      "own": "MB288",
+      "foe": "MB240",
+      "seat": "p2",
+      "lineup": "1435",
+      "opp_lineup": "1635",
+      "actor": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04170463739215529
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999935457682776
+      }
+    },
+    {
+      "index": 774,
+      "sim": 1595024774,
+      "op": "released-bc",
+      "own": "MB532",
+      "foe": "MB100",
+      "seat": "p1",
+      "lineup": "2645",
+      "opp_lineup": "2635",
+      "actor": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999904250301985
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999979550035291
+      }
+    },
+    {
+      "index": 855,
+      "sim": 1595024855,
+      "op": "released-bc",
+      "own": "MB193",
+      "foe": "MB7",
+      "seat": "p2",
+      "lineup": "2436",
+      "opp_lineup": "1324",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03208953200583455
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 5,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999984218829596
+      }
+    },
+    {
+      "index": 963,
+      "sim": 1595024963,
+      "op": "released-bc",
+      "own": "MB70",
+      "foe": "MB304",
+      "seat": "p2",
+      "lineup": "3412",
+      "opp_lineup": "1246",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998162389276
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 7,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999999100011438
+      }
+    },
+    {
+      "index": 549,
+      "sim": 1595024549,
+      "op": "released-bc",
+      "own": "MB210",
+      "foe": "MB151",
+      "seat": "p1",
+      "lineup": "4235",
+      "opp_lineup": "3514",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.013436795322972237
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999988175028445
+      }
+    },
+    {
+      "index": 378,
+      "sim": 1595024378,
+      "op": "released-bc",
+      "own": "MB325",
+      "foe": "MB7",
+      "seat": "p2",
+      "lineup": "5324",
+      "opp_lineup": "2634",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.017199401406635468
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999858576186454
+      }
+    },
+    {
+      "index": 945,
+      "sim": 1595024945,
+      "op": "released-bc",
+      "own": "MB225",
+      "foe": "MB66",
+      "seat": "p1",
+      "lineup": "4156",
+      "opp_lineup": "1423",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.004665145251275147
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.039674069990678865
+      }
+    },
+    {
+      "index": 225,
+      "sim": 1595024225,
+      "op": "released-bc",
+      "own": "MB525",
+      "foe": "MB311",
+      "seat": "p1",
+      "lineup": "2416",
+      "opp_lineup": "1624",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.040905823064841446
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999984113969734
+      }
+    },
+    {
+      "index": 846,
+      "sim": 1595024846,
+      "op": "released-bc",
+      "own": "MB309",
+      "foe": "MB426",
+      "seat": "p1",
+      "lineup": "3425",
+      "opp_lineup": "6423",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.008568694793230032
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.028188808268027884
+      }
+    },
+    {
+      "index": 459,
+      "sim": 1595024459,
+      "op": "released-bc",
+      "own": "MB162",
+      "foe": "MB136",
+      "seat": "p2",
+      "lineup": "4136",
+      "opp_lineup": "4153",
+      "actor": {
+        "keep": 3,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999825680708286
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999977119475764
+      }
+    },
+    {
+      "index": 243,
+      "sim": 1595024243,
+      "op": "released-bc",
+      "own": "MB211",
+      "foe": "MB189",
+      "seat": "p1",
+      "lineup": "5346",
+      "opp_lineup": "4316",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.009794035126690493
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999976200537845
+      }
+    },
+    {
+      "index": 630,
+      "sim": 1595024630,
+      "op": "released-bc",
+      "own": "MB544",
+      "foe": "MB13",
+      "seat": "p2",
+      "lineup": "2456",
+      "opp_lineup": "6213",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993243068741
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999842765132765
+      }
+    },
+    {
+      "index": 729,
+      "sim": 1595024729,
+      "op": "released-bc",
+      "own": "MB256",
+      "foe": "MB69",
+      "seat": "p2",
+      "lineup": "4356",
+      "opp_lineup": "2356",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999988286625556
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999997305292751
+      }
+    },
+    {
+      "index": 567,
+      "sim": 1595024567,
+      "op": "released-bc",
+      "own": "MB100",
+      "foe": "MB288",
+      "seat": "p1",
+      "lineup": "6213",
+      "opp_lineup": "6425",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04238354646532915
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999997210003225
+      }
+    },
+    {
+      "index": 972,
+      "sim": 1595024972,
+      "op": "released-bc",
+      "own": "MB82",
+      "foe": "MB41",
+      "seat": "p1",
+      "lineup": "4135",
+      "opp_lineup": "2436",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997998433519
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995396816653
+      }
+    },
+    {
+      "index": 540,
+      "sim": 1595024540,
+      "op": "released-bc",
+      "own": "MB475",
+      "foe": "MB1",
+      "seat": "p1",
+      "lineup": "3426",
+      "opp_lineup": "3214",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999938050567135
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999999599535335
+      }
+    },
+    {
+      "index": 783,
+      "sim": 1595024783,
+      "op": "released-bc",
+      "own": "MB200",
+      "foe": "MB363",
+      "seat": "p2",
+      "lineup": "2634",
+      "opp_lineup": "3456",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.005025670950493758
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999988677082405
+      }
+    },
+    {
+      "index": 270,
+      "sim": 1595024270,
+      "op": "released-bc",
+      "own": "MB101",
+      "foe": "MB396",
+      "seat": "p1",
+      "lineup": "4216",
+      "opp_lineup": "4325",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01353659489584625
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499999451668975
+      }
+    },
+    {
+      "index": 666,
+      "sim": 1595024666,
+      "op": "released-bc",
+      "own": "MB33",
+      "foe": "MB335",
+      "seat": "p1",
+      "lineup": "2315",
+      "opp_lineup": "4236",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.003764870584103337
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04338067243174456
+      }
+    },
+    {
+      "index": 801,
+      "sim": 1595024801,
+      "op": "released-bc",
+      "own": "MB322",
+      "foe": "MB375",
+      "seat": "p1",
+      "lineup": "4325",
+      "opp_lineup": "4516",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.009713285535834228
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.045453298989930696
+      }
+    },
+    {
+      "index": 873,
+      "sim": 1595024873,
+      "op": "released-bc",
+      "own": "MB34",
+      "foe": "MB6",
+      "seat": "p1",
+      "lineup": "2314",
+      "opp_lineup": "3614",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0053377877867711145
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04953330667888033
+      }
+    },
+    {
+      "index": 414,
+      "sim": 1595024414,
+      "op": "released-bc",
+      "own": "MB312",
+      "foe": "MB148",
+      "seat": "p1",
+      "lineup": "6423",
+      "opp_lineup": "4623",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049672874767981254
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.025559362007058238
+      }
+    },
+    {
+      "index": 199,
+      "sim": 1595024199,
+      "op": "independent-ppo",
+      "own": "MB115",
+      "foe": "MB476",
+      "seat": "p2",
+      "lineup": "4315",
+      "opp_lineup": "4315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.000890027247175584
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999954998252445
+      }
+    },
+    {
+      "index": 757,
+      "sim": 1595024757,
+      "op": "independent-ppo",
+      "own": "MB506",
+      "foe": "MB346",
+      "seat": "p1",
+      "lineup": "3645",
+      "opp_lineup": "3214",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02013451876609552
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999937501168934
+      }
+    },
+    {
+      "index": 478,
+      "sim": 1595024478,
+      "op": "independent-ppo",
+      "own": "MB477",
+      "foe": "MB325",
+      "seat": "p1",
+      "lineup": "3146",
+      "opp_lineup": "5324",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.009556860538356056
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.029111706374252803
+      }
+    },
+    {
+      "index": 919,
+      "sim": 1595024919,
+      "op": "independent-ppo",
+      "own": "MB33",
+      "foe": "MB392",
+      "seat": "p2",
+      "lineup": "2345",
+      "opp_lineup": "2136",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.005082565632631171
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999863997096064
+      }
+    },
+    {
+      "index": 523,
+      "sim": 1595024523,
+      "op": "independent-ppo",
+      "own": "MB497",
+      "foe": "MB350",
+      "seat": "p2",
+      "lineup": "2145",
+      "opp_lineup": "2146",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.039433727454470754
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03732813649834639
+      }
+    },
+    {
+      "index": 649,
+      "sim": 1595024649,
+      "op": "independent-ppo",
+      "own": "MB528",
+      "foe": "MB544",
+      "seat": "p2",
+      "lineup": "3426",
+      "opp_lineup": "5134",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999983733199988
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999962467878724
+      }
+    },
+    {
+      "index": 217,
+      "sim": 1595024217,
+      "op": "independent-ppo",
+      "own": "MB566",
+      "foe": "MB285",
+      "seat": "p2",
+      "lineup": "2415",
+      "opp_lineup": "4126",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999964904135996
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999818743183135
+      }
+    },
+    {
+      "index": 937,
+      "sim": 1595024937,
+      "op": "independent-ppo",
+      "own": "MB426",
+      "foe": "MB91",
+      "seat": "p1",
+      "lineup": "1623",
+      "opp_lineup": "2345",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01382844692205825
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.03285067582093347
+      }
+    },
+    {
+      "index": 505,
+      "sim": 1595024505,
+      "op": "independent-ppo",
+      "own": "MB377",
+      "foe": "MB105",
+      "seat": "p1",
+      "lineup": "6314",
+      "opp_lineup": "5312",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999860556795
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999906193023594
+      }
+    },
+    {
+      "index": 694,
+      "sim": 1595024694,
+      "op": "independent-ppo",
+      "own": "MB429",
+      "foe": "MB84",
+      "seat": "p2",
+      "lineup": "6124",
+      "opp_lineup": "3426",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0010248910581104876
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993487260824
+      }
+    },
+    {
+      "index": 631,
+      "sim": 1595024631,
+      "op": "independent-ppo",
+      "own": "MB137",
+      "foe": "MB394",
+      "seat": "p1",
+      "lineup": "4316",
+      "opp_lineup": "4635",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997470803466
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 7,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999989784078713
+      }
+    },
+    {
+      "index": 361,
+      "sim": 1595024361,
+      "op": "independent-ppo",
+      "own": "MB67",
+      "foe": "MB558",
+      "seat": "p1",
+      "lineup": "1245",
+      "opp_lineup": "4236",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994547254152
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999983545951793
+      }
+    },
+    {
+      "index": 226,
+      "sim": 1595024226,
+      "op": "independent-ppo",
+      "own": "MB315",
+      "foe": "MB340",
+      "seat": "p2",
+      "lineup": "6435",
+      "opp_lineup": "3426",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01276351807278701
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999999627043354
+      }
+    },
+    {
+      "index": 766,
+      "sim": 1595024766,
+      "op": "independent-ppo",
+      "own": "MB543",
+      "foe": "MB387",
+      "seat": "p2",
+      "lineup": "2316",
+      "opp_lineup": "2134",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0010435598315738273
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999963547691526
+      }
+    },
+    {
+      "index": 559,
+      "sim": 1595024559,
+      "op": "independent-ppo",
+      "own": "MB34",
+      "foe": "MB233",
+      "seat": "p1",
+      "lineup": "3215",
+      "opp_lineup": "6215",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998784015546
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.0499999737660326
+      }
+    },
+    {
+      "index": 946,
+      "sim": 1595024946,
+      "op": "independent-ppo",
+      "own": "MB563",
+      "foe": "MB50",
+      "seat": "p2",
+      "lineup": "4326",
+      "opp_lineup": "1425",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999990938414428
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999852098056095
+      }
+    },
+    {
+      "index": 829,
+      "sim": 1595024829,
+      "op": "independent-ppo",
+      "own": "MB219",
+      "foe": "MB94",
+      "seat": "p1",
+      "lineup": "5412",
+      "opp_lineup": "2436",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02647689051758295
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999994748234579
+      }
+    },
+    {
+      "index": 469,
+      "sim": 1595024469,
+      "op": "independent-ppo",
+      "own": "MB570",
+      "foe": "MB302",
+      "seat": "p2",
+      "lineup": "2435",
+      "opp_lineup": "6324",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.001285699956577016
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999995514359168
+      }
+    },
+    {
+      "index": 487,
+      "sim": 1595024487,
+      "op": "independent-ppo",
+      "own": "MB294",
+      "foe": "MB18",
+      "seat": "p1",
+      "lineup": "2346",
+      "opp_lineup": "4256",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986901764797
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999969079941135
+      }
+    },
+    {
+      "index": 541,
+      "sim": 1595024541,
+      "op": "independent-ppo",
+      "own": "MB153",
+      "foe": "MB101",
+      "seat": "p2",
+      "lineup": "2345",
+      "opp_lineup": "6215",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.007542000462253959
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999975645889594
+      }
+    },
+    {
+      "index": 730,
+      "sim": 1595024730,
+      "op": "independent-ppo",
+      "own": "MB106",
+      "foe": "MB328",
+      "seat": "p1",
+      "lineup": "3624",
+      "opp_lineup": "1345",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04677910117301269
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999990953052711
+      }
+    },
+    {
+      "index": 235,
+      "sim": 1595024235,
+      "op": "independent-ppo",
+      "own": "MB503",
+      "foe": "MB429",
+      "seat": "p1",
+      "lineup": "3645",
+      "opp_lineup": "2645",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999947878645416
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991154919094
+      }
+    },
+    {
+      "index": 218,
+      "sim": 1595024218,
+      "op": "round2-reference",
+      "own": "MB212",
+      "foe": "MB312",
+      "seat": "p1",
+      "lineup": "1425",
+      "opp_lineup": "5426",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.002715477886459851
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995965920531
+      }
+    },
+    {
+      "index": 191,
+      "sim": 1595024191,
+      "op": "round2-reference",
+      "own": "MB338",
+      "foe": "MB350",
+      "seat": "p1",
+      "lineup": "1234",
+      "opp_lineup": "2346",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02358686039753941
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999894505786485
+      }
+    },
+    {
+      "index": 443,
+      "sim": 1595024443,
+      "op": "round2-reference",
+      "own": "MB28",
+      "foe": "MB146",
+      "seat": "p1",
+      "lineup": "2436",
+      "opp_lineup": "3612",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.006785098087125107
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995674881319
+      }
+    },
+    {
+      "index": 263,
+      "sim": 1595024263,
+      "op": "round2-reference",
+      "own": "MB12",
+      "foe": "MB86",
+      "seat": "p2",
+      "lineup": "2134",
+      "opp_lineup": "1324",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006665287275305025
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999914030987566
+      }
+    },
+    {
+      "index": 803,
+      "sim": 1595024803,
+      "op": "round2-reference",
+      "own": "MB334",
+      "foe": "MB481",
+      "seat": "p1",
+      "lineup": "2634",
+      "opp_lineup": "2316",
+      "actor": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.008476886161729166
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999988186530102
+      }
+    },
+    {
+      "index": 236,
+      "sim": 1595024236,
+      "op": "round2-reference",
+      "own": "MB324",
+      "foe": "MB229",
+      "seat": "p2",
+      "lineup": "4325",
+      "opp_lineup": "2346",
+      "actor": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0006311790171165155
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 5,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999880175152
+      }
+    },
+    {
+      "index": 839,
+      "sim": 1595024839,
+      "op": "round2-reference",
+      "own": "MB141",
+      "foe": "MB248",
+      "seat": "p2",
+      "lineup": "2436",
+      "opp_lineup": "4623",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02894056962598873
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993210264281
+      }
+    },
+    {
+      "index": 1019,
+      "sim": 1595025019,
+      "op": "round2-reference",
+      "own": "MB496",
+      "foe": "MB18",
+      "seat": "p1",
+      "lineup": "5324",
+      "opp_lineup": "2356",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994980357863
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 6,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999999517623746
+      }
+    },
+    {
+      "index": 722,
+      "sim": 1595024722,
+      "op": "round2-reference",
+      "own": "MB516",
+      "foe": "MB113",
+      "seat": "p1",
+      "lineup": "2356",
+      "opp_lineup": "2136",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0030485941732940024
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999980136103085
+      }
+    },
+    {
+      "index": 767,
+      "sim": 1595024767,
+      "op": "round2-reference",
+      "own": "MB191",
+      "foe": "MB285",
+      "seat": "p1",
+      "lineup": "6245",
+      "opp_lineup": "5124",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.005623181173892233
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.035257214348000054
+      }
+    },
+    {
+      "index": 677,
+      "sim": 1595024677,
+      "op": "round2-reference",
+      "own": "MB286",
+      "foe": "MB528",
+      "seat": "p1",
+      "lineup": "6425",
+      "opp_lineup": "4325",
+      "actor": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999993162828478
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.043252616767188126
+      }
+    },
+    {
+      "index": 479,
+      "sim": 1595024479,
+      "op": "round2-reference",
+      "own": "MB104",
+      "foe": "MB209",
+      "seat": "p2",
+      "lineup": "1526",
+      "opp_lineup": "1236",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0025712642091319142
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991349516759
+      }
+    },
+    {
+      "index": 749,
+      "sim": 1595024749,
+      "op": "round2-reference",
+      "own": "MB476",
+      "foe": "MB227",
+      "seat": "p1",
+      "lineup": "4516",
+      "opp_lineup": "6315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999988420286444
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999993160906016
+      }
+    },
+    {
+      "index": 1001,
+      "sim": 1595025001,
+      "op": "round2-reference",
+      "own": "MB436",
+      "foe": "MB302",
+      "seat": "p1",
+      "lineup": "1435",
+      "opp_lineup": "6432",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04798596582821561
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995971905262
+      }
+    },
+    {
+      "index": 182,
+      "sim": 1595024182,
+      "op": "round2-reference",
+      "own": "MB353",
+      "foe": "MB378",
+      "seat": "p2",
+      "lineup": "4526",
+      "opp_lineup": "2316",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999996549952011
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 1,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.0499997997089623
+      }
+    },
+    {
+      "index": 542,
+      "sim": 1595024542,
+      "op": "round2-reference",
+      "own": "MB134",
+      "foe": "MB474",
+      "seat": "p1",
+      "lineup": "4326",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.004575062827279474
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999996162666935
+      }
+    },
+    {
+      "index": 281,
+      "sim": 1595024281,
+      "op": "round2-reference",
+      "own": "MB561",
+      "foe": "MB237",
+      "seat": "p2",
+      "lineup": "2356",
+      "opp_lineup": "4126",
+      "actor": {
+        "keep": 7,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992864057941
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999897573253974
+      }
+    },
+    {
+      "index": 434,
+      "sim": 1595024434,
+      "op": "round2-reference",
+      "own": "MB169",
+      "foe": "MB193",
+      "seat": "p2",
+      "lineup": "3546",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.029779854288105232
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987156120077
+      }
+    },
+    {
+      "index": 506,
+      "sim": 1595024506,
+      "op": "round2-reference",
+      "own": "MB171",
+      "foe": "MB383",
+      "seat": "p2",
+      "lineup": "2146",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 1.0,
+        "changed": true,
+        "kl": 0.04999988902634255
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999833375445224
+      }
+    },
+    {
+      "index": 1010,
+      "sim": 1595025010,
+      "op": "round2-reference",
+      "own": "MB254",
+      "foe": "MB248",
+      "seat": "p2",
+      "lineup": "2645",
+      "opp_lineup": "2413",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999842165435994
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998305588349
+      }
+    },
+    {
+      "index": 623,
+      "sim": 1595024623,
+      "op": "round2-reference",
+      "own": "MB547",
+      "foe": "MB288",
+      "seat": "p1",
+      "lineup": "1346",
+      "opp_lineup": "4135",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995859697727
+      },
+      "searched": {
+        "keep": 7,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999991421658823
+      }
+    },
+    {
+      "index": 587,
+      "sim": 1595024587,
+      "op": "round2-reference",
+      "own": "MB158",
+      "foe": "MB346",
+      "seat": "p2",
+      "lineup": "6124",
+      "opp_lineup": "4215",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999870487487004
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999869121607005
+      }
+    },
+    {
+      "index": 877,
+      "sim": 1595024877,
+      "op": "champion-heuristic",
+      "own": "MB529",
+      "foe": "MB425",
+      "seat": "p1",
+      "lineup": "4635",
+      "opp_lineup": "3246",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.75,
+        "changed": true,
+        "kl": 0.04999984037399688
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999866354295514
+      }
+    },
+    {
+      "index": 229,
+      "sim": 1595024229,
+      "op": "champion-heuristic",
+      "own": "MB67",
+      "foe": "MB104",
+      "seat": "p1",
+      "lineup": "6143",
+      "opp_lineup": "2356",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.030332278322019318
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999826564582586
+      }
+    },
+    {
+      "index": 490,
+      "sim": 1595024490,
+      "op": "champion-heuristic",
+      "own": "MB200",
+      "foe": "MB424",
+      "seat": "p2",
+      "lineup": "1324",
+      "opp_lineup": "3415",
+      "actor": {
+        "keep": 7,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999874422712226
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 0,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999983199755516
+      }
+    },
+    {
+      "index": 831,
+      "sim": 1595024831,
+      "op": "champion-heuristic",
+      "own": "MB119",
+      "foe": "MB350",
+      "seat": "p1",
+      "lineup": "6315",
+      "opp_lineup": "2316",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.75,
+        "changed": true,
+        "kl": 0.04999996949411687
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 5,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999986472259749
+      }
+    },
+    {
+      "index": 851,
+      "sim": 1595024851,
+      "op": "champion-heuristic",
+      "own": "MB94",
+      "foe": "MB500",
+      "seat": "p2",
+      "lineup": "2436",
+      "opp_lineup": "6315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.024573128739162897
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 2,
+        "delta": 1.0,
+        "changed": true,
+        "kl": 0.04999992214699356
+      }
+    },
+    {
+      "index": 570,
+      "sim": 1595024570,
+      "op": "champion-heuristic",
+      "own": "MB123",
+      "foe": "MB66",
+      "seat": "p2",
+      "lineup": "3412",
+      "opp_lineup": "2136",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.005500240040832738
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.0499999096958425
+      }
+    },
+    {
+      "index": 598,
+      "sim": 1595024598,
+      "op": "champion-heuristic",
+      "own": "MB497",
+      "foe": "MB495",
+      "seat": "p1",
+      "lineup": "2145",
+      "opp_lineup": "2653",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999982141231693
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999855028583395
+      }
+    },
+    {
+      "index": 247,
+      "sim": 1595024247,
+      "op": "champion-heuristic",
+      "own": "MB26",
+      "foe": "MB342",
+      "seat": "p1",
+      "lineup": "2364",
+      "opp_lineup": "3156",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04486652786388795
+      },
+      "searched": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999996930591924
+      }
+    },
+    {
+      "index": 319,
+      "sim": 1595024319,
+      "op": "champion-heuristic",
+      "own": "MB17",
+      "foe": "MB475",
+      "seat": "p1",
+      "lineup": "2615",
+      "opp_lineup": "2346",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03885887417040425
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999988503414149
+      }
+    },
+    {
+      "index": 743,
+      "sim": 1595024743,
+      "op": "champion-heuristic",
+      "own": "MB327",
+      "foe": "MB350",
+      "seat": "p1",
+      "lineup": "4315",
+      "opp_lineup": "2146",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.010929082645820303
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999954275833425
+      }
+    },
+    {
+      "index": 867,
+      "sim": 1595024867,
+      "op": "champion-heuristic",
+      "own": "MB8",
+      "foe": "MB290",
+      "seat": "p1",
+      "lineup": "4326",
+      "opp_lineup": "2134",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04943799841499047
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999916147170295
+      }
+    },
+    {
+      "index": 374,
+      "sim": 1595024374,
+      "op": "champion-heuristic",
+      "own": "MB84",
+      "foe": "MB442",
+      "seat": "p2",
+      "lineup": "5426",
+      "opp_lineup": "4356",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006581853998593539
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999985335819819
+      }
+    },
+    {
+      "index": 498,
+      "sim": 1595024498,
+      "op": "champion-heuristic",
+      "own": "MB117",
+      "foe": "MB346",
+      "seat": "p2",
+      "lineup": "5314",
+      "opp_lineup": "2345",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997607092815
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 5,
+        "delta": 1.0,
+        "changed": true,
+        "kl": 0.04999982269762188
+      }
+    },
+    {
+      "index": 363,
+      "sim": 1595024363,
+      "op": "champion-heuristic",
+      "own": "MB500",
+      "foe": "MB474",
+      "seat": "p1",
+      "lineup": "4635",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01583566349502537
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.030627816018453956
+      }
+    },
+    {
+      "index": 625,
+      "sim": 1595024625,
+      "op": "champion-heuristic",
+      "own": "MB234",
+      "foe": "MB178",
+      "seat": "p1",
+      "lineup": "1356",
+      "opp_lineup": "5412",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994439886738
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984090663233
+      }
+    },
+    {
+      "index": 687,
+      "sim": 1595024687,
+      "op": "champion-heuristic",
+      "own": "MB221",
+      "foe": "MB305",
+      "seat": "p1",
+      "lineup": "4356",
+      "opp_lineup": "2415",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984500810269
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 5,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999999265945843
+      }
+    },
+    {
+      "index": 975,
+      "sim": 1595024975,
+      "op": "champion-heuristic",
+      "own": "MB89",
+      "foe": "MB164",
+      "seat": "p2",
+      "lineup": "3124",
+      "opp_lineup": "6125",
+      "actor": {
+        "keep": 6,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04702387461110541
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999993750861037
+      }
+    },
+    {
+      "index": 715,
+      "sim": 1595024715,
+      "op": "champion-heuristic",
+      "own": "MB453",
+      "foe": "MB104",
+      "seat": "p2",
+      "lineup": "4136",
+      "opp_lineup": "2314",
+      "actor": {
+        "keep": 2,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999996387847087
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 0,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999995243121906
+      }
+    },
+    {
+      "index": 545,
+      "sim": 1595024545,
+      "op": "champion-heuristic",
+      "own": "MB383",
+      "foe": "MB76",
+      "seat": "p1",
+      "lineup": "3456",
+      "opp_lineup": "1246",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999842406026285
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986432931498
+      }
+    },
+    {
+      "index": 518,
+      "sim": 1595024518,
+      "op": "champion-heuristic",
+      "own": "MB31",
+      "foe": "MB177",
+      "seat": "p1",
+      "lineup": "2615",
+      "opp_lineup": "3416",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999999281788827
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999957637964075
+      }
+    },
+    {
+      "index": 849,
+      "sim": 1595024849,
+      "op": "champion-heuristic",
+      "own": "MB490",
+      "foe": "MB24",
+      "seat": "p2",
+      "lineup": "3612",
+      "opp_lineup": "2413",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998457518649
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991956181752
+      }
+    },
+    {
+      "index": 482,
+      "sim": 1595024482,
+      "op": "champion-heuristic",
+      "own": "MB378",
+      "foe": "MB484",
+      "seat": "p2",
+      "lineup": "3416",
+      "opp_lineup": "2315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999978510821136
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 0,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999999617294231
+      }
+    },
+    {
+      "index": 445,
+      "sim": 1595024445,
+      "op": "champion-heuristic",
+      "own": "MB229",
+      "foe": "MB248",
+      "seat": "p1",
+      "lineup": "6325",
+      "opp_lineup": "2534",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01139015262696767
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04373570661887789
+      }
+    },
+    {
+      "index": 1021,
+      "sim": 1595025021,
+      "op": "champion-heuristic",
+      "own": "MB83",
+      "foe": "MB171",
+      "seat": "p1",
+      "lineup": "1356",
+      "opp_lineup": "4315",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984227536803
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992597045333
+      }
+    },
+    {
+      "index": 489,
+      "sim": 1595024489,
+      "op": "champion-heuristic",
+      "own": "MB507",
+      "foe": "MB162",
+      "seat": "p1",
+      "lineup": "1654",
+      "opp_lineup": "6135",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999999156419893
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999982244555047
+      }
+    },
+    {
+      "index": 310,
+      "sim": 1595024310,
+      "op": "champion-heuristic",
+      "own": "MB561",
+      "foe": "MB273",
+      "seat": "p2",
+      "lineup": "3246",
+      "opp_lineup": "3124",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999855677415404
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 6,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999987899710558
+      }
+    },
+    {
+      "index": 454,
+      "sim": 1595024454,
+      "op": "champion-heuristic",
+      "own": "MB88",
+      "foe": "MB334",
+      "seat": "p1",
+      "lineup": "1346",
+      "opp_lineup": "3214",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.000990285164191682
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993298112293
+      }
+    },
+    {
+      "index": 365,
+      "sim": 1595024365,
+      "op": "champion-heuristic",
+      "own": "MB334",
+      "foe": "MB496",
+      "seat": "p1",
+      "lineup": "3216",
+      "opp_lineup": "2435",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03821630401037203
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986790280772
+      }
+    },
+    {
+      "index": 1012,
+      "sim": 1595025012,
+      "op": "champion-heuristic",
+      "own": "MB270",
+      "foe": "MB146",
+      "seat": "p2",
+      "lineup": "6412",
+      "opp_lineup": "2365",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.024247329590044463
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999983266652501
+      }
+    },
+    {
+      "index": 642,
+      "sim": 1595024642,
+      "op": "champion-heuristic",
+      "own": "MB476",
+      "foe": "MB30",
+      "seat": "p1",
+      "lineup": "4315",
+      "opp_lineup": "5346",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03297210851746309
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499999536789315
+      }
+    },
+    {
+      "index": 733,
+      "sim": 1595024733,
+      "op": "champion-heuristic",
+      "own": "MB234",
+      "foe": "MB11",
+      "seat": "p2",
+      "lineup": "4156",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0075744786805006
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.03255098987694599
+      }
+    },
+    {
+      "index": 543,
+      "sim": 1595024543,
+      "op": "champion-heuristic",
+      "own": "MB386",
+      "foe": "MB85",
+      "seat": "p2",
+      "lineup": "1534",
+      "opp_lineup": "3624",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.007130530585716792
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.043645852374058325
+      }
+    },
+    {
+      "index": 813,
+      "sim": 1595024813,
+      "op": "champion-heuristic",
+      "own": "MB311",
+      "foe": "MB496",
+      "seat": "p1",
+      "lineup": "1324",
+      "opp_lineup": "5234",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.043333053476378044
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989390877864
+      }
+    },
+    {
+      "index": 437,
+      "sim": 1595024437,
+      "op": "champion-heuristic",
+      "own": "MB100",
+      "foe": "MB476",
+      "seat": "p1",
+      "lineup": "4316",
+      "opp_lineup": "4315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02337508644410769
+      },
+      "searched": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993033655235
+      }
+    },
+    {
+      "index": 850,
+      "sim": 1595024850,
+      "op": "champion-heuristic",
+      "own": "MB475",
+      "foe": "MB402",
+      "seat": "p1",
+      "lineup": "2436",
+      "opp_lineup": "2146",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03274984653074794
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992707667759
+      }
+    },
+    {
+      "index": 446,
+      "sim": 1595024446,
+      "op": "champion-heuristic",
+      "own": "MB497",
+      "foe": "MB20",
+      "seat": "p2",
+      "lineup": "2413",
+      "opp_lineup": "4326",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0069217356769316375
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.008277877350676054
+      }
+    },
+    {
+      "index": 1022,
+      "sim": 1595025022,
+      "op": "champion-heuristic",
+      "own": "MB233",
+      "foe": "MB510",
+      "seat": "p2",
+      "lineup": "1243",
+      "opp_lineup": "3642",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991963687166
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999972217436274
+      }
+    },
+    {
+      "index": 606,
+      "sim": 1595024606,
+      "op": "champion-heuristic",
+      "own": "MB136",
+      "foe": "MB82",
+      "seat": "p1",
+      "lineup": "2134",
+      "opp_lineup": "4135",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04077818376164302
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.75,
+        "changed": true,
+        "kl": 0.04999986450249516
+      }
+    },
+    {
+      "index": 697,
+      "sim": 1595024697,
+      "op": "champion-heuristic",
+      "own": "MB34",
+      "foe": "MB349",
+      "seat": "p1",
+      "lineup": "1423",
+      "opp_lineup": "6412",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986327217573
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999984029051515
+      }
+    },
+    {
+      "index": 266,
+      "sim": 1595024266,
+      "op": "champion-heuristic",
+      "own": "MB167",
+      "foe": "MB277",
+      "seat": "p1",
+      "lineup": "3246",
+      "opp_lineup": "2315",
+      "actor": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04823022066066277
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999854670818134
+      }
+    },
+    {
+      "index": 527,
+      "sim": 1595024527,
+      "op": "champion-heuristic",
+      "own": "MB324",
+      "foe": "MB274",
+      "seat": "p2",
+      "lineup": "6345",
+      "opp_lineup": "4613",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.046202083864926274
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 1,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999996987162584
+      }
+    },
+    {
+      "index": 372,
+      "sim": 1595024372,
+      "op": "champion-heuristic",
+      "own": "MB570",
+      "foe": "MB148",
+      "seat": "p2",
+      "lineup": "2435",
+      "opp_lineup": "4236",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999989321947842
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997760530121
+      }
+    },
+    {
+      "index": 571,
+      "sim": 1595024571,
+      "op": "champion-heuristic",
+      "own": "MB158",
+      "foe": "MB475",
+      "seat": "p1",
+      "lineup": "1524",
+      "opp_lineup": "2315",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03148720216008071
+      },
+      "searched": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993461729278
+      }
+    },
+    {
+      "index": 967,
+      "sim": 1595024967,
+      "op": "champion-heuristic",
+      "own": "MB130",
+      "foe": "MB301",
+      "seat": "p2",
+      "lineup": "2435",
+      "opp_lineup": "5326",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999933532927844
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989188260588
+      }
+    },
+    {
+      "index": 436,
+      "sim": 1595024436,
+      "op": "champion-heuristic",
+      "own": "MB348",
+      "foe": "MB341",
+      "seat": "p2",
+      "lineup": "4125",
+      "opp_lineup": "4312",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.024950378142623058
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999995531110889
+      }
+    },
+    {
+      "index": 516,
+      "sim": 1595024516,
+      "op": "champion-heuristic",
+      "own": "MB448",
+      "foe": "MB459",
+      "seat": "p1",
+      "lineup": "3126",
+      "opp_lineup": "2316",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.011482588042596905
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998453849972
+      }
+    },
+    {
+      "index": 301,
+      "sim": 1595024301,
+      "op": "champion-heuristic",
+      "own": "MB137",
+      "foe": "MB18",
+      "seat": "p1",
+      "lineup": "2316",
+      "opp_lineup": "1345",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999999274848272
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984876936107
+      }
+    },
+    {
+      "index": 283,
+      "sim": 1595024283,
+      "op": "champion-heuristic",
+      "own": "MB205",
+      "foe": "MB549",
+      "seat": "p2",
+      "lineup": "4312",
+      "opp_lineup": "3416",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499999480792891
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999977271414156
+      }
+    },
+    {
+      "index": 508,
+      "sim": 1595024508,
+      "op": "champion-heuristic",
+      "own": "MB296",
+      "foe": "MB424",
+      "seat": "p2",
+      "lineup": "1346",
+      "opp_lineup": "3425",
+      "actor": {
+        "keep": 5,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.021446654283203203
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999998474433689
+      }
+    },
+    {
+      "index": 725,
+      "sim": 1595024725,
+      "op": "champion-heuristic",
+      "own": "MB425",
+      "foe": "MB251",
+      "seat": "p2",
+      "lineup": "2345",
+      "opp_lineup": "2314",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02422162550344143
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999981150818333
+      }
+    },
+    {
+      "index": 381,
+      "sim": 1595024381,
+      "op": "champion-heuristic",
+      "own": "MB3",
+      "foe": "MB282",
+      "seat": "p1",
+      "lineup": "6134",
+      "opp_lineup": "1325",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0164353015747185
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999776703516574
+      }
+    },
+    {
+      "index": 796,
+      "sim": 1595024796,
+      "op": "champion-heuristic",
+      "own": "MB413",
+      "foe": "MB510",
+      "seat": "p1",
+      "lineup": "6315",
+      "opp_lineup": "6345",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0077665129412753265
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998083105485
+      }
+    },
+    {
+      "index": 770,
+      "sim": 1595024770,
+      "op": "champion-heuristic",
+      "own": "MB277",
+      "foe": "MB325",
+      "seat": "p1",
+      "lineup": "2314",
+      "opp_lineup": "5423",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.017187492917332417
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.0499999360975685
+      }
+    },
+    {
+      "index": 292,
+      "sim": 1595024292,
+      "op": "champion-heuristic",
+      "own": "MB16",
+      "foe": "MB388",
+      "seat": "p2",
+      "lineup": "2456",
+      "opp_lineup": "5134",
+      "actor": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998564265017
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992523255935
+      }
+    },
+    {
+      "index": 913,
+      "sim": 1595024913,
+      "op": "champion-heuristic",
+      "own": "MB497",
+      "foe": "MB304",
+      "seat": "p2",
+      "lineup": "2134",
+      "opp_lineup": "5246",
+      "actor": {
+        "keep": 7,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999992192845719
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999985372116064
+      }
+    },
+    {
+      "index": 714,
+      "sim": 1595024714,
+      "op": "champion-heuristic",
+      "own": "MB221",
+      "foe": "MB26",
+      "seat": "p1",
+      "lineup": "3156",
+      "opp_lineup": "2316",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986664425143
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 7,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999979710568421
+      }
+    },
+    {
+      "index": 723,
+      "sim": 1595024723,
+      "op": "champion-heuristic",
+      "own": "MB505",
+      "foe": "MB378",
+      "seat": "p2",
+      "lineup": "6423",
+      "opp_lineup": "3416",
+      "actor": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.016275368134049662
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994547796366
+      }
+    },
+    {
+      "index": 507,
+      "sim": 1595024507,
+      "op": "champion-heuristic",
+      "own": "MB497",
+      "foe": "MB507",
+      "seat": "p1",
+      "lineup": "1326",
+      "opp_lineup": "1324",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999900865649344
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986667611605
+      }
+    },
+    {
+      "index": 859,
+      "sim": 1595024859,
+      "op": "champion-heuristic",
+      "own": "MB191",
+      "foe": "MB315",
+      "seat": "p2",
+      "lineup": "4215",
+      "opp_lineup": "3412",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992500025124
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999911356288444
+      }
+    },
+    {
+      "index": 293,
+      "sim": 1595024293,
+      "op": "champion-heuristic",
+      "own": "MB335",
+      "foe": "MB89",
+      "seat": "p1",
+      "lineup": "2346",
+      "opp_lineup": "1246",
+      "actor": {
+        "keep": 0,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.014959515543653414
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999989904642792
+      }
+    },
+    {
+      "index": 707,
+      "sim": 1595024707,
+      "op": "champion-heuristic",
+      "own": "MB503",
+      "foe": "MB307",
+      "seat": "p2",
+      "lineup": "3645",
+      "opp_lineup": "2136",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.010804157956533464
+      },
+      "searched": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991280896208
+      }
+    },
+    {
+      "index": 221,
+      "sim": 1595024221,
+      "op": "champion-heuristic",
+      "own": "MB258",
+      "foe": "MB553",
+      "seat": "p2",
+      "lineup": "4123",
+      "opp_lineup": "4352",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999893716842894
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999881263287776
+      }
+    },
+    {
+      "index": 966,
+      "sim": 1595024966,
+      "op": "champion-heuristic",
+      "own": "MB251",
+      "foe": "MB1",
+      "seat": "p1",
+      "lineup": "2315",
+      "opp_lineup": "4325",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999990398250312
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999988938739762
+      }
+    },
+    {
+      "index": 591,
+      "sim": 1595024591,
+      "op": "champion-bc-reply",
+      "own": "MB217",
+      "foe": "MB227",
+      "seat": "p2",
+      "lineup": "2315",
+      "opp_lineup": "5613",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.027484779760426986
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999866502319905
+      }
+    },
+    {
+      "index": 422,
+      "sim": 1595024422,
+      "op": "champion-bc-reply",
+      "own": "MB66",
+      "foe": "MB164",
+      "seat": "p2",
+      "lineup": "2346",
+      "opp_lineup": "6345",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995925714686
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987835734594
+      }
+    },
+    {
+      "index": 980,
+      "sim": 1595024980,
+      "op": "champion-bc-reply",
+      "own": "MB507",
+      "foe": "MB305",
+      "seat": "p1",
+      "lineup": "1324",
+      "opp_lineup": "1243",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999955488356014
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999979194865783
+      }
+    },
+    {
+      "index": 854,
+      "sim": 1595024854,
+      "op": "champion-bc-reply",
+      "own": "MB13",
+      "foe": "MB252",
+      "seat": "p1",
+      "lineup": "4615",
+      "opp_lineup": "4316",
+      "actor": {
+        "keep": 6,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.0161459641058586
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.039041885987146654
+      }
+    },
+    {
+      "index": 546,
+      "sim": 1595024546,
+      "op": "champion-bc-reply",
+      "own": "MB232",
+      "foe": "MB363",
+      "seat": "p2",
+      "lineup": "4325",
+      "opp_lineup": "5326",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04643177168273646
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.045537750855062745
+      }
+    },
+    {
+      "index": 206,
+      "sim": 1595024206,
+      "op": "champion-bc-reply",
+      "own": "MB74",
+      "foe": "MB563",
+      "seat": "p1",
+      "lineup": "4612",
+      "opp_lineup": "4312",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995970848106
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989902215711
+      }
+    },
+    {
+      "index": 583,
+      "sim": 1595024583,
+      "op": "champion-bc-reply",
+      "own": "MB363",
+      "foe": "MB111",
+      "seat": "p2",
+      "lineup": "4326",
+      "opp_lineup": "4362",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.029726851245614614
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992402290741
+      }
+    },
+    {
+      "index": 530,
+      "sim": 1595024530,
+      "op": "champion-bc-reply",
+      "own": "MB230",
+      "foe": "MB536",
+      "seat": "p1",
+      "lineup": "3426",
+      "opp_lineup": "6435",
+      "actor": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04790054293951972
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999986301590339
+      }
+    },
+    {
+      "index": 916,
+      "sim": 1595024916,
+      "op": "champion-bc-reply",
+      "own": "MB53",
+      "foe": "MB68",
+      "seat": "p1",
+      "lineup": "2136",
+      "opp_lineup": "2345",
+      "actor": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999983169244704
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999858463232016
+      }
+    },
+    {
+      "index": 412,
+      "sim": 1595024412,
+      "op": "champion-bc-reply",
+      "own": "MB81",
+      "foe": "MB281",
+      "seat": "p1",
+      "lineup": "5423",
+      "opp_lineup": "3246",
+      "actor": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.002873832040822758
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989794771616
+      }
+    },
+    {
+      "index": 404,
+      "sim": 1595024404,
+      "op": "champion-bc-reply",
+      "own": "MB456",
+      "foe": "MB117",
+      "seat": "p1",
+      "lineup": "6134",
+      "opp_lineup": "1536",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997605348177
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999907611067144
+      }
+    },
+    {
+      "index": 818,
+      "sim": 1595024818,
+      "op": "champion-bc-reply",
+      "own": "MB9",
+      "foe": "MB480",
+      "seat": "p2",
+      "lineup": "4123",
+      "opp_lineup": "4312",
+      "actor": {
+        "keep": 5,
+        "pick": 3,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.049999879865837364
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999786101094984
+      }
+    },
+    {
+      "index": 861,
+      "sim": 1595024861,
+      "op": "champion-bc-reply",
+      "own": "MB296",
+      "foe": "MB247",
+      "seat": "p2",
+      "lineup": "2316",
+      "opp_lineup": "4623",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0025347336491953944
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.022137681402890075
+      }
+    },
+    {
+      "index": 1007,
+      "sim": 1595025007,
+      "op": "champion-bc-reply",
+      "own": "MB6",
+      "foe": "MB212",
+      "seat": "p1",
+      "lineup": "3145",
+      "opp_lineup": "2456",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.003071306249948269
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.049999962886565205
+      }
+    },
+    {
+      "index": 466,
+      "sim": 1595024466,
+      "op": "champion-bc-reply",
+      "own": "MB104",
+      "foe": "MB138",
+      "seat": "p1",
+      "lineup": "2345",
+      "opp_lineup": "4315",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.014077159015642987
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 3,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999997187681652
+      }
+    },
+    {
+      "index": 556,
+      "sim": 1595024556,
+      "op": "champion-bc-reply",
+      "own": "MB268",
+      "foe": "MB304",
+      "seat": "p2",
+      "lineup": "3156",
+      "opp_lineup": "2345",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987992408197
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999850168091955
+      }
+    },
+    {
+      "index": 539,
+      "sim": 1595024539,
+      "op": "champion-bc-reply",
+      "own": "MB56",
+      "foe": "MB279",
+      "seat": "p2",
+      "lineup": "6324",
+      "opp_lineup": "4316",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987538374657
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999990305711352
+      }
+    },
+    {
+      "index": 908,
+      "sim": 1595024908,
+      "op": "champion-bc-reply",
+      "own": "MB551",
+      "foe": "MB521",
+      "seat": "p1",
+      "lineup": "1256",
+      "opp_lineup": "6423",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989396464275
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992815723636
+      }
+    },
+    {
+      "index": 276,
+      "sim": 1595024276,
+      "op": "champion-bc-reply",
+      "own": "MB568",
+      "foe": "MB67",
+      "seat": "p1",
+      "lineup": "4312",
+      "opp_lineup": "2145",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.02135999688868899
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999992828402978
+      }
+    },
+    {
+      "index": 881,
+      "sim": 1595024881,
+      "op": "champion-bc-reply",
+      "own": "MB330",
+      "foe": "MB459",
+      "seat": "p1",
+      "lineup": "3526",
+      "opp_lineup": "1234",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01060353737784828
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.047696805500969816
+      }
+    },
+    {
+      "index": 899,
+      "sim": 1595024899,
+      "op": "champion-bc-reply",
+      "own": "MB251",
+      "foe": "MB530",
+      "seat": "p2",
+      "lineup": "2316",
+      "opp_lineup": "3245",
+      "actor": {
+        "keep": 5,
+        "pick": 6,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999990295179528
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991063237909
+      }
+    },
+    {
+      "index": 898,
+      "sim": 1595024898,
+      "op": "champion-bc-reply",
+      "own": "MB50",
+      "foe": "MB507",
+      "seat": "p1",
+      "lineup": "5624",
+      "opp_lineup": "1624",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0029022531871109934
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03291185630879539
+      }
+    },
+    {
+      "index": 521,
+      "sim": 1595024521,
+      "op": "champion-bc-reply",
+      "own": "MB145",
+      "foe": "MB98",
+      "seat": "p2",
+      "lineup": "2154",
+      "opp_lineup": "2134",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006955674316117411
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987157135277
+      }
+    },
+    {
+      "index": 465,
+      "sim": 1595024465,
+      "op": "champion-bc-reply",
+      "own": "MB91",
+      "foe": "MB76",
+      "seat": "p2",
+      "lineup": "3214",
+      "opp_lineup": "5123",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.011172576576494302
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.025293822969493663
+      }
+    },
+    {
+      "index": 691,
+      "sim": 1595024691,
+      "op": "champion-bc-reply",
+      "own": "MB557",
+      "foe": "MB527",
+      "seat": "p1",
+      "lineup": "3256",
+      "opp_lineup": "3216",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006222040323758937
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.025566583052621897
+      }
+    },
+    {
+      "index": 998,
+      "sim": 1595024998,
+      "op": "champion-bc-reply",
+      "own": "MB348",
+      "foe": "MB431",
+      "seat": "p2",
+      "lineup": "4326",
+      "opp_lineup": "2314",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006746509129927207
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984411644269
+      }
+    },
+    {
+      "index": 961,
+      "sim": 1595024961,
+      "op": "champion-bc-reply",
+      "own": "MB341",
+      "foe": "MB152",
+      "seat": "p2",
+      "lineup": "3645",
+      "opp_lineup": "4256",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.040143924485249775
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 3,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999875375234794
+      }
+    },
+    {
+      "index": 1015,
+      "sim": 1595025015,
+      "op": "champion-bc-reply",
+      "own": "MB328",
+      "foe": "MB383",
+      "seat": "p1",
+      "lineup": "6315",
+      "opp_lineup": "4613",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499999602198461
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994865135749
+      }
+    },
+    {
+      "index": 349,
+      "sim": 1595024349,
+      "op": "champion-bc-reply",
+      "own": "MB268",
+      "foe": "MB49",
+      "seat": "p2",
+      "lineup": "6325",
+      "opp_lineup": "3126",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03364925629812962
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999994872647906
+      }
+    },
+    {
+      "index": 223,
+      "sim": 1595024223,
+      "op": "champion-bc-reply",
+      "own": "MB85",
+      "foe": "MB45",
+      "seat": "p2",
+      "lineup": "4325",
+      "opp_lineup": "4236",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999947928144585
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999895651560815
+      }
+    },
+    {
+      "index": 753,
+      "sim": 1595024753,
+      "op": "champion-bc-reply",
+      "own": "MB520",
+      "foe": "MB139",
+      "seat": "p1",
+      "lineup": "4312",
+      "opp_lineup": "1354",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.014813825714895968
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999985851599106
+      }
+    },
+    {
+      "index": 313,
+      "sim": 1595024313,
+      "op": "champion-bc-reply",
+      "own": "MB505",
+      "foe": "MB322",
+      "seat": "p1",
+      "lineup": "6423",
+      "opp_lineup": "1536",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999994987437001
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989984949914
+      }
+    },
+    {
+      "index": 215,
+      "sim": 1595024215,
+      "op": "champion-bc-reply",
+      "own": "MB377",
+      "foe": "MB274",
+      "seat": "p2",
+      "lineup": "6325",
+      "opp_lineup": "1324",
+      "actor": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.01321931949901474
+      },
+      "searched": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999984945183338
+      }
+    },
+    {
+      "index": 962,
+      "sim": 1595024962,
+      "op": "champion-bc-reply",
+      "own": "MB138",
+      "foe": "MB8",
+      "seat": "p1",
+      "lineup": "4312",
+      "opp_lineup": "4136",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991975957681
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993943773335
+      }
+    },
+    {
+      "index": 502,
+      "sim": 1595024502,
+      "op": "champion-bc-reply",
+      "own": "MB81",
+      "foe": "MB251",
+      "seat": "p2",
+      "lineup": "1324",
+      "opp_lineup": "3124",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499998898948539
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999986671244008
+      }
+    },
+    {
+      "index": 754,
+      "sim": 1595024754,
+      "op": "champion-bc-reply",
+      "own": "MB515",
+      "foe": "MB335",
+      "seat": "p2",
+      "lineup": "6315",
+      "opp_lineup": "6245",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.003983088995592318
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999987106213517
+      }
+    },
+    {
+      "index": 701,
+      "sim": 1595024701,
+      "op": "champion-bc-reply",
+      "own": "MB333",
+      "foe": "MB260",
+      "seat": "p1",
+      "lineup": "1635",
+      "opp_lineup": "1325",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0026878172873007465
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999934023941234
+      }
+    },
+    {
+      "index": 395,
+      "sim": 1595024395,
+      "op": "champion-bc-reply",
+      "own": "MB481",
+      "foe": "MB75",
+      "seat": "p2",
+      "lineup": "4623",
+      "opp_lineup": "2456",
+      "actor": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999985111006961
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998025164459
+      }
+    },
+    {
+      "index": 449,
+      "sim": 1595024449,
+      "op": "champion-bc-reply",
+      "own": "MB22",
+      "foe": "MB333",
+      "seat": "p2",
+      "lineup": "2356",
+      "opp_lineup": "6325",
+      "actor": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999998986573742
+      },
+      "searched": {
+        "keep": 7,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999967270923026
+      }
+    },
+    {
+      "index": 267,
+      "sim": 1595024267,
+      "op": "champion-bc-reply",
+      "own": "MB34",
+      "foe": "MB554",
+      "seat": "p2",
+      "lineup": "1246",
+      "opp_lineup": "6312",
+      "actor": {
+        "keep": 0,
+        "pick": 3,
+        "delta": 1.0,
+        "changed": true,
+        "kl": 0.04999993149865939
+      },
+      "searched": {
+        "keep": 1,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998504095619
+      }
+    },
+    {
+      "index": 314,
+      "sim": 1595024314,
+      "op": "champion-bc-reply",
+      "own": "MB525",
+      "foe": "MB342",
+      "seat": "p2",
+      "lineup": "6215",
+      "opp_lineup": "1345",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.028375997617839974
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999989933705779
+      }
+    },
+    {
+      "index": 1006,
+      "sim": 1595025006,
+      "op": "champion-bc-reply",
+      "own": "MB84",
+      "foe": "MB441",
+      "seat": "p2",
+      "lineup": "2316",
+      "opp_lineup": "4625",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.005472646340121789
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999997166547749
+      }
+    },
+    {
+      "index": 618,
+      "sim": 1595024618,
+      "op": "champion-bc-reply",
+      "own": "MB13",
+      "foe": "MB206",
+      "seat": "p2",
+      "lineup": "4615",
+      "opp_lineup": "2645",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006306566357248723
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049354980837307924
+      }
+    },
+    {
+      "index": 367,
+      "sim": 1595024367,
+      "op": "champion-bc-reply",
+      "own": "MB286",
+      "foe": "MB45",
+      "seat": "p1",
+      "lineup": "6413",
+      "opp_lineup": "2436",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.03646684671217128
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999993489669524
+      }
+    },
+    {
+      "index": 358,
+      "sim": 1595024358,
+      "op": "champion-bc-reply",
+      "own": "MB159",
+      "foe": "MB302",
+      "seat": "p2",
+      "lineup": "1635",
+      "opp_lineup": "6324",
+      "actor": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999882757001436
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 5,
+        "delta": 0.5,
+        "changed": true,
+        "kl": 0.04999993004616799
+      }
+    },
+    {
+      "index": 628,
+      "sim": 1595024628,
+      "op": "champion-bc-reply",
+      "own": "MB533",
+      "foe": "MB337",
+      "seat": "p2",
+      "lineup": "5324",
+      "opp_lineup": "6124",
+      "actor": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.00978431945783491
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999987530429846
+      }
+    },
+    {
+      "index": 988,
+      "sim": 1595024988,
+      "op": "champion-bc-reply",
+      "own": "MB254",
+      "foe": "MB210",
+      "seat": "p1",
+      "lineup": "2645",
+      "opp_lineup": "2635",
+      "actor": {
+        "keep": 4,
+        "pick": 4,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.016036986858172793
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 1,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999983610500042
+      }
+    },
+    {
+      "index": 809,
+      "sim": 1595024809,
+      "op": "champion-bc-reply",
+      "own": "MB164",
+      "foe": "MB253",
+      "seat": "p1",
+      "lineup": "4256",
+      "opp_lineup": "2136",
+      "actor": {
+        "keep": 0,
+        "pick": 4,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.04999997993020636
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0499998899817809
+      }
+    },
+    {
+      "index": 763,
+      "sim": 1595024763,
+      "op": "champion-bc-reply",
+      "own": "MB337",
+      "foe": "MB389",
+      "seat": "p1",
+      "lineup": "2346",
+      "opp_lineup": "2453",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999964387330675
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999881137376856
+      }
+    },
+    {
+      "index": 359,
+      "sim": 1595024359,
+      "op": "champion-bc-reply",
+      "own": "MB1",
+      "foe": "MB278",
+      "seat": "p1",
+      "lineup": "3624",
+      "opp_lineup": "6312",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999995387752421
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 0,
+        "delta": 0.25,
+        "changed": true,
+        "kl": 0.049999806608518584
+      }
+    },
+    {
+      "index": 357,
+      "sim": 1595024357,
+      "op": "champion-bc-reply",
+      "own": "MB210",
+      "foe": "MB178",
+      "seat": "p1",
+      "lineup": "6245",
+      "opp_lineup": "3452",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999991631008203
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999998829843541
+      }
+    },
+    {
+      "index": 762,
+      "sim": 1595024762,
+      "op": "champion-bc-reply",
+      "own": "MB285",
+      "foe": "MB7",
+      "seat": "p2",
+      "lineup": "2136",
+      "opp_lineup": "1645",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.018541081940898305
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999995726884005
+      }
+    },
+    {
+      "index": 780,
+      "sim": 1595024780,
+      "op": "champion-bc-reply",
+      "own": "MB561",
+      "foe": "MB568",
+      "seat": "p1",
+      "lineup": "4326",
+      "opp_lineup": "4316",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.006712109493944073
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999982255610113
+      }
+    },
+    {
+      "index": 1023,
+      "sim": 1595025023,
+      "op": "champion-bc-reply",
+      "own": "MB149",
+      "foe": "MB122",
+      "seat": "p1",
+      "lineup": "2143",
+      "opp_lineup": "2356",
+      "actor": {
+        "keep": 0,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.024064282115884968
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": true,
+        "kl": 0.04999991141480076
+      }
+    },
+    {
+      "index": 555,
+      "sim": 1595024555,
+      "op": "champion-bc-reply",
+      "own": "MB557",
+      "foe": "MB105",
+      "seat": "p1",
+      "lineup": "3426",
+      "opp_lineup": "6235",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.008991885377828324
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04395406927924898
+      }
+    },
+    {
+      "index": 926,
+      "sim": 1595024926,
+      "op": "champion-bc-reply",
+      "own": "MB451",
+      "foe": "MB33",
+      "seat": "p1",
+      "lineup": "1423",
+      "opp_lineup": "6231",
+      "actor": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.0006309794841094053
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999983581809146
+      }
+    },
+    {
+      "index": 719,
+      "sim": 1595024719,
+      "op": "champion-bc-reply",
+      "own": "MB363",
+      "foe": "MB145",
+      "seat": "p2",
+      "lineup": "2316",
+      "opp_lineup": "3146",
+      "actor": {
+        "keep": 3,
+        "pick": 5,
+        "delta": -0.25,
+        "changed": true,
+        "kl": 0.049999972683926336
+      },
+      "searched": {
+        "keep": 6,
+        "pick": 6,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999985459889346
+      }
+    },
+    {
+      "index": 619,
+      "sim": 1595024619,
+      "op": "champion-bc-reply",
+      "own": "MB425",
+      "foe": "MB130",
+      "seat": "p1",
+      "lineup": "5342",
+      "opp_lineup": "2354",
+      "actor": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.00012960038455429138
+      },
+      "searched": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999923045172326
+      }
+    },
+    {
+      "index": 268,
+      "sim": 1595024268,
+      "op": "champion-bc-reply",
+      "own": "MB558",
+      "foe": "MB379",
+      "seat": "p1",
+      "lineup": "5246",
+      "opp_lineup": "6312",
+      "actor": {
+        "keep": 3,
+        "pick": 3,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.008257812978134403
+      },
+      "searched": {
+        "keep": 2,
+        "pick": 2,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.030434813427412256
+      }
+    },
+    {
+      "index": 692,
+      "sim": 1595024692,
+      "op": "champion-bc-reply",
+      "own": "MB370",
+      "foe": "MB363",
+      "seat": "p2",
+      "lineup": "6324",
+      "opp_lineup": "2546",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999852273943816
+      },
+      "searched": {
+        "keep": 7,
+        "pick": 7,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999850269448226
+      }
+    },
+    {
+      "index": 573,
+      "sim": 1595024573,
+      "op": "champion-bc-reply",
+      "own": "MB25",
+      "foe": "MB288",
+      "seat": "p1",
+      "lineup": "1245",
+      "opp_lineup": "4135",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999985143218485
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.049999808391000475
+      }
+    },
+    {
+      "index": 548,
+      "sim": 1595024548,
+      "op": "champion-bc-reply",
+      "own": "MB231",
+      "foe": "MB525",
+      "seat": "p2",
+      "lineup": "1634",
+      "opp_lineup": "2413",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999999573237736
+      },
+      "searched": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999990691138497
+      }
+    },
+    {
+      "index": 340,
+      "sim": 1595024340,
+      "op": "champion-bc-reply",
+      "own": "MB162",
+      "foe": "MB43",
+      "seat": "p1",
+      "lineup": "6312",
+      "opp_lineup": "2346",
+      "actor": {
+        "keep": 0,
+        "pick": 0,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999979755109177
+      },
+      "searched": {
+        "keep": 5,
+        "pick": 5,
+        "delta": 0.0,
+        "changed": false,
+        "kl": 0.04999989502669737
+      }
+    }
+  ]
+}
