@@ -1,5 +1,7 @@
 """Battle rewards from visible HP changes and episode outcomes."""
 
+import numpy as np
+
 from .env import BattleEnv
 
 
@@ -93,3 +95,8 @@ def shaped_outcome(outcome, before, after, *, terminal, gamma, hp_weight, ko_wei
     hp = hp_weight * (gamma * next_hp - before[0])
     ko = ko_weight * (gamma * next_ko - before[1])
     return outcome + hp + ko, hp, ko
+
+
+def win_chance_potential(x, beta):
+    """Potential in [-1, 1] from a logistic win-probability model: 2 * P(win) - 1."""
+    return float(2 / (1 + np.exp(-np.clip(x @ beta, -25, 25))) - 1)

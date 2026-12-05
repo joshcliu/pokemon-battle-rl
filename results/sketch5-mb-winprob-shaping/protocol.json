@@ -1,0 +1,45 @@
+{
+  "base_protocol": "results/sketch5-mb-reward-factorial/protocol.json",
+  "question": "Does adding win-chance potential shaping to PPO change held-out win rate against the frozen BC bot, compared with unshaped PPO from the reward factorial?",
+  "optimizer": "ppo",
+  "reward": "winprob",
+  "training_seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "steps": 4096,
+  "gamma": 0.99,
+  "winprob_coefficient": 0.25,
+  "potential": "2 * P(win) - 1 from the 23-feature logistic midgame value of the matching seed, computed on features(projection(learner public view)). Terminal potential is zero. When the projected position is invalid, the previous potential in the same battle is reused (0 at battle start).",
+  "value_weights": {
+    "results/sketch5-mb-policy-iteration/weights/midgame-value-seed-2.npy": "dc0d778f38acbf21e98c79df12416b495bdb2747c168415a65956f2dc05b93d9",
+    "results/sketch5-mb-policy-iteration/weights/midgame-value-seed-3.npy": "fa59e90ebe7f113ca20bd864ca89109dc002d0ad952a63c13bddb19d31a9ffd6",
+    "results/sketch5-mb-policy-iteration/weights/midgame-value-seed-4.npy": "9a9a1f537e5a4827e8dc37c42ccb0724771127d4f712c5d17ba4044dd10d7b7b",
+    "results/sketch5-mb-policy-iteration/weights/midgame-value-seed-5.npy": "21e4e3887ad03f2e0c934bad44298b88462a4df649531131a86e88170b59e381"
+  },
+  "value_training_data": "560 games per seed on results/sketch5-mb-policy-iteration own_train/foe_train rosters only; disjoint from the factorial held-out rosters and all confirmation rosters.",
+  "comparison": "Existing ppo-none arms of the reward factorial, paired by evaluation battle seed and side. Same training schedule, rng streams and evaluation schedule.",
+  "primary": "Mean of unseen vs unseen and reversed win rate; both directions equally weighted",
+  "decision_rule": "Report the paired difference in the primary score with a 95% bootstrap interval over training seeds, roster axes and battle seeds, as in the factorial. An interval that includes zero is reported as no detectable effect.",
+  "evaluation_seed_offset": 12000000,
+  "long": {
+    "rewards": [
+      "none",
+      "winprob",
+      "alive"
+    ],
+    "steps": 262144,
+    "checkpoints": [
+      16384,
+      65536,
+      262144
+    ],
+    "alive_coefficient": 0.25,
+    "host": "MIT Engaging, mit_preemptable, one node",
+    "reproduction_check": "Before reading long results: unshaped PPO retrained for 4,096 decisions on Engaging must reproduce the factorial's ppo-none game results; report the match rate.",
+    "primary": "Held-out (both directions) win rate, winprob minus none at 262,144 decisions, paired 95% bootstrap interval as in the factorial. An interval including zero is reported as no detectable effect.",
+    "secondary": "alive minus none and winprob minus alive at each checkpoint; familiar win rate; learning curve over the three checkpoints."
+  }
+}

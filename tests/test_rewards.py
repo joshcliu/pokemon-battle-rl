@@ -64,3 +64,38 @@ def test_factorial_shaping_preserves_discounted_terminal_outcome(hp_weight, ko_w
             assert ko == pytest.approx(ko_weight * 0.99 * 0.25)
         total += 0.99**i * r
     assert total == pytest.approx(-(0.99**2))
+
+
+def test_win_chance_potential_is_centered_and_bounded():
+    import numpy as np
+
+    from pokemon_rl.rewards import win_chance_potential
+
+    beta = np.array([0.5, -2.0])
+    assert win_chance_potential(np.zeros(2), beta) == 0.0
+    assert win_chance_potential(np.array([2.0, 0.0]), beta) == pytest.approx(
+        2 / (1 + np.exp(-1)) - 1
+    )
+    assert win_chance_potential(np.array([0.0, 1e6]), beta) == pytest.approx(-1)
+    assert win_chance_potential(np.array([1e6, 0.0]), beta) == pytest.approx(1)
+
+
+def test_win_chance_shaping_preserves_discounted_terminal_outcome():
+    from pokemon_rl.rewards import shaped_outcome
+
+    potentials = [0.1, -0.3, 0.6, 0.9]
+    total = 0
+    for i, (before, after) in enumerate(zip(potentials, potentials[1:])):
+        terminal = i == 2
+        r, shape, _ = shaped_outcome(
+            1 if terminal else 0,
+            (before, 0),
+            (after, 0),
+            terminal=terminal,
+            gamma=0.99,
+            hp_weight=0.25,
+            ko_weight=0,
+        )
+        total += 0.99**i * r
+    # Shaping sums to minus the weighted starting potential; the outcome is untouched.
+    assert total == pytest.approx(0.99**2 - 0.25 * 0.1)
