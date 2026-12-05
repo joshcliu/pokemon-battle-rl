@@ -29,6 +29,12 @@ A [paired actor swap on the same 16 test teams](results/sketch5-mb-bc-planner/RE
 
 With the BC actor and both ordered lineups fixed, the [paired critic comparison](results/sketch5-mb-ppo-critic/README.md) scored the same simulated branches with the PPO value head and the 23-feature model. The PPO critic won 86.13% versus 87.81%, a paired difference of −1.67 percentage points (95% interval −3.92 to +0.56).
 
+We also trained the original PPO battle actor to imitate three-turn search decisions. Playing without search and with matched BC lineups, the actor won 62.16% versus its original 60.74% on 12 development teams. The paired gain was 1.42 percentage points (95% interval −4.54 to +7.23). [Standalone actor results and team matrix](results/sketch5-mb-actor-distillation/README.md)
+
+When each actor nominated the top eight moves for the same three-turn search, the full distilled PPO won 86.77%, original PPO won 84.08%, and the one-layer distilled PPO won 71.39% on those 12 development teams. The full distilled actor led the one-layer actor on all 12 teams, gaining 15.38 points (paired 95% interval +9.38 to +21.78). A further PPO update using terminal outcomes and search feedback won 86.67%. [Actor-guided search experiment and exact team matrix](results/sketch5-mb-actor-guided-search/README.md)
+
+Four generations of rolling self-play produced a 52.15% head-to-head win rate against PPO trained for the same 16,384 extra decisions against a fixed copy of the starting actor (1,024 games, 95% interval 46.19–57.32%). With search against released BC, the rolling actor won 85.21%, the fixed-opponent actor won 85.74%, and the starting actor won 86.77%. [Self-play results and exact team matrix](results/sketch5-mb-iterative-selfplay/README.md)
+
 ## Quick start for the Regulation M-C environment
 
 Install Git, npm and [uv](https://docs.astral.sh/uv/). Run the commands from this repository. Setup downloads Python dependencies, a pinned Showdown revision and a project-local Node runtime. The starter environment runs on macOS CPU. The reported experiments ran on Sketch5.
