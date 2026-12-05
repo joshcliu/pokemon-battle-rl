@@ -1,0 +1,270 @@
+{
+  "format": "tar.zst",
+  "root": "repository root",
+  "archives": [
+    {
+      "asset": "joint-training-final.tar.zst",
+      "sha256": "6e601feb990744335b11532995fb35f0dd816c78d76a2788eee83e5a35731090",
+      "bytes": 1068946,
+      "files": 7836,
+      "runs": [
+        "sketch5-mb-first-disagreement",
+        "sketch5-mb-first-joint-credit",
+        "sketch5-mb-eight-order-opportunity",
+        "sketch5-mb-full-menu-credit"
+      ]
+    },
+    {
+      "asset": "actor-critic-and-self-play.tar.zst",
+      "sha256": "8f7ed0470e043bcbca008685b27e44e1efb3e6e87becf232a4146b7eb1fde9e9",
+      "bytes": 1032075074,
+      "files": 4851,
+      "runs": [
+        "sketch5-mb-actor-distillation",
+        "sketch5-mb-actor-guided-search",
+        "sketch5-mb-bc-planner",
+        "sketch5-mb-iterative-selfplay",
+        "sketch5-mb-ppo-critic"
+      ]
+    },
+    {
+      "asset": "planner-runs-01.tar.zst",
+      "sha256": "d31a8318ea4697d129819123aa3ba0fcee14ff018449751dda0f9c9f04a3c2c8",
+      "bytes": 1024354909,
+      "files": 9894,
+      "runs": [
+        "collect.log",
+        "expert-feedback-ppo",
+        "expert-feedback-ppo-strong",
+        "fit.log",
+        "greedy.log",
+        "job.pid",
+        "launch.log",
+        "launch.sh",
+        "mpl",
+        "planner-ppo-exit.txt",
+        "pytest.log",
+        "search.log",
+        "sketch5-mb-action-value-credit",
+        "sketch5-mb-actor-first-joint-ppo",
+        "sketch5-mb-aligned-partner-training",
+        "sketch5-mb-archive-advantage",
+        "sketch5-mb-augmented-joint-actor",
+        "sketch5-mb-belief-action-ppo",
+        "sketch5-mb-belief-input-ablation",
+        "sketch5-mb-belief-training-factorial"
+      ]
+    },
+    {
+      "asset": "planner-runs-02.tar.zst",
+      "sha256": "67e9d6ddad46f0ed34b3aa20d880ad04b18f04859a136d3e88fe1f902c5b6498",
+      "bytes": 556756668,
+      "files": 88405,
+      "runs": [
+        "sketch5-mb-benchmark-league",
+        "sketch5-mb-benchmark-v1",
+        "sketch5-mb-champion-proposal-coverage",
+        "sketch5-mb-command-coverage",
+        "sketch5-mb-competitive-final-ppo",
+        "sketch5-mb-confident-joint-correction",
+        "sketch5-mb-context-credit",
+        "sketch5-mb-contextual-move-critic",
+        "sketch5-mb-contextual-reply-learning",
+        "sketch5-mb-continuation-ablation",
+        "sketch5-mb-continuation-credit",
+        "sketch5-mb-coupled-executed-moves",
+        "sketch5-mb-coupled-shortlist-choice",
+        "sketch5-mb-credit-replay",
+        "sketch5-mb-crossed-allies",
+        "sketch5-mb-crossed-policy-iteration",
+        "sketch5-mb-crossed-reply-information",
+        "sketch5-mb-decision-weighted-replies",
+        "sketch5-mb-deployed-policy-search",
+        "sketch5-mb-disagreement-ppo",
+        "sketch5-mb-executed-offer-distillation",
+        "sketch5-mb-expanded-advantage",
+        "sketch5-mb-expanded-joint-selector",
+        "sketch5-mb-expanded-proposer-replication",
+        "sketch5-mb-expanded-separate-components",
+        "sketch5-mb-expert-iteration",
+        "sketch5-mb-fallen-allies",
+        "sketch5-mb-fallen-ppo-proposals",
+        "sketch5-mb-final-actor-components",
+        "sketch5-mb-final-order-symmetry",
+        "sketch5-mb-followup-policy",
+        "sketch5-mb-forecast-joint-credit"
+      ]
+    },
+    {
+      "asset": "planner-runs-03.tar.zst",
+      "sha256": "f3014b2edc461751ead966e21ece9d9171f2521cf2cebb725c65bcc2a09be30b",
+      "bytes": 633038803,
+      "files": 20953,
+      "runs": [
+        "sketch5-mb-gap-ppo",
+        "sketch5-mb-hidden-bench-credit",
+        "sketch5-mb-hidden-reserve-belief",
+        "sketch5-mb-interaction-prioritized-heads",
+        "sketch5-mb-joint-actor-replication",
+        "sketch5-mb-joint-continuation-credit",
+        "sketch5-mb-joint-continuations",
+        "sketch5-mb-joint-credit-variance",
+        "sketch5-mb-joint-decision-sampling",
+        "sketch5-mb-joint-fallback",
+        "sketch5-mb-joint-forecast-state",
+        "sketch5-mb-joint-iql",
+        "sketch5-mb-joint-payoff",
+        "sketch5-mb-joint-policy-calibration",
+        "sketch5-mb-joint-policy-trust",
+        "sketch5-mb-joint-proposal-width",
+        "sketch5-mb-joint-response",
+        "sketch5-mb-joint-return-gradient",
+        "sketch5-mb-joint-root-transfer",
+        "sketch5-mb-joint-search-value",
+        "sketch5-mb-joint-state-coverage",
+        "sketch5-mb-late-joint-ppo",
+        "sketch5-mb-learned-horizon",
+        "sketch5-mb-long-ppo",
+        "sketch5-mb-marginal-teacher",
+        "sketch5-mb-matchup-ppo-router",
+        "sketch5-mb-midgame-starts",
+        "sketch5-mb-mixed-rollin"
+      ]
+    },
+    {
+      "asset": "planner-runs-04.tar.zst",
+      "sha256": "23cedc349e570f8d784a024006cf34cb4d1981f379a3ea6e29243c71db488005",
+      "bytes": 943898377,
+      "files": 44142,
+      "runs": [
+        "sketch5-mb-model-returns",
+        "sketch5-mb-natural-actor-ppo",
+        "sketch5-mb-natural-breadth",
+        "sketch5-mb-natural-payoffs",
+        "sketch5-mb-neural-continuations",
+        "sketch5-mb-on-policy-joint-probe",
+        "sketch5-mb-onpolicy-final-critic",
+        "sketch5-mb-onpolicy-search-credit",
+        "sketch5-mb-opponent-search",
+        "sketch5-mb-opponent-style",
+        "sketch5-mb-own-joint-improvement"
+      ]
+    },
+    {
+      "asset": "planner-runs-05.tar.zst",
+      "sha256": "b6ae02084a4ab96c3e35ed37ac17c282b4a780c6d1f09afd210d6f4a056585cd",
+      "bytes": 1299893748,
+      "files": 4324,
+      "runs": [
+        "sketch5-mb-pair-outcomes"
+      ]
+    },
+    {
+      "asset": "planner-runs-06.tar.zst",
+      "sha256": "f14b79ffe1322780849134dc877c4812ee334ae39111967557a90affef3d1f8b",
+      "bytes": 1301125274,
+      "files": 4014,
+      "runs": [
+        "sketch5-mb-pair-ppo"
+      ]
+    },
+    {
+      "asset": "planner-runs-07.tar.zst",
+      "sha256": "669a233b7f9840f347929943929cdadbbaf61ea49d96b0454271e36fc392f6a8",
+      "bytes": 1023478272,
+      "files": 8000,
+      "runs": [
+        "sketch5-mb-paired-improvement",
+        "sketch5-mb-partner-proposals",
+        "sketch5-mb-payoff-and-replacement",
+        "sketch5-mb-pessimistic-proposals",
+        "sketch5-mb-physical-joint-ppo",
+        "sketch5-mb-policy-ensemble",
+        "sketch5-mb-policy-iteration",
+        "sketch5-mb-potential-ppo",
+        "sketch5-mb-ppo-alternative-moves",
+        "sketch5-mb-ppo-reply-prior",
+        "sketch5-mb-ppo-shortlist",
+        "sketch5-mb-ppo-step-size"
+      ]
+    },
+    {
+      "asset": "planner-runs-08.tar.zst",
+      "sha256": "1aa5f4ee29417bb7ee31b15b6e9850139c741c80e418ba4163cb09901fdbc9ec",
+      "bytes": 11843640,
+      "files": 3607,
+      "runs": [
+        "sketch5-mb-privileged-joint-teacher",
+        "sketch5-mb-public-move-locks",
+        "sketch5-mb-public-proposal-returns",
+        "sketch5-mb-public-speed-evidence",
+        "sketch5-mb-public-style-posterior"
+      ]
+    },
+    {
+      "asset": "planner-runs-09.tar.zst",
+      "sha256": "ae4c3f76bafcb90450b944a1c7fa3955aa125a8b904b07b78094aa04b07b917f",
+      "bytes": 1297257910,
+      "files": 4204,
+      "runs": [
+        "sketch5-mb-rectangle-ppo"
+      ]
+    },
+    {
+      "asset": "planner-runs-10.tar.zst",
+      "sha256": "cf131084c911ea0e1bbb817067b420464ca19aee70205bb1f368b0a10a244fa5",
+      "bytes": 1003618240,
+      "files": 42355,
+      "runs": [
+        "sketch5-mb-repeat-joint-rectangles",
+        "sketch5-mb-repeatable-credit",
+        "sketch5-mb-replacement-policy",
+        "sketch5-mb-reply-conditioned-returns",
+        "sketch5-mb-reply-credit",
+        "sketch5-mb-reply-information",
+        "sketch5-mb-reply-search-distillation",
+        "sketch5-mb-reply-selection",
+        "sketch5-mb-residual-reply-ppo",
+        "sketch5-mb-rollout-precision",
+        "sketch5-mb-roster-order-forecast",
+        "sketch5-mb-roster-reply-training",
+        "sketch5-mb-search-action-reference",
+        "sketch5-mb-search-aware-proposals",
+        "sketch5-mb-search-guided-heads",
+        "sketch5-mb-search-policy-ppo",
+        "sketch5-mb-selector-menu",
+        "sketch5-mb-separated-joint-credit",
+        "sketch5-mb-shared-rollout-credit",
+        "sketch5-mb-shortlist-audit",
+        "sketch5-mb-simultaneous-response",
+        "sketch5-mb-slot-symmetric-ppo",
+        "sketch5-mb-spread-factorial",
+        "sketch5-mb-staged-joint-credit",
+        "sketch5-mb-tactical-effects",
+        "sketch5-mb-team-diversity",
+        "sketch5-mb-terminal-leaf-values",
+        "sketch5-mb-terminal-override",
+        "sketch5-mb-tournament-spread-belief",
+        "sketch5-mb-transformer-reply",
+        "sketch5-mb-two-reply-planning",
+        "sketch5-mb-two-sided-slot-symmetry",
+        "sketch5-mb-two-turn-joint-option",
+        "sketch5-mb-verified-partner-reversals",
+        "sketch5-mb-visited-transformer",
+        "sketch5-mb-wide-partner-credit",
+        "sketch5-mb-wide-teacher",
+        "sketch5-mb-world-risk-ppo",
+        "strong-exit.txt",
+        "strong-fit.log",
+        "strong-greedy.log",
+        "strong-job.pid",
+        "strong-launch.log",
+        "strong-launch.sh",
+        "strong-probe.log",
+        "strong-search.log",
+        "strong-summary.log",
+        "summary.log"
+      ]
+    }
+  ]
+}

@@ -225,6 +225,8 @@ Tests exercise action legality, deterministic seeds, a hidden-information check,
 
 We also evaluate complete battles against released BC, an independent PPO bot, Carol’s round-2 actor and two frozen search champions. Both players use native BC team preview. The league assigns 65% of the score to the champions. Our joint-training studies compare how PPO proposes moves for both active Pokémon, how the critic assigns them credit and how well those choices transfer to fresh matchups. [Joint-training findings](results/sketch5-mb-seventy/joint-training-findings.md) · [League leaderboard](results/sketch5-mb-seventy/joint-training.md) · [Opponent weights and exact team matrix](results/sketch5-mb-benchmark-league/README.md)
 
+On the same 256 full games, ordinary search scored 66.67%, an eight-move chooser with independently trained heads scored 63.57%, and jointly trained heads scored 62.89%. Joint training changed the weighted score by −0.69 points relative to independent training (paired 95% interval −2.68 to +1.34). [Eight-move run and paired results](results/sketch5-mb-full-menu-credit/README.md) · [Exact team matrix](results/sketch5-mb-first-disagreement/teams.md) · [Download checkpoints and game records](docs/sketch5-artifacts/README.md)
+
 ## Repository map
 
 - `simulator/bridge.cjs`: seeded simulator transport and player-perspective messages.
