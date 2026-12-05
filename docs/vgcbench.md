@@ -195,6 +195,8 @@ print(f"{outcomes.count('1'):,}/{len(outcomes):,} wins ({outcomes.count('1') / l
 # 6,969/8,192 wins (85.07%)
 ```
 
+The frozen evaluation fingerprints its code, and later commits fixed the open-sheet reader for Pokémon that hold no item. To play it again exactly, first check out the commit that recorded the result, `git checkout 6823ab7`. That commit still contains `scripts/run_mb_itemless_confirmation.py`, the recorded wrapper the test used. [Recorded input correction](../results/sketch5-mb-opponent-search/confirmation/itemless-input.json)
+
 To play the evaluation again on Sketch5, install the project and pinned upstream assets at the top of this guide, including the Python overlay. Set the variables below in the same shell. The restore command checks the 17 project-trained weight files against the frozen SHA-256 manifest and puts them where the evaluation expects them. These include four battle policies (MoE seeds 2–5), their fitted tactical, lineup and position-value weights, and the independent shared PPO opponent (seed 2). The released BC checkpoint comes from the pinned upstream download. [Frozen manifest](../results/sketch5-mb-opponent-search/confirmation/candidate.json)
 
 ```bash

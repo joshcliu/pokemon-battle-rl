@@ -14,11 +14,17 @@ from mb_policy_iteration_eval import OUT, RUN, SEEDS, SPEC, decide, schedule, ve
 from mb_residual_preview import pilot
 from vgc_posttrain import Match, atomic_rows, batch_obs, team_text
 
+# Item label the sheet generators already treat as "no held item".
+NO_ITEM = "unknown_item"
+
 
 def public_sets(view):
     # Whitelist exactly what the format reveals. Sorting removes opponent slot order.
+    # A Pokémon may legally hold nothing (e.g. Acrobatics Talonflame); the simulator
+    # reports that as None, which the generators need as NO_ITEM.
     mons = [
-        (m.species, m.ability, m.item, tuple(sorted(m.moves))) for m in view.opponent_team.values()
+        (m.species, m.ability, m.item or NO_ITEM, tuple(sorted(m.moves)))
+        for m in view.opponent_team.values()
     ]
     assert len(mons) == 6 and all(a and item and len(m) == 4 for _, a, item, m in mons)
     return sorted(mons)
@@ -52,7 +58,7 @@ def inferred_sheet(public, sample):
         else:
             stats = f"32 HP / 32 {stat} / 2 SpD"
             nature = "Adamant" if physical else "Modest"
-        item_text = f" @ {item}" if item != "unknown_item" else ""
+        item_text = f" @ {item}" if item != NO_ITEM else ""
         entries.append(
             "\n".join(
                 [

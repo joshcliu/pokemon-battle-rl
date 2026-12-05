@@ -10,7 +10,6 @@ from pathlib import Path
 
 import confirm_mb_opponent_search as confirm
 from mb_opponent_belief import RUN
-from run_mb_itemless_confirmation import install, lock
 
 
 def work(task):
@@ -42,14 +41,13 @@ if __name__ == "__main__":
     args = p.parse_args()
     mode = json.loads(confirm.LOCK.read_text())["method"]
     confirm.freeze(mode)
-    lock()
     tasks = [
         (args.split, mode, s, c)
         for s in args.seeds
         for c in reversed(list(confirm.cells(args.split)))
     ]
     with ProcessPoolExecutor(
-        args.jobs, mp_context=multiprocessing.get_context("spawn"), initializer=install
+        args.jobs, mp_context=multiprocessing.get_context("spawn")
     ) as pool:
         for k, _ in enumerate(pool.map(work, tasks)):
             if (k + 1) % 32 == 0:
