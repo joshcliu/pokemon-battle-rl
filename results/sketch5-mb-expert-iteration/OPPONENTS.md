@@ -1,6 +1,9 @@
-# Does the planner hold up against different kinds of opponents? (Dec 3–4, 2026)
+# Does the planner hold up against different kinds of opponents? (Dec 3–5, 2026)
 
-**Short answer: yes, so far.** The frozen expert-iteration round-2 planner beat every new opponent 80–88% of the time on the 16 reserved rosters, and no opponent lowered its win rate by a reliable margin. Its losses come mostly from matchups where it holds the weaker team, and every opponent finds the same hard matchups.
+**Short answer: it holds up against every opponent that only reacts, but not against one that searches.**
+
+- **Reacting opponents (sections 1–3):** the frozen expert-iteration round-2 planner beat every opponent that only reacts to the board 80–88% of the time on the 16 reserved rosters. None of them lowered its win rate by a reliable margin. Its losses come mostly from matchups where it holds the weaker team, and every one of these opponents finds the same hard matchups.
+- **Searching opponents (section 6):** an opponent that runs the planner's own search with only generic parts (BC instead of our policy) cuts its win rate to about 58%, a drop of 27 points. Making that opponent predict our reply and mix its moves adds nothing measurable on top.
 
 All measurements below share these rules:
 - **Planner:** the frozen round-2 planner with its tournament preview, playing the 16 reserved rosters (`confirmation_a` × `confirmation_b`). Each opponent gets 2,048 games: 4 games per direction per cell per pilot seed (2–5).
@@ -96,11 +99,74 @@ This analysis only describes existing games. It reads 45,056 reserved-roster gam
 - The planner loses about 8 points more often when the opponent brings Basculegion. Most of that gap disappears when BC picks its four at random.
 - No team trait (Trick Room, Tailwind, Fake Out and so on) clearly separates hard matchups from easy ones.
 
+## 6. Opponents that search: the mirror and the table-solving bot
+
+Every earlier opponent reacts to the board. These opponents look ahead: they simulate the next turns before choosing.
+
+**Fairness rules:**
+- They never use our PPO policy, any expert-iteration checkpoint, the ES mechanics weights, or our true sets. The code blocks all of them during its check stage.
+- They sample our hidden spreads and reserves with the same belief code our planner uses for its opponent.
+- Their win-chance value uses the planner's 23 board features, refit on 560 BC-vs-BC training-roster games (seed base 987M). It predicted held-out games better than the existing value: Brier 0.183, against 0.189–0.193.
+
+[Plan](../../docs/table-solver-opponent-plan.md) · [Script](../../scripts/table_solver_mb.py) · [Results](table-solver/reserved.csv)
+
+| Opponent | How it moves |
+|---|---|
+| **Mirror** | The planner's own reply-deep search, run from the opponent's seat with BC in place of our policy: 8 candidate moves, 8 sampled worlds, 3-turn lookahead. It plays the single best move. |
+| **Table bot** | Shortlists 8 of its own moves: BC's, plus each style bot's top pick in the style-bot version. It also shortlists 8 likely replies from us, predicted by BC, the four style bots and a simple heuristic from what it can see. It simulates all 64 pairs in 8 sampled worlds with the same 3-turn lookahead, solves the table by regret matching, and **samples from the resulting mix** of moves. |
+
+**Training rosters only** (512 games per opponent, seed base 988M; [results](table-solver/train.csv)):
+
+| Opponent | Planner wins | Change vs mirror | Seconds per move |
+|---|---:|---:|---:|
+| BC | 87.7% | +26.6 (+21.3 to +32.0) | — |
+| Mirror | 61.1% | — | 0.45 |
+| Table bot, BC only, 1-turn lookahead | 69.5% | +8.4 (+4.1 to +12.9) | 0.58 |
+| Table bot, style bots, 1-turn lookahead | 68.4% | +7.2 (+2.0 to +12.1) | 0.62 |
+| Table bot, BC only, 3-turn lookahead | 60.4% | −0.8 (−5.3 to +3.9) | 3.0 |
+| Table bot, style bots, 3-turn lookahead | 59.0% | −2.1 (−7.6 to +2.7) | 3.2 |
+
+The intervals here are a bootstrap over training cells. A positive change means the planner wins more.
+
+- The first table bots used a 1-turn lookahead and 4 worlds. They were easier than the mirror only because they searched less deeply.
+- At the mirror's depth, the gap disappears.
+- The pick rule, fixed before the run, chose the style-bot version: the lower planner win rate, unless within 1 point. ([Pick](table-solver/train-pick.json))
+
+![At the mirror's depth the table bots match the mirror](figures/7-table-depth.png)
+
+**Reserved rosters** (2,048 games per opponent, seed base 989M, measurement only):
+
+![Planner win rate against every opponent, reacting vs searching](figures/6-searching-opponents.png)
+
+| Opponent | Planner wins | Change vs BC | Change vs mirror |
+|---|---:|---:|---:|
+| BC | 85.79% (80.62–90.72) | — | — |
+| Mirror | 58.84% (52.73–65.72) | −26.95 (−34.13 to −19.63) | — |
+| Table bot (style bots, 3-turn) | 58.06% (52.39–63.72) | −27.73 (−34.67 to −20.75) | −0.78 (−6.40 to +5.32) |
+
+How the table bot played on the reserved rosters:
+- It searched on 81% of its decisions. The rest were forced switches and similar, where it played BC's move.
+- It spread weight over two or more moves on 58% of searched turns, giving its top move 77% on average.
+- It played a style bot's suggested move on 26% of searched turns.
+- It took 3.6 s per searched move.
+
+**What this shows:**
+1. **Search is the planner's real weakness, not any particular style or trick.** With nothing but BC's move choices and a refit board value, running the planner's own search against it wins about 41% of games. Against BC alone that figure is about 14%.
+2. **Predicting our reply and mixing moves added nothing measurable** on top of plain search: −0.78 points, with an interval of −6.4 to +5.3. Our planner never adapts to its opponent, so mixing has nothing to exploit. Anticipating replies did not beat simply picking the best searched move.
+3. **The planner's own policy and value are worth about 8–9 points.** In the mirror, both sides run the same search, but ours uses the trained round-2 policy and value. The planner still wins 58.8% rather than 50%.
+
+**Caveats:**
+- The 1-turn and 3-turn table bots were compared on training rosters only.
+- There is one table-bot variant and one value refit.
+- The bot plays BC's learned team preview, like sections 1 and 3.
+
 ## What this means
 
-Several opponent types each failed to find a weakness in the planner:
+Several opponent types that react to the board each failed to find a weakness in the planner:
 - a different team preview,
 - PPO trained only to beat it (first try),
 - four distinct play styles.
 
-Its remaining losses look like hard team matchups rather than an exploitable habit. The harder exploiter (section 4) is the strongest remaining test of that claim.
+Against those opponents, its remaining losses look like hard team matchups rather than an exploitable habit.
+
+Opponents that search are a different story (section 6). The planner's own search, run from the other seat with only generic parts, takes the planner from about 86% to about 59%. A table bot that predicts our reply and mixes its moves is no stronger than that mirror. The planner's edge over reacting opponents therefore comes largely from searching when they do not. Against an opponent that also searches, its trained policy and value are worth roughly 9 points.
