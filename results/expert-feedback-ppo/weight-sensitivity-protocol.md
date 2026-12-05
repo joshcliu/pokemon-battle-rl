@@ -1,0 +1,3 @@
+# Exploratory feedback-weight comparison
+
+Choose one additional coefficient, 1.0, after observing that coefficient 0.25 changed 7 of 616 held-out greedy choices relative to outcome-only PPO. No battle win rates were examined when selecting 1.0. Use the same 256 training games, identical starting policies and optimizer settings, the same 64 probe games and the same complete development battle schedules. Compare the stronger weight to both outcome-only PPO and the original 0.25 condition. Record effects under standalone play and three-turn search. Run this sensitivity check on Sketch5. Treat its results as exploratory because the two weights use the same development teams.

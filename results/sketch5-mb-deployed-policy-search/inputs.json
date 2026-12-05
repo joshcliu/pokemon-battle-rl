@@ -1,0 +1,24 @@
+{
+  "features": [
+    "log_prior_temperature",
+    "late_log_prior_temperature",
+    "mechanics",
+    "damage_ko",
+    "support",
+    "switch",
+    "protect",
+    "early_speed_control"
+  ],
+  "games_per_candidate": 36,
+  "league": "5a89366740df51cdfd0c74fdc66b43a4564e9c61f0cf3b85942de4a796229414",
+  "population": 10,
+  "rounds": 4,
+  "source": "9da32e4d577e84d7ba39b0b740a0b0d8cb07e6cb74c8b54b3d786e3f6d208b5f",
+  "weights": {
+    "champion-bc-reply": 0.325,
+    "champion-heuristic": 0.325,
+    "independent-ppo": 0.11666666666666665,
+    "released-bc": 0.11666666666666665,
+    "round2-reference": 0.11666666666666665
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "baseline": "round2-actor",
+  "challenger": "pairoutcomes-16k-rate-actor",
+  "panel": "screen",
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "games": 640,
+  "weighted_delta": -0.021744791666666673,
+  "paired_95_ci": [
+    -0.05768229166666667,
+    0.013481445312499575
+  ],
+  "per_seed": {
+    "2": -0.071875,
+    "3": -0.006510416666666666,
+    "4": -0.018749999999999996,
+    "5": 0.010156250000000002
+  },
+  "per_opponent": {
+    "released-bc": {
+      "score_delta": -0.0078125,
+      "improved": 8,
+      "regressed": 9,
+      "tied": 111
+    },
+    "independent-ppo": {
+      "score_delta": 0.015625,
+      "improved": 10,
+      "regressed": 8,
+      "tied": 110
+    },
+    "round2-reference": {
+      "score_delta": 0.0234375,
+      "improved": 11,
+      "regressed": 8,
+      "tied": 109
+    },
+    "champion-heuristic": {
+      "score_delta": -0.0546875,
+      "improved": 3,
+      "regressed": 10,
+      "tied": 115
+    },
+    "champion-bc-reply": {
+      "score_delta": -0.0234375,
+      "improved": 4,
+      "regressed": 7,
+      "tied": 117
+    }
+  },
+  "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+}

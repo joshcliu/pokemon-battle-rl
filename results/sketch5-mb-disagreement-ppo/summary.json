@@ -1,0 +1,144 @@
+{
+  "collection": {
+    "train": {
+      "games": 1024,
+      "decisions": 10057,
+      "searched": 8412,
+      "disagreements": 3200
+    },
+    "probe": {
+      "games": 128,
+      "decisions": 1441,
+      "searched": 1193,
+      "disagreements": 479
+    }
+  },
+  "probe": {
+    "parent": {
+      "corrected": 0,
+      "disagreements": 479,
+      "kept": 714,
+      "agreements": 714
+    },
+    "ppo": {
+      "corrected": 5,
+      "disagreements": 479,
+      "kept": 701,
+      "agreements": 714
+    },
+    "ppo-feedback": {
+      "corrected": 23,
+      "disagreements": 479,
+      "kept": 684,
+      "agreements": 714
+    }
+  },
+  "standalone": {
+    "games_per_policy": 2048,
+    "wins": {
+      "parent": 1430,
+      "ppo": 1430,
+      "ppo-feedback": 1435
+    },
+    "ties": {
+      "parent": 0,
+      "ppo": 0,
+      "ppo-feedback": 0
+    },
+    "disagreement_minus": {
+      "parent": {
+        "delta_pp": 0.244,
+        "lower_upper_95": [
+          -1.807,
+          2.246
+        ],
+        "lower_upper_97_5": [
+          -2.148,
+          2.588
+        ],
+        "gained": 87,
+        "lost": 82,
+        "by_checkpoint_pp": [
+          1.367,
+          -0.977,
+          0.977,
+          -0.391
+        ]
+      },
+      "ppo": {
+        "delta_pp": 0.244,
+        "lower_upper_95": [
+          -1.514,
+          2.051
+        ],
+        "lower_upper_97_5": [
+          -1.758,
+          2.393
+        ],
+        "gained": 92,
+        "lost": 87,
+        "by_checkpoint_pp": [
+          -0.391,
+          0.781,
+          -0.195,
+          0.781
+        ]
+      }
+    },
+    "beats_both_adjusted": false
+  },
+  "search": {
+    "games_per_policy": 1024,
+    "wins": {
+      "parent": 869,
+      "ppo": 871,
+      "ppo-feedback": 865
+    },
+    "ties": {
+      "parent": 0,
+      "ppo": 0,
+      "ppo-feedback": 0
+    },
+    "disagreement_minus": {
+      "parent": {
+        "delta_pp": -0.391,
+        "lower_upper_95": [
+          -2.539,
+          1.855
+        ],
+        "lower_upper_97_5": [
+          -2.832,
+          2.246
+        ],
+        "gained": 22,
+        "lost": 26,
+        "by_checkpoint_pp": [
+          0.0,
+          0.391,
+          -1.172,
+          -0.781
+        ]
+      },
+      "ppo": {
+        "delta_pp": -0.586,
+        "lower_upper_95": [
+          -2.832,
+          1.465
+        ],
+        "lower_upper_97_5": [
+          -3.223,
+          1.758
+        ],
+        "gained": 24,
+        "lost": 30,
+        "by_checkpoint_pp": [
+          -1.562,
+          0.391,
+          0.0,
+          -1.172
+        ]
+      }
+    },
+    "beats_both_adjusted": false
+  }
+}

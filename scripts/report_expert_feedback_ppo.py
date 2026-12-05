@@ -1,5 +1,6 @@
 """Verify matched game records and summarize the fixed planner-feedback experiment."""
 
+import argparse
 import csv
 import gzip
 import json
@@ -18,6 +19,24 @@ SEEDS = (2, 3, 4, 5)
 def read(file):
     with file.open(newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def roster_draws():
+    rng = np.random.default_rng(20261202)
+    team_a = rng.integers(4, size=(10000, 4, 1))
+    team_b = rng.integers(8, size=(10000, 1, 8))
+    return team_a, team_b
+
+
+def paired_effect(delta, team_a, team_b):
+    by_roster = delta.mean(axis=(2, 3, 4))
+    bootstrap = 100 * by_roster[team_a, team_b].mean(axis=(1, 2))
+    return dict(
+        difference_pp=round(100 * delta.mean(), 3),
+        bootstrap95_pp=np.quantile(bootstrap, [0.025, 0.975]).round(3).tolist(),
+        gained=int((delta == 1).sum()),
+        lost=int((delta == -1).sum()),
+    )
 
 
 def summarize(mode, repetitions):
@@ -47,19 +66,10 @@ def summarize(mode, repetitions):
     counts = wins.sum(axis=(0, 1, 2, 3, 4))
     per_seed = wins.sum(axis=(0, 1, 3, 4))
     pairs = {}
-    rng = np.random.default_rng(20261202)
-    team_a = rng.integers(4, size=(10000, 4, 1))
-    team_b = rng.integers(8, size=(10000, 1, 8))
+    team_a, team_b = roster_draws()
     for a, b in ((2, 1), (2, 0), (1, 0)):
         delta = wins[..., a] - wins[..., b]
-        by_roster = delta.mean(axis=(2, 3, 4))
-        bootstrap = 100 * by_roster[team_a, team_b].mean(axis=(1, 2))
-        pairs[f"{ARMS[a]} minus {ARMS[b]}"] = dict(
-            difference_pp=round(100 * delta.mean(), 3),
-            bootstrap95_pp=np.quantile(bootstrap, [0.025, 0.975]).round(3).tolist(),
-            gained=int((delta == 1).sum()),
-            lost=int((delta == -1).sum()),
-        )
+        pairs[f"{ARMS[a]} minus {ARMS[b]}"] = paired_effect(delta, team_a, team_b)
     return dict(
         games_per_arm=len(cells),
         wins=dict(zip(ARMS, counts.tolist(), strict=True)),
@@ -105,6 +115,11 @@ def diagnostics():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--strong", action="store_true", help="Summarize the 1.0 feedback weight.")
+    if parser.parse_args().strong:
+        RUN = ROOT / "runs/expert-feedback-ppo-strong"
+        OUT = ROOT / "results/expert-feedback-ppo-strong"
     result = dict(
         greedy=summarize("greedy", 4), search=summarize("search", 2), diagnostics=diagnostics()
     )

@@ -1,0 +1,149 @@
+{
+  "greedy": {
+    "games_per_arm": 1024,
+    "wins": {
+      "parent": 715,
+      "ppo": 707,
+      "ppo-feedback": 710
+    },
+    "wins_per_seed": {
+      "2": {
+        "parent": 184,
+        "ppo": 183,
+        "ppo-feedback": 183
+      },
+      "3": {
+        "parent": 181,
+        "ppo": 179,
+        "ppo-feedback": 181
+      },
+      "4": {
+        "parent": 182,
+        "ppo": 182,
+        "ppo-feedback": 183
+      },
+      "5": {
+        "parent": 168,
+        "ppo": 163,
+        "ppo-feedback": 163
+      }
+    },
+    "ties": {
+      "parent": 0,
+      "ppo": 0,
+      "ppo-feedback": 0
+    },
+    "comparisons": {
+      "ppo-feedback minus ppo": {
+        "difference_pp": 0.293,
+        "bootstrap95_pp": [
+          -1.272,
+          2.051
+        ],
+        "gained": 22,
+        "lost": 19
+      },
+      "ppo-feedback minus parent": {
+        "difference_pp": -0.488,
+        "bootstrap95_pp": [
+          -2.051,
+          1.367
+        ],
+        "gained": 21,
+        "lost": 26
+      },
+      "ppo minus parent": {
+        "difference_pp": -0.781,
+        "bootstrap95_pp": [
+          -2.441,
+          0.781
+        ],
+        "gained": 15,
+        "lost": 23
+      }
+    }
+  },
+  "search": {
+    "games_per_arm": 512,
+    "wins": {
+      "parent": 446,
+      "ppo": 448,
+      "ppo-feedback": 446
+    },
+    "wins_per_seed": {
+      "2": {
+        "parent": 117,
+        "ppo": 115,
+        "ppo-feedback": 114
+      },
+      "3": {
+        "parent": 113,
+        "ppo": 116,
+        "ppo-feedback": 113
+      },
+      "4": {
+        "parent": 105,
+        "ppo": 104,
+        "ppo-feedback": 105
+      },
+      "5": {
+        "parent": 111,
+        "ppo": 113,
+        "ppo-feedback": 114
+      }
+    },
+    "ties": {
+      "parent": 0,
+      "ppo": 0,
+      "ppo-feedback": 0
+    },
+    "comparisons": {
+      "ppo-feedback minus ppo": {
+        "difference_pp": -0.391,
+        "bootstrap95_pp": [
+          -4.297,
+          2.734
+        ],
+        "gained": 7,
+        "lost": 9
+      },
+      "ppo-feedback minus parent": {
+        "difference_pp": 0.0,
+        "bootstrap95_pp": [
+          -2.344,
+          2.344
+        ],
+        "gained": 6,
+        "lost": 6
+      },
+      "ppo minus parent": {
+        "difference_pp": 0.391,
+        "bootstrap95_pp": [
+          -1.758,
+          3.516
+        ],
+        "gained": 7,
+        "lost": 5
+      }
+    }
+  },
+  "diagnostics": {
+    "train_games": 256,
+    "train_decisions": 2477,
+    "train_labels": 672,
+    "probe_games": 64,
+    "probe_labels": 170,
+    "parent": {
+      "probe_ce": 1.8806447044836685,
+      "probe_agreement": 0.6176470588235294
+    },
+    "ppo": {
+      "probe_ce": 1.882942894698285,
+      "probe_agreement": 0.6235294117647059
+    },
+    "ppo-feedback": {
+      "probe_ce": 1.8797163195086315,
+      "probe_agreement": 0.6235294117647059
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "baseline": "round2-actor",
+  "challenger": "mb70-two-actor",
+  "panel": "screen",
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "games": 640,
+  "weighted_delta": -0.036393229166666666,
+  "paired_95_ci": [
+    -0.06868489583333333,
+    -0.002408854166666672
+  ],
+  "per_seed": {
+    "2": -0.07109375,
+    "3": -0.03984375,
+    "4": -0.04270833333333333,
+    "5": 0.008072916666666666
+  },
+  "per_opponent": {
+    "released-bc": {
+      "score_delta": 0.0703125,
+      "improved": 14,
+      "regressed": 5,
+      "tied": 109
+    },
+    "independent-ppo": {
+      "score_delta": 0.015625,
+      "improved": 12,
+      "regressed": 10,
+      "tied": 106
+    },
+    "round2-reference": {
+      "score_delta": 0.015625,
+      "improved": 8,
+      "regressed": 6,
+      "tied": 114
+    },
+    "champion-heuristic": {
+      "score_delta": -0.0859375,
+      "improved": 2,
+      "regressed": 13,
+      "tied": 113
+    },
+    "champion-bc-reply": {
+      "score_delta": -0.0625,
+      "improved": 3,
+      "regressed": 11,
+      "tied": 114
+    }
+  },
+  "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+}

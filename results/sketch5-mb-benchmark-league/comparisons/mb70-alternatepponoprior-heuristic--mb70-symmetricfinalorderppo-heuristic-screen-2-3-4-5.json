@@ -1,0 +1,56 @@
+{
+  "baseline": "mb70-alternatepponoprior-heuristic",
+  "challenger": "mb70-symmetricfinalorderppo-heuristic",
+  "panel": "screen",
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "games": 640,
+  "weighted_delta": 0.005989583333333333,
+  "paired_95_ci": [
+    -0.06002604166666666,
+    0.07298177083333333
+  ],
+  "per_seed": {
+    "2": -0.02682291666666667,
+    "3": -0.002864583333333332,
+    "4": 0.055208333333333325,
+    "5": -0.0015624999999999962
+  },
+  "per_opponent": {
+    "released-bc": {
+      "score_delta": 0.0234375,
+      "improved": 13,
+      "regressed": 10,
+      "tied": 105
+    },
+    "independent-ppo": {
+      "score_delta": -0.03125,
+      "improved": 11,
+      "regressed": 15,
+      "tied": 102
+    },
+    "round2-reference": {
+      "score_delta": 0.015625,
+      "improved": 17,
+      "regressed": 15,
+      "tied": 96
+    },
+    "champion-heuristic": {
+      "score_delta": 0.03125,
+      "improved": 19,
+      "regressed": 15,
+      "tied": 94
+    },
+    "champion-bc-reply": {
+      "score_delta": -0.015625,
+      "improved": 17,
+      "regressed": 19,
+      "tied": 92
+    }
+  },
+  "weights_sha256": "a2648e690830b103e2b9ececa2d7d59df10894ecd4178419e9a96c23c42e37ed"
+}

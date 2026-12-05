@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "sketch5-mb-pair-outcomes": "4869e2367bd336e8305e6c395c37dd72f97cefa7dcf2cc880ab2a66e59055bfa",
+    "sketch5-mb-pair-ppo": "4922a864427358f6d324e3d6c3d015c073ac6a3874212b159e926294293c2ceb"
+  },
+  "script": "a1fe3189e7b1a1352fdb69bf654b66ee363f68178dbc259d917f78755b83e250",
+  "sources": [
+    [
+      "sketch5-mb-pair-ppo",
+      "control"
+    ],
+    [
+      "sketch5-mb-pair-ppo",
+      "pair"
+    ],
+    [
+      "sketch5-mb-pair-outcomes",
+      "rate"
+    ],
+    [
+      "sketch5-mb-pair-outcomes",
+      "paired"
+    ]
+  ]
+}

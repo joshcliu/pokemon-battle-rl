@@ -4,6 +4,7 @@ import argparse
 import copy
 import functools
 import multiprocessing
+import os
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -27,13 +28,17 @@ from vgc_posttrain import ROOT, Match, atomic_rows, batch_obs
 from pokemon_rl.expert_iteration import pad_candidates, sim_seed, soft_target
 from pokemon_rl.policy import advantages
 
-RUN = ROOT / "runs/expert-feedback-ppo"
-OUT = ROOT / "results/expert-feedback-ppo"
+WEIGHT = float(os.environ.get("PLANNER_PPO_WEIGHT", "0.25"))
+if WEIGHT not in (0.25, 1.0):
+    raise ValueError("Supported planner feedback weights are 0.25 and 1.0")
+STUDY = "expert-feedback-ppo" if WEIGHT == 0.25 else "expert-feedback-ppo-strong"
+DATA = ROOT / "runs/expert-feedback-ppo"
+RUN = ROOT / "runs" / STUDY
+OUT = ROOT / "results" / STUDY
 TRAIN = 64
 PROBE = 16
 REPLICATES = 4
 ARMS = ("parent", "ppo", "ppo-feedback")
-WEIGHT = 0.25
 
 
 def setup():
@@ -41,7 +46,7 @@ def setup():
 
 
 def data_file(seed, game):
-    return RUN / f"data-{seed}-{game}.pt"
+    return DATA / f"data-{seed}-{game}.pt"
 
 
 @torch.no_grad()
@@ -114,9 +119,13 @@ def probe(model, games):
     return dict(probe_labels=n, probe_ce=loss / n, probe_agreement=correct / n)
 
 
-def fit(seed):
-    all_games = [torch.load(data_file(seed, g), weights_only=False) for g in range(TRAIN + PROBE)]
-    games, held = all_games[:TRAIN], all_games[TRAIN:]
+def fit(
+    seed, *, game_path=data_file, train=TRAIN, probe_games=PROBE, run=RUN, out=OUT, weight=WEIGHT
+):
+    all_games = [
+        torch.load(game_path(seed, g), weights_only=False) for g in range(train + probe_games)
+    ]
+    games, held = all_games[:train], all_games[train:]
     frames = [f for g in games for f in g["frames"]]
     labels = [label for g in games for label in g["labels"]]
     actions = torch.tensor([a for g in games for a in g["actions"]])
@@ -141,13 +150,13 @@ def fit(seed):
                     gain = torch.minimum(adv[ix] * ratio, adv[ix] * ratio.clamp(0.8, 1.2))
                     loss = -gain.mean() - 0.005 * dist.entropy().mean()
                     if arm == "ppo-feedback":
-                        loss = loss + WEIGHT * teacher_loss(dist.logits, [labels[i] for i in ix])[0]
+                        loss = loss + weight * teacher_loss(dist.logits, [labels[i] for i in ix])[0]
                     optimizer.zero_grad()
                     loss.backward()
                     torch.nn.utils.clip_grad_norm_(model.parameters(), 0.5, error_if_nonfinite=True)
                     optimizer.step()
             assert not torch.equal(parent.base.action_net.weight, model.base.action_net.weight)
-            save(RUN / f"{arm}-{seed}.pt", model.state_dict())
+            save(run / f"{arm}-{seed}.pt", model.state_dict())
         rows.append(
             dict(
                 seed=seed,
@@ -159,25 +168,25 @@ def fit(seed):
                 **probe(model, held),
             )
         )
-    atomic_rows(OUT / f"fit-{seed}.csv", rows)
+    atomic_rows(out / f"fit-{seed}.csv", rows)
 
 
 @functools.lru_cache(maxsize=12)
-def actor(seed, arm):
+def actor(seed, arm, run=RUN):
     model = policy(seed, 2)
     if arm == "parent":
         return model
     model = copy.deepcopy(model)
-    model.load_state_dict(torch.load(RUN / f"{arm}-{seed}.pt", weights_only=True))
+    model.load_state_dict(torch.load(run / f"{arm}-{seed}.pt", weights_only=True))
     return model
 
 
 @torch.no_grad()
-def evaluate(task):
+def evaluate(task, *, run=RUN, sim_offset=19_000_000):
     seed, cell, search = task
     i, j, direction, own, foe, start = cell
     mode = "search" if search else "greedy"
-    dest = RUN / f"eval-{mode}-{seed}-{i}-{j}-{direction}.csv"
+    dest = run / f"eval-{mode}-{seed}-{i}-{j}-{direction}.csv"
     if dest.exists():
         return
     prior = public_info(own, foe, seed)[1] if search else None
@@ -186,9 +195,9 @@ def evaluate(task):
     for k in range(2 if search else REPLICATES):
         side = ("p1", "p2")[k % 2]
         # Fresh simulator seeds on the published development teams.
-        sim = start + 19_000_000 + k
+        sim = start + sim_offset + k
         for arm in ARMS:
-            model = actor(seed, arm)
+            model = actor(seed, arm, run)
             match.reset(own, foe, sim, side, preview="native")
             while True:
                 raw = match.obs()
