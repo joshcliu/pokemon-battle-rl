@@ -227,6 +227,8 @@ We also evaluate complete battles against released BC, an independent PPO bot, C
 
 On the same 256 full games, ordinary search scored 66.67%, an eight-move chooser with independently trained heads scored 63.57%, and jointly trained heads scored 62.89%. Joint training changed the weighted score by −0.69 points relative to independent training (paired 95% interval −2.68 to +1.34). [Eight-move run and paired results](results/sketch5-mb-full-menu-credit/README.md) · [Exact team matrix](results/sketch5-mb-first-disagreement/teams.md) · [Download checkpoints and game records](docs/sketch5-artifacts/README.md)
 
+With the eight-move chooser trained on the same 374 positions as the narrow chooser, independent heads won 178 of 256 games (68.85% weighted), joint heads won 177 (68.45%), and ordinary search won 172 (66.67%). Independent training gained 2.19 points over ordinary search (paired 95% interval −0.66 to +5.23). All six net wins came against the three opponents that played without search. The independent heads matched ordinary search against both frozen search champions. [Matched 374-position study](results/sketch5-mb-full-menu-374/README.md) · [Proposer-only comparison](results/sketch5-mb-full-menu-374/proposer-only.md) · [Single-turn rollout diagnostic](results/sketch5-mb-full-menu-374/opportunity.md) · [Exact teams and submitted fours](results/sketch5-mb-first-disagreement/teams.md) · [Weights and native game records](results/sketch5-mb-full-menu-374/artifacts.md)
+
 ## Repository map
 
 - `simulator/bridge.cjs`: seeded simulator transport and player-perspective messages.

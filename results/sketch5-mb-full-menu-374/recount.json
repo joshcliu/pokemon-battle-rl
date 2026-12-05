@@ -1,0 +1,78 @@
+{
+  "roster_pairs": 128,
+  "scores": {
+    "allordersjoint": 0.6844791666666667,
+    "allordersseparate": 0.6885416666666666,
+    "independent64": 0.6357291666666667,
+    "joint64": 0.6288541666666667,
+    "jointproposerwithsearch": 0.6666666666666667,
+    "learnedspreadreply": 0.6698958333333332,
+    "narrow374": 0.6703125000000001,
+    "nativefallencounter": 0.6666666666666667
+  },
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "stages": {
+    "boards": 0,
+    "controls": 0,
+    "draws": 0,
+    "eval-lock": 0,
+    "fit": 0,
+    "games": 0,
+    "lock": 0,
+    "verify": 0
+  },
+  "totals": {
+    "allordersjoint": {
+      "draws": 0,
+      "losses": 79,
+      "wins": 177
+    },
+    "allordersseparate": {
+      "draws": 0,
+      "losses": 78,
+      "wins": 178
+    },
+    "independent64": {
+      "draws": 0,
+      "losses": 91,
+      "wins": 165
+    },
+    "joint64": {
+      "draws": 0,
+      "losses": 93,
+      "wins": 163
+    },
+    "jointproposerwithsearch": {
+      "draws": 0,
+      "losses": 84,
+      "wins": 172
+    },
+    "learnedspreadreply": {
+      "draws": 0,
+      "losses": 83,
+      "wins": 173
+    },
+    "narrow374": {
+      "draws": 0,
+      "losses": 83,
+      "wins": 173
+    },
+    "nativefallencounter": {
+      "draws": 0,
+      "losses": 84,
+      "wins": 172
+    }
+  },
+  "weights": {
+    "champion-bc-reply": 0.325,
+    "champion-heuristic": 0.325,
+    "independent-ppo": 0.11666666666666665,
+    "released-bc": 0.11666666666666665,
+    "round2-reference": 0.11666666666666665
+  }
+}
