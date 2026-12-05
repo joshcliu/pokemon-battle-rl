@@ -4,6 +4,7 @@ The [experiment release](https://github.com/joshcliu/pokemon-battle-rl/releases/
 
 | To inspect | Repository record | Run archive |
 |---|---|---|
+| Neural action-value ranking and an offline policy trained on critic rewards | [Full-game comparison](../../results/sketch5-mb-neural-move-critic/README.md), [held-roster ranking](../../results/sketch5-mb-neural-move-critic/ranking.md), and [linear intervention rule](../../results/sketch5-mb-neural-move-critic/gate.md) | [Trained models and native game records](../../results/sketch5-mb-neural-move-critic/artifacts.md) |
 | Eight-move chooser fitted on the same 374 positions as the narrow chooser | [Matched 256-game comparison](../../results/sketch5-mb-full-menu-374/README.md) and [reproduction guide](../../results/sketch5-mb-full-menu-374/artifacts.md) | [New native records](../../results/sketch5-mb-full-menu-374/native-records.tar.gz) and `joint-training-final.tar.zst` |
 | Joint training with a chooser that can select any searched order | [Eight-move comparison](../../results/sketch5-mb-full-menu-credit/README.md) and [256-game team matrix](../../results/sketch5-mb-first-disagreement/teams.md) | `joint-training-final.tar.zst` |
 | Credit assignment, first disagreements and paired replays | [Joint targets](../../results/sketch5-mb-first-joint-credit/README.md), [replay interventions](../../results/sketch5-mb-first-joint-credit/replays.md) and [complete-menu diagnostic](../../results/sketch5-mb-eight-order-opportunity/README.md) | `joint-training-final.tar.zst` |

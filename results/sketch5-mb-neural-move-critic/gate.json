@@ -1,0 +1,6045 @@
+{
+  "by_opponent": {
+    "champion-bc-reply": [
+      [
+        0.525,
+        0.525,
+        0.525,
+        0.55
+      ],
+      [
+        0.65,
+        0.65,
+        0.65,
+        0.65
+      ]
+    ],
+    "champion-heuristic": [
+      [
+        0.75,
+        0.8,
+        0.625,
+        0.8
+      ],
+      [
+        0.45,
+        0.4,
+        0.35,
+        0.4
+      ]
+    ],
+    "independent-ppo": [
+      [
+        0.8125,
+        0.8125,
+        0.75,
+        0.8125
+      ],
+      [
+        0.875,
+        0.9375,
+        0.875,
+        0.9375
+      ]
+    ],
+    "released-bc": [
+      [
+        0.9375,
+        1.0,
+        0.875,
+        1.0
+      ],
+      [
+        0.8125,
+        0.875,
+        0.8125,
+        0.875
+      ]
+    ],
+    "round2-reference": [
+      [
+        0.5625,
+        0.6875,
+        0.5,
+        0.6875
+      ],
+      [
+        0.8125,
+        0.875,
+        0.8125,
+        0.875
+      ]
+    ]
+  },
+  "counts": {
+    "changed": 140,
+    "different_replacement": 72,
+    "eligible": 1654
+  },
+  "fixtures": [
+    {
+      "digests": [
+        "9809c0150694bd787b8fdac059304d1a46c6fd9d7271e4e31e389320e703b6bd",
+        "4174410d11b5c99c10ce6700efffbb35034fc35245d0dfe89bb98da65dc418de",
+        "efb8e200b3f6a3b2f546a6110a0b79cc7c0ddde5c1bced533acc6aef6dfe4948",
+        "d1d9726662e433bbaf4778e5a2be0e643bc03400a12912799b227e4fb917ac3e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 0,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010000
+    },
+    {
+      "digests": [
+        "f8fe6dd2c689d15267735c8badd1b71147d5a808f592aac1a414670bc54ad9f1",
+        "1a2da2bf9f3654fbe89a62c03f7e28e0a37e3c4fa0d3a75e50d303a96b7403a4",
+        "152a10ca08cb61e1f93281a015c56bcb63656b0221ccf9bbf654ffeaae19e859",
+        "ecc39ad045149eef3ee351c0c235774819064d2817846c0cd22574667200546b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 0,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010001
+    },
+    {
+      "digests": [
+        "d35665abdc0ba02283a1a9398f8ab8cb40141de1451078f693833b8559360b6a",
+        "2b13d3d3077b8583c94a60da22022ed527a7cf94c421f22989fc0d68069c5c89",
+        "69d6a31250df9b5779da265b6fe9c797a69e7495558c1455a8990fa666a0ec03",
+        "d4d5dc9355d36d37a462a442cc8f2743b952815a798d2535627ef3ffd0a50dfe"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 1,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010047
+    },
+    {
+      "digests": [
+        "4679fb00de1b3709fbea5e5148a68aa2e66ef113ad4a9c176aa51c865afac6b6",
+        "4679fb00de1b3709fbea5e5148a68aa2e66ef113ad4a9c176aa51c865afac6b6",
+        "4e5c2f040d8905be5e8d8b80cae4a8a7c08cf8987151d6b2f132d89b0c4f39aa",
+        "4679fb00de1b3709fbea5e5148a68aa2e66ef113ad4a9c176aa51c865afac6b6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 1,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010048
+    },
+    {
+      "digests": [
+        "e90c022df03cc0a3e580933d427b8e1732fc3ec51aa3939020ebbdc8fd2f6ab2",
+        "542b3f694e58f83aa5ae7dd83b9c1aceda27b15ad807e812e80103f089be6d75",
+        "cddfc273691d4f885160f6c3c9be2a8dfbac8c812f8b9fc6177f22c08d8d4cf7",
+        "4443a0be772bb7d521fc234f433a8da778582bbecb20a4dd4bed51c84c1af30d"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 2,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010094
+    },
+    {
+      "digests": [
+        "e7cdd35dc8f2f8be4348356579f8eab9ed6c558c271af1e6713b12be59ffa534",
+        "e7cdd35dc8f2f8be4348356579f8eab9ed6c558c271af1e6713b12be59ffa534",
+        "cd66d764157389ce86b1c6fd45c0f296001f198c79929c9c81421a8fceddb5b0",
+        "e7cdd35dc8f2f8be4348356579f8eab9ed6c558c271af1e6713b12be59ffa534"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 2,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010095
+    },
+    {
+      "digests": [
+        "63d747e1995f9d27311bf8395a6f73d59190664b98bc9acbdc9ebaee76b76851",
+        "60da2ed27e4006b47b0b38837b85c6b18cdb16821572e79be7e9d3861686c089",
+        "be4aa0ffc1c93bb797b5ad67d69a207f2834e9eecb13cc09d94b7b0bca9bb36a",
+        "f1e746c87f7a4dcbd14de2405dcbd64b7cd0593fffb2a3789bcb10777a817044"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 3,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010141
+    },
+    {
+      "digests": [
+        "4e8332968b4fb2f7a9aa87215cb3b3f841ca2efbf579461eef6bcad4aba623ac",
+        "574c3a714a56fd350725e9cf9bac53541c16df258f929865ca4174a803b4c93e",
+        "b4769000fe076a84a41b62ca5f3cc1ad52b44c896f3cb87a1201d7ee6fc532ad",
+        "574c3a714a56fd350725e9cf9bac53541c16df258f929865ca4174a803b4c93e"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 3,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010142
+    },
+    {
+      "digests": [
+        "6d9f601204a2668c96c5adbcd909ee96fb74290e95807162c0d4aba27988bc2f",
+        "6d9f601204a2668c96c5adbcd909ee96fb74290e95807162c0d4aba27988bc2f",
+        "540a15c08cb1bfd85d1b8ef6d4adf9fb63fd5cc3594fab14d9c2065c0361b071",
+        "6d9f601204a2668c96c5adbcd909ee96fb74290e95807162c0d4aba27988bc2f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 4,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010188
+    },
+    {
+      "digests": [
+        "55e871cbbe8a718a319864cf10f0608fd4139a97c19c69910b59c82aa10bc1f0",
+        "5004c9b2673392ed6cd15d87b5eeab3dee7d51e666a9b8d3f7eddadb2eab5a0f",
+        "0f0cc61f7d5c34128cf149415421e9e36ef6287be09f758c153166d8916a5dcc",
+        "5004c9b2673392ed6cd15d87b5eeab3dee7d51e666a9b8d3f7eddadb2eab5a0f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 4,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010189
+    },
+    {
+      "digests": [
+        "034b147cedaa13714cdb0404c60b2a009a2ae82438031061638fbf79c4865852",
+        "034b147cedaa13714cdb0404c60b2a009a2ae82438031061638fbf79c4865852",
+        "91d5bb8a45e959b40972465cc64df2d76fab2b8386464ad4d72b053452e1ecdd",
+        "034b147cedaa13714cdb0404c60b2a009a2ae82438031061638fbf79c4865852"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 5,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010235
+    },
+    {
+      "digests": [
+        "28b426529b4ccaf92aa205ac69168ccf021016fb9239f64b15593c8e39054bb2",
+        "28b426529b4ccaf92aa205ac69168ccf021016fb9239f64b15593c8e39054bb2",
+        "28b426529b4ccaf92aa205ac69168ccf021016fb9239f64b15593c8e39054bb2",
+        "28b426529b4ccaf92aa205ac69168ccf021016fb9239f64b15593c8e39054bb2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 5,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010236
+    },
+    {
+      "digests": [
+        "0f0853465d74f5382f9d12fba591f4a49611fc0b7ded11ab5f78d957dfb3345e",
+        "0f0853465d74f5382f9d12fba591f4a49611fc0b7ded11ab5f78d957dfb3345e",
+        "d233dbaf184c2df36c9ddadf08619cdf1793d5bf4efd168496007337fdcd2b51",
+        "0f0853465d74f5382f9d12fba591f4a49611fc0b7ded11ab5f78d957dfb3345e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 6,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010282
+    },
+    {
+      "digests": [
+        "13f9a3133d02219f5996f1973b5f407c48696c3b1813238708c3556cbcaef368",
+        "13f9a3133d02219f5996f1973b5f407c48696c3b1813238708c3556cbcaef368",
+        "f6b29a3710f42d81a4df3030bd0ec95cb2c840d9fa6e0151087d19b0db6d5c7a",
+        "13f9a3133d02219f5996f1973b5f407c48696c3b1813238708c3556cbcaef368"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 6,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010283
+    },
+    {
+      "digests": [
+        "ad2bf70ffb0d1c22a72bd575869c217b6397ab532573e96f1d911949b469c49c",
+        "ad2bf70ffb0d1c22a72bd575869c217b6397ab532573e96f1d911949b469c49c",
+        "bd922715e8dbfc8d2bf1b4e410058b7f83c142c383248f4bbdd79f7f2a77e045",
+        "ad2bf70ffb0d1c22a72bd575869c217b6397ab532573e96f1d911949b469c49c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 7,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010329
+    },
+    {
+      "digests": [
+        "c422bdb92141ab7f54e909227693ba5ee16fca6169044cafc36132bd9ef4154a",
+        "c422bdb92141ab7f54e909227693ba5ee16fca6169044cafc36132bd9ef4154a",
+        "d402dad4641a12e0d22864f79ed3a9660e7aa844f75f79299fef44e7e7db08dd",
+        "c422bdb92141ab7f54e909227693ba5ee16fca6169044cafc36132bd9ef4154a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 7,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010330
+    },
+    {
+      "digests": [
+        "303eafb7487180cf68abea8e4fc935572b16df981e0ef4a3f3ec86dc418a1bc8",
+        "e98af1b3e31e62015dd629580c34da9f927ded17239f647fe9efadc92d23975e",
+        "877fc90e8dd8d85aee6e8e46135a27f95d85f427459b0adb4a3d8bb42b7779a2",
+        "e98af1b3e31e62015dd629580c34da9f927ded17239f647fe9efadc92d23975e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 8,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010376
+    },
+    {
+      "digests": [
+        "0a75d7eb55eca12a9dfafa28d3037eb186734353b25ad59980b04ca5ee1e2d00",
+        "0a75d7eb55eca12a9dfafa28d3037eb186734353b25ad59980b04ca5ee1e2d00",
+        "09c7a0166ac9fc3aebf4680c9b11cf8e6d614f568d1fbd989a281af820bf0bf5",
+        "0a75d7eb55eca12a9dfafa28d3037eb186734353b25ad59980b04ca5ee1e2d00"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 8,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010377
+    },
+    {
+      "digests": [
+        "1f9359f67735a469aada77d664a2c75a8eb7d151b72bb13e60b5101405e14725",
+        "1f9359f67735a469aada77d664a2c75a8eb7d151b72bb13e60b5101405e14725",
+        "6b025d9d5e9c956d927e4de768650cc3ef8904858e44bb4520a2b8e148b361e5",
+        "1f9359f67735a469aada77d664a2c75a8eb7d151b72bb13e60b5101405e14725"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 9,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010423
+    },
+    {
+      "digests": [
+        "45575f5f823caf6cc7830e7aff254082615646472cce0dd9418dd7db952bbc70",
+        "45575f5f823caf6cc7830e7aff254082615646472cce0dd9418dd7db952bbc70",
+        "65d30ee5dafad039c44c1716b75e30237b8714f73a45c0394809e41adb0220aa",
+        "45575f5f823caf6cc7830e7aff254082615646472cce0dd9418dd7db952bbc70"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 9,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010424
+    },
+    {
+      "digests": [
+        "4e6610f3b683f742bc6264e51994589e399df8102b1f01f19210ba1f68aa9f8e",
+        "4e6610f3b683f742bc6264e51994589e399df8102b1f01f19210ba1f68aa9f8e",
+        "e240bcdcd4e59860c40821c642cf944398c00643bccb804289eb0fa4ae5cb74b",
+        "4e6610f3b683f742bc6264e51994589e399df8102b1f01f19210ba1f68aa9f8e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 10,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010470
+    },
+    {
+      "digests": [
+        "317bbb2cc89211a332b60a53417eb7dbc2641c4c65f9b1eaf0ab618e2c50307f",
+        "7b29da88bebe4188e63c601ba0a70aafbc7f12e6abc33d01125cb6312252a1c9",
+        "d0a8220052df33485846aea1835437807c354782e9e09ec88971bd3b9e545744",
+        "6628c72f46bce9e179765d8d0dd8573e97f7a16aced724115d80f8e3c951b602"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 10,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010471
+    },
+    {
+      "digests": [
+        "cdfcd1c45677b06bf51064cb79c8fb193dcf38c68d9495afba1244ddce45a5f6",
+        "cdfcd1c45677b06bf51064cb79c8fb193dcf38c68d9495afba1244ddce45a5f6",
+        "8d536172ae8f4f225205460533ae7ca92d4f6ee1e3c80f40876b3a7fc24d07f7",
+        "cdfcd1c45677b06bf51064cb79c8fb193dcf38c68d9495afba1244ddce45a5f6"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 11,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010517
+    },
+    {
+      "digests": [
+        "a50a9561f7cbf6fb06e01f49ec36a434f7f7efc9a9a4eba1725661f9ec4e5d9b",
+        "38ff81876039beb64c5838e48464d789f677cb175547c035dd5d026c07158935",
+        "38ff81876039beb64c5838e48464d789f677cb175547c035dd5d026c07158935",
+        "38ff81876039beb64c5838e48464d789f677cb175547c035dd5d026c07158935"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB482.txt",
+      "index": 11,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010518
+    },
+    {
+      "digests": [
+        "78f5cf9dc691138f1bc7f6d3cce98e40d5bb2fef30a81bbffd416ce015d010ce",
+        "78f5cf9dc691138f1bc7f6d3cce98e40d5bb2fef30a81bbffd416ce015d010ce",
+        "75ff1d3eb4e3c4bac771b8a00dfa80c0a110dc7314dd2c3e6bc923c821cdabc3",
+        "78f5cf9dc691138f1bc7f6d3cce98e40d5bb2fef30a81bbffd416ce015d010ce"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 12,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010564
+    },
+    {
+      "digests": [
+        "b56acddcd16e0b424e6bae261c64ac94975386c51327e4a1bffb42f78429a1ea",
+        "5a188eaff25e3f86522f9d3548f53aa93646ddaa3825c99bacc22d1bb668c411",
+        "f747f58776768c24d67e0802f25695f62d64cf0ef4cc99bc59bf91387f8fda4d",
+        "5a188eaff25e3f86522f9d3548f53aa93646ddaa3825c99bacc22d1bb668c411"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 12,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010565
+    },
+    {
+      "digests": [
+        "393c8b7593f0ebd780cd0567d49a8a098bdf08912f2dca1530b12eabd075adbf",
+        "393c8b7593f0ebd780cd0567d49a8a098bdf08912f2dca1530b12eabd075adbf",
+        "6ddc89061d31aaf9b7fed19f52c6c2d02bfee4cf4056f6fa6c5fb3c85f9905bd",
+        "393c8b7593f0ebd780cd0567d49a8a098bdf08912f2dca1530b12eabd075adbf"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 13,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010611
+    },
+    {
+      "digests": [
+        "d2e9200b5b5d68fcb544be9fe76f03959c069a52ea2fbb3c0eacfb81fb2eb9de",
+        "b3b95862009757586ac17c8807d25c7c7f01d096ea96b436a00ca0930c858792",
+        "d10c83ab0153d1c4272312d285fcf58eb3d858190c98100ade22f02318158665",
+        "b3b95862009757586ac17c8807d25c7c7f01d096ea96b436a00ca0930c858792"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 13,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010612
+    },
+    {
+      "digests": [
+        "87cd3bceb0d6f4b07d9edb43a9b9ba645705d8b4c8139ff84ce50ab278b8da95",
+        "87cd3bceb0d6f4b07d9edb43a9b9ba645705d8b4c8139ff84ce50ab278b8da95",
+        "3e41bcf58d92292849301743b671c064a2deab0606f50d35d1865b1865dab1d2",
+        "87cd3bceb0d6f4b07d9edb43a9b9ba645705d8b4c8139ff84ce50ab278b8da95"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 14,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010658
+    },
+    {
+      "digests": [
+        "f607ef1483c68222f829a8ab0845ad90e57ea7362a995bba7611f9a2caab9e79",
+        "04080d808f8cd4a5ea06113c334df31585814cefa1e26b60ccff43e6fbfcd08c",
+        "60d1979f96b1948f9f649e5965c645029958cea4ce17baef2de017ee4c0c26e3",
+        "3cd0e1827940861bd0e339e9f0f673db1f9747a5df8f662403d921fba2d06097"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 14,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010659
+    },
+    {
+      "digests": [
+        "3bdcdf2df6a4538a8fd84eaddccf40b080123d3ee12351ef07bff2de6ec04358",
+        "3bdcdf2df6a4538a8fd84eaddccf40b080123d3ee12351ef07bff2de6ec04358",
+        "c195a3da0c07cc1fcf7a8873aab2225a34c084e22fbced226b2df182bfdb93d2",
+        "3bdcdf2df6a4538a8fd84eaddccf40b080123d3ee12351ef07bff2de6ec04358"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 15,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072010705
+    },
+    {
+      "digests": [
+        "2fe31cf30789ffb83fe3dc3613dd2f2af4684b4de7e498167bb883e677e03601",
+        "2fe31cf30789ffb83fe3dc3613dd2f2af4684b4de7e498167bb883e677e03601",
+        "188f0335364565d7824cb5bebee7563e11fcdc0bef20a713a9985411914ca43e",
+        "2fe31cf30789ffb83fe3dc3613dd2f2af4684b4de7e498167bb883e677e03601"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 15,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072010706
+    },
+    {
+      "digests": [
+        "fef42a5be066c45bfab2f5fe587024e5c3c435c1e785ec1e1bccb6001d3918f5",
+        "fef42a5be066c45bfab2f5fe587024e5c3c435c1e785ec1e1bccb6001d3918f5",
+        "32c6f1514ccdc2ba604fcbeeed8cb86322aa0f59107839baadfc177e1d4fc898",
+        "fef42a5be066c45bfab2f5fe587024e5c3c435c1e785ec1e1bccb6001d3918f5"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 16,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010752
+    },
+    {
+      "digests": [
+        "71c3e3741e6d57b1ceeae84a107073ae482557c00155a05df52802e18691ad9f",
+        "71c3e3741e6d57b1ceeae84a107073ae482557c00155a05df52802e18691ad9f",
+        "652353ca27a385ce94d34d6b7dea6210b13c9818d0299550f2f8064b992ad027",
+        "71c3e3741e6d57b1ceeae84a107073ae482557c00155a05df52802e18691ad9f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "index": 16,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010753
+    },
+    {
+      "digests": [
+        "da709369402831054f7626f8103c24c4de3052f0207e2a8ab5b7504b6204f291",
+        "3584a2d990c68b19e3602a69f66c61b97d411358109634202e9ae9cce84f58dd",
+        "7080cbc89ac795e28642ee620f31caff720f11e6401c8ae81f78066325388be8",
+        "5eb3b5332004d17d6ee4e4231d9b3146f53dc4cdc1247c0e6c9b8885d664d00f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 17,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010799
+    },
+    {
+      "digests": [
+        "88c6e12cd93f44748f49003373168bcb13bfd5542f64933928dfa502fa77cc96",
+        "88c6e12cd93f44748f49003373168bcb13bfd5542f64933928dfa502fa77cc96",
+        "29d4296b6f8679f72f3af0200f830acc5a0740c8f3a57abc3adb37e1a991161b",
+        "88c6e12cd93f44748f49003373168bcb13bfd5542f64933928dfa502fa77cc96"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 17,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010800
+    },
+    {
+      "digests": [
+        "8e0d9857fc54a432c77a720fc1fd3b74c7e007851a134eaba1b7f24de3227528",
+        "8f02fb5c5e1a8484b9f8fff753664110b31fbe5e88c1daa5b8dd6476056d5c76",
+        "292c4d412fe8ac6c3bf59859d56a011176cbbeeab070d411eaa803c8cc41475a",
+        "8f02fb5c5e1a8484b9f8fff753664110b31fbe5e88c1daa5b8dd6476056d5c76"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "index": 18,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010846
+    },
+    {
+      "digests": [
+        "5979d337e92c5ad6a674fc1dd371c0ebc9aec0ce1c4bb5edcb79b528451c9f77",
+        "5979d337e92c5ad6a674fc1dd371c0ebc9aec0ce1c4bb5edcb79b528451c9f77",
+        "bcd5a0af12189c5b3bfac7a8453da5b26464d8464e248dce0f0cd6e45d73dd6b",
+        "5979d337e92c5ad6a674fc1dd371c0ebc9aec0ce1c4bb5edcb79b528451c9f77"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 18,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010847
+    },
+    {
+      "digests": [
+        "1fa20ae1e63a423aac08206871a52d30d35a2ab300a7a83cd448340faf77791b",
+        "1fa20ae1e63a423aac08206871a52d30d35a2ab300a7a83cd448340faf77791b",
+        "1c06fe91d27ae9252e0ccbcb643a920486e8cb9f84f48c6dd8419ae461365081",
+        "1fa20ae1e63a423aac08206871a52d30d35a2ab300a7a83cd448340faf77791b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 19,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010893
+    },
+    {
+      "digests": [
+        "776d6eb9f0a22c96a7418e24ff82aef36fd0be3dcf026d9c960f81bd42373009",
+        "a05460ca596ea0e5e1caf645c77809a74f9c5710a5ddb04f32e808a954ba50e8",
+        "f2f3710ae0a6c572dabaa3222a52f928ce39e84f78c824d94f844d866fb3ecf3",
+        "881b1799e2612430462746cdb4efff109a4016681f60a8de8ea16217020e2d66"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 19,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010894
+    },
+    {
+      "digests": [
+        "60ff44e92c96e5a6bf39d0b13e82098be8ad26f34790aa5c5bf2ebf05bc0aeb0",
+        "60ff44e92c96e5a6bf39d0b13e82098be8ad26f34790aa5c5bf2ebf05bc0aeb0",
+        "91203281c7bf7959b8a758143602eb6829e28512658a1bf792fe6874740efba4",
+        "60ff44e92c96e5a6bf39d0b13e82098be8ad26f34790aa5c5bf2ebf05bc0aeb0"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 20,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010940
+    },
+    {
+      "digests": [
+        "c17183c0d8df2288dcbaae9749062e38147432eb2755289bbddcb260f958a2ac",
+        "a754747bdaf5f70d71ef8cb5394ea783e09317b05fbef09d202e3f54d461e176",
+        "11bdb8a335e8918400be1555c2da26af526d9769213c1285b7d16f71a3e33522",
+        "a754747bdaf5f70d71ef8cb5394ea783e09317b05fbef09d202e3f54d461e176"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 20,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010941
+    },
+    {
+      "digests": [
+        "b90561df9bfeb735a5ec6bcee4632be0ca743c7f7aad8a41b07a3707ad1e64d2",
+        "b90561df9bfeb735a5ec6bcee4632be0ca743c7f7aad8a41b07a3707ad1e64d2",
+        "b81d96ecd6df46b237036fa9a3294459587110333cd769e62af08d38b360cc07",
+        "b90561df9bfeb735a5ec6bcee4632be0ca743c7f7aad8a41b07a3707ad1e64d2"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 21,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072010987
+    },
+    {
+      "digests": [
+        "83ba8c9ead17f0cbc44aa2196e5df1552ce444b829a4fc86251e04a349b73533",
+        "716f4aae11a95c864e79304d2ae0a4b214616dda4652f54bc5c393e019697477",
+        "d90bc6d4fc88fad5a12c4806beabf4bf3f76920f50591f461e9e7d3dcd33b4f8",
+        "d3a588d88b9d134572c261db079c8a1682bf692dbfbb24f6360ad7d7faf7826c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 21,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072010988
+    },
+    {
+      "digests": [
+        "431afc903b2238b91ea1a497c0d613f1cec63e73ff27cb86fea6c852070e57d9",
+        "a1acf58afe6aea7407c6ce8004b8bc7a2cef5f93779ee17ad79e1c9a4bb94eb8",
+        "ab633432a332c77676095a6a1171d6bc694f0c17a43d949a29161663cea282e7",
+        "a1acf58afe6aea7407c6ce8004b8bc7a2cef5f93779ee17ad79e1c9a4bb94eb8"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 22,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011034
+    },
+    {
+      "digests": [
+        "eb81680d833702bb9ef44dd47d4f517261f975b65e40917dfbac8b6658867b97",
+        "eb81680d833702bb9ef44dd47d4f517261f975b65e40917dfbac8b6658867b97",
+        "18f365b5894745a1370eabd6829308306e3219a1f8aeab70e444caaf2be49c4f",
+        "eb81680d833702bb9ef44dd47d4f517261f975b65e40917dfbac8b6658867b97"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 22,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011035
+    },
+    {
+      "digests": [
+        "83bdf16f56041c71abeb6222f1ceaaa899b692ef4d6e109fee0b69cf012ad154",
+        "83bdf16f56041c71abeb6222f1ceaaa899b692ef4d6e109fee0b69cf012ad154",
+        "64514d2cc65a38d180bb117ecc39f0eca5da69cdfd1595de67e6451e363f9794",
+        "83bdf16f56041c71abeb6222f1ceaaa899b692ef4d6e109fee0b69cf012ad154"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 23,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011081
+    },
+    {
+      "digests": [
+        "348169882ff6983d0cc9d17cd55a3f89afcbe91a5112641a63983562e71e5c29",
+        "348169882ff6983d0cc9d17cd55a3f89afcbe91a5112641a63983562e71e5c29",
+        "72bac5e1611145883068cf25d6318ec4851e9db0baefb3274b5a684c5f6e86f9",
+        "348169882ff6983d0cc9d17cd55a3f89afcbe91a5112641a63983562e71e5c29"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 23,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011082
+    },
+    {
+      "digests": [
+        "503d7f468f2b449cf3a97c5d6c4ceb577b5d74620d24c8880baa36f8a588f56f",
+        "503d7f468f2b449cf3a97c5d6c4ceb577b5d74620d24c8880baa36f8a588f56f",
+        "1b0802e6bc463a03be3dd949e60e6698b0640010eab579b74e27a899590552ec",
+        "503d7f468f2b449cf3a97c5d6c4ceb577b5d74620d24c8880baa36f8a588f56f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 24,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011128
+    },
+    {
+      "digests": [
+        "2de8b2c136aa9b4f07c0fcfef3f30c9f872ebc3972459c484dfe39c5f90174a0",
+        "2de8b2c136aa9b4f07c0fcfef3f30c9f872ebc3972459c484dfe39c5f90174a0",
+        "fe342aa7800f8ca85953ed75a1957713de0a21ecdd7661c833f63c04c8fb10f0",
+        "2de8b2c136aa9b4f07c0fcfef3f30c9f872ebc3972459c484dfe39c5f90174a0"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "index": 24,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011129
+    },
+    {
+      "digests": [
+        "90d7ffdbc05d7b0f148881d417bed2c92d377c811944228c8ed382bb37574600",
+        "90d7ffdbc05d7b0f148881d417bed2c92d377c811944228c8ed382bb37574600",
+        "4bbb29085828dd06f25b0daf7bc59c013e9325a9353f0bd8196826f04ced85ee",
+        "90d7ffdbc05d7b0f148881d417bed2c92d377c811944228c8ed382bb37574600"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 25,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011175
+    },
+    {
+      "digests": [
+        "72638e6cedae0a65751eccc467b884dace5c1e0078d8c07cd3f4a231bf87e86d",
+        "72638e6cedae0a65751eccc467b884dace5c1e0078d8c07cd3f4a231bf87e86d",
+        "ba78d8b899c2969395f8de0fddac2f2ad0256073dbaa5b3fc675d9ea19905515",
+        "72638e6cedae0a65751eccc467b884dace5c1e0078d8c07cd3f4a231bf87e86d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 25,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011176
+    },
+    {
+      "digests": [
+        "01e3de283eecb6f9a45b2cdb808575402ac36f0980f36e388aeab3b3173a655c",
+        "01e3de283eecb6f9a45b2cdb808575402ac36f0980f36e388aeab3b3173a655c",
+        "23446b407b1509cad73d929100777bab85f856251f0c037c6f323700f27295ac",
+        "01e3de283eecb6f9a45b2cdb808575402ac36f0980f36e388aeab3b3173a655c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 26,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011222
+    },
+    {
+      "digests": [
+        "52f0b20d38f08458befeb2373e8bb413198f614c3558cccddb254c804f733ef8",
+        "dbef3f136e7d112d8d732a4b5d0e576bbc115244a2fdabb86adcd7c634fc87aa",
+        "49fee4062a4017a18276af22a9424b937a84c0976b4c3ee1c039fd2c3cbe3d7a",
+        "e48e4c214935fb354c55740087ee60decd7d4843395a6e5b8fd643ed4de5c47c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 26,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011223
+    },
+    {
+      "digests": [
+        "4089f3007c05b5ff4b24c7668b2f6f8a32071d7026c6a15173bfff7469998e36",
+        "4089f3007c05b5ff4b24c7668b2f6f8a32071d7026c6a15173bfff7469998e36",
+        "73cbd355f07107de12e2015fa0adc4181e5b60b0f534f499329d8466aeef737a",
+        "4089f3007c05b5ff4b24c7668b2f6f8a32071d7026c6a15173bfff7469998e36"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 27,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011269
+    },
+    {
+      "digests": [
+        "d5284136ae6bfa0d4deab1d7cfff552d70ab8dda6f2ced46a36de3fb6e0d1849",
+        "d5284136ae6bfa0d4deab1d7cfff552d70ab8dda6f2ced46a36de3fb6e0d1849",
+        "46a5561be24c05a2cde98265dd83319fda69607d21d4febaa5b6c2915ea30c73",
+        "d5284136ae6bfa0d4deab1d7cfff552d70ab8dda6f2ced46a36de3fb6e0d1849"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 27,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011270
+    },
+    {
+      "digests": [
+        "10b2958585b882a4d8daca612d3c5aff3817a78887d2b9d513120b042b54652d",
+        "10b2958585b882a4d8daca612d3c5aff3817a78887d2b9d513120b042b54652d",
+        "3721aaae4c137776e914e17e5bfdde11c1d704e8e73c98f81f7aaedd36eaac4c",
+        "10b2958585b882a4d8daca612d3c5aff3817a78887d2b9d513120b042b54652d"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 28,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011316
+    },
+    {
+      "digests": [
+        "ff86d6c492c00d07d32c625dbe3c1add834fa88002da4147cd9432af7cfdae54",
+        "ff86d6c492c00d07d32c625dbe3c1add834fa88002da4147cd9432af7cfdae54",
+        "f8b3c78680dc101cccc41f942a0d62b19d21ee4b38cf0f380b7183fcf9119323",
+        "ff86d6c492c00d07d32c625dbe3c1add834fa88002da4147cd9432af7cfdae54"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 28,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011317
+    },
+    {
+      "digests": [
+        "833a2f0b43c470d62f2214f68b9d37c1b9b46819904369d90fec939d0bb5cfff",
+        "833a2f0b43c470d62f2214f68b9d37c1b9b46819904369d90fec939d0bb5cfff",
+        "a052cbd3d16ba14a0ce039298334204c653440a9dcfbc406a5552a29d237a49b",
+        "833a2f0b43c470d62f2214f68b9d37c1b9b46819904369d90fec939d0bb5cfff"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 29,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011363
+    },
+    {
+      "digests": [
+        "8af153e8d155e3df386de07dca69807f9d9f5c63c80ce0b3bd6ee5e7b972892f",
+        "8af153e8d155e3df386de07dca69807f9d9f5c63c80ce0b3bd6ee5e7b972892f",
+        "eaad7de29c5ac162b7b53ed60551c95db3d556bcd3a8720cfd517173164826ec",
+        "8af153e8d155e3df386de07dca69807f9d9f5c63c80ce0b3bd6ee5e7b972892f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 29,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011364
+    },
+    {
+      "digests": [
+        "c6006d135b5a600249bea21e895f684637253d53d1c091f408ac17652eba4061",
+        "c6006d135b5a600249bea21e895f684637253d53d1c091f408ac17652eba4061",
+        "c2881890dc08e97bbabdfb94ed70b422b72ce67a4945984d6992d8adbc7bd725",
+        "c6006d135b5a600249bea21e895f684637253d53d1c091f408ac17652eba4061"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 30,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011410
+    },
+    {
+      "digests": [
+        "e64dfa3ecc4ec8ddeeeda58ab3bd7395749deeda2db6a369fa4ae0554b1ea349",
+        "e64dfa3ecc4ec8ddeeeda58ab3bd7395749deeda2db6a369fa4ae0554b1ea349",
+        "18f9da597d5566d7d16f079ec07ed100269868c949a47133bd1147ce54d1d0ec",
+        "e64dfa3ecc4ec8ddeeeda58ab3bd7395749deeda2db6a369fa4ae0554b1ea349"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 30,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011411
+    },
+    {
+      "digests": [
+        "894f86bbb2cbb7be670437a2e740698a81b5bdeb9523c5fc6bc198db8f8e394f",
+        "894f86bbb2cbb7be670437a2e740698a81b5bdeb9523c5fc6bc198db8f8e394f",
+        "21376e2e7462920fde79def735f79f0ef53a213d745ce93d80c3575695b67a39",
+        "894f86bbb2cbb7be670437a2e740698a81b5bdeb9523c5fc6bc198db8f8e394f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 31,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072011457
+    },
+    {
+      "digests": [
+        "bb397768b2e1f934cb76c8c1398bb3b04addc1932302f5d2ec470a579e259d53",
+        "ed60a427197135c4b7daa202784bbf256013afd41dcae8211ef1413f6c1e48cc",
+        "24b6bc798173f29d629e77b3e17c96523f713c5f8ba7d71bb9b49872977cd06a",
+        "44a344d79af786cf24cf33fe38cf98dd76cf9b2982837304ccee0ea6ee6d72b0"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 31,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072011458
+    },
+    {
+      "digests": [
+        "8ad2faae4596dfb510ed6498434cea47a08d8cee17b68812f2ce2d6b7c8e3479",
+        "0c12d814e589b3db247fa7b6afc1494f0f3e3c511de63f9c339ed262ae43db27",
+        "376a5d963e1b8b4f8e9659d5aba43fe31c4ee03bd93cf6c94d07d6fb75b304c8",
+        "d2c9b821dcf7024bba5c20bf6c9c4533305df90c68d0428f5cead72b10a631e3"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 32,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011504
+    },
+    {
+      "digests": [
+        "89ff40090eed5c621e54b0f9d369978e9ceb0f4462a946e76406bbf2805bddc0",
+        "a7f4a6fe97308db375387538fb10ce1973cdc61a26f461312f1402c2287bac92",
+        "355d0fb2e56999b07be92c4d08459b01b79038580ba15077306d367ede5aba8e",
+        "a7f4a6fe97308db375387538fb10ce1973cdc61a26f461312f1402c2287bac92"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 32,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011505
+    },
+    {
+      "digests": [
+        "a30c350dc8b63117217daa176d3eae1d9781d578f9ec9bea556f95cc67fd7fe0",
+        "a30c350dc8b63117217daa176d3eae1d9781d578f9ec9bea556f95cc67fd7fe0",
+        "d7fc4b280ca9ca3f4bc76f3283ff25fde49529df03269b4970b270327c1e350e",
+        "a30c350dc8b63117217daa176d3eae1d9781d578f9ec9bea556f95cc67fd7fe0"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 33,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011551
+    },
+    {
+      "digests": [
+        "ca22b8e685eae6bd781e4668e4f85071998e893e6a523f84f34f4e4d7c519069",
+        "ca22b8e685eae6bd781e4668e4f85071998e893e6a523f84f34f4e4d7c519069",
+        "fa7441c44284f8a77f18826a50781545e01f32b3a22eafa587ce628b1923553f",
+        "ca22b8e685eae6bd781e4668e4f85071998e893e6a523f84f34f4e4d7c519069"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 33,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011552
+    },
+    {
+      "digests": [
+        "e4e0a408fc957cbbcb70243f8bd93afc0f1ea3795f01687918cafcbb4f5c22ee",
+        "e4e0a408fc957cbbcb70243f8bd93afc0f1ea3795f01687918cafcbb4f5c22ee",
+        "52649acd172dface26dd877eb02b8124991a83a9ae285124c59e1476dbebc403",
+        "e4e0a408fc957cbbcb70243f8bd93afc0f1ea3795f01687918cafcbb4f5c22ee"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 34,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011598
+    },
+    {
+      "digests": [
+        "d3ecf536c31ba616a2c73cca3a14163c786c28b2d4fe657c78c3a9c104f5a74b",
+        "d3ecf536c31ba616a2c73cca3a14163c786c28b2d4fe657c78c3a9c104f5a74b",
+        "575c9b2b2990e65e8dfbb74460581357501f9f561234e1950bc784f43e45909d",
+        "d3ecf536c31ba616a2c73cca3a14163c786c28b2d4fe657c78c3a9c104f5a74b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 34,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011599
+    },
+    {
+      "digests": [
+        "2eedc012d34b9958b8ea71fa706d10b44783fbda53af50329f0cf21b6df7f759",
+        "a2067186581759b2a26d08cfc1b5c9b0875f1618376dd15436c7caf8afed971d",
+        "2440235c9af4febb4d60d075a4f1456f17483ebbbaf7af27bb2cec95d4a7b700",
+        "d23069ed335a3142c4cc784297cba33d9bb2449b127d260c275e8ee00d115d84"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 35,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011645
+    },
+    {
+      "digests": [
+        "b11c1ba88bdc4d2e13040d1cfe4a1b29c19aada09a2fdf7406bc96350434467b",
+        "637035298d4485a2dbf3415201746cdf8e0f06b45e50c3b3439ff6f4e84cae42",
+        "284b67d71059fe38ab762e30db7dfb1e7ab75f22a081b54ff989d93a0a896206",
+        "19690aecb40211fe173673d3455ee4b8d6c875405006097082d9f8f270ef9e08"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 35,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011646
+    },
+    {
+      "digests": [
+        "b56deb86406948e8964a5f7e6b4f1739e946e70915ece16669fbdb3bc01b38aa",
+        "3a94d15d51b3cd536b6b5d7715f7478c52df3c64dc98c6d25f051d02b3768d22",
+        "f2d3aa30152b5334655dfdd32f0536348d1eec778b9606d676132eb97c371545",
+        "59425d26838c545f8d073345e31c2fb1ff2c200d74ab3df046067fd84818af9e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 36,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011692
+    },
+    {
+      "digests": [
+        "3f8835e094577ba9f5cfed50f17f7dce08c8f4c5ae5f69f001ba5ac4a89c0058",
+        "3f8835e094577ba9f5cfed50f17f7dce08c8f4c5ae5f69f001ba5ac4a89c0058",
+        "0a5d9abae1ea65bd9c973e7eacb8d6f5c64caad714d2a0b7ca6ea8a9310b9354",
+        "3f8835e094577ba9f5cfed50f17f7dce08c8f4c5ae5f69f001ba5ac4a89c0058"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 36,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011693
+    },
+    {
+      "digests": [
+        "4a72b3eaf57a83b435608dafb3edfbfe8faf0c0362c0e108290e6eee56ce2c24",
+        "194b1774b17e2426a94efc0e8a1f68a94539b273c8ab0119fb558dcf3d60ed73",
+        "a7270038ac1d62db05ac4af4803367cded8c18fe782ee3fcbef798ef93f98965",
+        "4056f60b5806b1394e42a099d21ac9d65153bb5cff3b7e2049e2d4ec0219de5f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 37,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011739
+    },
+    {
+      "digests": [
+        "5f496e22ac71b09573bf44361d65384574073ebdf20cc0b6ef6da4758f85912e",
+        "e668c2fe651135c8b0ed71680486a2fe1cde4f1dc7e30644d8b58a332ac45c9a",
+        "c439648e04ae4d541885cc87765960700ce5bf504e98f34ae639a628d5c42839",
+        "420087442452341b4cba288786f15e6399f6c40e23219e4e6c0e8f6b2dc18e9e"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 37,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011740
+    },
+    {
+      "digests": [
+        "fc9e497dbaf5e2ccf4905a80236dde23cb0f2a85655720e65122104982beaeef",
+        "70c947fbaf347602e425ecdc1e27005022089a8bc80d3f5339adbb31e999f016",
+        "36e25c276b44d81063f8f017cde6ff1190ed685b2d3944cd1ea64d9bade40de4",
+        "2ae3e52b902f3a2a5c272e18b78a63d83add8359a6bf97c675e9e22975558187"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 38,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011786
+    },
+    {
+      "digests": [
+        "30d75490192c31e0ec8761ffb817a7b4f004345222bdd7b1bcf157b57dc94e65",
+        "6aff98cb633c61fb0c1d946ff93094d6edec3a9b4da3db22963f7b64376a9dd8",
+        "a8db01cd806b7b2140f15489ee2bd7a37267bf6173c603aab8ec6479d429c600",
+        "6aff98cb633c61fb0c1d946ff93094d6edec3a9b4da3db22963f7b64376a9dd8"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 38,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011787
+    },
+    {
+      "digests": [
+        "b5c237bf5004f8cc2c2fd064ec125bf07acc16da6bdb1dd1792571c915142c19",
+        "e8eaec4e8070db06d6e99ff54e3e5c9a7f4218e86a633a05457474c421152a31",
+        "e540dd3ea6316b8cf8d3e9a59e5c8078e3e5d0f8ed8d3c1ff8c15bb44f493101",
+        "e8eaec4e8070db06d6e99ff54e3e5c9a7f4218e86a633a05457474c421152a31"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 39,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011833
+    },
+    {
+      "digests": [
+        "97286405341fc501e1f554c533c97307cc24d615da867de35c68a95b8efdf896",
+        "97286405341fc501e1f554c533c97307cc24d615da867de35c68a95b8efdf896",
+        "f24b1bdf64050823520a20584f8da2506616f9d1529cb2e34155d4ca10c92950",
+        "97286405341fc501e1f554c533c97307cc24d615da867de35c68a95b8efdf896"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 39,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011834
+    },
+    {
+      "digests": [
+        "20a73cbda0793d33e89108d084ed275eafcaf329bbbf2387ada0e81db9e9c925",
+        "13ff172e30c66aa153f5335bf3f3f56ff32164174fee2d32aa3b60abe8b1a985",
+        "9d3ce37108c69884fc077e93a7f64bd24f9752c8a07a72ac5034e474b3e2f8f7",
+        "13ff172e30c66aa153f5335bf3f3f56ff32164174fee2d32aa3b60abe8b1a985"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 40,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011880
+    },
+    {
+      "digests": [
+        "a8821b67bd26deb4eea46cc92d00ebf2730bd1b9ba2b47da6a81dd933848a9a7",
+        "a8821b67bd26deb4eea46cc92d00ebf2730bd1b9ba2b47da6a81dd933848a9a7",
+        "b82623f6cc456ee9a58900e336dc6006f21d2f113a11ac864e6693b2ea31b324",
+        "a8821b67bd26deb4eea46cc92d00ebf2730bd1b9ba2b47da6a81dd933848a9a7"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 40,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011881
+    },
+    {
+      "digests": [
+        "feddb04a4b6c60ea7606502ebb233dc0af9b0e2f052b1b207be2e17b9ae5cb11",
+        "747497f3108f2b5198e9c358c4e517f7cc5ce38cda694d0582534efeca355653",
+        "a72973c0b20073599da528b5f2f41ce49dd0759f75c569e99c4d170fe6a25513",
+        "747497f3108f2b5198e9c358c4e517f7cc5ce38cda694d0582534efeca355653"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 41,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011927
+    },
+    {
+      "digests": [
+        "ca3fbf45fe29ef3eb1258ae6f7ea3ba547eb3b5f9564096e4da8a793557f5b6b",
+        "ca3fbf45fe29ef3eb1258ae6f7ea3ba547eb3b5f9564096e4da8a793557f5b6b",
+        "3143dfc51122f7cb881c674d77a6cd4e92c82e80e46c4ad9e3f481b8b5132e4f",
+        "ca3fbf45fe29ef3eb1258ae6f7ea3ba547eb3b5f9564096e4da8a793557f5b6b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 41,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011928
+    },
+    {
+      "digests": [
+        "93c30b72ff80e38692aac62fa011f6f13a5aefe0970221f5394a623d64f5437d",
+        "93c30b72ff80e38692aac62fa011f6f13a5aefe0970221f5394a623d64f5437d",
+        "5ad47722796954304d3d16c14333ac7d065813b8b40484a123e37661a6eab07f",
+        "93c30b72ff80e38692aac62fa011f6f13a5aefe0970221f5394a623d64f5437d"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 42,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072011974
+    },
+    {
+      "digests": [
+        "189ba5b9d19363efe8da400df28d80ba1b0b4a082e56faff216857fee772b143",
+        "189ba5b9d19363efe8da400df28d80ba1b0b4a082e56faff216857fee772b143",
+        "491a4a82248a8cd4b196948737d98c44ae8365c5897e7b84e780a094d8d1fa46",
+        "189ba5b9d19363efe8da400df28d80ba1b0b4a082e56faff216857fee772b143"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 42,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072011975
+    },
+    {
+      "digests": [
+        "cf6cba03b38c7381371330389ad85ee9b83c1cbf06f215a6ce785de59e4433e0",
+        "d39950c936e7373d4f2dd31f91e0581e6fff3aaab880591d68930c9ebf12ebb5",
+        "05c678fd1ea29930433f70926d226f6d0fc570d963c1800b44f93ce6e772ed0b",
+        "f0ac40195729117cb68d0057c831d6d61198259d91eb36fe2130eb9c323d1028"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 43,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072012021
+    },
+    {
+      "digests": [
+        "bb7ec8bab37c882347b48781dc3d565f96438b9522cacf6dbe6155e32237eb42",
+        "bb7ec8bab37c882347b48781dc3d565f96438b9522cacf6dbe6155e32237eb42",
+        "d73434c369413782786fc2250319b776f64a174e4aca8ccc9e45507a6b5b67f0",
+        "bb7ec8bab37c882347b48781dc3d565f96438b9522cacf6dbe6155e32237eb42"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 43,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072012022
+    },
+    {
+      "digests": [
+        "bb8544e74702f53ee513c252e7633d0022a6a0ff87b1c651d05ff3d9ab96d067",
+        "73e396c315cd85cbbc849b9cb93291f8d2e2883cac68a6c36bf8bfe44e60f999",
+        "e578ea182aa749a235650febc69613c29bca21dee12697ebc95489d99a7fcc82",
+        "62fd8d31712fc652439b0427f8dcb4e58633d46ea5fb571c7b122d0348286679"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 44,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072012068
+    },
+    {
+      "digests": [
+        "104366688b18285549dc71526d882c8bda3681a15c565e19fa2356681b6caceb",
+        "3e3d76ae149b27bae7ca801819870bf6597ad6737119b621b73773aabf68e388",
+        "fc4d1de87e6733ae8ead6118ccba48713a6d5fc46b89342c4e2c23dd44561e37",
+        "3e3d76ae149b27bae7ca801819870bf6597ad6737119b621b73773aabf68e388"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 44,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072012069
+    },
+    {
+      "digests": [
+        "5dcc211eebdaa46398392f7603f7baa28000133a5fb7c8987bc23a673033d242",
+        "5dcc211eebdaa46398392f7603f7baa28000133a5fb7c8987bc23a673033d242",
+        "09affc5d712aef7c3f928ae4b2e15b597cb289d29f8573cbb38e96e19bc45523",
+        "5dcc211eebdaa46398392f7603f7baa28000133a5fb7c8987bc23a673033d242"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 45,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072012115
+    },
+    {
+      "digests": [
+        "f490ca727db0a12c7e68e340ac6bdc023e0c844780823e3030798b49af63460e",
+        "f490ca727db0a12c7e68e340ac6bdc023e0c844780823e3030798b49af63460e",
+        "f490ca727db0a12c7e68e340ac6bdc023e0c844780823e3030798b49af63460e",
+        "f490ca727db0a12c7e68e340ac6bdc023e0c844780823e3030798b49af63460e"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 45,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072012116
+    },
+    {
+      "digests": [
+        "335c08dfbc26a427df87bbfd31101373b72996586ff1d865d578cf23aefb948c",
+        "a061a722c3abbea4dd147561a00b853f40144ba4f3beeef3bc110b32f1236338",
+        "72563f42f131eac334aa79abc0ffe4ec5c705c486c25d3523c0664a8cd3b7bfb",
+        "a061a722c3abbea4dd147561a00b853f40144ba4f3beeef3bc110b32f1236338"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 46,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072012162
+    },
+    {
+      "digests": [
+        "ab34d809f1c4378ec9c402b7e9961d5dba720d43127eb2a0ce59559dd54cf808",
+        "ab34d809f1c4378ec9c402b7e9961d5dba720d43127eb2a0ce59559dd54cf808",
+        "ab34d809f1c4378ec9c402b7e9961d5dba720d43127eb2a0ce59559dd54cf808",
+        "ab34d809f1c4378ec9c402b7e9961d5dba720d43127eb2a0ce59559dd54cf808"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 46,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072012163
+    },
+    {
+      "digests": [
+        "0d9b759f903e62a0966aa81ca0a7118ba1b58d7b1dfb4b860bd89859b03ee157",
+        "0d9b759f903e62a0966aa81ca0a7118ba1b58d7b1dfb4b860bd89859b03ee157",
+        "396ceed395f68304d056997fce0ee37980ebf4b2a4ff9b684a8ee0fc5de8cb41",
+        "0d9b759f903e62a0966aa81ca0a7118ba1b58d7b1dfb4b860bd89859b03ee157"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 47,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072012209
+    },
+    {
+      "digests": [
+        "f50210c280c05563bdc24906dacaa7105e91cd46a112003f1a64ee3f3ddf0cc7",
+        "5f35243e917d3d0b09bdec5316c8101792313ffd7ce7be6f9de130fe927c1d20",
+        "e79a62756bd175fd011d3014f677e48de9d2166f3c05a73959b071e9036fa210",
+        "5f35243e917d3d0b09bdec5316c8101792313ffd7ce7be6f9de130fe927c1d20"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 47,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072012210
+    },
+    {
+      "digests": [
+        "85f95229719b7c251a353cec528934e5825345d11981fa9e1d41f590f20fc570",
+        "c5ffe5f84fbae9d00c22dc48e8e6a3eb11d666ff25a3570aa1c730723ca34990",
+        "9c19d7422a4ece096d190c8cbadf47925732e7435bb0131566ceb74d59afd7f4",
+        "fa9d0ea94b6ac830836c54469749109b5df904b63f475312f21a19cf32cc3366"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 48,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012256
+    },
+    {
+      "digests": [
+        "7c110be05c42ca6b5143a0a81390d4d680ab3db5be156d490715e73b03e7f471",
+        "81a84a7a58273cd0af5e42a12325be079a10abea3ceea23ed1713e7ebe59f2fb",
+        "176364746f34575d8d96bca7ebbecdc0b51fecb8a9ad3c2aa24c97c39e1ff55c",
+        "81a84a7a58273cd0af5e42a12325be079a10abea3ceea23ed1713e7ebe59f2fb"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB463.txt",
+      "index": 48,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012257
+    },
+    {
+      "digests": [
+        "5cc1535b3831d4afdddb0173e1e182277b71b657e67ef865ac43778b28ac4f30",
+        "7997e149b08fc4241efc0f6e0981695e62cd40ae54e9ec031422cbf33126a6b8",
+        "9f005eda4ed4004a8771c0294af9dce7e6b4554f73942a58c8dfa7609d23d589",
+        "7997e149b08fc4241efc0f6e0981695e62cd40ae54e9ec031422cbf33126a6b8"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 49,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012303
+    },
+    {
+      "digests": [
+        "6e54c6d3005e580698605f9ef8f43adcc7a8e9aff532e621c98dd3cbd07cc862",
+        "6e54c6d3005e580698605f9ef8f43adcc7a8e9aff532e621c98dd3cbd07cc862",
+        "327101acc5edf657ffd435f68a0088e4d65d3c299271a121398637d9514e04dd",
+        "6e54c6d3005e580698605f9ef8f43adcc7a8e9aff532e621c98dd3cbd07cc862"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 49,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012304
+    },
+    {
+      "digests": [
+        "f179dde84d3cbe21fc298aba50cf69e4d72c16294f930a40bbb98cd92260336b",
+        "f179dde84d3cbe21fc298aba50cf69e4d72c16294f930a40bbb98cd92260336b",
+        "6ca8f3889e7b7112cbc2f6adc3ac5d490251a4e3798c5f9cd376369869e4eefc",
+        "f179dde84d3cbe21fc298aba50cf69e4d72c16294f930a40bbb98cd92260336b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 50,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012350
+    },
+    {
+      "digests": [
+        "416b7b7e1270bf69ef6b37988b1feb8b442daff6cc6eb5914768ea67044d26a4",
+        "3de7da5cb1e373510ad8f02ef3714f58128e388718cf758694674249a965a988",
+        "8ccd863cf0627933cbe90c5581a4a17031061f1cd12de3ceee89da57e5a84c15",
+        "3dd1463f5263158d853d7e0ab0880ad8eb85cd1a94fadb071815155df1c7b0f6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB381.txt",
+      "index": 50,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012351
+    },
+    {
+      "digests": [
+        "13a53ae6a3fc75c2c36416255a00d81cfdeb8db2b9f12b47620f27354b785a45",
+        "f87dfe437f5331daa785622c549c9da709090dd63e32b7a3dac3c0061f6db26a",
+        "061e93b31b619d06011d43a7e3ba7083ba41331ddc8bdd8d24994730a5744b9a",
+        "8c4a4d1daf317b9ca1f5a07191fbc06fdd00c95aa56bb05b735f92d28c2024c2"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 51,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012397
+    },
+    {
+      "digests": [
+        "2050a676c60944c6f085cdb30c3bcfb9412e2872d2f89d23bb7f9d121ae53ad2",
+        "2050a676c60944c6f085cdb30c3bcfb9412e2872d2f89d23bb7f9d121ae53ad2",
+        "4cae28f409ad113d02fcc6982c1281bed9baded0be073e52971d42c6ed6280cc",
+        "2050a676c60944c6f085cdb30c3bcfb9412e2872d2f89d23bb7f9d121ae53ad2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 51,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012398
+    },
+    {
+      "digests": [
+        "e3e9e55f5b484ea2a90f02dfb12e31ae3b06f8ccbe4d4b18e4a5d469d3ab5abe",
+        "e3e9e55f5b484ea2a90f02dfb12e31ae3b06f8ccbe4d4b18e4a5d469d3ab5abe",
+        "c1b4c1c4a8e33bc0e446c3f6de98e020ee2f6f979a7b266171cc0c05eb926733",
+        "e3e9e55f5b484ea2a90f02dfb12e31ae3b06f8ccbe4d4b18e4a5d469d3ab5abe"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 52,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012444
+    },
+    {
+      "digests": [
+        "0821f4893250faab6ee844c4ddb03c66ee2da180dda23f92f289e21a15430ef9",
+        "0821f4893250faab6ee844c4ddb03c66ee2da180dda23f92f289e21a15430ef9",
+        "1ab00fb67770e432be9c62b4386db42599ae7226976a17cbc05678bde9520717",
+        "0821f4893250faab6ee844c4ddb03c66ee2da180dda23f92f289e21a15430ef9"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 52,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012445
+    },
+    {
+      "digests": [
+        "3d4bfae38c8807236712ccb7ca2e286c308f8b9ed607cf791cf863e27d657ac7",
+        "3d4bfae38c8807236712ccb7ca2e286c308f8b9ed607cf791cf863e27d657ac7",
+        "ee9b0065c7e51a46c66a52d29f2a40e20655d09f67b43623a6f0a6f8e4bdd6df",
+        "3d4bfae38c8807236712ccb7ca2e286c308f8b9ed607cf791cf863e27d657ac7"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "index": 53,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012491
+    },
+    {
+      "digests": [
+        "e3aab7e0a41419212f605f6d84889502fc560c8a46391c782132d7f4e617e854",
+        "f3beedd7882efe7d85a554e01474cdcca28a4ea2f3026889e05db1a2a9c4f40c",
+        "ae726a1bacc67ba36cad56e75b64cc0b66700b86bf44828bdec9df6d39335831",
+        "f3beedd7882efe7d85a554e01474cdcca28a4ea2f3026889e05db1a2a9c4f40c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB560.txt",
+      "index": 53,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB79.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012492
+    },
+    {
+      "digests": [
+        "373db50f6420e399576edaf538d247fb8f2892d424d39d99d94822bba7a07690",
+        "bcefa2a55927417254df1e3bcd2d766ba5bddbcc2b3cd03d4ce6d705daf1abd8",
+        "eef8859b2f029f31b7b278bc4df152c8406ac00eb198b1af82851f82246c350c",
+        "bcefa2a55927417254df1e3bcd2d766ba5bddbcc2b3cd03d4ce6d705daf1abd8"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 54,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012538
+    },
+    {
+      "digests": [
+        "4b16ba47901e1f6b9fb5af75a3b759ae9e04558a58d3de7501e7e1d5d2e21bb2",
+        "b364f9371dadf335e020160b0433b57122fadeef4f48aa795769542a00c1adec",
+        "835c3fa6e0ba23bf86d1e641613dc0c1ccb5ac557f354bdb30c1e88f27ff1b22",
+        "b364f9371dadf335e020160b0433b57122fadeef4f48aa795769542a00c1adec"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 54,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012539
+    },
+    {
+      "digests": [
+        "f697e92a0d20dac0f3e7a33fb5958207a37d6b6924aa60250d42235dc703bfdc",
+        "f697e92a0d20dac0f3e7a33fb5958207a37d6b6924aa60250d42235dc703bfdc",
+        "8a95fce7d28beb19bd660cc170795f5e3a64e611c33599254165cd493502f942",
+        "f697e92a0d20dac0f3e7a33fb5958207a37d6b6924aa60250d42235dc703bfdc"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 55,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012585
+    },
+    {
+      "digests": [
+        "e1a8dfc40bef449f3af3ae0999cbbada5d5c2c88b7f0aa5ae0ccac8405503631",
+        "65e1f70822b841c8ffb13a94279e5d6af680c75366f39543103a2fd0bd2439c9",
+        "b7d4cb25a4e7d7c2c877064b9f7563522c231b4366b309d6737a3a28926ac64c",
+        "65e1f70822b841c8ffb13a94279e5d6af680c75366f39543103a2fd0bd2439c9"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 55,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012586
+    },
+    {
+      "digests": [
+        "ffd45988025338d776d5dc0ead26e574db91c3605ded9560b216c5d6c94ed0c1",
+        "ffd45988025338d776d5dc0ead26e574db91c3605ded9560b216c5d6c94ed0c1",
+        "45a4d7ace0d0be0a9b9968e5a5ec6c4fff10591ead05dd68b0a523dd6bae4191",
+        "ffd45988025338d776d5dc0ead26e574db91c3605ded9560b216c5d6c94ed0c1"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 56,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012632
+    },
+    {
+      "digests": [
+        "d43d2d170b313d21d5f39c3f6a1c17d0dd4c0d9442d013791554fc56bfc1c490",
+        "d43d2d170b313d21d5f39c3f6a1c17d0dd4c0d9442d013791554fc56bfc1c490",
+        "ea8f4a17edae5fad7fbd52f23b9c8d3f7abc11bdf99295327e444efd0877506f",
+        "d43d2d170b313d21d5f39c3f6a1c17d0dd4c0d9442d013791554fc56bfc1c490"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 56,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012633
+    },
+    {
+      "digests": [
+        "5741bc4959beca0bd2f288a76e42f2eac483d06473c18d41035053a9bb567127",
+        "5741bc4959beca0bd2f288a76e42f2eac483d06473c18d41035053a9bb567127",
+        "998740d9dd390e377448bb26d22784076f1b0521ea87de53b8f276ae8bcc8a4c",
+        "5741bc4959beca0bd2f288a76e42f2eac483d06473c18d41035053a9bb567127"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 57,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012679
+    },
+    {
+      "digests": [
+        "7940fdcc22b8389779408ee128d7e1320f2ccb2bf4b756cc471c17125b1dfbc3",
+        "327917a921896e7f51fe54ce05c61e1b23211080695869d2cacbc48d4f4e776d",
+        "db7c2d0f6b6f629d607812772c006c82bb95f2d38f9c811601c3f353ba8dc783",
+        "327917a921896e7f51fe54ce05c61e1b23211080695869d2cacbc48d4f4e776d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 57,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012680
+    },
+    {
+      "digests": [
+        "50069bf60bd4cc263e011edfe24f7df3ef15e3fbdc7e7fe5b580dc3d19e1f760",
+        "a19253bd39a8f815647b2c42ba0ba58402dcb0aa4649dcd33d3b579791425097",
+        "514fb279c27f209d9342b663ae91bd6dfa6470d243391c8aebe5ffebdb98f4c5",
+        "680775420ff67b1396686f0bfd187a6bfa10eb4bd2022c186c5462420a60416c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 58,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012726
+    },
+    {
+      "digests": [
+        "4ac0d5b8555f2320082441ad9ef98483a4efc89fa4b622e345e257320608c8a0",
+        "d98f7dc5ab2e791fb5a9f53faf99731975af3e45764fb6392bbcd35835571553",
+        "369633c783c2af19de2fd80bb96ec72fecc1a0e62b97805dc3b37e90f83b8290",
+        "d98f7dc5ab2e791fb5a9f53faf99731975af3e45764fb6392bbcd35835571553"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 58,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012727
+    },
+    {
+      "digests": [
+        "87c249c74ecf62a69c9bab0092649d74d1aa139cb49bd1c970893338da073b14",
+        "87c249c74ecf62a69c9bab0092649d74d1aa139cb49bd1c970893338da073b14",
+        "72b8a5995565b2b3c2529ca3a1a166bd91445edb484615584764dadc636e60af",
+        "87c249c74ecf62a69c9bab0092649d74d1aa139cb49bd1c970893338da073b14"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 59,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012773
+    },
+    {
+      "digests": [
+        "bd3cc9361f3c33650f7d8c21fa5176a2fe5fa237e2cb1fc3a9d8fecdd8b380cc",
+        "bd3cc9361f3c33650f7d8c21fa5176a2fe5fa237e2cb1fc3a9d8fecdd8b380cc",
+        "76b6e8b54ffb32012000ed1940a813d89f05de1cbb65f3b57987f9f3e294e10d",
+        "bd3cc9361f3c33650f7d8c21fa5176a2fe5fa237e2cb1fc3a9d8fecdd8b380cc"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 59,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012774
+    },
+    {
+      "digests": [
+        "c7606bc8062efd5fe1d475f797053661b66e6d8d63c50fddd7a1077157b6d305",
+        "c7606bc8062efd5fe1d475f797053661b66e6d8d63c50fddd7a1077157b6d305",
+        "5eea9b843335d316da3729d1ec0547514bb84c09b5a169f61d677c0692de5013",
+        "c7606bc8062efd5fe1d475f797053661b66e6d8d63c50fddd7a1077157b6d305"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 60,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012820
+    },
+    {
+      "digests": [
+        "ef82be9086b4ef3a7af890c3c396d88a9c305a6989e76c5d0b4aad89d156340f",
+        "ef82be9086b4ef3a7af890c3c396d88a9c305a6989e76c5d0b4aad89d156340f",
+        "14c010c32d2b0ef8f6525bdff3e048c05093fc24ac8b0096935edb09340f5681",
+        "ef82be9086b4ef3a7af890c3c396d88a9c305a6989e76c5d0b4aad89d156340f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 60,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012821
+    },
+    {
+      "digests": [
+        "a9a9e5390ae98d713433156ce82c0d0218082dc4865cd56d0e114686858b8e4e",
+        "a9a9e5390ae98d713433156ce82c0d0218082dc4865cd56d0e114686858b8e4e",
+        "64f1024195ed77fad8cffaa77b491cc2d8f73446ce72d5c73392c2e7690641cb",
+        "a9a9e5390ae98d713433156ce82c0d0218082dc4865cd56d0e114686858b8e4e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012867
+    },
+    {
+      "digests": [
+        "20b2e9449aee7230b77dddc9670a117e76e1670eb0a049e082fc81751b1c9086",
+        "20b2e9449aee7230b77dddc9670a117e76e1670eb0a049e082fc81751b1c9086",
+        "cfe6d9d94dcfda2489b05301dec83ac7613da1944aa430fdb24fa583f2a828d4",
+        "20b2e9449aee7230b77dddc9670a117e76e1670eb0a049e082fc81751b1c9086"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 61,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012868
+    },
+    {
+      "digests": [
+        "e5c5cb52840333e3eb714d5fc18ae76244a96222f001790860ea0a536c14593d",
+        "e5c5cb52840333e3eb714d5fc18ae76244a96222f001790860ea0a536c14593d",
+        "c26b1bb49fb9535d1868f5713ff314ffaec0345b96d48ef62ac7fc5aadcec47c",
+        "e5c5cb52840333e3eb714d5fc18ae76244a96222f001790860ea0a536c14593d"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "panel": 0,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012914
+    },
+    {
+      "digests": [
+        "f11fb66405de1d219862bf83432324bb239d09991921140e4e70c12b43f61968",
+        "f11fb66405de1d219862bf83432324bb239d09991921140e4e70c12b43f61968",
+        "75ddea26a61fb716377f8d31fc130c33fda02b3791ca0ef208cad2827d79b5c0",
+        "f11fb66405de1d219862bf83432324bb239d09991921140e4e70c12b43f61968"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 62,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012915
+    },
+    {
+      "digests": [
+        "871c7c697c6589e2e8f3d5b47e545e6fd675f2877c38b67cde3e896b513571a3",
+        "871c7c697c6589e2e8f3d5b47e545e6fd675f2877c38b67cde3e896b513571a3",
+        "7a3f254c11e1cc089f7dc71d03a86e52c0798cb1a6240cefea064e22caf5e5d7",
+        "871c7c697c6589e2e8f3d5b47e545e6fd675f2877c38b67cde3e896b513571a3"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072012961
+    },
+    {
+      "digests": [
+        "83612324c2de3a8801706d33686280dd98a8bf0c73a6ef7b91995a110a7f94e2",
+        "83612324c2de3a8801706d33686280dd98a8bf0c73a6ef7b91995a110a7f94e2",
+        "6a49ddefe37274702d79f97d4c9a2aae7d5b614be427e9f6fd6b42efcf3dc0c2",
+        "83612324c2de3a8801706d33686280dd98a8bf0c73a6ef7b91995a110a7f94e2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 63,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "panel": 0,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072012962
+    },
+    {
+      "digests": [
+        "6404422140c86c86dda594991ed43166e6a8e55d9d3f4b506d8c522847d4e787",
+        "839c27df81ebede99dff4c2f5bf47023d80561c66b8c1c8878e33d0d8783b3c7",
+        "754f94f438cf1f1e8fba7b74570d2f0c37b34501eb7a554896b5a76b4bc88323",
+        "de1ca48a046f83e2edca498f40d2c5fc6cdd80b1aaf553e35ee26f76a1fb8c5b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 64,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013008
+    },
+    {
+      "digests": [
+        "58332a1785bca7e4379e84e8d4d20b425440c17e6569b8ea8853f496e2832094",
+        "2ca8cf96ecd0880440adbc488191e1f7db4a6b0d66624ca684c9f2e15c8ebd89",
+        "5d5e321fa3ac343a3b505935afe4384c70ecddb146f9195f20a8636b46f81539",
+        "d65111a5a45f82fb43d5a992307acf416507a238b7d29fcdb30858c799bab89f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 64,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013009
+    },
+    {
+      "digests": [
+        "2b0caccef64288f2738a058ca08036148a4dd6ea062046a5cb37ce345ce5b12a",
+        "79de61ec55a017528018db617426ffa74572662970495d027d9cc20caccd32bd",
+        "9787e2fe8365d08c0b086c74aacd7b9bb7c9945ff824eea2106a5d4b6468b944",
+        "de09f3882406efe5152af9b80f34440b474075e42926e733fc3ba60693968e60"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 65,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013055
+    },
+    {
+      "digests": [
+        "4bff16fbf284a5e3cf591b5bdf94dfd4ae8f0f6ba7ce4f8b873bc5b4f0496bbc",
+        "4bff16fbf284a5e3cf591b5bdf94dfd4ae8f0f6ba7ce4f8b873bc5b4f0496bbc",
+        "4bff16fbf284a5e3cf591b5bdf94dfd4ae8f0f6ba7ce4f8b873bc5b4f0496bbc",
+        "4bff16fbf284a5e3cf591b5bdf94dfd4ae8f0f6ba7ce4f8b873bc5b4f0496bbc"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 65,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013056
+    },
+    {
+      "digests": [
+        "edfa7b61b72c7ceb5c056c3b1d5799a863d6e63c0537f1ad866243e1b1f3de0c",
+        "5f62da429639073651ea27f3056809ca29f7fa05122b2fdbd12ef2cc13304491",
+        "9062b4d146beabeacd17fb5fc575f16070b136eee39bd4e126a8a9abf9df8e19",
+        "5f62da429639073651ea27f3056809ca29f7fa05122b2fdbd12ef2cc13304491"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 66,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013102
+    },
+    {
+      "digests": [
+        "08e6f38741a4cd3485bbefa99162bc1d69e285197d35ecac15bf5707056723f2",
+        "fc6f4a780f25486204184e9fa2051446bf85d29427a19f10220828520708fd11",
+        "0fc88efc2599b2a9ef82992b45be25bdf369feec10d3f0d327e83b59caa7935e",
+        "7353e3a8c4889b4408a5ae95f946cd1bc1ad1b61f459dce2c96bb3776411b8ae"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 66,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013103
+    },
+    {
+      "digests": [
+        "6d530eb02909ae64bbfb2db5f5f5be6ca1046d1cd9bca7df04805cade0509a9b",
+        "a9dcfc8166239092309d55b804721cf6d35badcb494153adef68f195b707c836",
+        "9eb019c42e2cd0f7e23dc050452ccdf938bd77d11f4f535bb5d8f2c639ee9de6",
+        "feba0d532dcdf11e19c5b114c9868a0a82f3bb3258e63d2fc1a3a3df3e9c511a"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 67,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013149
+    },
+    {
+      "digests": [
+        "41273185ae1e6cc671bfa2a1432116fd2867b27e96edcb21ca85d1d9a8e624df",
+        "41273185ae1e6cc671bfa2a1432116fd2867b27e96edcb21ca85d1d9a8e624df",
+        "41273185ae1e6cc671bfa2a1432116fd2867b27e96edcb21ca85d1d9a8e624df",
+        "41273185ae1e6cc671bfa2a1432116fd2867b27e96edcb21ca85d1d9a8e624df"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 67,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013150
+    },
+    {
+      "digests": [
+        "f3173a3833df454c93f156f0e9a5aa6d607394415e458c6e8b7714df65ccbdf5",
+        "f3173a3833df454c93f156f0e9a5aa6d607394415e458c6e8b7714df65ccbdf5",
+        "8bfd5c11ccf2ff98c5d3ba4bb4a15b8431f8a79ec50a2a94e4c77aec1f89bbcb",
+        "f3173a3833df454c93f156f0e9a5aa6d607394415e458c6e8b7714df65ccbdf5"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 68,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013196
+    },
+    {
+      "digests": [
+        "f87b74ce0590cabf927685604178105306ab496affce56177267316828b111b2",
+        "3b7ec670760ce7c39c0e1ad4c65486fbe88b467227da93eae52d44838b209c19",
+        "352d268728103f94263679d55eb4386e52733ba0ea48022dcd945868bca9b5f0",
+        "3b7ec670760ce7c39c0e1ad4c65486fbe88b467227da93eae52d44838b209c19"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 68,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013197
+    },
+    {
+      "digests": [
+        "d0d54eb83e5ae17a9b6df01cad105b44c71ac050497abd6f85e14ce7e4aa7033",
+        "d0d54eb83e5ae17a9b6df01cad105b44c71ac050497abd6f85e14ce7e4aa7033",
+        "ce53b13bff8dc8fe0d601998119c5da063cee12222713e7e407f981ec9351347",
+        "d0d54eb83e5ae17a9b6df01cad105b44c71ac050497abd6f85e14ce7e4aa7033"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 69,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013243
+    },
+    {
+      "digests": [
+        "4d1c069e8504ae7428b8a2fd09d89e45cfe22ce53b24a1bc6147d652ca5e979d",
+        "4d1c069e8504ae7428b8a2fd09d89e45cfe22ce53b24a1bc6147d652ca5e979d",
+        "4df67ef80a944b5de2895178a651363cfe03cc8068ca1204345aa8e33fc28226",
+        "4d1c069e8504ae7428b8a2fd09d89e45cfe22ce53b24a1bc6147d652ca5e979d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 69,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013244
+    },
+    {
+      "digests": [
+        "2e0da2e48df292c27ba4b1b67332e5fe4e243591147e5646007d8f761959a101",
+        "7b198762e6644c52e1ad125c580efb345a2db15a52ffd429f281ff4101c102c3",
+        "22717dc91e97d6e47ce22e4bb6761920228f82074ad5344d83c15f17c671ab40",
+        "7b198762e6644c52e1ad125c580efb345a2db15a52ffd429f281ff4101c102c3"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 70,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013290
+    },
+    {
+      "digests": [
+        "dc17765c2bdd70f4f2325484287335730a054f758303fc5157d77c1758676cda",
+        "615eeecf84972d4607117fa6ff1bdef81ca817b09aa6e4df683921d6e18af791",
+        "6a437b9535909dd2b3feead8f6c702fb557972e08b966e8c19c04719ae7eaed7",
+        "615eeecf84972d4607117fa6ff1bdef81ca817b09aa6e4df683921d6e18af791"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 70,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013291
+    },
+    {
+      "digests": [
+        "565c00a38a56548082f50945609423fdfd2b367f16c344fb85d478f0850a6742",
+        "01b1182e75fa51a5697aff7e5207e53915426e80bf311b9e58ebc0be6b322d62",
+        "faa3cde3aedbba79287c226a92ebaa7afe56762a539868ebd6b05a74a2be4262",
+        "01b1182e75fa51a5697aff7e5207e53915426e80bf311b9e58ebc0be6b322d62"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 71,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013337
+    },
+    {
+      "digests": [
+        "50394a627545204d3c5fb8670597c23a252998033ce6906cc90376e0afc8b37f",
+        "50394a627545204d3c5fb8670597c23a252998033ce6906cc90376e0afc8b37f",
+        "a72aac37966b317aaaf86d967d3d44d2aec1d4f43531cbee3a08f1ecbceb4846",
+        "50394a627545204d3c5fb8670597c23a252998033ce6906cc90376e0afc8b37f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 71,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013338
+    },
+    {
+      "digests": [
+        "5c1d878a19051b087f8ead09c7f314a532153643021473059437c35e59686adf",
+        "5c1d878a19051b087f8ead09c7f314a532153643021473059437c35e59686adf",
+        "810112890be7537f8af6874d91b0f253d3151a2ee3f9cfe50a230faa90243f64",
+        "5c1d878a19051b087f8ead09c7f314a532153643021473059437c35e59686adf"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 72,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013384
+    },
+    {
+      "digests": [
+        "bdffc8aef945d0a0c9919b38ad74a91d645b4941dc72851a7c134c41771d89ab",
+        "bdffc8aef945d0a0c9919b38ad74a91d645b4941dc72851a7c134c41771d89ab",
+        "fcd628e767b71fbccfba65435b97cc93890780223f52bd054d754c5820a6f0da",
+        "bdffc8aef945d0a0c9919b38ad74a91d645b4941dc72851a7c134c41771d89ab"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 72,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013385
+    },
+    {
+      "digests": [
+        "c858e2e041d2554a2fe300554c7e48a1eb203aa84a755582d905fc09a713354c",
+        "c858e2e041d2554a2fe300554c7e48a1eb203aa84a755582d905fc09a713354c",
+        "d21f8a65234833843271cb87ce72047b3872d1698cd55d400d1cdfd1b0a42c0c",
+        "c858e2e041d2554a2fe300554c7e48a1eb203aa84a755582d905fc09a713354c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 73,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013431
+    },
+    {
+      "digests": [
+        "77c202dd3387c91765546f4faa7ee2d4d1c62b856269158f3cc7a029548719b1",
+        "77c202dd3387c91765546f4faa7ee2d4d1c62b856269158f3cc7a029548719b1",
+        "ea831a27bccca4da482f85f0654ee71b452ba66a401691413e1cd44590e2d93b",
+        "77c202dd3387c91765546f4faa7ee2d4d1c62b856269158f3cc7a029548719b1"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 73,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013432
+    },
+    {
+      "digests": [
+        "24929336c13477f7b0d9ad320dada510144c0d7bb260e2bca63d6bb4146d1623",
+        "41b50258ec6655cbe66448b1cf6a2ce4671d05a4e9fc9422649bfa9953982c9f",
+        "8a7fa0c310cdd84c42bce9e7c06a7f892199501b297cd9ed1bcb7e44174f78c7",
+        "41b50258ec6655cbe66448b1cf6a2ce4671d05a4e9fc9422649bfa9953982c9f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 74,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013478
+    },
+    {
+      "digests": [
+        "2268f24f164ab116410b72475b053faf587b6ccdddd9d93f2ac3a025cf439bab",
+        "2268f24f164ab116410b72475b053faf587b6ccdddd9d93f2ac3a025cf439bab",
+        "bfd4ff0ffbd660677f9c83786f3fd0405fd862ce490a4c9c5c35183ca40d036b",
+        "2268f24f164ab116410b72475b053faf587b6ccdddd9d93f2ac3a025cf439bab"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 74,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013479
+    },
+    {
+      "digests": [
+        "b48571f3ce946befc55c2cddc37cb5516e0aa79203282fdd96a070320888b02c",
+        "b48571f3ce946befc55c2cddc37cb5516e0aa79203282fdd96a070320888b02c",
+        "cbeaa1d30bd8756f2f0e504dfa2433e27ed0ca2a1bdfc10b14104878395c6f3f",
+        "b48571f3ce946befc55c2cddc37cb5516e0aa79203282fdd96a070320888b02c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 75,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013525
+    },
+    {
+      "digests": [
+        "1d4b0bdb71e81389edb70a9115ac747837a9055c07986f0807490b10f81c3e84",
+        "1d4b0bdb71e81389edb70a9115ac747837a9055c07986f0807490b10f81c3e84",
+        "83e49768c3e42a4d403ca2ba895594e201089ef85a8a4ee4b72445d905536efb",
+        "1d4b0bdb71e81389edb70a9115ac747837a9055c07986f0807490b10f81c3e84"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 75,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013526
+    },
+    {
+      "digests": [
+        "936add7cd6202ae260914261e4c20f6ac8c9b40cbd7127615583b64a8394037e",
+        "936add7cd6202ae260914261e4c20f6ac8c9b40cbd7127615583b64a8394037e",
+        "53c213a3a9ab528687dd9ff81e88fc0d0bb4d7d23502bc775f6ba44bc4fa39d3",
+        "936add7cd6202ae260914261e4c20f6ac8c9b40cbd7127615583b64a8394037e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 76,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013572
+    },
+    {
+      "digests": [
+        "b4eb59207d427e2ada2c218b62c6827e9df01a05b51b4ccd1df752c901a163e5",
+        "b4eb59207d427e2ada2c218b62c6827e9df01a05b51b4ccd1df752c901a163e5",
+        "5de962f4beda6acd91379db241f663432eafd4c782a5d34310a5ec953dc9a9be",
+        "b4eb59207d427e2ada2c218b62c6827e9df01a05b51b4ccd1df752c901a163e5"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 76,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013573
+    },
+    {
+      "digests": [
+        "a0eef621339791a2fd90273616a895fb1e4b1f4899a70f6ceb8cc88d8e92056f",
+        "a0eef621339791a2fd90273616a895fb1e4b1f4899a70f6ceb8cc88d8e92056f",
+        "500d9952f4aebae12137c6a5dee950a2fcee79555ae2a122b2cdba2c97563a74",
+        "a0eef621339791a2fd90273616a895fb1e4b1f4899a70f6ceb8cc88d8e92056f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 77,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013619
+    },
+    {
+      "digests": [
+        "f4d270e7a35e379c2acb01ee4815cef4cf8c27a045824408c75c6fffce7469b4",
+        "f4d270e7a35e379c2acb01ee4815cef4cf8c27a045824408c75c6fffce7469b4",
+        "3349b1851e43dd06021aebeb7b00ff29cc289e519c7dd5f6c80bb49888ce4558",
+        "f4d270e7a35e379c2acb01ee4815cef4cf8c27a045824408c75c6fffce7469b4"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB508.txt",
+      "index": 77,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013620
+    },
+    {
+      "digests": [
+        "e6f42d1b7e23f29195c971aab4f8fc88f03a70b0dc55c57cfe61470cca5346cd",
+        "e6f42d1b7e23f29195c971aab4f8fc88f03a70b0dc55c57cfe61470cca5346cd",
+        "c30fdd3c834a95f1977b28f963ec84dc2c7a06cba4571e174bb9d098b1b27dc5",
+        "e6f42d1b7e23f29195c971aab4f8fc88f03a70b0dc55c57cfe61470cca5346cd"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "index": 78,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013666
+    },
+    {
+      "digests": [
+        "4340e7b1466d1ebf1a0849309957cd52eef0904c3ef877dcebac80e46665d412",
+        "6fca76c2658abd38a88772c4777dab2df8c0c45f74ffab6d03fe07d91d95bce1",
+        "8332e96a69c5e6ab6b7a1403f2a4f1f5c837df98c9f03989c642d8644100d3d5",
+        "6fca76c2658abd38a88772c4777dab2df8c0c45f74ffab6d03fe07d91d95bce1"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 78,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB361.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013667
+    },
+    {
+      "digests": [
+        "1606eff48634f76302bd848c0065c4b6b70eaf535cbdb218843976b4265b6b02",
+        "1606eff48634f76302bd848c0065c4b6b70eaf535cbdb218843976b4265b6b02",
+        "69c118bb6bf84e18e067a8b6175673f2d8d44114a52f10bf90b3009bbfbe8714",
+        "1606eff48634f76302bd848c0065c4b6b70eaf535cbdb218843976b4265b6b02"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 79,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 2,
+      "sim": 2072013713
+    },
+    {
+      "digests": [
+        "fac40962550c3cf25e9103e01b68db783bab1816652d52ea14866f89b4a40de0",
+        "3de9fba53cdef5d0f311907b7b3309edada2baf7dd5168f71861019a213cca56",
+        "f1552b80b8a22e80f6eeaef4e9d638af3204ad68cb7d4f0a6897cf53673f7ded",
+        "f448eda67e3e58f069769f0e18cf06b20bc82e30038867fe5a5dd6a201956cdb"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 79,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 2,
+      "sim": 2072013714
+    },
+    {
+      "digests": [
+        "f0e884d29342eea97d8603bf543f443392c52f227de6e29f8f2317bf69e573fd",
+        "f0e884d29342eea97d8603bf543f443392c52f227de6e29f8f2317bf69e573fd",
+        "4b039c287d8c585587ad8cb089298d0693e4bba9bce210392509281195fdd7a1",
+        "f0e884d29342eea97d8603bf543f443392c52f227de6e29f8f2317bf69e573fd"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 80,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013760
+    },
+    {
+      "digests": [
+        "29b98e9168fab80274a4dae774b53fc153ddc6d56381d6830567de6b66fd6e34",
+        "29b98e9168fab80274a4dae774b53fc153ddc6d56381d6830567de6b66fd6e34",
+        "cdf49a0a2fc9c34f09cea569c81d276b1a3799f60dd63ebc1700045901c7421b",
+        "29b98e9168fab80274a4dae774b53fc153ddc6d56381d6830567de6b66fd6e34"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 80,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013761
+    },
+    {
+      "digests": [
+        "c08115a24ae2acac1ea45e3f3e4a8c1a758845520a06f4441ce9c8960b00b54c",
+        "c08115a24ae2acac1ea45e3f3e4a8c1a758845520a06f4441ce9c8960b00b54c",
+        "4419951d0a05e6b5d5ae7d3a875f4f1631dabf4941daa930e37ec8cecb9d9d13",
+        "c08115a24ae2acac1ea45e3f3e4a8c1a758845520a06f4441ce9c8960b00b54c"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "index": 81,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013807
+    },
+    {
+      "digests": [
+        "a6c5a13e64d01f85b36f1ba88dbec2c86cb6bab493a4e014d4bb5d368237959b",
+        "a6c5a13e64d01f85b36f1ba88dbec2c86cb6bab493a4e014d4bb5d368237959b",
+        "7d5199bf8ed25484706b577658568f78b433bacf5c352788d478571aa6dd0577",
+        "a6c5a13e64d01f85b36f1ba88dbec2c86cb6bab493a4e014d4bb5d368237959b"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 81,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB393.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013808
+    },
+    {
+      "digests": [
+        "16b95bc0ea03fb86d630ea94c28677d33389fb6bb5a3cf7db55c15b3582121c2",
+        "30dc04034914a53651abe292637ab1f0c342bfd774bfcb82880baa0a5f6c5aca",
+        "ceedf86b4f193fa939877047ab1354518b6ba4ed02f3355f45ca1b20b437dcf4",
+        "30dc04034914a53651abe292637ab1f0c342bfd774bfcb82880baa0a5f6c5aca"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 82,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013854
+    },
+    {
+      "digests": [
+        "fbb263db34d412c61aea590924d171dbfef17fb47281f02d2c95826f67b012f7",
+        "fbb263db34d412c61aea590924d171dbfef17fb47281f02d2c95826f67b012f7",
+        "05bbda2b749196e2f0b6cc22846bf553c76d82d733b3bca430e0ff4ca4d72790",
+        "fbb263db34d412c61aea590924d171dbfef17fb47281f02d2c95826f67b012f7"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 82,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013855
+    },
+    {
+      "digests": [
+        "73c4fb3a005dc65e0b7ef1685940cff60cdb9df764f1403241305b57718e6dc8",
+        "73c4fb3a005dc65e0b7ef1685940cff60cdb9df764f1403241305b57718e6dc8",
+        "af77bc68405a15c3c51fedd9aa90844b4b9d2057df01ef1c5a2a2696897ee02a",
+        "73c4fb3a005dc65e0b7ef1685940cff60cdb9df764f1403241305b57718e6dc8"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "index": 83,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013901
+    },
+    {
+      "digests": [
+        "2cf10eb8961cd420a4c673530744ea66f715c108b2c211d7551c220f7807f33c",
+        "20102ac325ac3f046fe4a4a381428d1f459b03fad76207aec03febb35a428dab",
+        "147dfd94fe83b4d7f72a1a096c6eab2625cf50d6573573c03044c195117958b2",
+        "aa3665de1d5340562c790afc168bced29e06a423b460a8b40ed7010df5af4dd9"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 83,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013902
+    },
+    {
+      "digests": [
+        "48fd8f7aad79031b62979321506b178fc3fdbd8f20d2c9b5ea7e4899acc5e3f0",
+        "48fd8f7aad79031b62979321506b178fc3fdbd8f20d2c9b5ea7e4899acc5e3f0",
+        "48fd8f7aad79031b62979321506b178fc3fdbd8f20d2c9b5ea7e4899acc5e3f0",
+        "48fd8f7aad79031b62979321506b178fc3fdbd8f20d2c9b5ea7e4899acc5e3f0"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "index": 84,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013948
+    },
+    {
+      "digests": [
+        "425e268e57502ebbae9672360c0016f50705fcab916e4db39d8c72650632347f",
+        "425e268e57502ebbae9672360c0016f50705fcab916e4db39d8c72650632347f",
+        "5964cc720ed3901b8377d7fed1b1a838901277f6923d06d9679f3f72b122178f",
+        "425e268e57502ebbae9672360c0016f50705fcab916e4db39d8c72650632347f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 84,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB128.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013949
+    },
+    {
+      "digests": [
+        "2f58b5217ce5907559209aa9aa209e4f23790d41b5ae6b80156123dd9d5f3147",
+        "2f58b5217ce5907559209aa9aa209e4f23790d41b5ae6b80156123dd9d5f3147",
+        "60c61d46a9267c3e19248fe3a248be8c5eac234e4ae5ad8ef430cd264080bfd2",
+        "2f58b5217ce5907559209aa9aa209e4f23790d41b5ae6b80156123dd9d5f3147"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 85,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072013995
+    },
+    {
+      "digests": [
+        "5cabc60ceb294839fc90c4edb6121bcb3e9c3185102b459f039d12bbf67ff0d8",
+        "5cabc60ceb294839fc90c4edb6121bcb3e9c3185102b459f039d12bbf67ff0d8",
+        "9a091df49711202a2cccb3a56796992cb8d962e1f2a1bb4c8f3a74289bb62a3c",
+        "5cabc60ceb294839fc90c4edb6121bcb3e9c3185102b459f039d12bbf67ff0d8"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 85,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072013996
+    },
+    {
+      "digests": [
+        "18346fba6720847c8ef2103a864550d7079e8d44b13bb7f3d840dacfc664b9f2",
+        "dffd28c91938c8d25baf105036622f2caa16d7aa6cdb222b5113223754936c4f",
+        "b83fe31b4fa3354c783c1bd2d42f7dcec291c8fa0b44511de57a540e6d3b21fe",
+        "31f57021101259f57c0e498317f7bfed613173dd512bd8b601e9a9279fdb704f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 86,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014042
+    },
+    {
+      "digests": [
+        "56e7317aa6701caf04e3d2112958e96ead93d9e738a2d3b828a41154f6e6323c",
+        "56e7317aa6701caf04e3d2112958e96ead93d9e738a2d3b828a41154f6e6323c",
+        "d00e66e9aa63e8189f196bf3772c413c7d648f4da48233f3578d23ea117f5de7",
+        "56e7317aa6701caf04e3d2112958e96ead93d9e738a2d3b828a41154f6e6323c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 86,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014043
+    },
+    {
+      "digests": [
+        "e6ff4e939a2171241e2e6f6a2e3ec10ac8365763070234b126e8c838cc4119eb",
+        "ee8488f4362408fb509b3552b5289c39c3d68a9a7be9e7a166156aa0b4acef11",
+        "519e7d6a20ccf1b6c7ef11290f40f30fac4475b62f39aa6db6adf84e4147962d",
+        "ee8488f4362408fb509b3552b5289c39c3d68a9a7be9e7a166156aa0b4acef11"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 87,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014089
+    },
+    {
+      "digests": [
+        "6c4cd0e4f1e84ab2350dc38dea611300ef7fd765f19b2bbb99b536534db9b7d7",
+        "1052634552c96719253cc5620e0807ebc135b8f39a3f980ed4fc13fb9b376f62",
+        "b214ed26b4971e6812b2ee2d923088f65977a7769b794030de4efb9cfbb7fab5",
+        "1052634552c96719253cc5620e0807ebc135b8f39a3f980ed4fc13fb9b376f62"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 87,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014090
+    },
+    {
+      "digests": [
+        "16c175dbd0d8311aca045993a8f458de3a6f76d64c1c3def3f75e8cf2b16bade",
+        "16c175dbd0d8311aca045993a8f458de3a6f76d64c1c3def3f75e8cf2b16bade",
+        "09cadf9ae45b2e99598f4cd376783e8e506c47a426b21d8c42ccc06fa09667b5",
+        "16c175dbd0d8311aca045993a8f458de3a6f76d64c1c3def3f75e8cf2b16bade"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 88,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014136
+    },
+    {
+      "digests": [
+        "389511a16c854fba70fe8fb9ef22cc31817d46903d28694e30010a3e748141be",
+        "389511a16c854fba70fe8fb9ef22cc31817d46903d28694e30010a3e748141be",
+        "3d71d22480fc8c6be436f95c6b7807b1592cfdc1cc9db64dd472aa251e70375a",
+        "389511a16c854fba70fe8fb9ef22cc31817d46903d28694e30010a3e748141be"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 88,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014137
+    },
+    {
+      "digests": [
+        "460e00782f8ab108720a2a11d553389aa5b60c6c3ca96cfda5ff35fadea6c498",
+        "5d23bd5fbd6686c091c6052ff0388cd8d1d1a1f872117d0ecd1a3fc6fa8ac6b2",
+        "9aa34d6ea6a0696504f5abbd234e8cd7e147901756454981d93f2972302526b5",
+        "5d23bd5fbd6686c091c6052ff0388cd8d1d1a1f872117d0ecd1a3fc6fa8ac6b2"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 89,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014183
+    },
+    {
+      "digests": [
+        "51ccbcf12c3f9232489ed854442884cb1276a2147ba5d20c64c70c8bc1ea0f01",
+        "51ccbcf12c3f9232489ed854442884cb1276a2147ba5d20c64c70c8bc1ea0f01",
+        "4c8df3ad08836f4bc51a4d53135ebf7d1b609fa7346ee0e95714b60c877780e2",
+        "51ccbcf12c3f9232489ed854442884cb1276a2147ba5d20c64c70c8bc1ea0f01"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB10.txt",
+      "index": 89,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014184
+    },
+    {
+      "digests": [
+        "c5361f33a7e69251cc5d0b8d24214dc0df48ed64e392bd33ca7477d8d8df3e27",
+        "c5361f33a7e69251cc5d0b8d24214dc0df48ed64e392bd33ca7477d8d8df3e27",
+        "cea5008f41a0e9d30bdf8b9795d5a8e0c6dcb79d81fd244631f72252165e0d3d",
+        "c5361f33a7e69251cc5d0b8d24214dc0df48ed64e392bd33ca7477d8d8df3e27"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 90,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014230
+    },
+    {
+      "digests": [
+        "d08b9223b3090ff41624921c644b930e205e49f72e30fcfb563eb37da4dfbdf2",
+        "d08b9223b3090ff41624921c644b930e205e49f72e30fcfb563eb37da4dfbdf2",
+        "94a22760003bed28444cda8b554dd56c3505f7b19bcc5d6013ba23b7508ac0f5",
+        "d08b9223b3090ff41624921c644b930e205e49f72e30fcfb563eb37da4dfbdf2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB428.txt",
+      "index": 90,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014231
+    },
+    {
+      "digests": [
+        "f6b07ae5f6c674d006526195616e32a08828af552ee63a6839bbffb59abafdf4",
+        "f6b07ae5f6c674d006526195616e32a08828af552ee63a6839bbffb59abafdf4",
+        "1d6bee0aa2c24a051001de02fd034f555d79c81844944ace96d5164b81af0e32",
+        "f6b07ae5f6c674d006526195616e32a08828af552ee63a6839bbffb59abafdf4"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 91,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014277
+    },
+    {
+      "digests": [
+        "99a6b66001228fa3d5c26c37eac2ab1c13fe0539bda73707b62ab3865e1e3d67",
+        "99a6b66001228fa3d5c26c37eac2ab1c13fe0539bda73707b62ab3865e1e3d67",
+        "78273bb81284f6f77c7739d89c481f3bf9483d9afdf3ce684284673c5449da4d",
+        "99a6b66001228fa3d5c26c37eac2ab1c13fe0539bda73707b62ab3865e1e3d67"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 91,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014278
+    },
+    {
+      "digests": [
+        "f5582281d96504f56caf681e27275ce17776ef1d277a9656d7358083b82fb1ce",
+        "20b48952d5273782970f3476aae05f3be63bd21f438ee0d9a317ac8adc691214",
+        "ab6b28ac18bf93883216511fd3d71a1b78010f394e274ec48b43557ae02aa294",
+        "74c7cf0b96f07817e4dfd65523c20a4883bdc6ab9520553c6b071318548b7185"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 92,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014324
+    },
+    {
+      "digests": [
+        "3f0ae7749678230474b51cb92f0afc218141d6b94e7b3f8c870512541f26034d",
+        "3f0ae7749678230474b51cb92f0afc218141d6b94e7b3f8c870512541f26034d",
+        "06f7150822a0bf68f308b5acdd9674ce4b0ceedb6d8ec19c5fb1bb26014b40ca",
+        "3f0ae7749678230474b51cb92f0afc218141d6b94e7b3f8c870512541f26034d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB390.txt",
+      "index": 92,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014325
+    },
+    {
+      "digests": [
+        "572442da582fe091d494b8b2335f713b8a71018bcbf1cda468725ca69f40f180",
+        "572442da582fe091d494b8b2335f713b8a71018bcbf1cda468725ca69f40f180",
+        "81d13600375de47800c4b65f14b7656ba740072ba10a596fe741740eaff2ac27",
+        "572442da582fe091d494b8b2335f713b8a71018bcbf1cda468725ca69f40f180"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 93,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014371
+    },
+    {
+      "digests": [
+        "661675289bba27537b4ac4b94d9399bacaea03a00f42591d48a41059cb54b511",
+        "661675289bba27537b4ac4b94d9399bacaea03a00f42591d48a41059cb54b511",
+        "f9827e60176c7e0611224547cd71b683494322e30208ea0defba7c8fe613121b",
+        "661675289bba27537b4ac4b94d9399bacaea03a00f42591d48a41059cb54b511"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 93,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014372
+    },
+    {
+      "digests": [
+        "0a39341e3ba54eea9b13221f1e0b06c6aabf33e0de2a38927eea932295599e82",
+        "0a39341e3ba54eea9b13221f1e0b06c6aabf33e0de2a38927eea932295599e82",
+        "1ad69307d7feeeb70cb8ece567f7bccf4f4db2d103bea931392cba998c8cf8ae",
+        "0a39341e3ba54eea9b13221f1e0b06c6aabf33e0de2a38927eea932295599e82"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "index": 94,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014418
+    },
+    {
+      "digests": [
+        "53def4bdb8b241e7ae7ca167dfc2a0d312d4a8408f593014c3d66e5c54ecadaf",
+        "9829ded57239a5736c347296913e421a8263fe472f98e396c0f65d2a77a4a376",
+        "ba9c14a713c3e41132aaee07926b302aa50bc7184e69bea72da9549f561038e7",
+        "9829ded57239a5736c347296913e421a8263fe472f98e396c0f65d2a77a4a376"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB287.txt",
+      "index": 94,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB108.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014419
+    },
+    {
+      "digests": [
+        "b50bb6dae3fa2273c90e4eca7df498126e580726eeb4a914d74ca8f405ff91e6",
+        "b50bb6dae3fa2273c90e4eca7df498126e580726eeb4a914d74ca8f405ff91e6",
+        "36120a97694ff6458c7ba2ad92251571e1a2ca2535b07d9919a1973520de6989",
+        "b50bb6dae3fa2273c90e4eca7df498126e580726eeb4a914d74ca8f405ff91e6"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 95,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 3,
+      "sim": 2072014465
+    },
+    {
+      "digests": [
+        "c57bb90927328c3dcc8fce59b13c3d5626d1c64f5fff18e96c0de3128ae5c635",
+        "c57bb90927328c3dcc8fce59b13c3d5626d1c64f5fff18e96c0de3128ae5c635",
+        "784156eff23cc7287a0da281346ca557fa1269e7fa4a567a39bdb24e8794acda",
+        "c57bb90927328c3dcc8fce59b13c3d5626d1c64f5fff18e96c0de3128ae5c635"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 95,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 3,
+      "sim": 2072014466
+    },
+    {
+      "digests": [
+        "c5619247baa282ac0fc741458989065279219a396d6bbd878af1dfc48ad0a235",
+        "c5619247baa282ac0fc741458989065279219a396d6bbd878af1dfc48ad0a235",
+        "1f255bb8107c1e624007a9942ae0e2abc2818a22f113bbce4e954c2941bce9d3",
+        "c5619247baa282ac0fc741458989065279219a396d6bbd878af1dfc48ad0a235"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 96,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014512
+    },
+    {
+      "digests": [
+        "27945c67fbff63c8d133f7938e44644c51f1d45a1e9633c8b8572c7d012a1c71",
+        "27945c67fbff63c8d133f7938e44644c51f1d45a1e9633c8b8572c7d012a1c71",
+        "d8a7d23510f257bab2783aa8c5832572ae72c39eb5265647a4b658b79f907b20",
+        "27945c67fbff63c8d133f7938e44644c51f1d45a1e9633c8b8572c7d012a1c71"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB444.txt",
+      "index": 96,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014513
+    },
+    {
+      "digests": [
+        "08df58d9d7cb6fbb6ae5efad731429ce6df3c827d8f9c6a82c623d1de1c6a5ac",
+        "5a6ff9a491cc0ea1de261db3282ef32e7c9070feb78771c52ed972c88bb0e6f4",
+        "0b01ed5805fcae7fe976878fb0e6c7814038e2c954623bf427ddbf84e41d8828",
+        "5084d03255774c4049c9efce7bf24d672ecbf3209364891b652e1f903094c273"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 97,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014559
+    },
+    {
+      "digests": [
+        "19ef7772fef40c2149fcf210a0a551d4b5909fed83310fc13bbf6eb8dab8d313",
+        "19ef7772fef40c2149fcf210a0a551d4b5909fed83310fc13bbf6eb8dab8d313",
+        "6ec4ac39ffb089bde2f49a14e6544067bf87b4fac544eb9a58bd4ca6d975831f",
+        "19ef7772fef40c2149fcf210a0a551d4b5909fed83310fc13bbf6eb8dab8d313"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 97,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014560
+    },
+    {
+      "digests": [
+        "516f2c6b125f55ea1830c4d1ed33013fd4dc5bf5cd8d899135f07288141ea306",
+        "516f2c6b125f55ea1830c4d1ed33013fd4dc5bf5cd8d899135f07288141ea306",
+        "4740c43973d60d6d3033d9dd41da8f93a05c486d877c2ae4f335d02707452e20",
+        "516f2c6b125f55ea1830c4d1ed33013fd4dc5bf5cd8d899135f07288141ea306"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 98,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014606
+    },
+    {
+      "digests": [
+        "1c21e5d935862aff8afbe49dbfd5361d69a06e7b7df02b463725b5f452f7f9f0",
+        "a82369ae4016de99a29946ed1999103e5196aa64870812070a1db128654cede8",
+        "7dbde42af4492d9cba6d8e42ca8c8e885eef16c4fbcddd7c74db083f0ca6b1ce",
+        "589838d34ac16e10c78882fa55a36de53f7ea7f16603fe7e831ce6cdd070aa2d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB351.txt",
+      "index": 98,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014607
+    },
+    {
+      "digests": [
+        "45752edf303a16197658a7f49ab65aad26d7c00280d48b0522a2815c24f5b7c1",
+        "a9e9dd02ea1c06b447b58440cd44470346d6352cb2e5083e68161a8fc7f16071",
+        "86cdcc63e124ec3fc2e507cf12c962f9253c152245a4abbc302bc06b934753cb",
+        "a9e9dd02ea1c06b447b58440cd44470346d6352cb2e5083e68161a8fc7f16071"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "index": 99,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014653
+    },
+    {
+      "digests": [
+        "8ba5cc5adafdab036954f07d3bea9b06843edec5ad2433a81f4bf77d53d5126e",
+        "8ba5cc5adafdab036954f07d3bea9b06843edec5ad2433a81f4bf77d53d5126e",
+        "076378b337c2c0e6c5d64ef1d3cca847c9833ad301da74fc527fd7a0128d66ff",
+        "8ba5cc5adafdab036954f07d3bea9b06843edec5ad2433a81f4bf77d53d5126e"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB165.txt",
+      "index": 99,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB129.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014654
+    },
+    {
+      "digests": [
+        "64ca341aee06a11ddfaa2f9a36fbcc5cdaf48890b76d4c8ff72e2c9b960bfb29",
+        "64ca341aee06a11ddfaa2f9a36fbcc5cdaf48890b76d4c8ff72e2c9b960bfb29",
+        "3b4324b6c36ef4010abead9c84347586c2b31b339de466bfc75b73aee7df2ffb",
+        "64ca341aee06a11ddfaa2f9a36fbcc5cdaf48890b76d4c8ff72e2c9b960bfb29"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "index": 100,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014700
+    },
+    {
+      "digests": [
+        "b992a6d465c9698c2367dba27436b70dcf0402b4e3dd8c5e88c4fd2f5a3497e2",
+        "b992a6d465c9698c2367dba27436b70dcf0402b4e3dd8c5e88c4fd2f5a3497e2",
+        "d560c5b6b23090af73dd76f032e734dc7c91609e5568c1592e634f0a2d597a2e",
+        "b992a6d465c9698c2367dba27436b70dcf0402b4e3dd8c5e88c4fd2f5a3497e2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 100,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB471.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014701
+    },
+    {
+      "digests": [
+        "f3b49ac3d882dff55d23bf39a9696a19617baf35c3cd4226d6b000b63061210a",
+        "3d0ea7bc15d049658a1a2cfa819b853b1b0c75fa07b9484d11b5365547105705",
+        "0f7733b31ea510cb92cd1b5b931a1db7eb34dd26d2038aa8a4d1f6b3f35d2736",
+        "62b4d152603498192ee211b8cc9d7ed31a8e4537628c532b3621da3388e16151"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "index": 101,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014747
+    },
+    {
+      "digests": [
+        "eb85830f8225fdf674df1bc3a974944df38b1a3058a83e3c2e47ed6286ce7794",
+        "eb85830f8225fdf674df1bc3a974944df38b1a3058a83e3c2e47ed6286ce7794",
+        "de2d131a97d543bd0eb53654dab8bcf851c76d2da72f974a8f5687f40f2d3e54",
+        "eb85830f8225fdf674df1bc3a974944df38b1a3058a83e3c2e47ed6286ce7794"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 101,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB241.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014748
+    },
+    {
+      "digests": [
+        "6ee64c56f3cd23a8a859a4e8057d2130f584240a95562ab97d5c27a28168bbf6",
+        "6ee64c56f3cd23a8a859a4e8057d2130f584240a95562ab97d5c27a28168bbf6",
+        "57ef1f5b2d3bcd18c516f044cd78a9d11ff40fb6032b67c2d15a1e4e22de406f",
+        "6ee64c56f3cd23a8a859a4e8057d2130f584240a95562ab97d5c27a28168bbf6"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 102,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014794
+    },
+    {
+      "digests": [
+        "6d62376a65117a330a9bb02c52f46237785a9bb4b486523de1c52fcb7c02fa56",
+        "6d62376a65117a330a9bb02c52f46237785a9bb4b486523de1c52fcb7c02fa56",
+        "cef2b94a6cedaa3d700ea0fed26e70244e0ba489ddc1c8bfdb4cb8b9bef0938a",
+        "6d62376a65117a330a9bb02c52f46237785a9bb4b486523de1c52fcb7c02fa56"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB343.txt",
+      "index": 102,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014795
+    },
+    {
+      "digests": [
+        "95c40813f2c9947962266b7023ef609965ae8aa29815cb6c123b653e7354e114",
+        "2ded9d1e75023ef8586bbcfeab5993b29b7f2730d60ed2ac5cf6fb4993c534a5",
+        "b9609a1d66d73a79fef538c4cae2753992c7f5dc732adfaf518264e03e272e34",
+        "a51561ce44043a6a43bcf9fafe7556c891ad703de81f7e62ff57a97c8a974c80"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "index": 103,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014841
+    },
+    {
+      "digests": [
+        "780e7ae22ca14b4ca803bf5bf101ad888bc0d5994521d4b20ee42ca441d4d948",
+        "ec3418ce096267985c2537bc11b56a9a7eea57ffd6aecaaf3976d4209cf95f85",
+        "21b71c32966c9da4a6b339f7f1865d3057915203279823d5f06e3bd6b63c2bbb",
+        "74060c25641722a50c55c2f88b1e133b18b70e14de73c0c5a1435cd7fdd99a27"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB457.txt",
+      "index": 103,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB4.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014842
+    },
+    {
+      "digests": [
+        "eae1549b4e577dae79328154082caf25650768a4c782f24e23c1d27aebc06417",
+        "eae1549b4e577dae79328154082caf25650768a4c782f24e23c1d27aebc06417",
+        "58494515c6a281257919429fac1785d5c6285c3597620fd4c43bd6ae4cfdd388",
+        "eae1549b4e577dae79328154082caf25650768a4c782f24e23c1d27aebc06417"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "index": 104,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014888
+    },
+    {
+      "digests": [
+        "b9c9c89c466b8ca581efee998f4be49640e5e12b5d4fc08a69c568016822c6b8",
+        "b9c9c89c466b8ca581efee998f4be49640e5e12b5d4fc08a69c568016822c6b8",
+        "b2742914c36b0d26f0ee8fa69d5a17b541108255d162c3b9027e62bef92245a2",
+        "b9c9c89c466b8ca581efee998f4be49640e5e12b5d4fc08a69c568016822c6b8"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB187.txt",
+      "index": 104,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB216.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014889
+    },
+    {
+      "digests": [
+        "26f32dae25e8bd7ea278a100fe14607be94b502714f6e1acc37fff9799982003",
+        "26f32dae25e8bd7ea278a100fe14607be94b502714f6e1acc37fff9799982003",
+        "a8afd96623ff2f783bbd1b0293f2b4e2e00951bfe4036d1b1a889d349f924f21",
+        "26f32dae25e8bd7ea278a100fe14607be94b502714f6e1acc37fff9799982003"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 105,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014935
+    },
+    {
+      "digests": [
+        "aff1206fa9d74e8cb4a82d41b952e69e2e57d2a4c98f59471267e1e8e32e4ff9",
+        "aff1206fa9d74e8cb4a82d41b952e69e2e57d2a4c98f59471267e1e8e32e4ff9",
+        "d71c61cc056d73839255425a234d22545988fb768e16c7070f7ab02886858ce7",
+        "aff1206fa9d74e8cb4a82d41b952e69e2e57d2a4c98f59471267e1e8e32e4ff9"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 105,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014936
+    },
+    {
+      "digests": [
+        "0886531c1352575b007e319dd06bb921b7cbbc1f8609a20c74d52417027b1095",
+        "0886531c1352575b007e319dd06bb921b7cbbc1f8609a20c74d52417027b1095",
+        "cb7b9152646988dc275eb2df9b26565f6b361a65f24b767a9c87660d640249ee",
+        "0886531c1352575b007e319dd06bb921b7cbbc1f8609a20c74d52417027b1095"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "index": 106,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072014982
+    },
+    {
+      "digests": [
+        "6642894971c9585ee7209f3bbda592e5e7a0b96d6ff400c6eacbff2a116c2683",
+        "6642894971c9585ee7209f3bbda592e5e7a0b96d6ff400c6eacbff2a116c2683",
+        "6c5bc9c079f69ea5faa96d9bf517ecd55bf695991a4d83b3a47b70734efb529d",
+        "6642894971c9585ee7209f3bbda592e5e7a0b96d6ff400c6eacbff2a116c2683"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 106,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB314.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072014983
+    },
+    {
+      "digests": [
+        "8206f6efc79733ffd33ac90f6f7d9f5e897e8e0a60019e0e1e7dac3f7ca0fbf1",
+        "8206f6efc79733ffd33ac90f6f7d9f5e897e8e0a60019e0e1e7dac3f7ca0fbf1",
+        "1027128bd83ee6186df74044257822e1265b7f2ad583fde49bacf066b88c1bfa",
+        "8206f6efc79733ffd33ac90f6f7d9f5e897e8e0a60019e0e1e7dac3f7ca0fbf1"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "index": 107,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072015029
+    },
+    {
+      "digests": [
+        "1287a64db26b0fef984c07d6f9589e5e4746980a9f50f7860755e831dbd0ad10",
+        "1287a64db26b0fef984c07d6f9589e5e4746980a9f50f7860755e831dbd0ad10",
+        "8902cef079c8fbdd844c7b1bb75be78109445efb20ba7db93b6e61e4b2e95240",
+        "1287a64db26b0fef984c07d6f9589e5e4746980a9f50f7860755e831dbd0ad10"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 107,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB36.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072015030
+    },
+    {
+      "digests": [
+        "9bffd0ff1e828fe1da2deb2c099413c6a0c571c7f7d7cd6e5117c05d8f501b8f",
+        "3c034f5566e6f6911b23cf784d9996fb85a3911c3f18e7b3ccc24d95efe5a179",
+        "32f2e098d7f14c75f2012a2379d83f198f90ed5172f64c6c6e029315e75ffb33",
+        "74eccca254c146a2a6584e61f4976b05eccc7d27874b7ad5aa5887d01d5214c3"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 108,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072015076
+    },
+    {
+      "digests": [
+        "470b7f53602746e88ad1dd0950a492bb4f59d88a4c920acfebe5c3490a3dd1fc",
+        "470b7f53602746e88ad1dd0950a492bb4f59d88a4c920acfebe5c3490a3dd1fc",
+        "0d3dfa023d1f753948b32d645f8a0d25e372f90c7e259b4739010a70d9a54512",
+        "470b7f53602746e88ad1dd0950a492bb4f59d88a4c920acfebe5c3490a3dd1fc"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB323.txt",
+      "index": 108,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072015077
+    },
+    {
+      "digests": [
+        "36f6851808d6a87850ac10904f308f096a54bf7494bfd80107a836cab03f6a50",
+        "36f6851808d6a87850ac10904f308f096a54bf7494bfd80107a836cab03f6a50",
+        "1c5ea8c73fce099c3702cf68bc22a84e04e630b9c12cf7a462c7cea8f7a1d65e",
+        "36f6851808d6a87850ac10904f308f096a54bf7494bfd80107a836cab03f6a50"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "index": 109,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072015123
+    },
+    {
+      "digests": [
+        "e99b58c3ac937d1c6b2246a873dd8f6f98227755096ac405320e7a14f1f5bff0",
+        "e99b58c3ac937d1c6b2246a873dd8f6f98227755096ac405320e7a14f1f5bff0",
+        "0290e2acf8d808b1a9cf3b1e49f7cd684215d8d9c3f8218028fd3d94ac6aca2c",
+        "e99b58c3ac937d1c6b2246a873dd8f6f98227755096ac405320e7a14f1f5bff0"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 109,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB427.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072015124
+    },
+    {
+      "digests": [
+        "7937f1501c176d59c71cb500a5a53f5cb411758056d62dc1be4c7c5277ae1e58",
+        "c15a204e15b5c324d00e0a42b7209e93e026821dd3210fc94ae9134dd2714ea2",
+        "bd8a12b61f366c05ffcea0259d7f910fe3786254746c36780d5d14cf65b2a646",
+        "221815e683d1b6f2fdc8407e6081225e7de73ed8a8cd4977cbdc99cdc922efa4"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "index": 110,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072015170
+    },
+    {
+      "digests": [
+        "c0a5ebe356dbc037d7da37e13070f39696f279ae4ceb4431abe33fad9b70ed5a",
+        "c0a5ebe356dbc037d7da37e13070f39696f279ae4ceb4431abe33fad9b70ed5a",
+        "d6f78d164e8722b88dc260a16ddc0e0320134c7f524966240fc0a2ffe9406b73",
+        "c0a5ebe356dbc037d7da37e13070f39696f279ae4ceb4431abe33fad9b70ed5a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB445.txt",
+      "index": 110,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB190.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072015171
+    },
+    {
+      "digests": [
+        "b04eb2252dc8c2bb11c6c41a66e5e6c717d83e66f0154e9640d07f574573f971",
+        "b5d3bf4a57217194991a8fa526b6c4ee39fcad989420ef3414ecaf18ee3e6825",
+        "11ecd6c48526b7ceb449496caeaf89c2c788c52477db861951ee2c990c6711b3",
+        "b5d3bf4a57217194991a8fa526b6c4ee39fcad989420ef3414ecaf18ee3e6825"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 111,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 4,
+      "sim": 2072015217
+    },
+    {
+      "digests": [
+        "143667c9f06f2aa39b5d95f8a0b18d06d8f0d81a2a4ecf825a85f3cc7c65974c",
+        "143667c9f06f2aa39b5d95f8a0b18d06d8f0d81a2a4ecf825a85f3cc7c65974c",
+        "2c15f0b880e52e683e9e98f004915b767ca17b704322ea46a8311278a522846d",
+        "143667c9f06f2aa39b5d95f8a0b18d06d8f0d81a2a4ecf825a85f3cc7c65974c"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 111,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 4,
+      "sim": 2072015218
+    },
+    {
+      "digests": [
+        "9dda463765e88554f4f8f1ef45a519a4a071d0471930dcb66dcffc9718ff5071",
+        "1818eaf7b44f8b6fb4d86b53d9d687af184bd294f74145e54c137f67262e9d5b",
+        "c0bda4ee7007c46f2d6707606ba1f7880f845dc34f2a94a584974dfedbba646e",
+        "1818eaf7b44f8b6fb4d86b53d9d687af184bd294f74145e54c137f67262e9d5b"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "index": 112,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015264
+    },
+    {
+      "digests": [
+        "5cb5d892b06c0f37d12130b3f11bccd08b2e46b5eac29c5fe8ba52b9f8f6f9b7",
+        "5cb5d892b06c0f37d12130b3f11bccd08b2e46b5eac29c5fe8ba52b9f8f6f9b7",
+        "cda994e41c7234b7e02dffe3fc489da4513847126cb9a1297a2070b955e778a5",
+        "5cb5d892b06c0f37d12130b3f11bccd08b2e46b5eac29c5fe8ba52b9f8f6f9b7"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB539.txt",
+      "index": 112,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB562.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015265
+    },
+    {
+      "digests": [
+        "640b38624ddf4200bd2cb4e1799ac4e1864c79a2001eac07dbd85bd0e0529e5d",
+        "04856579c63a3d9137e9258dedc73109d4e2533a98a9e254398642fdd993f304",
+        "e03c800a8895740f1007bae8910d94f48cf48bb84ba7f9ad65062177ce76ce1e",
+        "04856579c63a3d9137e9258dedc73109d4e2533a98a9e254398642fdd993f304"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "index": 113,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015311
+    },
+    {
+      "digests": [
+        "4139938bf5037d78e875b06f6884c177056731fbd28b14d96a1990efd4e379e4",
+        "899992cc87bd4ae1d6b37993d2965e5d99e4e5ac967a74a3625194a5a1ec0ebd",
+        "dd679fbd54d6b9473f5798f583acabdc394e1c6a307ace3a6f575cec09fcbf77",
+        "232edc4cff7fc90a0855b1325ff04951c80f48dc313e1def72ca2887a4469ac6"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB51.txt",
+      "index": 113,
+      "op": "released-bc",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB245.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015312
+    },
+    {
+      "digests": [
+        "2a3d4139e3e569a721ad673e30a2f7d1c70d053d4799310b806d8c3312cdb822",
+        "409706f42a39e676baab40062e44f212a77d613804f6ac8b2ef0460678606f58",
+        "3f05417e48f6c67bdfd46122f24ae4849c374dd2afb8d75577e5d46863f3b5c7",
+        "409706f42a39e676baab40062e44f212a77d613804f6ac8b2ef0460678606f58"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 114,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015358
+    },
+    {
+      "digests": [
+        "d7473b98be7728c20ccd28a393ecd0a8080aa82acedbc2e2d6ed8460735a68e9",
+        "835a2d2a57fe516ffe2641b7d241624cd73e87e4d4cf985887a0d05d6ded5a8d",
+        "bd50be1406352ce1a63cdeaf370529e5161d08e43ddbf7504aeaab07e4e41c5d",
+        "835a2d2a57fe516ffe2641b7d241624cd73e87e4d4cf985887a0d05d6ded5a8d"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB109.txt",
+      "index": 114,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015359
+    },
+    {
+      "digests": [
+        "d8a84e99afacd4b6204feb6ce07a29bb88a9765767de19c1ff15095dde9a4ea7",
+        "9857898b049316543480281f7c3b4a82e989495eccf616b8d270b86ac5cb8c85",
+        "b3a23bf6aee2be4a6f1952c44cc7e104566e5de29c33fecf0761a34a457a071f",
+        "a32ebbf921faa2df062bb480a7a9b60a1c8e60ca2c49a5d4045f32492a2efd60"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 115,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015405
+    },
+    {
+      "digests": [
+        "2431ab2817d978b5662182b56e8b1685ca2775b6a91639332d3cb143f1504312",
+        "2431ab2817d978b5662182b56e8b1685ca2775b6a91639332d3cb143f1504312",
+        "18790505dad0838279bf88afae2b262f18a8818c8abc820c3e977358c5a178d5",
+        "2431ab2817d978b5662182b56e8b1685ca2775b6a91639332d3cb143f1504312"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB215.txt",
+      "index": 115,
+      "op": "independent-ppo",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015406
+    },
+    {
+      "digests": [
+        "443a6f361d02a79c629323ff9a1ff1423c442395bb946b1296b0b3d8f80267a9",
+        "443a6f361d02a79c629323ff9a1ff1423c442395bb946b1296b0b3d8f80267a9",
+        "995c8492411fd59d26a855c48d276fcfbe2c96ef4951b94e903d25533ee94cc9",
+        "443a6f361d02a79c629323ff9a1ff1423c442395bb946b1296b0b3d8f80267a9"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "index": 116,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015452
+    },
+    {
+      "digests": [
+        "38a4c89dcde84571acefaff9981da30f5f9266e11fd6751b775d99739a7714c4",
+        "38a4c89dcde84571acefaff9981da30f5f9266e11fd6751b775d99739a7714c4",
+        "c8dcc9f745f3f2395ece86014df432fcd0d5a9d38a0bc25952a112cde883207d",
+        "38a4c89dcde84571acefaff9981da30f5f9266e11fd6751b775d99739a7714c4"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 116,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB172.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015453
+    },
+    {
+      "digests": [
+        "a6e33b58b619f7e96f199e7f9182b295c4f7345b8ff69797e74cc8e32b267b67",
+        "a6e33b58b619f7e96f199e7f9182b295c4f7345b8ff69797e74cc8e32b267b67",
+        "945f48c3c45ca758d5c81351907a864a3943cbd8858beeac22e98888395ac132",
+        "a6e33b58b619f7e96f199e7f9182b295c4f7345b8ff69797e74cc8e32b267b67"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "index": 117,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015499
+    },
+    {
+      "digests": [
+        "60ddb532221629f789745ddae5aa7724dcec2e394a042fe73d624372e0907de2",
+        "60ddb532221629f789745ddae5aa7724dcec2e394a042fe73d624372e0907de2",
+        "f86dbfc726d77b0a526b13e670db0c323e5f7564b05f91e0beb694b05465d419",
+        "60ddb532221629f789745ddae5aa7724dcec2e394a042fe73d624372e0907de2"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB226.txt",
+      "index": 117,
+      "op": "round2-reference",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB244.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015500
+    },
+    {
+      "digests": [
+        "0543c0e53f7fca8d05b99e1343d3749a6e3589d33cf79a700805950b42e8ff82",
+        "84d0f5e12aedbd2d53bae89894110a7d777e1c2e191264aacb7e5fe7df9e1b54",
+        "f431de69477e526c086e284905500cc1515509a3882cb30fad5eb549a03dc80b",
+        "84d0f5e12aedbd2d53bae89894110a7d777e1c2e191264aacb7e5fe7df9e1b54"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 118,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015546
+    },
+    {
+      "digests": [
+        "87ad26a1b62936679edfe65885b30a7214e244e11b6b19332c92eba050efcdff",
+        "87ad26a1b62936679edfe65885b30a7214e244e11b6b19332c92eba050efcdff",
+        "2eaa2f7601520b5d9d4e94c632069fbed0355cc9a49adf9fa9cf1d27d5e7f5bf",
+        "87ad26a1b62936679edfe65885b30a7214e244e11b6b19332c92eba050efcdff"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB486.txt",
+      "index": 118,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015547
+    },
+    {
+      "digests": [
+        "24e7c1774fd347ed993ec329c017691ffb672bcf3d7d7c9216141ad307a5ea50",
+        "c78abe4ad4d8a59709c5c3d88fa276e999b5cb04cc9c39e905c069794fa8403e",
+        "38de5c4031ff7b1f131e208a925c7482edb3acc64e9e9e1ad72ebcbb72b120ec",
+        "4cab033c7a5d9addfa1fb70e2d1cea9e15fddeed3e0f3eead7fd1d3788d1f572"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "index": 119,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015593
+    },
+    {
+      "digests": [
+        "d1833b778a9c3c229b43261661771c8fb10abcdb1486f10b8976dfbb55e9a224",
+        "5030821a6c4a835916b347baf3c58162e480e313cfaecc2ff25e4fa21c38b1c0",
+        "d3b14cc1d63e20883fe0dbf3875498f67bf8b27998bf6526b65b5d41bbea4781",
+        "6c14db7a9554e78d75e338c90e1ab0b55d06cba35ce6c24085c8da96e466e8c7"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 119,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB198.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015594
+    },
+    {
+      "digests": [
+        "a3c99fbb90f44e11a48bf9412f936689840563a092854c32a1246ba1c9c56fa1",
+        "a620c46828723ccaa4eb73baeb151734f12d4b7a7fd3afb00eaa0606fb1a535f",
+        "49ec024db20d7d80bcebbb9d6d84669d39876cb82eb3ce650817792f52b41b2e",
+        "a620c46828723ccaa4eb73baeb151734f12d4b7a7fd3afb00eaa0606fb1a535f"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "index": 120,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015640
+    },
+    {
+      "digests": [
+        "8d40e57c94a24680293fd245d5af30bcdcb8bc91e1577ba7cebaa75856cac1a3",
+        "ad6f84b9ce65856135ec4058046c59bc5b1854fd872d526137a9aba2361bdcc0",
+        "bcc653f34e50f6bffe6e2e0674e9089f924896c2e8381978f53e747b00338beb",
+        "474c4a5c6abbb0e7a8d34e3bbe097770305d6d0c7d70f9cabb9cd6881ae0090e"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB27.txt",
+      "index": 120,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB440.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015641
+    },
+    {
+      "digests": [
+        "d013e16bf9563c48330d8fea02857bb54c16f75ef42e430e45f74964663ae28e",
+        "d013e16bf9563c48330d8fea02857bb54c16f75ef42e430e45f74964663ae28e",
+        "a353da87af0d9104a1d1b61bab1f959009fb3726091973d772f43b55eae4745c",
+        "d013e16bf9563c48330d8fea02857bb54c16f75ef42e430e45f74964663ae28e"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "index": 121,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015687
+    },
+    {
+      "digests": [
+        "fc9c16591d9aeaae684535e3405208bd4f068c4e137a6b91a7aa7e7ee72453a2",
+        "5f4eb55b357a1990fd1e5abfe0ff69f928076209956d666ce95a7e2d1a2d7652",
+        "b2c4190b55b5253149795e7782a97f26bd5822cfbffc8ea9b189aab3016dd291",
+        "ab871032a6cdd404de3c6e75cdb0ac104a03973dceaf00965ae9abb134e4497a"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB462.txt",
+      "index": 121,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB313.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015688
+    },
+    {
+      "digests": [
+        "9ee5f1e87efd8e652f9eebaf6e0fc64a5842d936be989da0d518ac0bb188587d",
+        "c5d2c3050ccd72b8650df33f09fe44868d24dad3bfd00eb2bdd4402b774d298b",
+        "673af1155e6eb5e810efcb8924c9a206f287ae1b5f43f8e44501bbf1c4d0566b",
+        "755ea5a6a2b0e6db9fc6e555134a36fb96d8c5145be04c06dc60ed263a12dcb2"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "index": 122,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015734
+    },
+    {
+      "digests": [
+        "54431004171c8f7084c3243872fc7ffda5d29a83952200bc789c1b429ee8840f",
+        "54431004171c8f7084c3243872fc7ffda5d29a83952200bc789c1b429ee8840f",
+        "d58e3df41db83f004bb47ee28aeaa86b0c0d65de5cba5a6c66628e4b0919fe7e",
+        "54431004171c8f7084c3243872fc7ffda5d29a83952200bc789c1b429ee8840f"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB352.txt",
+      "index": 122,
+      "op": "champion-heuristic",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB318.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015735
+    },
+    {
+      "digests": [
+        "ba69e1ecb6cf31df25cadee76d4532b0a284068f4788856559a8e160e1db3075",
+        "ba69e1ecb6cf31df25cadee76d4532b0a284068f4788856559a8e160e1db3075",
+        "b090db48a6dc41b41755d50ea53876f979f679af64ff62ec3deda4b2f594725f",
+        "ba69e1ecb6cf31df25cadee76d4532b0a284068f4788856559a8e160e1db3075"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "index": 123,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015781
+    },
+    {
+      "digests": [
+        "7cc73ee24d42995867e6b0e0c9da68a3df8c3757bf837ffdd846fabf25f6a7e5",
+        "7cc73ee24d42995867e6b0e0c9da68a3df8c3757bf837ffdd846fabf25f6a7e5",
+        "e7483b657bef4ca0d74456e8bec2a94686d9e87a5bbdd2a73df4ca2eb4426f65",
+        "7cc73ee24d42995867e6b0e0c9da68a3df8c3757bf837ffdd846fabf25f6a7e5"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB421.txt",
+      "index": 123,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB556.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015782
+    },
+    {
+      "digests": [
+        "48fc853fe8f6303845f30104e1a2f9cf7b2eb61da6f66c7b275ccb910d913b63",
+        "48fc853fe8f6303845f30104e1a2f9cf7b2eb61da6f66c7b275ccb910d913b63",
+        "b6372e1542f1690d99c9b17a22fa2856b93f76c09057c972cd8b6cb506072556",
+        "48fc853fe8f6303845f30104e1a2f9cf7b2eb61da6f66c7b275ccb910d913b63"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "index": 124,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015828
+    },
+    {
+      "digests": [
+        "68f63684deeca560897aeb94a0f2b4ad2d8462b316e0078a241146b4be2710fb",
+        "68f63684deeca560897aeb94a0f2b4ad2d8462b316e0078a241146b4be2710fb",
+        "581622f3af77878d1fbd80f317fcc87eb72ad4266922273639e16b04eff4cf75",
+        "68f63684deeca560897aeb94a0f2b4ad2d8462b316e0078a241146b4be2710fb"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB339.txt",
+      "index": 124,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB438.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015829
+    },
+    {
+      "digests": [
+        "8353096effd836a5061bbf6a2e032689842449a4ee4de642464ef6bfbc507f5c",
+        "1121056d8712801d5292bb5a46cc5637a83cd56329eee26a4c5c1aae9a10eb7a",
+        "2b55f45590f28aca42c7eea1fe6e066acc0c8af187e07d6ecb90a61caca128d2",
+        "1a40242c04d34b58f380689c066bd1222f388621f8b7b91599870a5b8610b548"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "index": 125,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015875
+    },
+    {
+      "digests": [
+        "8357101cef5edea493e793170edfeec0c7fff21e4102bc1bc52c0cd29a74d8ef",
+        "8357101cef5edea493e793170edfeec0c7fff21e4102bc1bc52c0cd29a74d8ef",
+        "21ab4f859a452c69292353af9077c280e618d19c6e412eb05c47b739772f9607",
+        "8357101cef5edea493e793170edfeec0c7fff21e4102bc1bc52c0cd29a74d8ef"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB362.txt",
+      "index": 125,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB306.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015876
+    },
+    {
+      "digests": [
+        "3651dd70451bf34b0cc181e5fdefb0102168e3131cbc3c238ae7eb65226b51f9",
+        "3651dd70451bf34b0cc181e5fdefb0102168e3131cbc3c238ae7eb65226b51f9",
+        "e19fe17c2c6d31ed0b3bb949355c802bf1ace20981187f11d289d3043e825b44",
+        "3651dd70451bf34b0cc181e5fdefb0102168e3131cbc3c238ae7eb65226b51f9"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "index": 126,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015922
+    },
+    {
+      "digests": [
+        "b53a54fb13f37545ddc1c3f050cc76963a8e8a6446a64e4591843ac1998688c0",
+        "b53a54fb13f37545ddc1c3f050cc76963a8e8a6446a64e4591843ac1998688c0",
+        "3b064c0f70b5be6e0bac648a973f06a2179f1176bd0596efc9932a5dbf8eb143",
+        "b53a54fb13f37545ddc1c3f050cc76963a8e8a6446a64e4591843ac1998688c0"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB29.txt",
+      "index": 126,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB173.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015923
+    },
+    {
+      "digests": [
+        "321a357996aff9c6c4c7b42a61552cd0d20f0dd360c2c4d9c3af07c51aa28319",
+        "321a357996aff9c6c4c7b42a61552cd0d20f0dd360c2c4d9c3af07c51aa28319",
+        "f944ac201ae77c329a15e1071822ca1caafe02d54050a1e299e863967df129b3",
+        "321a357996aff9c6c4c7b42a61552cd0d20f0dd360c2c4d9c3af07c51aa28319"
+      ],
+      "direction": 0,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "index": 127,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "panel": 1,
+      "scores": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "seat": "p1",
+      "seed": 5,
+      "sim": 2072015969
+    },
+    {
+      "digests": [
+        "c89189659200c2c9f18418381309435727f67ceb157497ebe38896a65c8cd40f",
+        "3d4d982a22ca7d66c2bbd0877a1c11ce430c034118685b985a6b73ded5429605",
+        "f6edcda206041537c68b8eac2b207d135698fce2e2bf9b1209e68fad365f8ac1",
+        "2b770b4c8f53f68261f61225d17aa0db7b8f659bbcc0d1c1d28e34e81e6ac2f9"
+      ],
+      "direction": 1,
+      "foe": ".cache/vgcbench-external/source/teams/reg_mb/MB19.txt",
+      "index": 127,
+      "op": "champion-bc-reply",
+      "own": ".cache/vgcbench-external/source/teams/reg_mb/MB73.txt",
+      "panel": 1,
+      "scores": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seat": "p2",
+      "seed": 5,
+      "sim": 2072015970
+    }
+  ],
+  "paired": {
+    "allordersseparate/jointproposerwithsearch": {
+      "delta": 0.021874999999999867,
+      "improved": 12,
+      "interval": [
+        -0.006562499999999807,
+        0.052291666666666736
+      ],
+      "worsened": 6
+    },
+    "linear-gate-neural-order/allordersseparate": {
+      "delta": 0.00406250000000008,
+      "improved": 2,
+      "interval": [
+        -0.008125000000000049,
+        0.020312499999999845
+      ],
+      "worsened": 1
+    },
+    "linear-gate-neural-order/jointproposerwithsearch": {
+      "delta": 0.025937499999999947,
+      "improved": 12,
+      "interval": [
+        -0.0016666666666667052,
+        0.05479166666666668
+      ],
+      "worsened": 5
+    },
+    "linear-gate-neural-order/neural-action-value": {
+      "delta": 0.07343750000000004,
+      "improved": 47,
+      "interval": [
+        0.00927083333333334,
+        0.13718750000000002
+      ],
+      "worsened": 28
+    },
+    "neural-action-value/allordersseparate": {
+      "delta": -0.06937499999999996,
+      "improved": 27,
+      "interval": [
+        -0.1310416666666666,
+        -0.006875000000000184
+      ],
+      "worsened": 45
+    },
+    "neural-action-value/jointproposerwithsearch": {
+      "delta": -0.0475000000000001,
+      "improved": 33,
+      "interval": [
+        -0.11614583333333328,
+        0.02187499999999987
+      ],
+      "worsened": 45
+    }
+  },
+  "panels": [
+    [
+      0.6841666666666668,
+      0.7222916666666667,
+      0.6216666666666667,
+      0.7304166666666667
+    ],
+    [
+      0.6491666666666667,
+      0.6547916666666667,
+      0.6166666666666667,
+      0.6547916666666667
+    ]
+  ],
+  "scores": {
+    "allordersseparate": 0.6885416666666666,
+    "jointproposerwithsearch": 0.6666666666666667,
+    "linear-gate-neural-order": 0.6926041666666667,
+    "neural-action-value": 0.6191666666666666
+  }
+}
