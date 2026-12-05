@@ -1,0 +1,16 @@
+{
+  "comparison": "Frozen PPO transformer critic minus frozen 23-feature logistic board evaluator inside the three-turn BC-actor planner.",
+  "reference": "../sketch5-mb-bc-planner/games.csv.gz",
+  "reference_sha256": "6b2925f89f582c576310361af21a315427fa64d9f85d94144f9be4d442c47e83",
+  "candidate_lock": "../sketch5-mb-opponent-search/confirmation/candidate.json",
+  "team_matrix": "../sketch5-mb-opponent-search/protocol.json",
+  "split": "primary",
+  "seeds": [2, 3, 4, 5],
+  "games_per_seed": 2048,
+  "roles": "Each of eight Group A teams against each of eight Group B teams, both assignments, 16 games per pairing per seed, alternating simulator seats. Closed-loop win rate versus released BC.",
+  "lineups": "Lock both players' ordered lineups to their archived BC-actor game. The opponent must independently reproduce its native lineup.",
+  "search": "Same BC actor, 16 tactical coefficients, shortlist of up to eight legal joint actions, same state-keyed eight hypothetical worlds, modeled replies, continuation policy, exact terminal outcomes, 0.45/0.30/0.25 horizons, 0.025 prior and fallback. Score both evaluators on one expansion per searched position in the neural arm. Reuse shared action prefix then complete the control trajectory with the frozen original search.",
+  "neural_value": "Use each seed's original 262144-step four-expert top-two PPO checkpoint's independent value encoder and linear head. Feed the learner-visible successor observation, apply (1 + V)/2 without clipping to align terminal scales; perform no calibration or training on the test.",
+  "checks": "Validate original search equivalence on training fixtures, the observer against the native embedding, action agreement and matched worlds on common states, and fresh control outcomes and turn counts against all archived games.",
+  "primary": "Neural win rate minus 23-feature win rate. Use the existing paired 4000-replicate crossed bootstrap resampling seeds, both roster axes and games within seat after averaging directions. Count draws as non-wins."
+}

@@ -66,6 +66,10 @@ Claude Code implemented the opponent panel: BC with other team previews, PPO exp
 
 Claude Code implemented and ran win-chance potential shaping for PPO at 4,096 to 262,144 decisions, including the reproduction check of the unshaped arm. It also corrected the open-sheet reader for Pokémon that hold no item, retired the itemless confirmation wrapper, and drafted research notes on professional doubles and item play.
 
+Codex ran the released-BC actor ablation on Sketch5 with both preview stages and the three-turn search, audited the 8,192 new games against their original PPO counterparts, and calculated the paired interval and lineup counts.
+
+Codex implemented the player-visible simulated observation for the frozen PPO critic, evaluated it against the 23-feature model on Sketch5, and verified both scorers' shared search inputs on training fixtures. It reproduced all 8,192 archived control outcomes and turn counts and independently checked the paired result from the 512 completed batches.
+
 The generated code and research interpretations still require review by Joshua Liu and Carol Li. This file does not represent a claim that either author has completed that review. No text or results should be represented as independently human-authored if they were generated with assistance.
 
 For the final report, update this record with subsequent tools, affected components, human revisions, and verification performed. Cite original research separately from AI assistance. This repository disclosure does not update any previously submitted proposal or replace a course-specific disclosure requirement.
