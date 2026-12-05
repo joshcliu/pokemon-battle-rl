@@ -18,6 +18,13 @@ The bot first simulates lineups to choose its two leads and two reserves. During
 
 One opponent sheet, MB502, had an itemless Talonflame. We recorded a preview-reader fix before viewing the results. Excluding games against that sheet gives 84.77%. Counting every affected game as a loss gives 79.47%. [Final report and exact team matrix](results/sketch5-mb-opponent-search/README.md) · [All 52,224 game records](results/sketch5-mb-opponent-search/confirmation/games.csv.gz) · [Restore the policies and reproduce the evaluation](docs/vgcbench.md#reproduce-the-final-planner)
 
+## Follow-up results (December)
+
+- **Expert iteration.** Training the planner's policy and value on its own searched choices raised its win rate on a third reserved tournament matrix from 84.24% to **86.07%** against BC (+1.83, interval −0.20 to +4.06) and from 79.47% to 82.12% against the independent PPO (+2.65, +0.49 to +4.86). Against VGC-Bench's random, max-base-power and simple-heuristics bots it won 99.41%, 94.24% and 86.13%. [Expert-iteration report](results/sketch5-mb-expert-iteration/README.md)
+- **Opponents that only react.** BC with other team previews, PPO exploiters trained against the planner, and four style bots left the round-2 planner at 80–88%, with no reliable drop. A harder exploiter run is pending.
+- **Opponents that search.** A fair mirror of the planner's search, using BC instead of our policy and sampling our hidden sets, cut its win rate to **58.84%**. A table-solving bot that predicts our reply and mixes its moves scored the same (58.06%). [Opponent report](results/sketch5-mb-expert-iteration/OPPONENTS.md) · [Loss analysis](results/sketch5-mb-expert-iteration/loss-analysis/README.md)
+- **Win-chance reward shaping** had no reliable effect at 4,096 to 262,144 decisions. [Shaping report](results/sketch5-mb-winprob-shaping/README.md)
+
 ## Quick start for the Regulation M-C environment
 
 Install Git, npm and [uv](https://docs.astral.sh/uv/). Run the commands from this repository. Setup downloads Python dependencies, a pinned Showdown revision and a project-local Node runtime. The starter environment runs on macOS CPU. The reported experiments ran on Sketch5.

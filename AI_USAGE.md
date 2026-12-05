@@ -60,6 +60,12 @@ Codex audited the first policy on 34,816 prospective game records and repeated t
 
 Codex evaluated the frozen three-turn planner and both controls on the second tournament matrix. It recorded the MB502 empty-item input fix before inspecting win rates, checked all 52,224 game records, and produced the paired intervals, sensitivity analysis and figure. It also packaged the inference weights and checked their hashes against the frozen manifest.
 
+Claude Code (Claude Opus 5.5) assisted Carol Li with the December follow-up work on MIT ORCD Engaging. It implemented expert iteration for the planner, ran the third reserved tournament matrix, and measured the frozen round-2 planner against VGC-Bench's heuristic bots. It audited all 52,224 confirmation game records and published the frozen round-2 weights.
+
+Claude Code implemented the opponent panel: BC with other team previews, PPO exploiters trained against the planner, four style bots, a mirror of the planner's search and a table-solving bot that mixes its moves by regret matching. It enforced that new opponents trained only on training rosters and never used our policy, weights or true sets. It analyzed the planner's losses in existing reserved games, added turn-by-turn move logs, and prepared the opponent report and figures.
+
+Claude Code implemented and ran win-chance potential shaping for PPO at 4,096 to 262,144 decisions, including the reproduction check of the unshaped arm. It also corrected the open-sheet reader for Pokémon that hold no item, retired the itemless confirmation wrapper, and drafted research notes on professional doubles and item play.
+
 The generated code and research interpretations still require review by Joshua Liu and Carol Li. This file does not represent a claim that either author has completed that review. No text or results should be represented as independently human-authored if they were generated with assistance.
 
 For the final report, update this record with subsequent tools, affected components, human revisions, and verification performed. Cite original research separately from AI assistance. This repository disclosure does not update any previously submitted proposal or replace a course-specific disclosure requirement.
