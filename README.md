@@ -233,6 +233,8 @@ On the same 256 games, a neural action-value critic used to rank the eight searc
 
 On a fresh 512-game replication, ordinary search scored 66.51%, the linear chooser 66.14%, and the frozen hybrid 65.10%. A trust rule trained on 1,072 paired terminal continuations scored 65.51%. The frozen hybrid lost 1.04 points relative to the linear chooser (paired 95% interval −2.05 to −0.06). The trust rule recovered two games relative to the hybrid. [Fresh comparison](results/sketch5-mb-critic-trust-replication/README.md) · [Exact teams](results/sketch5-mb-critic-trust-replication/teams.md) · [Labels, coefficients and game records](results/sketch5-mb-critic-trust-replication/artifacts.md)
 
+On the same 512 games, spending extra search on the two moves disputed by the linear chooser and neural critic won 336 games versus 342 for ordinary search at exactly matched per-game simulation counts. The weighted scores were 65.13% and 66.30% (paired difference −1.18 points, 95% interval −3.33 to +0.97). Concentrating the second half of the budget on those two moves also lost one game relative to spreading it across all eight. [Budget-matched experiment](results/sketch5-mb-disagreement-search-budget/README.md) · [Exact team matrix](results/sketch5-mb-critic-trust-replication/teams.md) · [Native records and budget caps](results/sketch5-mb-disagreement-search-budget/artifacts.md)
+
 ## Repository map
 
 - `simulator/bridge.cjs`: seeded simulator transport and player-perspective messages.
