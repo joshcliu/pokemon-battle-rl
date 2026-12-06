@@ -231,6 +231,8 @@ With the eight-move chooser trained on the same 374 positions as the narrow choo
 
 On the same 256 games, a neural action-value critic used to rank the eight searched moves scored 61.92%. A separate policy optimized against its predicted rewards scored 61.15%. Letting the linear chooser decide when to intervene and using the neural critic to select the replacement scored 69.26%, compared with 68.85% for the linear chooser alone. The paired difference was +0.41 points (95% interval −0.81 to +2.03). [Critic architecture and full games](results/sketch5-mb-neural-move-critic/README.md) · [Predicted and observed move gains](results/sketch5-mb-neural-move-critic/ranking.md) · [Intervention control](results/sketch5-mb-neural-move-critic/gate.md) · [Models and game records](results/sketch5-mb-neural-move-critic/artifacts.md)
 
+On a fresh 512-game replication, ordinary search scored 66.51%, the linear chooser 66.14%, and the frozen hybrid 65.10%. A trust rule trained on 1,072 paired terminal continuations scored 65.51%. The frozen hybrid lost 1.04 points relative to the linear chooser (paired 95% interval −2.05 to −0.06). The trust rule recovered two games relative to the hybrid. [Fresh comparison](results/sketch5-mb-critic-trust-replication/README.md) · [Exact teams](results/sketch5-mb-critic-trust-replication/teams.md) · [Labels, coefficients and game records](results/sketch5-mb-critic-trust-replication/artifacts.md)
+
 ## Repository map
 
 - `simulator/bridge.cjs`: seeded simulator transport and player-perspective messages.
