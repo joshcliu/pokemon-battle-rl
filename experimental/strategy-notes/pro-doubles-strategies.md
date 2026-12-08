@@ -181,7 +181,7 @@ The picture is that Fake Out + Intimidate support, Tailwind, and rain/sun are ev
 
 ### 7.1 What we already capture
 
-The planner adds 16 hand-built `mechanics` features to the PPO policy's scores ([scripts/mb_mechanics_es.py](../scripts/mb_mechanics_es.py)). They are scored per action pair, so the two slots are judged together.
+The planner adds 16 hand-built `mechanics` features to the PPO policy's scores ([scripts/mb_mechanics_es.py](../../scripts/mb_mechanics_es.py)). They are scored per action pair, so the two slots are judged together.
 
 | Pro idea | Where we have it |
 |---|---|
@@ -195,7 +195,7 @@ The planner adds 16 hand-built `mechanics` features to the PPO policy's scores (
 | Setup when it's safe; status; healing | `setup` is scaled by HP and by boosts already gained. `status` covers Spore, Will-O-Wisp, Thunder Wave and Yawn. `recovery`. |
 | Look ahead one turn | Handled by the short search on top of the features. |
 
-**Opponent bots already tested** ([OPPONENTS.md](../results/sketch5-mb-expert-iteration/OPPONENTS.md)):
+**Opponent bots already tested** ([OPPONENTS.md](../../results/sketch5-mb-expert-iteration/OPPONENTS.md)):
 - **Pure offense:** the offense style bot.
 - **Preservation:** the preserve style bot.
 - **Protect while the partner attacks:** the guard style bot.

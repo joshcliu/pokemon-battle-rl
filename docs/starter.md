@@ -23,6 +23,8 @@ uv run pokemon-rl evaluate --checkpoint runs/pilot/checkpoint.pt \
 
 Each command requires a **new** output directory and never overwrites an existing run. Training defaults to CPU with one PyTorch thread. `--device cuda` is available for later GPU work; benchmark it before paying for a large machine, since simulator throughput may dominate.
 
+The [archived starter run](../experimental/pilots/starter/README.md) includes the training curve, per-game outcomes and three example replays.
+
 ## Environment and PPO policy
 
 ```text

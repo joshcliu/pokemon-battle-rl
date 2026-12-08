@@ -35,7 +35,7 @@ def check_settings(actual, reference, overrides):
 
 def analyze(runs, output):
     output.mkdir(parents=True, exist_ok=False)
-    pilot = ROOT / "results/pilot"
+    pilot = ROOT / "experimental/pilots/starter"
     train_manifest = json.loads((pilot / "training/manifest.json").read_text())
     eval_manifest = json.loads((pilot / "evaluation/manifest.json").read_text())
     original_battles = records(pilot / "evaluation/damage.jsonl")

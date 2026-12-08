@@ -18,11 +18,11 @@ PPO won 4,703 of 8,192 games against its initialization with the same preview po
 
 The five-opponent league tests the bot against earlier policies and two frozen search champions. A round-2 policy with rule-based search scored 58.9% on the weighted league benchmark over 640 games. [League opponents, weights and matchups](results/sketch5-mb-benchmark-league/README.md)
 
-## Reproduce the results
+## Where to start
 
 - **Check the headline win rate.** Count wins directly from the archived games using Python’s standard library. The same guide covers restoring the weights and replaying the full evaluation. [Reproduction instructions](docs/vgcbench.md#reproduce-the-final-planner)
 - **Train a starter policy.** The Regulation M-C environment includes scripted opponents, a PPO trainer and replay export. [Setup and CLI examples](docs/starter.md)
-- **Explore the experiments.** Follow the studies on reward design, team transfer, lineup selection, expert iteration and the five-opponent league. [Experiment index](results/README.md) · [Archived checkpoints and game records](docs/sketch5-artifacts/README.md)
+- **Follow a research question.** The [study index](results/README.md) covers rewards, team transfer, lineup selection, expert iteration and the league. The [experimental folder](experimental/README.md) holds early pilots, preliminary runs and strategy notes.
 
 ## Code and data
 
@@ -30,10 +30,10 @@ The five-opponent league tests the bot against earlier policies and two frozen s
 | --- | --- |
 | [src/pokemon_rl/](src/pokemon_rl/) | Starter environment, observations, legal actions, PPO and the command-line interface |
 | [simulator/](simulator/) | Showdown bridge and battle search |
-| [scripts/](scripts/) | Setup, training, evaluation and reporting |
+| [scripts/](scripts/README.md) | Entry points for training the battle policy, running the planner and scoring the benchmark |
 | [teams/](teams/) | Starter teams and tournament rosters |
 | [tests/](tests/) | Unit and simulator integration tests |
 
-[Experiment plan](docs/experiment-plan.md) · [Related work](docs/literature.md) · [AI assistance disclosure](AI_USAGE.md)
+[Checkpoints and game archives](docs/sketch5-artifacts/README.md) · [Experiment plan](docs/experiment-plan.md) · [Related work](docs/literature.md) · [AI assistance disclosure](AI_USAGE.md)
 
 This is an independent research project. Upstream Showdown, poke-env and VGC-Bench retain their respective licenses and attribution.

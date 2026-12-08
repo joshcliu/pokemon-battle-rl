@@ -88,7 +88,7 @@ def probe(out, root, workers):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=Path("results/sketch5-mixture-pilot"))
+    parser.add_argument("--output", type=Path, default=Path("experimental/pilots/opponent-mixture"))
     parser.add_argument("--work", type=Path, default=PILOT / "evaluation" / "sampled")
     parser.add_argument("--jobs", type=int, default=32)
     args = parser.parse_args()

@@ -28,6 +28,7 @@ One opponent sheet, MB502, had an itemless Talonflame. We recorded a preview-rea
 - **Expert iteration.** Training the planner's policy and value on its own searched choices raised its win rate on a third reserved tournament matrix from 84.24% to **86.07%** against BC (+1.83, interval −0.20 to +4.06) and from 79.47% to 82.12% against the independent PPO (+2.65, +0.49 to +4.86). Against VGC-Bench's random, max-base-power and simple-heuristics bots it won 99.41%, 94.24% and 86.13%. [Expert-iteration report](sketch5-mb-expert-iteration/README.md)
 - **Opponents that only react.** BC with other team previews, PPO exploiters trained against the planner, and four style bots left the round-2 planner at 80–88%, with no reliable drop.
 - **Opponents that search.** A fair mirror of the planner's search, using BC instead of our policy and sampling our hidden sets, cut its win rate to **58.84%**. A table-solving bot that predicts our reply and mixes its moves scored the same (58.06%). [Opponent report](sketch5-mb-expert-iteration/OPPONENTS.md) · [Loss analysis](sketch5-mb-expert-iteration/loss-analysis/README.md)
+- **Planner feedback during PPO.** Starting from round 2, one update with planner targets at weight 0.25 tied outcome-only PPO in standalone play. At weight 1.0 it gained three wins in 1,024. [Both feedback weights and paired comparisons](expert-feedback-ppo/README.md)
 - **Win-chance reward shaping** had no reliable effect at 4,096 to 262,144 decisions. [Shaping report](sketch5-mb-winprob-shaping/README.md)
 
 ### Actor and critic controls
@@ -129,7 +130,7 @@ learner on MC461 and gives the seven test rosters to the previous bots. Across
 75,600 matched games, the original Transformer scored 82.42%, the mirror challenger
 80.07%, and the MC461-trained challenger 80.96%.
 
-The [checkpoint and opponent-mixture study](sketch5-mixture-pilot/README.md)
+The [checkpoint and opponent-mixture study](../experimental/pilots/opponent-mixture/README.md)
 measures when those gains appeared and tests four new 8,192-step PPO continuations.
 Mixing in earlier opponents improved broad performance on one training seed and
 lowered it on the other. The weaker seed's regression persisted under sampled moves.

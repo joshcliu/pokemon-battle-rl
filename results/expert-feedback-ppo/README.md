@@ -26,6 +26,8 @@ The stronger weight was chosen after inspecting the probe and before inspecting 
 
 [Primary summary](summary.json) · [Weight 1.0 summary](../expert-feedback-ppo-strong/summary.json) · [Paired comparison of weights](weight-comparison.json) · [Weight sensitivity protocol](weight-sensitivity-protocol.md) · [Standalone games](games-greedy.csv.gz) · [Search games](games-search.csv.gz) · [Probe move changes at 0.25](probe-action-changes.json) · [Probe move changes at 1.0](../expert-feedback-ppo-strong/probe-action-changes.json)
 
+The earlier local run has a separate [record of its standalone games and interrupted search](../../experimental/planner-feedback/README.md).
+
 ## Reproduction
 
 Use the pinned simulator, external VGC-Bench assets and Python environment from [the project setup](../../docs/vgcbench.md). The reported experiment ran on `sketch5.csail.mit.edu` starting from commit `fa04f0d039976ffa43493f43c13c5c476410bd3c`. To reproduce it, run the following commands from that checkout with the follow-up scripts.

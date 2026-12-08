@@ -108,7 +108,7 @@ Every earlier opponent reacts to the board. These opponents look ahead: they sim
 - They sample our hidden spreads and reserves with the same belief code our planner uses for its opponent.
 - Their win-chance value uses the planner's 23 board features, refit on 560 BC-vs-BC training-roster games (seed base 987M). It predicted held-out games better than the existing value: Brier 0.183, against 0.189–0.193.
 
-[Plan](../../docs/table-solver-opponent-plan.md) · [Script](../../scripts/table_solver_mb.py) · [Results](table-solver/reserved.csv)
+[Plan](../../experimental/strategy-notes/table-solver-opponent-plan.md) · [Script](../../scripts/table_solver_mb.py) · [Results](table-solver/reserved.csv)
 
 | Opponent | How it moves |
 |---|---|

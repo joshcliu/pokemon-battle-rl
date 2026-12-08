@@ -14,7 +14,7 @@ Each cell below contains the win rate over 5,040 matched battles against the nin
 
 The earlier original checkpoint beat its final checkpoint by 1.57 percentage points on this field (paired 95% interval 0.78 to 2.35). The selected final original had been optimized for an earlier league. Its win rate during training rose from 81.8% in the first 8,192 decisions to 95.6% in the last 8,192. The mirror challenger's training win rate rose from 58.2% to 91.1%, and the fixed challenger's rose from 43.6% to 79.3%. Training uses sampled learner actions.
 
-The fixed challenger learned a real response to the frozen defenders. Its win rate against them went from 21.9% at initialization to 75.0%, 82.8%, and 91.6% at successive checkpoints. On the broader field its 65,536-step result was still below its starting point. For a more precise estimate at that endpoint, the earlier 25,200-game evaluation found 80.96% for the fixed challenger against 82.42% for its parent (paired difference −1.46 points, 95% interval −1.86 to −1.06). [Earlier full evaluation](../sketch5-mc461-vs-seven/README.md)
+The fixed challenger learned a real response to the frozen defenders. Its win rate against them went from 21.9% at initialization to 75.0%, 82.8%, and 91.6% at successive checkpoints. On the broader field its 65,536-step result was still below its starting point. For a more precise estimate at that endpoint, the earlier 25,200-game evaluation found 80.96% for the fixed challenger against 82.42% for its parent (paired difference −1.46 points, 95% interval −1.86 to −1.06). [Earlier full evaluation](../../../results/sketch5-mc461-vs-seven/README.md)
 
 ![Training win rates and matched broad-field win rates across checkpoints](learning-curves.png)
 

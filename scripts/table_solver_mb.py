@@ -1,6 +1,6 @@
 """Opponent #6: a table-solving bot that anticipates our reply and plays a mixed strategy.
 
-Plan and fairness rules: docs/table-solver-opponent-plan.md (approved by Carol, Dec 5).
+Plan and fairness rules: experimental/strategy-notes/table-solver-opponent-plan.md (approved by Carol, Dec 5).
 
 The bot sits in the opponent's seat and keeps BC's learned team preview. At each searched
 decision it

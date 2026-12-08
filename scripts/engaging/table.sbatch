@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Opponent #6: the table-solving bot (scripts/table_solver_mb.py, docs/table-solver-opponent-plan.md).
+# Opponent #6: the table-solving bot (scripts/table_solver_mb.py, experimental/strategy-notes/table-solver-opponent-plan.md).
 # Resumable: every stage keeps finished shards/blocks, so after preemption just resubmit.
 #   sbatch --export=ALL,STAGE=check scripts/engaging/table.sbatch     # value refit, smoke test + timing
 #   sbatch --export=ALL,STAGE=train scripts/engaging/table.sbatch     # value refit, training rosters, pick

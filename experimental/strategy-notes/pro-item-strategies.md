@@ -80,7 +80,7 @@ Current official VGC uses **open team sheets**, which list each Pokémon's item,
 
 ## 5. Our existing games, split by item (description only)
 
-[scripts/analyze_mb_item_exposure.py](../scripts/analyze_mb_item_exposure.py) reuses the loss analysis's within-matchup comparison. It reads the same 38,912 reserved-roster games, from 13 learned opponents. For each item it compares the planner's loss rate in games where the opponent brought a Pokémon holding that item against games where it didn't, within the same matchup and opponent. That holds team strength fixed. The full table is in [loss_by_item.csv](../results/sketch5-mb-expert-iteration/loss-analysis/loss_by_item.csv), and the script runs in a few seconds.
+[scripts/analyze_mb_item_exposure.py](../../scripts/analyze_mb_item_exposure.py) reuses the loss analysis's within-matchup comparison. It reads the same 38,912 reserved-roster games, from 13 learned opponents. For each item it compares the planner's loss rate in games where the opponent brought a Pokémon holding that item against games where it didn't, within the same matchup and opponent. That holds team strength fixed. The full table is in [loss_by_item.csv](../../results/sketch5-mb-expert-iteration/loss-analysis/loss_by_item.csv), and the script runs in a few seconds.
 
 | Opponent brought… | Rosters with it | Change in planner's loss rate (95% interval) | Same comparison, BC picking a random four |
 |---|---:|---:|---:|
@@ -103,7 +103,7 @@ How to read this:
 - **Items are visible.** Open team sheets show every opposing item.
 - **The policy network sees items.** The VGC-Bench observation includes each Pokémon's item as a learned embedding (`policy_player.py` in the VGC-Bench source).
 - **The search simulates items exactly.** The look-ahead plays candidate moves in the real Showdown engine. Inside the search, Sash, Scarf, Life Orb, berries, Herbs and Mega Evolution all behave correctly.
-- **Mega Evolution is a planner choice.** The `mega` feature in [scripts/mb_mechanics_es.py](../scripts/mb_mechanics_es.py) scores Mega actions, and the belief code tracks whether the opponent can still Mega Evolve.
+- **Mega Evolution is a planner choice.** The `mega` feature in [scripts/mb_mechanics_es.py](../../scripts/mb_mechanics_es.py) scores Mega actions, and the belief code tracks whether the opponent can still Mega Evolve.
 
 **Missing from the hand-built `mechanics` features:**
 1. **`power()` ignores damage items.** Life Orb (×1.3), Choice Band and Specs (×1.5), Expert Belt and Assault Vest (×1.5 special bulk) are left out. Damage, knockout and threat estimates are therefore too low for these attackers and too high against Vest holders. This fits the Life Orb pattern in section 5.
